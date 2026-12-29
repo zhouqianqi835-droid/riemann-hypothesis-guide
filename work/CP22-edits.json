@@ -1,0 +1,54 @@
+{
+  "A": [
+    [
+      "the closed polynomial range",
+      "the closure of the polynomial range"
+    ],
+    [
+      "The swapped index sign is negative.",
+      "The swapped index sign is the negative of the original sign."
+    ],
+    [
+      "lies in degree j−2",
+      "has degree at most j−2"
+    ],
+    [
+      "are in degree j−4",
+      "have degree at most j−4"
+    ],
+    [
+      "positivity on termwise harmonics",
+      "positivity on nonzero termwise harmonics at positive definite elements"
+    ],
+    [
+      "two-layer product theorem",
+      "determinant product theorem for the two layerings"
+    ],
+    [
+      "the positive definite coefficient bound",
+      "strict coefficient positivity on positive definite elements"
+    ],
+    [
+      "a column weight f",
+      "a function f on the column group"
+    ],
+    [
+      "For exact recovery let G be the preimage under projection of the range of smearing projected Φ by column bumps evaluated at the identity.",
+      "For each column bump, smear the orbit of projected Φ and evaluate the resulting function at the identity. Let G be the preimage of this range under polynomial projection."
+    ]
+  ],
+  "B": [
+    [
+      "the closed polynomial range",
+      "the closure of the polynomial range"
+    ],
+    [
+      "C keeps positive entries within the positive block",
+      "C keeps all entries indexed by two positive signs"
+    ],
+    [
+      "Use the polarisation calculation twice for each compact matrix unit to derive highest weight and opposite termwise harmonicity.",
+      "Use both polarisation counts for the compact highest-weight equations. The separate termwise claim will use the shared-row sign condition."
+    ]
+  ]
+}

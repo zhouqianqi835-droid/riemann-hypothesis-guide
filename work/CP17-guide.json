@@ -1,0 +1,648 @@
+{
+  "overview": [
+    [
+      "Can one number account for a whole twist?",
+      "The volume argument needs one conversion factor for an entire family of measurements. Compare a fixed integral with a twisted double sum.",
+      "c_\\vartheta T_{\\vartheta,i}(g)=F_i(g)",
+      "The constant must work for every choice and every point.",
+      "Why insist on the same multiplier?",
+      "A separate correction for each reading could hide changes of shape. One common multiplier preserves the relative readings.",
+      [
+        111,
+        165,
+        171
+      ],
+      [
+        155
+      ]
+    ],
+    [
+      "How are the finite and infinite tests coordinated?",
+      "The chosen primes and twist primes have distinct roles. A second equation matches the number of determinants to the weight at infinity.",
+      "\\chi'=\\chi^j\\vartheta,\\qquad D+a=\\kappa",
+      "One character must meet both conditions.",
+      "Could two active characters disappear when multiplied?",
+      "Yes. Inverse characters cancel on overlapping support. The chosen and extra places are disjoint here.",
+      [
+        165,
+        171,
+        154
+      ],
+      [
+        156,
+        157
+      ]
+    ],
+    [
+      "What do the stacked rows measure?",
+      "For fixed bottom rows, a complementary matrix converts the determinant into a pairing with the top rows.",
+      "\\det\\binom{\\eta}{X}=d\\,\\det(\\eta Y)",
+      "The same Y and d work for every top matrix.",
+      "Can we cancel d?",
+      "The bottom rows might already be dependent. The identity allows d to vanish.",
+      [
+        166,
+        164
+      ],
+      [
+        158
+      ]
+    ],
+    [
+      "How far does one matched polynomial take us?",
+      "A circle average selects the standard determinant. Unitary translates then expand both polynomials with a single list of coefficients.",
+      "c'S=c_0 I,\\qquad c_0\\ne 0",
+      "Only the indicated denominator is known to survive.",
+      "Does nonvanishing from chapter 82 settle everything?",
+      "The transfer to explicit determinants introduces a second multiplier. Its nonvanishing needs a separate argument.",
+      [
+        164,
+        134
+      ],
+      [
+        159,
+        160
+      ]
+    ],
+    [
+      "Where did the minus sign go?",
+      "The complementary matrix identity produces a change of columns. Summing a trace phase over every basis change makes that action invisible.",
+      "B(-Y''(Y')^{-1})=B(Y'')",
+      "This step uses invertibility and right invariance.",
+      "What if the square block is singular?",
+      "The character weight vanishes on nonunit determinants. The proof only uses the inverse law where it applies.",
+      [
+        168,
+        171
+      ],
+      [
+        161
+      ]
+    ],
+    [
+      "What is the carrier carrying?",
+      "Two exchanges turn a twisted class sum into the same function on a space with 2m positive and m negative directions.",
+      "\\gamma_{12}\\sum_h^w a_{\\chi'}(h)\\Theta_{\\chi'}(x,h)=\\phi^\\circ(x)",
+      "The carrier is the lift of the constant one.",
+      "Could the carrier be identically zero?",
+      "A zero lift would make the compact integral of a positive constant vanish. This argument uses a separate reproduction theorem.",
+      [
+        165,
+        171,
+        164
+      ],
+      [
+        162
+      ]
+    ],
+    [
+      "How do three exchanges fit together?",
+      "The rank difference fixes the last evaluation point. The invariant trace sum adds a group order to the normalization.",
+      "c_\\vartheta=\\frac{\\gamma_3\\gamma_{12}}N,\\qquad |c_\\vartheta|^2=\\frac{C_3 C_{12}}{N^2\\Gamma_j(\\vartheta)}",
+      "The group order enters twice in the squared magnitude.",
+      "Is Γ already the ratio in chapter 63?",
+      "Γ is the full product for three pairs. The comparison with the trivial twist comes later.",
+      [
+        171,
+        165,
+        168,
+        111
+      ],
+      [
+        163,
+        164
+      ]
+    ],
+    [
+      "Which symmetries remain after fixing rows?",
+      "If the chosen matrix factors through the rows w, fixing w also fixes every trace measurement it defines.",
+      "\\Lambda=uw,\\quad w\\bar A=w\\quad\\Rightarrow\\quad\\Lambda\\bar A=\\Lambda",
+      "Restricting the test also changes the level of the sum.",
+      "Are left and right invariance the same argument?",
+      "Right invariance came from summing over a group. Left invariance uses the row factorization.",
+      [
+        168,
+        171,
+        167
+      ],
+      [
+        165
+      ]
+    ],
+    [
+      "Why use a squared modulus?",
+      "The change of lattice costs one power of ϖ. Keeping two powers preserves the original congruence and lets a single correction normalize the marked rows.",
+      "(I+\\varpi A)(I-\\varpi A)\\equiv I\\pmod{\\varpi^2}",
+      "Uniqueness turns a logical test into an exact sum.",
+      "Why is existence insufficient?",
+      "If three corrections pass the test, their indicators sum to three. The required indicator is one.",
+      [
+        167
+      ],
+      [
+        166
+      ]
+    ],
+    [
+      "How do auxiliary columns become a vector?",
+      "Keep the positive columns as variables. Their polynomial coefficients contain the information in all the other columns.",
+      "P(X,z)=\\sum_\\lambda B_\\lambda(X)\\zeta_\\lambda(z)",
+      "The column heights control both the weights and the remaining degree.",
+      "Where do denominators enter?",
+      "The change to polynomial coordinates can require division. One hook number clears the denominators before the rows are selected.",
+      [
+        166,
+        169,
+        170,
+        171
+      ],
+      [
+        167,
+        168
+      ]
+    ],
+    [
+      "Which scale is proved nonzero here?",
+      "One common scale controls the first factors at finite primes away from Q. At infinity the stated estimate requires Q empty.",
+      "y=\\overline{b_0\\Upsilon_{\\vartheta,i}(h)},\\qquad b_0\\ne0",
+      "The exchange constant must be checked separately.",
+      "What still stands between the result and chapter 63?",
+      "The next argument must show that the fixed measurements detect all nonzero good forms. Injectivity then prevents a zero comparison scalar.",
+      [
+        170,
+        171,
+        111
+      ],
+      [
+        169
+      ]
+    ]
+  ],
+  "links": {
+    "115": [
+      [
+        "Read the target comparison",
+        111,
+        168,
+        186
+      ],
+      [
+        "Identify one choice",
+        165,
+        292,
+        318
+      ],
+      [
+        "See the twisted sum",
+        171,
+        638,
+        645
+      ],
+      [
+        "Check the order of choices",
+        171,
+        741,
+        751
+      ]
+    ],
+    "116": [
+      [
+        "Define the twisted character",
+        165,
+        204,
+        212
+      ],
+      [
+        "Check support exactly",
+        165,
+        658,
+        699
+      ],
+      [
+        "Return to base change",
+        154,
+        69,
+        72
+      ],
+      [
+        "Count the determinant factors",
+        165,
+        324,
+        353
+      ],
+      [
+        "Read the carrier character",
+        165,
+        267,
+        290
+      ],
+      [
+        "Match characters and weights",
+        171,
+        647,
+        671
+      ]
+    ],
+    "117": [
+      [
+        "Convert a stacked determinant",
+        166,
+        29,
+        60
+      ],
+      [
+        "Use the same column action",
+        166,
+        88,
+        106
+      ],
+      [
+        "Read the negative exponent",
+        164,
+        130,
+        140
+      ],
+      [
+        "Fix X before the top rows",
+        164,
+        358,
+        375
+      ],
+      [
+        "Inspect the rank hypotheses",
+        164,
+        788,
+        800
+      ]
+    ],
+    "118": [
+      [
+        "Inspect the original exchange",
+        134,
+        884,
+        915
+      ],
+      [
+        "Start with a frame",
+        164,
+        237,
+        264
+      ],
+      [
+        "Compute the circle mean",
+        164,
+        265,
+        288
+      ],
+      [
+        "Expand both polynomials",
+        164,
+        377,
+        412
+      ],
+      [
+        "Extend by linearity",
+        164,
+        475,
+        493
+      ],
+      [
+        "Distinguish the two scalars",
+        164,
+        697,
+        721
+      ],
+      [
+        "Divide by the nonzero one",
+        164,
+        813,
+        828
+      ]
+    ],
+    "119": [
+      [
+        "Match the two block tests",
+        168,
+        189,
+        210
+      ],
+      [
+        "Split the integrated kernel",
+        168,
+        223,
+        248
+      ],
+      [
+        "Sum over the definite classes",
+        168,
+        268,
+        286
+      ],
+      [
+        "Check right invariance",
+        171,
+        596,
+        613
+      ]
+    ],
+    "120": [
+      [
+        "Define the carrier and coefficients",
+        165,
+        115,
+        136
+      ],
+      [
+        "Use the zero space",
+        164,
+        889,
+        934
+      ],
+      [
+        "Carry out exchange one",
+        171,
+        216,
+        240
+      ],
+      [
+        "Conjugate the first identity",
+        171,
+        258,
+        276
+      ],
+      [
+        "See the two factors",
+        171,
+        278,
+        315
+      ],
+      [
+        "Split the second kernel",
+        171,
+        322,
+        351
+      ],
+      [
+        "Get full level and decay",
+        171,
+        374,
+        391
+      ],
+      [
+        "Prove the carrier survives",
+        171,
+        467,
+        495
+      ]
+    ],
+    "121": [
+      [
+        "Count the added coordinates",
+        165,
+        214,
+        225
+      ],
+      [
+        "Verify the rank",
+        165,
+        446,
+        449
+      ],
+      [
+        "Read the three points",
+        171,
+        86,
+        102
+      ],
+      [
+        "See all three character pairs",
+        171,
+        134,
+        183
+      ],
+      [
+        "Check the inversions",
+        171,
+        525,
+        550
+      ],
+      [
+        "Match the fixed polynomial",
+        171,
+        678,
+        703
+      ],
+      [
+        "Count all the translates",
+        171,
+        717,
+        739
+      ],
+      [
+        "Combine the constants",
+        171,
+        748,
+        790
+      ]
+    ],
+    "122": [
+      [
+        "Read the column test",
+        168,
+        75,
+        107
+      ],
+      [
+        "Change the level of the sum",
+        168,
+        495,
+        526
+      ],
+      [
+        "Write the product datum",
+        171,
+        792,
+        803
+      ],
+      [
+        "Split the kernel",
+        171,
+        817,
+        851
+      ],
+      [
+        "Fix the rows of the trace",
+        171,
+        874,
+        907
+      ],
+      [
+        "Recover one theta series",
+        171,
+        909,
+        922
+      ],
+      [
+        "Cancel the coset index",
+        168,
+        359,
+        373
+      ]
+    ],
+    "123": [
+      [
+        "Read the divided inverse",
+        167,
+        296,
+        312
+      ],
+      [
+        "Stack two precisions",
+        167,
+        417,
+        432
+      ],
+      [
+        "Define normalization",
+        167,
+        486,
+        520
+      ],
+      [
+        "Count each term once",
+        167,
+        523,
+        541
+      ],
+      [
+        "Construct the block matrix",
+        167,
+        579,
+        605
+      ],
+      [
+        "Preserve the right side",
+        167,
+        666,
+        676
+      ],
+      [
+        "Realize the glued lattice",
+        167,
+        785,
+        822
+      ]
+    ],
+    "124": [
+      [
+        "Choose constant rows",
+        169,
+        276,
+        301
+      ],
+      [
+        "Take polynomial coordinates",
+        166,
+        118,
+        153
+      ],
+      [
+        "Clear surplus columns",
+        169,
+        438,
+        476
+      ],
+      [
+        "Reassemble the polynomial",
+        170,
+        63,
+        93
+      ],
+      [
+        "Check the degree and denominator",
+        169,
+        696,
+        723
+      ],
+      [
+        "Build the vector from kernels",
+        169,
+        320,
+        342
+      ],
+      [
+        "Compare the Gram coordinates",
+        169,
+        733,
+        757
+      ]
+    ],
+    "125": [
+      [
+        "Separate the two bounds",
+        170,
+        508,
+        520
+      ],
+      [
+        "Choose one common scale",
+        170,
+        651,
+        686
+      ],
+      [
+        "Follow the conjugate embedding",
+        170,
+        722,
+        739
+      ],
+      [
+        "Bound all conjugates",
+        170,
+        740,
+        768
+      ],
+      [
+        "Use the trivial twist",
+        171,
+        987,
+        1020
+      ],
+      [
+        "Locate the comparison ratio",
+        111,
+        204,
+        220
+      ],
+      [
+        "Clear both class denominators",
+        170,
+        452,
+        473
+      ],
+      [
+        "Move to integral coordinates",
+        170,
+        328,
+        350
+      ]
+    ]
+  },
+  "labParagraphs": [
+    2,
+    1,
+    4,
+    1,
+    3,
+    5,
+    5,
+    6,
+    1,
+    3,
+    2,
+    5,
+    1,
+    3,
+    5
+  ]
+}

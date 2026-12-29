@@ -1,0 +1,66 @@
+{
+  "A": [
+    [
+      "allowed nonzero jumps per embedding",
+      "allowance at each embedding for every jump of nonzero multiplicity, including weight zero when present"
+    ],
+    [
+      "Finite coefficients give finite lattices over ℤ_p.",
+      "If O is finitely generated over ℤ_p then so is L."
+    ],
+    [
+      "For each prime-to-ℓ root, the condition of being moved by some ℓ-power exponent is closed in the group.",
+      "For fixed z of order prime to ℓ the condition ∃ n≥0, g z=z^(ℓ^n) is closed in g, allowing fixed points."
+    ],
+    [
+      "Index multiplication and injectivity force that image zero.",
+      "The sum has invariant [Γ:U]s for the lift’s invariant s. Injectivity gives [Γ:U]s=0, so restriction of the lift vanishes."
+    ],
+    [
+      "The defect of (a−1)/(ℓπ) is divisible by ℓ, defining an additive surjection onto O/ℓ.",
+      "For d(a)=(a−1)/(ℓπ), d(st)−d(s)−d(t)=ℓπ d(s)d(t), giving an additive surjection modulo ℓ."
+    ],
+    [
+      "are continuous near identity and vanish there in the T rows",
+      "are continuous near identity and vanish at identity in the T rows"
+    ],
+    [
+      "exclude invariant vectors",
+      "exclude nonzero invariant vectors"
+    ]
+  ],
+  "B": [
+    [
+      "assuming powers of elements of P land in Q",
+      "assuming every g in P has g^(ℓⁱ) in Q for some i"
+    ],
+    [
+      "For general open normal V use prime-step lifting.",
+      "For open normal V assume β splits on V and [Γ:V] divides every positive integer killing β. Use prime-step lifting."
+    ],
+    [
+      "For ξ mod n, n times the carry equals the residue addition defect.",
+      "Take n≠0, na invariant and ξ a continuous character mod n. Then n times the carry equals the residue addition defect."
+    ],
+    [
+      "The last column above the diagonal is continuous in Gₚ coordinates near identity and zero there.",
+      "The last column above the diagonal is continuous in Gₚ coordinates and vanishes at the identity."
+    ],
+    [
+      "For O finite over ℤₚ pass finiteness to lattices. Scalar χ^c gives support {−c}",
+      "If O is finitely generated over ℤₚ, so are the lattices. Scalar χ^c gives support contained in {−c}"
+    ],
+    [
+      "Labels test a weighted translate sum.",
+      "Labels require invariance under the reduction kernel and a nonzero weighted translate sum."
+    ],
+    [
+      "closed finite-dimensional line",
+      "closed line over the completion itself"
+    ],
+    [
+      "Assume σˡ=1, injective j onto the fixed group C, exactness at s and sj=ℓ with q_C nonzero.",
+      "For prime ℓ assume σˡ=1, j identifies C with the fixed subgroup of B, im(σ−1)=ker s and sj=ℓ with q_C nonzero."
+    ]
+  ]
+}

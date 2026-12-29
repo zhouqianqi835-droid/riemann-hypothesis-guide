@@ -1,0 +1,38 @@
+{
+  "A": [
+    [
+      "Twist the representation by that avatar. Scale label roots by the residue-field name of the inverse tame part.",
+      "Normalize the larger representation by the inverse charW avatar, trivial on inertia away from ℓ by d=0. Separately, scale label roots by the name of the inverse tame part of u1Char, used for the smaller representation in RowsFromEigensystems 277–293."
+    ],
+    [
+      "Product-label block sizes sum to the rank difference.",
+      "The completing blocks total |m|−|r| independently of the pair’s ambient rank |n| by LocalFormTypes 239–248."
+    ],
+    [
+      "The common tame exponent j of the setting gives the order constraint.",
+      "The common exponent j on χ_M gives the order constraint. The inertia element s of tame exponent one may differ from the designated γ used for determinants."
+    ]
+  ],
+  "B": [
+    [
+      "measuring the twisted lattice itself.",
+      "measuring the crystalline Selmer module with coefficients Frac(O)/O for that twisted lattice."
+    ],
+    [
+      "Frobenius conjugates inertia to its q-th power.",
+      "In the representation, arithmetic Frobenius φ conjugates R(s) to R(s)^q. The lattice lemma takes φ⁻¹ as its parameter."
+    ],
+    [
+      "Divisibility by q₂ rules out y^(ℓ^(a+u)t)=1 for all u in the required t range.",
+      "For allowed t and every u≥0, y^(ℓ^(a+u)t)=1 would force the impossible q₂ ∣ jℓ^(a+u)t. This excludes even pure ℓ-power order for y^(ℓ^a t)."
+    ],
+    [
+      "Attachment supplies the needed convergence.",
+      "This coefficient identity needs no monicity at nonsplit places. Attachment gives convergence along mostFrobeniiAt g."
+    ],
+    [
+      "Twist representations by the normalizer. Scale each local type's roots by the name of the inverse tame part.",
+      "Normalize the larger representation using inverse charW. Separately scale label roots by the inverse tame name from O.u1Char for the smaller twist."
+    ]
+  ]
+}

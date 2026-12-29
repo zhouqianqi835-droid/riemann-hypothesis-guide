@@ -1,0 +1,591 @@
+{
+  "overview": [
+    [
+      "What would let a nonzero descent escape?",
+      "Two requirements for vanishing",
+      "F(g)=D_fY(g)",
+      "One equation must hold at every point under a common ceiling.",
+      "Can every value be finite and still escape?",
+      "Yes. Successive doubling solves the half-shift relation forever.",
+      [
+        183,
+        191
+      ],
+      [
+        197
+      ]
+    ],
+    [
+      "Replace infinitely many moves by a finite list",
+      "Which directions disappear?",
+      "KC_1=KC_2\\iff U_1=U_2",
+      "Reduce a matrix and record the directions it kills.",
+      "Why can we choose a representative?",
+      "The compact group fixes spherical vectors, so the translation sum is independent of the permitted choices.",
+      [
+        186,
+        187,
+        189
+      ],
+      [
+        198
+      ]
+    ],
+    [
+      "Why three lines make two factors",
+      "Count extensions of one subspace",
+      "P_d(z)=\\prod_{a<d}(1-q^az)",
+      "A change in multiplicity cancels a change in weight.",
+      "Where does the product enter again?",
+      "At a negative real argument it counts the absolute weights used in chapter 152.",
+      [
+        185
+      ],
+      [
+        199,
+        200
+      ]
+    ],
+    [
+      "When is division by a prime harmless?",
+      "A residue alone can mislead",
+      "yC^{-1}\\text{ integral}\\Rightarrow y\\text{ integral}",
+      "The matrix has to pass two tests before division.",
+      "Why keep the first test?",
+      "The fallback residue on a fraction can agree with the residue of zero.",
+      [
+        186,
+        188,
+        189
+      ],
+      [
+        201
+      ]
+    ],
+    [
+      "The extra directions shift every remaining factor",
+      "Remove k leading factors",
+      "P_{d+k}(z)=P_k(z)P_d(q^k z)",
+      "One rank difference changes the argument of the shorter polynomial.",
+      "What if the reduction has full column rank?",
+      "The short product is empty and equals one. Only the k leading factors remain.",
+      [
+        189
+      ],
+      [
+        202
+      ]
+    ],
+    [
+      "Move the equation back through the integral",
+      "Transfer, cancel and isolate",
+      "P_k(z)H_{S,w}(X')F=0",
+      "Two size estimates serve different purposes.",
+      "Why does the equation alone fall short?",
+      "A zero prefactor could annihilate every output. A large sum of weights could defeat contraction.",
+      [
+        189,
+        183,
+        182
+      ],
+      [
+        203,
+        204
+      ]
+    ],
+    [
+      "How far does convergence get us?",
+      "Which height remains?",
+      "|F(g)|\\le C_f H_S(g)^A",
+      "Polynomial growth still allows an infinite supremum.",
+      "Why can the two rapid inputs be exchanged?",
+      "Together they absorb both heights before Fubini is used.",
+      [
+        191
+      ],
+      [
+        205
+      ]
+    ],
+    [
+      "A short shift can only see differences",
+      "Subtract the invisible constant",
+      "u(0)-\\bar u=\\int(u(0)-u(t))\\,dt",
+      "The mean converts small shifts into a useful estimate.",
+      "Does periodicity give every power of δ?",
+      "No. Derivative bounds and finite moments supply the powers.",
+      [
+        190
+      ],
+      [
+        206
+      ]
+    ],
+    [
+      "Pay exactly for the growth",
+      "Recover a single ceiling",
+      "H^A H^{-(N+A)}=H^{-N}",
+      "Spend A orders on growth and N more on decay.",
+      "Does the lower floor say the zero term is zero everywhere?",
+      "It kills its integral against Y after a single rational move chosen for g.",
+      [
+        192,
+        183
+      ],
+      [
+        207,
+        208
+      ]
+    ],
+    [
+      "Which side gets the saving?",
+      "Read the inverse on the right matrix",
+      "Lx=I\\implies\\ker x=0",
+      "The transpose switches the height under control.",
+      "Does extending a linear map prove convergence?",
+      "The extension agrees on integrable inputs. Outside them its values need not be determined.",
+      [
+        192,
+        193
+      ],
+      [
+        209,
+        210
+      ]
+    ],
+    [
+      "Turn cancellation off before unfolding",
+      "Bound every finite partial sum",
+      "u_x z_x=|z_x|",
+      "Freeze phases to make a bound survive unfolding.",
+      "Why avoid choosing phases again?",
+      "A functional with phases fixed is linear. Adapting them again would compute a nonlinear absolute value.",
+      [
+        193,
+        178
+      ],
+      [
+        211
+      ]
+    ]
+  ],
+  "links": {
+    "147": [
+      [
+        "See the inputs side by side",
+        183,
+        385,
+        403
+      ],
+      [
+        "Follow the induction",
+        183,
+        437,
+        477
+      ],
+      [
+        "Locate the lift integral",
+        191,
+        293,
+        299
+      ]
+    ],
+    "148": [
+      [
+        "Classify the cosets",
+        186,
+        307,
+        324
+      ],
+      [
+        "Choose representatives",
+        186,
+        362,
+        399
+      ],
+      [
+        "Count lost directions",
+        186,
+        399,
+        429
+      ],
+      [
+        "Read the transpose sum",
+        186,
+        510,
+        529
+      ],
+      [
+        "Switch places",
+        187,
+        128,
+        149
+      ],
+      [
+        "Compare both sums",
+        189,
+        116,
+        137
+      ],
+      [
+        "Form the polynomial",
+        187,
+        371,
+        385
+      ],
+      [
+        "Check scalar transport",
+        187,
+        436,
+        441
+      ]
+    ],
+    "149": [
+      [
+        "Read both weights",
+        185,
+        46,
+        55
+      ],
+      [
+        "Count outside vectors",
+        185,
+        96,
+        129
+      ],
+      [
+        "Regroup the sum",
+        185,
+        130,
+        159
+      ],
+      [
+        "Separate interpolation",
+        185,
+        350,
+        366
+      ]
+    ],
+    "150": [
+      [
+        "Find the zero fallback",
+        186,
+        168,
+        194
+      ],
+      [
+        "Prove both implications",
+        186,
+        269,
+        305
+      ],
+      [
+        "Read the matrix action",
+        188,
+        204,
+        221
+      ],
+      [
+        "Locate the normalization",
+        189,
+        56,
+        58
+      ],
+      [
+        "Test the transpose",
+        189,
+        227,
+        246
+      ],
+      [
+        "Test the matrix",
+        189,
+        266,
+        285
+      ],
+      [
+        "Keep the guard",
+        189,
+        171,
+        198
+      ]
+    ],
+    "151": [
+      [
+        "Split the product",
+        189,
+        161,
+        170
+      ],
+      [
+        "Collect the local tests",
+        189,
+        305,
+        342
+      ],
+      [
+        "Match both actions",
+        189,
+        413,
+        451
+      ]
+    ],
+    "152": [
+      [
+        "Move through an equivariant map",
+        189,
+        460,
+        485
+      ],
+      [
+        "Compare the forward pairing",
+        189,
+        495,
+        509
+      ],
+      [
+        "Trace both place switches",
+        189,
+        552,
+        606
+      ],
+      [
+        "Pay the two estimates",
+        183,
+        399,
+        417
+      ],
+      [
+        "Isolate the zero subspace",
+        183,
+        81,
+        95
+      ],
+      [
+        "Take the supremum",
+        189,
+        716,
+        727
+      ],
+      [
+        "Compare signed excess",
+        182,
+        935,
+        959
+      ]
+    ],
+    "153": [
+      [
+        "Halve the height",
+        191,
+        75,
+        99
+      ],
+      [
+        "Reduce the operator",
+        191,
+        184,
+        214
+      ],
+      [
+        "Bound the scalar kernel",
+        191,
+        348,
+        367
+      ],
+      [
+        "Absorb one power",
+        191,
+        411,
+        431
+      ],
+      [
+        "Find the residual height",
+        191,
+        468,
+        479
+      ],
+      [
+        "Justify the integral swap",
+        191,
+        500,
+        537
+      ]
+    ],
+    "154": [
+      [
+        "Get a short vector",
+        190,
+        106,
+        124
+      ],
+      [
+        "Form a compact quotient",
+        190,
+        301,
+        326
+      ],
+      [
+        "Make the mean invariant",
+        190,
+        378,
+        404
+      ],
+      [
+        "Reduce a shift",
+        190,
+        431,
+        453
+      ],
+      [
+        "Spend moments",
+        190,
+        493,
+        523
+      ],
+      [
+        "Subtract the average",
+        190,
+        544,
+        570
+      ]
+    ],
+    "155": [
+      [
+        "Inspect the two routes",
+        192,
+        81,
+        101
+      ],
+      [
+        "Bound the lengths",
+        192,
+        161,
+        174
+      ],
+      [
+        "Check isotropy",
+        192,
+        200,
+        217
+      ],
+      [
+        "Eliminate the mean",
+        192,
+        283,
+        303
+      ],
+      [
+        "Combine both heights",
+        192,
+        310,
+        354
+      ],
+      [
+        "Read the quantifiers",
+        183,
+        267,
+        298
+      ],
+      [
+        "Choose the mean route",
+        183,
+        299,
+        317
+      ],
+      [
+        "Integrate the discarded term",
+        183,
+        349,
+        362
+      ]
+    ],
+    "156": [
+      [
+        "Use the transpose test",
+        192,
+        370,
+        395
+      ],
+      [
+        "Use the column test",
+        192,
+        418,
+        443
+      ],
+      [
+        "Extend the integral",
+        193,
+        403,
+        427
+      ],
+      [
+        "Remove character phases",
+        193,
+        486,
+        498
+      ]
+    ],
+    "157": [
+      [
+        "Define absolute integrability",
+        193,
+        67,
+        77
+      ],
+      [
+        "Start with growth",
+        193,
+        123,
+        145
+      ],
+      [
+        "Choose phases",
+        193,
+        230,
+        265
+      ],
+      [
+        "Verify the slice conditions",
+        193,
+        266,
+        308
+      ],
+      [
+        "Use finite volume",
+        193,
+        314,
+        326
+      ],
+      [
+        "Return to unfolding",
+        178,
+        265,
+        282
+      ],
+      [
+        "Compare the definite case",
+        178,
+        616,
+        633
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    2,
+    0,
+    2,
+    2,
+    1,
+    1,
+    2,
+    2,
+    0,
+    2,
+    4,
+    1,
+    3,
+    2
+  ]
+}

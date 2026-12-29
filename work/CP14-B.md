@@ -1,0 +1,280 @@
+## New/Determinant/Exchange/MatchingPartners.lean | 1–641
+
+- 1–24. Set b first and a last. A common family of GL cosets will let determinant-weighted sections factor an invariant linear map.
+- 25–50. Matching uses integral completions. Tameness controls inverse character values on units. The semilocal assumptions include compact open O and topologically nilpotent ϖ invertible in F.
+- 51–77. For an arbitrary commutative ring, weight f(x₂⁻¹x₁) and f(−y₂y₁⁻¹) by the inverse character on the corresponding square block determinant.
+- 78–99. Nonzero character forces a unit determinant. Two triangular completions give support and reindexing reduces the equation to ordered blocks.
+- 100–123. Jacobi gives det y₁ = det x₂ det k. When these blocks are units, xy = 0 identifies the arguments and the characters cancel. Otherwise both values vanish.
+- 124–144. Extend summation from finitely supported functions by surjectivity of the dual map. No convergence claim on infinite support follows.
+- 145–176. Seek representatives that work for primitive reduction by either multiplication or inverse multiplication. An imported valuation-pair result produces symmetric representatives in each coset.
+- 177–196. For left-invertible y choose u making yu primitive. Then yg is primitive precisely on u GL(O). Inverse transpose permutes cosets and symmetry converts this to the inverse criterion.
+- 197–224. Compose the extended sum with restriction to the representatives. Choose functional and family together.
+- 225–249. Expose finite evaluation and both uniqueness properties for these choices. The two unique cosets may differ.
+- 250–268. The section uses g ↦ χ(det g) Ψ(yg). Bounding the nonzero Ψ terms suffices to evaluate it by a finite sum.
+- 269–294. Intersect two Schwartz–Bruhat support restrictions with a linear kernel comparing sections for every k over F. The row input is transposed.
+- 295–325. Translation carries left inverses along. The equation at g⁻¹k gives that at k after twisting Φ(xg) by χ(det g) and pulling Ψ back by g⁻¹.
+- 326–339. Primitive support leaves just one possible summand for each left-invertible input, possibly zero.
+- 340–363. Compactness gives uniform control of ϖᵏtᵏ. The closed image O(1−ϖt) contains the geometric partial products and hence 1.
+- 364–398. Integral units are open by perturbing a fixed inverse. Primitive matrices are closed by compact projection and open by testing det(Lz) near Ly = 1.
+- 399–423. Identify primitive transposed rows by integral completion. Local constancy makes actual support closed, so compact support yields a finite subcover by inverse representative conditions.
+- 424–451. To factor Λ assume its twisted invariance for all eligible Φ. Choose completions on primitive rows and recover a row function there from column sections, zero elsewhere.
+- 452–469. Clopen restriction keeps each piece Schwartz–Bruhat. The finite cover and unique inverse coset give an exact sum for Φ.
+- 470–493. The same finite set evaluates each primitive row section. Translate pieces by transposed representatives and weight by χ. Applying Λ removes the weights and recovers ΛΦ.
+- 494–523. Extend the integral equation to j with primitive columns and the same inverse last rows as an integral i. The kernel descriptions give inverse changes of column basis.
+- 524–550. Primitivity forces the change g to lie in integral GL. Stacking rows gives det i = det j det g and right covariance cancels χ(det g). Matched row support is primitive after transpose.
+- 551–569. Tameness and local constancy of Ψ supply a locally constant pullback on GL by dividing by invOnUnits on integral completions.
+- 570–596. For any target set, subtract the compact image of bad integral completions from the primitive open set enlarged when zero is allowed. This proves local constancy on all matrices.
+- 597–619. Obtain both Schwartz–Bruhat conditions. At any k over F choose g and u reducing the two sections separately to primitive inputs.
+- 620–641. Combine the scaled blocks in j over F with det j det g = det k det u. Only its rows need a separate integral completion. The extended equation then proves the section identity.
+
+## New/Determinant/Exchange/EquivariantDifference.lean | 1–351
+
+- 1–31. For complementary ranks seek a linear equivariant difference on second members of same-section pairs. The local character here includes an absolute value power.
+- 32–52. The small integral reads Ψ transposed at conjugate places and uses rankTwist of the original character with υ raised to the small rank.
+- 53–70. Moving the integrated variable preserves the uniform bound by a phase and right translation. Scalar multiplication pulls through the integral.
+- 71–94. For supported finite g,h the imported Schrödinger action replaces x by h⁻¹xg, with two space characters and complementary square-root determinant powers.
+- 95–114. Even ambient rank simplifies the inverse twist. Acting by k⁻¹ on the integrated side realizes χ(det k) times left translation of Φ.
+- 115–137. A same-section pair supplies a valid translated row datum for the large integral at xg, with χ of the inverse determinant.
+- 138–154. Using n = b + a and parity, the residual multiplier becomes the reciprocal of (υ|·|^(1/2))^b on the determinant at the ramified set.
+- 155–184. The small side needs only the translated Ψ in the indicated Schwartz–Bruhat space. The conjugate determinant is the starred inverse, giving exactly the same divisor.
+- 185–213. Integral k trivial at ramified places fixes each theta integral via standard-level covariance. The small calculation uses the conjugate reading.
+- 214–227. With finite real moments the small datum has target growth control. Compose the linear datum map with an imported linear extension agreeing with the integral there.
+- 228–248. For the large side first extend on row functions, with the inverse twist on both factors. Seek agreement on same-section pairs after factoring through Ψ.
+- 249–269. Lift arbitrary local GL to supported finite points. Bounds for both original and moved data justify the twisted invariance of the extension. Apply the preceding factor theorem.
+- 270–293. For arbitrary c, even complementary ranks and two Schwartz vectors, seek an equivariant lift agreeing with the difference on locally constant matched columns.
+- 294–313. Take M as the second projection and subtract c times the small extension from the factored large one. Agreement holds throughout the pair space.
+- 314–334. Imported growth results give automorphy for both terms. Translating the pair by the inverse local component preserves M and the common divisor factors out.
+- 335–351. Apply both standard-level invariances. The absolute value twist disappears on integral determinants, so tameness and local constancy put matched pairs in the constructed domain.
+
+## New/Determinant/Exchange/StableSpacesStandardData.lean | 1–848
+
+- 1–26. Distinguish two generation criteria, one by averaging a weighted standard datum and the other by detecting shears. The latter leads to a test on coefficients of a lift.
+- 27–52. Specify conductor, support, integral frame coordinates and the meaning of partial means. Work over a semilocal field with tame χ.
+- 53–79. Multiply the stacked rows by the integral frame P with integral inverse. Triangularity leaves x(K I) and a phase χ(det P) of norm one in the row datum.
+- 80–99. Membership in a same-section pair gives compact support. The translate map is locally constant and ϖᶜ shrinks all integral matrices into its stabilizer for one common c.
+- 100–126. For p a natural multiple of the standard datum take integral x,s with sx = 1. Expand the kernel of s by ϖ⁻ᶜ via d. A nonzero standard value at z = dky gives integral invertible g = sz.
+- 127–142. Write y as k⁻¹xg plus an integral error times ϖᶜ. Periodicity and right covariance yield the phase cancelling that of p(z), leaving its norm.
+- 143–168. Assume stable P lies in a Schwartz–Bruhat space and contains p with r(x) nonzero. Construct d by a determinant identity and show translates are locally constant in k as functions.
+- 169–189. The Haar average I(y) of norms equals I(x) on the primitive orbit by right invariance. Continuity and nonzero value at the identity give I(x) strictly positive.
+- 190–207. Each norm times Ψ belongs to P by the phase calculation. Integrating a locally constant family on the compact group gives I(x) Ψ in P and the positive scalar cancels.
+- 208–230. An integral shear preserves integrality in both directions and leaves K′y unchanged because K′L = 0. Thus it fixes the standard datum.
+- 231–258. Reduce the trace of lifted matrices. The imported finite matrix Fourier formula makes the character sum vanish when η kills the reduced determinant. Identify η with invOnUnits on lifted determinants.
+- 259–282. For integral x the new L′ coordinate of LrK′x − ϖx is rk − ϖu in lifted coordinates. Establish integrality before reducing.
+- 283–314. Reduction kills ϖ and factors the datum. Formulate the criterion that P contain members of M annihilated by all shearing eigenfunctionals with prescribed primitive-index vanishing.
+- 315–338. Use the conductor to descend to a primitive additive character. Choose a residue section lifting 1 to 1. Form the finite η-weighted sum of shears at ϖ⁻¹ times lifts.
+- 339–360. A surviving evaluation forces nonzero evaluation at the standard datum. Single-entry integral shears force T integral. Primitive T is excluded by hypothesis and every remaining Gauss sum vanishes.
+- 361–385. After dilation by −ϖ⁻¹ every surviving term equals the L′ datum. The identity term survives at L − ϖK, giving the required nonzero counting multiplicity.
+- 386–417. Pass from local tests to central Fourier coefficients. Use an adapted splitting, its standard datum in M and vanishing at points with trivial ramified component for normalized primitive skew indices.
+- 418–439. The conclusion concerns every locally constant matched column. Choose linear forms representing centre coefficients of the lift on M.
+- 440–457. Normalize T by the inverse of invDifferentIdele. The imported shear rule and the exchanged frame of D.symm supply the hypotheses for M intersected with the kernel.
+- 458–484. Weak approximation reduces to the indicated points and Fourier uniqueness to compatible indices. Hermitian periods force skew symmetry. Trivial ramified component makes the shear and coefficient tests apply.
+- 485–510. Glue integral entries with complementary idempotents. Hermitian symmetry recovers integrality at conjugate ramified places from the original components.
+- 511–540. Self-dual tests include the prescribed Gram matrix with a scaled frame unitary up to finite integral basis change, and all invertible indices failing real representability. Test jT along the radical and Levi.
+- 541–565. For nondegenerate β and a finite orthonormal basis after integral correction, the nonrepresented case is immediate from the second test.
+- 566–590. Real frames and finite orthonormality allow imported rational classification. Move the rational change from index to Levi point using automorphy. Its finite correction gives the first test.
+- 591–619. Split off one extra isotropic line. A supported rank-one shear with cu = 0 acts on the local function in coordinates conjugated by x.
+- 620–645. The shift identity passes through both means by associativity. Seek a linear form invariant under shears through the dual frame assuming compatibility of the isotropic columns.
+- 646–674. Extend the partial mean from M. Lift an arbitrary local row adelically and realize its shear by a line shift. Imported shift invariance gives equality on M.
+- 675–700. For the standard column and a frame stabilizer element g seek invariance of its partial mean under more general shears ν. Work with the linear form at νg.
+- 701–723. Unitarity transports stabilization of columns to dual coordinates. The extra direction lies in their kernel, so at ramified places the dual coordinates at νg agree with dualL.
+- 724–753. Both the dual block and the new row annihilate the transported extra direction. The imported standard-datum shear lemma identifies the two functional values and the inverse shift returns to g.
+- 754–779. Assume adapted splittings removing b planes and one further line, standard membership and both self-dual tests for its image. Deduce vanishing on all matched locally constant columns.
+- 780–801. Reduce to primitive normalized indices, which force nonzero determinant. Reorder the composite splitting to remove the extra line first, retaining the designated columns.
+- 802–818. Use level away from ramification and both shear orientations in the imported unimodular reduction. The normalized skew index is hermitian. Decompose the resulting parabolic point.
+- 819–835. Glue the bracket away from ramification to the normalized index elsewhere and glue their inverses too. The result is the actual Levi bracket, hermitian and unimodular at finite places.
+- 836–848. Choose an integral orthonormal basis by an imported result. Writing T = jβ and q₀ = scaleIdele q absorbs the inverse different and gives the orthonormal coefficient test.
+
+## New/Determinant/Exchange/NegativeIndices.lean | 1–514
+
+- 1–32. Aim for vanishing at invertible indices failing negative representation. The strategy eliminates invariant functionals via finite-dimensional compact averaging after unfolding.
+- 33–55. With a positive coordinate i and Gram matrix outside −cᴴc, seek an isometry placing that basis vector in the column span.
+- 56–74. Semidefinite factorization rules out nonpositivity. Normalize a represented positive vector to length one and invoke Witt extension on the two one-column frames.
+- 75–91. Seek a unit row annihilating x, the negative columns of y and all positive coordinates. Package the constraints as one linear map.
+- 92–105. The prescribed sign count makes dimensions equal. Injectivity would imply surjectivity, impossible since annihilating x already forces the positive coordinate i to vanish.
+- 106–130. The projection P onto star r is hermitian idempotent and lies in the negative block. Rotating by 1 + (conj η − 1)P preserves both forms.
+- 131–155. Place the rotation at τ only. The Fock formula involves substitution and ηᴺ, with N the positive count of t minus μ at τ.
+- 156–171. The positive minor equals one and a rank-one determinant identity gives η⁻¹ on the negative block. Substitute into the imported polynomial action.
+- 172–185. Resolve coordinate signs to obtain the column or inverse-row substitutions. Other places and coordinates outside the negative block are fixed.
+- 186–206. With strictly positive N and negative-column combinations zero at z, the rotation evaluation reduces to ηᴺ P(z + (η − 1)z′).
+- 207–226. Injectivity transfers fixedness to the polynomial. The resulting holomorphic function equals P(z) around the circle and vanishes at zero, forcing P(z) = 0 by averaging.
+- 227–249. A continuous orbit in a finite-dimensional stable subspace has its Haar probability mean in the subspace and fixed. If this forces zero, every invariant bounded functional vanishes there.
+- 250–274. For each evaluation z separately choose the row using conjugated z. Its rotations fix the frame and the vanished combinations give P(z) = 0, hence P = 0.
+- 275–291. Compact action at one place preserves each homogeneous subspace since every substitution is linear.
+- 292–316. Choose the Witt isometry once. Its transformed frame has closed stabilizer in the maximal compact, acting through the one-place real representation.
+- 317–340. On each finite degree the compact averaging lemma applies by continuity and absence of fixed polynomial vectors. Homogeneous decomposition and density then kill the entire bounded functional.
+- 341–358. Right translation by a compact subgroup element preserves left Haar measure. Compare the two Haar measures on a positive compact set AC stable on the right by C.
+- 359–380. Average the adelic theta functional along a conjugated compact stabilizer with right invariant probability. Assume the corresponding real invariant functionals vanish.
+- 381–399. Compactness and continuity justify the strong integral. Freeze finite data to test the resulting map as a functional on the real Fock space.
+- 400–421. Conjugating a one-place compact stabilizer element gives a translation inside the averaging group. Its right invariance gives Fock invariance, and imported determining vectors suffice for general data.
+- 422–437. The stabilizer fixes the slicing frame. Levi covariance commutes its action past the slice, changing the first character from δ to ν when δ = νυ^b.
+- 438–459. Require strict upper weight bounds, a positive sign of Y, the negative-count equality, the character relation, invertible nonrepresented T and integrable unfolded terms.
+- 460–476. With no rational frame the indexed sum is empty. Otherwise fix one, pass to its adelic coordinates and include its rational stabilizer in the closed adelic one.
+- 477–492. Choose one failed real place and its isometry eliminating invariant functionals. Intersect the conjugated compact group with the stabilizer and normalize Haar.
+- 493–514. Commute through the slice and compensate the isometry on the datum. Each term averages to zero. Imported unfolding to the rational stabilizer quotient and measure scale one give coefficient zero.
+
+## New/Determinant/Exchange/LargeTriple.lean | 1–1185
+
+- 1–28. Decompose the standard theta kernel into parabolic terms, relating their integrability and support to a smaller theta functional, with the final comparison conditional on a period identity.
+- 29–59. List the product, equal-rank and period results. The finite named vector prescribes data at selected places while the real slice fixes the isotropic frame image.
+- 60–80. Define thetaOnRealData as a bounded linear functional, integrating against fixed finite data before the Weil action, Heisenberg translation and theta evaluation.
+- 81–106. A representation of qᴴTq transfers back by multiplying each representing matrix by q⁻¹. SlicesVanishOutside requires represented Gram matrices wherever the real slice survives.
+- 107–132. The parabolic point acts triangularly on the two frame blocks. Multiplying moved coordinates by the indicated triangular matrix restores the standard coordinates.
+- 133–156. Assume an adapted splitting, nontrivial local product, Schwartz real data and Schwartz–Bruhat standard data ε times a cutoff determinant after N. Seek integrability for any characters.
+- 157–173. On nonzero support the square determinant is a unit. The triangular factor followed by N and the inverse square matrix gives a right inverse for the imported term criterion.
+- 174–193. For x′q = scaleIdele Y expect the central phase, determinant and modulus factors, an integral cutoff on k⁻¹Y and a smaller functional on its real slice.
+- 194–221. Use β′ = βυ^b. Split radical and Levi actions and then slice the local datum. The radical supplies the Heisenberg translation and the Levi the scaled slice argument.
+- 222–250. Given the real support condition, expand a coefficient at jT as a sum over rational matrices of Gram T using the proven integrability.
+- 251–273. Remove scaleIdele from q. The slice Gram matrix is congruent to T via the remaining invertible factor. Nonrepresentation forces the real slice and therefore every term to vanish.
+- 274–298. Assemble the three conclusions for one standard matrix shape, with conjugate and ordinary readings both possible via π.
+- 299–325. Include the conditional coefficient vanishing separately from unconditional integrability and the pointwise formula for all x with the specified scaling.
+- 326–346. Over V′ ⊕ W₁ take product data, block diagonal group element and translation (c,0). The factors involve characters (α,β) and (α,α).
+- 347–364. Imported product identities for integrated data, Weil action and theta evaluation apply, with trivial Heisenberg action in the second factor.
+- 365–394. For equal ranks assume even W₁, one adapted split plane and Schwartz v. Seek constancy on the determinant datum using an imported automorphy criterion.
+- 395–416. With empty column block the imported plane formula supplies a constant term independent of the Levi scalar. Set the difference coefficient to zero. Empty columns give invariance on ramified support.
+- 417–426. Use automorphy and the level away from ramification. Under the radical invariance premise of the imported criterion, the constant term equals the original value.
+- 427–455. Define the normalized square at one and RowColExchangeIdentity. A common real C multiplies each squared scalar norm. Its sign is unrestricted in the definition. The same scalar works for all integral z per character.
+- 456–480. The rational stabilizer of (1,0) columns in the sum comes from the W₁ block by unitary decomposition. Project the inverse action to finite coordinates.
+- 481–504. Suppose Y becomes finite unitary after integral basis change. Integral transformed columns give the first integral orthonormal frame of a corrected unitary.
+- 505–515. Integral Witt sends that frame to the standard first columns. The remaining transformation lies in the second block, giving the required block translate into standard level.
+- 516–540. For integral x, appending y to (x,0) gives a triangular determinant. Multiplicativity of invOnUnits on integral arguments factors its cutoff value.
+- 541–549. Express the vacuum by its box indicator. Checking integrality of both blocks gives the large finite vector as a scalar times the vacuum and determinant product.
+- 550–575. At conjugate places the small slice is a scalar times an integral indicator. Transport the starred determinant and recover a multiple of the vacuum.
+- 576–609. Integral x with xk unitary for integral invertible k has unit determinant everywhere finite. Transposed dualL equals the conjugate reading of K, so the small datum is standard there.
+- 610–642. The first columns of the sum have Gram V′.J. Right multiplication by standard level in the integrated variable fixes individual row terms by the imported Weil action.
+- 643–668. Specialize the large term to the first columns, the dualL datum with phase ε and q = scaleIdele V′.x Y.
+- 669–694. Standard coordinates are (V′.x⁻¹,0). Thus the cutoff uses the finite part of k⁻¹(Y,0) and the reduced first character is the inverse-character twist for rank n.
+- 695–715. On the small side take the identity matrix with transposed conjugate datum. The reduced character uses the original ν and the exponent of the modulus uses rank b.
+- 716–742. The first-block projection N makes the sliced finite datum constant on integral matrices. The general formula applies via the transpose lemma and the rank twist relation.
+- 743–761. Define infiniteDet and split the determinant idele into its real and finite factors by compatibility of determinant with projection.
+- 762–790. IsPeriodIdentity permits a correcting p for each h before varying B, β, f, x, g and y. The moved-slice integral is the small functional times ρ(h) I₀ divided by the real determinant character and modulus.
+- 791–816. Scalars in the finite vector pull out. Right translation by a purely real point moves the real input with determinant weight floor(n/2) − μ.
+- 817–838. Inverse block action on (Y,0) only reads y from the two blocks. The period hypothesis should compare the translated integrals with a cutoff for admissible finite translates.
+- 839–866. For even n, assume the period, the frame identity and self-dual lattice correction. The conclusion has a translating pair and factor κ₀ ε ν_base(d₀) I₀ times the cutoff weight.
+- 867–885. Outside block translates of standard level all large terms vanish by the lattice criterion. Otherwise combine the real correction from the period with the finite correcting blocks.
+- 886–905. Remove the standard-level component. At fixed y the two finite tests are integrality of (x,0) and x, with x the finite part of y⁻¹Y.
+- 906–920. If integral, det x is a unit. Substitute the finite product and vacuum, move the real point through the functional and apply the period identity at B = y⁻¹Y.
+- 921–944. The real determinant modulus equals that of Y. The finite character reconciles the two starred cutoffs and ν(det y)² changes the real twist. Simplify using even rank.
+- 945–970. The frame expression with N = 1 gives integrability on the large side. Off the represented class vanishing still requires the slice premise here.
+- 971–997. Use the conjugate reading for small integrability. Its Gram matrices are automatically represented by t′, so the slice premise holds for every small vector.
+- 998–1019. For the coefficient comparison require nonnegative ρ nonzero near one, both Schwartz conditions and either slice support or all-negative t′ with a positive sign and at most half negative signs in s.
+- 1020–1044. Seek K positive before character and period, one complex comparison scalar for every test. Cutting ρ by finite block translates preserves nonnegativity and nonvanishing near one.
+- 1045–1062. Imported staged integration supplies nonzero R. Fix K = ‖Rκ₀‖ before choosing the character. The frame and character phases have norm one, giving scalar norm K‖I₀‖.
+- 1063–1078. At the designated form, unfold both coefficients to individual terms with rational W₁ and trivial stabilizers respectively. The staged formula and translated comparison identify their integrals.
+- 1079–1089. Outside the real class the small coefficient vanishes. Use large slice support or the negative-index result, whose strict weight bound follows from positive μ and the half-rank inequality.
+- 1090–1111. Add a further adapted split plane in W₁. The goal is now proportionality of the full integrals for every integral completion with the same scalar norm formula.
+- 1112–1135. Even rank passes to X. Realize the difference by an equivariant lift. Every standard datum is matched, including the dual frame used to test self-dual vanishing.
+- 1136–1150. Automorphy justifies taking the coefficient of the difference termwise. The preceding comparison makes it zero, completing the lift criterion.
+- 1151–1173. For periods supplied at every character with fixed weight function and vectors, request the standard exchange identity with normalized squared periods as ℓ.
+- 1174–1185. Choose the individual scalars and use K⁻² as common real multiplier. The rank index equals n/2, so positivity of the L-product permits cancellation even for zero periods.
+
+## New/Determinant/Exchange/RealVectors.lean | 1–788
+
+- 1–39. Construct real vectors for the large triple by smooth local movement of frame spans and prescription of one opposite zero slice. Recall sign and representation conventions.
+- 40–64. Given nonnegative smooth compact τ nonzero somewhere and Schwartz v, seek a scaled τ profile with opposite zero slice v.
+- 65–84. Positivity of the bump integral permits choosing κ to match the vacuum slice integral. Invoke mixed-model existence. Compare after integrating against finite tests and change Haar coordinates.
+- 85–106. Express both opposite zero terms as integrals over slices. After splitting real and finite parts the same finite function ψ occurs on both sides.
+- 107–131. Product integration uses the normalization to finish the comparison. Applying this to the opposite splitting with a standard bump proves surjectivity on Schwartz vectors at zero.
+- 132–154. For nondegenerate Gram choose w with wJx = 1. Decompose an endomorphism a into a Lie algebra element L(a) and a remainder preserving the span of x.
+- 155–177. The map exp(L(a))(a − L(a)) has identity derivative at one. A smooth extension of its local inverse applied to a perturbation sending x to y gives nearby y = k(y)xc.
+- 178–207. In the external real product padding preserves the maximum norm bound. Two Heisenberg moment estimates bound each moment by the vacuum moment times the two input moments.
+- 208–236. Extend inversion smoothly near a nonsingular matrix by the adjugate formula. Nondegeneracy of xA forces A invertible, so a span expression for xA transfers to x with Gram congruence.
+- 237–265. IsWittBump packages global smoothness with inversion at the base and local span, inversion and nondegeneracy wherever the nonnegative compact bump survives.
+- 266–291. Intersect the local Witt and inversion neighborhoods at each of finitely many places. Choose smooth σ supported inside the product and equal to one at the base.
+- 292–304. Exact Gram inversion makes the frame projection unchanged by right GL multiplication via cancellation of C and Cᴴ.
+- 305–321. If kx₀u = g⁻¹x₀, then gk diag(u,1) fixes the first frame and is identity on that summand by unitary block decomposition.
+- 322–347. Group real coordinates by place, identify realSlice with mixed-model evaluation and define the modified projection and the frame moved by inverse k.
+- 348–365. The exchange section multiplies the twisted real action on v ⊠ v₁ by two bump factors, κ and conjugate upper-block determinants to twice the weights.
+- 366–386. Prescribe the small slice as the restricted bump times the squared norm of a determinant product and κv, retaining opposite zero slice v.
+- 387–401. Recover x from (x,0) to bound support by a compact image. Smoothness, nonnegativity and identity value allow the normalized construction.
+- 402–422. For smooth k and z, realize the prescribed exchangeSection at y = z(x) as the large vector's slice.
+- 423–446. Absorb the twist into a smooth scalar using conjugation for unitary inverses. Two bump supports bound x by a compact image because x = k(y)w.
+- 447–460. The induced unitary entries are smooth by blocks. The mixed-model existence result applies to the Schwartz external product.
+- 461–485. With A = xC seek to replace only the projected argument in exchangeSection by that of x. Assume exact inversion at x and wherever σ survives.
+- 486–496. If every moved A is killed, both sides vanish. Otherwise unitary Gram invariance gives inversion for A and the projection cancellation applies.
+- 497–522. Gram-preserving frame changes yield first-block unitaries u. The stabilizer description supplies q with diag(u,q⁻¹) h k = 1 at each place.
+- 523–550. For nonnegative weights let P and Q be the raw and weighted determinant products. The character is Q²/‖Q‖² and square-root modulus ‖P‖. Their nonvanishing recovers the conjugate power formula.
+- 551–576. When σ survives, cancellation of the group action and the prescribed moved frame give a scalar times the original product vector. The zero-bump case is automatic.
+- 577–600. Evaluate inverse block action at each real place and compute the standard first frame Gram as the first sign matrix.
+- 601–622. Nonzero bump on the projections puts them in the Witt spans with nondegenerate Gram. Removing the right factor represents the original Gram matrices.
+- 623–647. The projection at the base equals the base by exact inversion. Continuity and σ = 1 there imply the weight stays nonzero near identity.
+- 648–667. State the desired period for prescribed profiles and even rank 2j. The chosen weight depends on projections and the period is an equal-rank theta value at one.
+- 668–687. The formula takes the two slice identities as hypotheses. The equal-rank input v₁ must have finite moments and W₁ must admit the additional adapted plane.
+- 688–712. For fixed h the unitarily transformed first frame has the base Gram. Where the projected bump survives choose block corrections u,q before any variable B or other test.
+- 713–735. Invertible u⁻¹B preserves the projection in the section. The correction leaves frame (B,0). Factor the functional, use equal-rank constancy and convert the conjugate weights to the period denominator.
+- 736–756. For any Schwartz v and v₁ seek two new vectors, with prescribed opposite slice v on the small side and standard exchange normalized by the ratio from v₁.
+- 757–773. Select the bump and both Schwartz vectors using j and the natural parts of the integer weights. The vectors thus precede any character choice.
+- 774–788. A nonzero large slice forces Gram representability. For each existing tame character positivity identifies the natural weights. Apply the period comparison via the support alternative.
+
+## New/Determinant/Exchange/RemovingPlanes.lean | 1–685
+
+- 1–25. Plan sign and point transport followed by one-plane descent on either side of Poisson summation and iteration for compatible negative counts.
+- 26–58. The exchange hypothesis uses one normalization before varying the character. Splitting contributes twice the frame size to rank. The zero slice will descend the small datum.
+- 59–83. Negation identifies rational points for the canonical opposite space. For arbitrary opposite signs assume that identification. The unitary subgroups agree and the real Haar measure transports.
+- 84–100. Unfold the kernel and automorphic conditions. Equality of signs between coordinates survives negation. Substituting the group, rational subgroup and Haar identifications gives both claims.
+- 101–122. With left rational and right adelic changes of frame, a rational coordinate x on the Hom space becomes c′xc⁻¹ after moving the points.
+- 123–145. Fix the source change and obtain the target change by imported classification. Seek a phase independent of all data and of g.
+- 146–164. Rational-vector compatibility identifies theta distributions. The datum depends only on signs and moving both points contributes β(det k)/α(det k′).
+- 165–178. Conjugacy of the rational subgroups and kernel invariance give identical distributions under the translated quotient measures. Pull out the constant phase.
+- 179–195. Specialize to the large inverse twist on both sides, uniformly in real vector, local function and point.
+- 196–219. Choose the common source translation γ before any character. Apply the phase formula separately to the large and conjugate-transposed small integrals.
+- 220–240. Removing a hyperbolic plane from source and large partner uses a cone on the large side and a zero slice on the unchanged partner's side.
+- 241–259. Matching total rank and negative count allows reindexing a hyperbolic sum. The permuted standard splitting gives an adapted one over the prescribed complement.
+- 260–274. Two splittings with identical inclusions and a submatrix relation on isotropic frames have orthogonal k blocks. Their zero terms agree by the imported comparison.
+- 275–293. Test the real equality against integrated data. Projection to the real vacuum survives zero terms, so adelic composition yields consecutive real zero slices in order.
+- 294–312. For integral z, z dualI remains integral and the transposed standard column datum lies in the required full-rank Schwartz–Bruhat space.
+- 313–332. State the scaled slice formula. Finite integrality selects vacuumFactor times the smaller datum with real slice at x. Off the lattice it vanishes.
+- 333–351. The dual projection at ramification is the transpose of the inclusion at conjugate places. The standard expression then reads only the complement block. Apply local slicing.
+- 352–374. To kill a translated zero term along a target isotropic line, use the functional formed by composing the action, zero term and theta evaluation.
+- 375–405. Pull back shifts along the line through h⁻¹. Invariance follows from zero-term covariance. Full rank on support prevents annihilating this nonzero frame, enabling the imported vanishing criterion.
+- 406–427. The small radical average at Levi (1,g) should give vacuumFactor times the smaller theta integral at the zero slice. Compare inside the integrated group variable.
+- 428–445. Growth control justifies unfolding the constant term. Levi action moves through the slice and every slice is proportional to a datum of the smaller standard shape.
+- 446–465. Nonzero anisotropic terms vanish by definition. A nonzero isotropic vector supplies a target splitting and the preceding vanishing applies. The zero summand gives the claimed factor.
+- 466–488. Replacing the large partner by one with the same signs preserves the relation. Only the individual scalar changes by a phase, with unchanged modulus.
+- 489–507. Formulate descent using the large constant-term identity with nonzero γ and squared norm weighted by successive signed-index L-products.
+- 508–526. A positive real exponent is required on either branch. For all integral w compare the upper projected completion with the lower cone data and zero slice.
+- 527–541. Set κ to the nonzero vacuum factor. The new multiplier is DC/‖κ‖² and scalar cκ/γ. Since the upper rank index increases by one, the norm relation follows without cancelling D or c.
+- 542–556. Integrate the upper comparison at w dualI. The small-side formula gives cκ times the smaller integral, and cancelling γ proves the lower identity.
+- 557–584. At lower index z ≥ 0 use the true cone with exponent z+1. The imported positive C and positive lSharp imply γ ≠ 0. The successor law contributes C².
+- 585–614. At lower index −(z+1) use the dual cone with exponent z+1. The negative-index product law connects to −z, again with positive norm and common C² factor.
+- 615–639. Rank compatibility and one extra negative sign permit replacing the upper large partner by an adapted extension. Choose the branch by the signed lower index. The output large vector is existential.
+- 640–661. Strong induction assumes a nonempty plane index and even lower rank. Exclude zero planes, reindex one plane by Unit and transport its zero slice.
+- 662–685. For d+2 planes first descend d+1 to both complements enlarged by one plane, with compatible negative counts and parity. Compose zero slices and apply induction for the last plane.
+
+## New/Determinant/Exchange/ConeImage.lean | 1–475
+
+- 1–20. For even lower source rank construct upper Schwartz vectors whose cone integrals reproduce lower standard theta tests up to a positive analytic factor. Fixing the exponent permits exact normalization.
+- 21–52. Recall twists, sign data, adaptation and the parameter domain, a maximal compact times the units at infinity. Use one plane in source A and target X.
+- 53–76. Dual coordinates imply every real line vector is nonzero and has positive Euclidean squared length. The signed Gram matrix vanishes by isotropy.
+- 77–105. Define conePoint as κ⁻¹x_B a place by place and establish continuity of every coordinate.
+- 106–128. Maximal compact elements preserve the ordinary inner product. At each place the squared norm scales exactly by ‖a‖².
+- 129–144. The real slice of the transformed adelic vector is the mixed-model slice in conePoint coordinates.
+- 145–163. Bounding all ‖a‖² in [1/2,2] places the support in compact annuli avoiding zero, hence compact in the unit group times the maximal compact.
+- 164–190. HasPosMellinTransform demands integrability and strictly positive integral for every real exponent. Multiplying by the mth power of the square-root modulus shifts the exponent by m/2.
+- 191–216. A continuous nonnegative β supported in the length bounds with nonzero base value yields compact support after pullback and positivity at identity for every Mellin weight.
+- 217–239. Seek a smooth family k and compact bump β such that κ k(x) scales the line by a wherever x = conePoint survives.
+- 240–262. Use imported smooth Witt for a single isotropic vector at each place. Intersect the local carrying conditions and length bounds. Choose a smooth bump equal to one at the base.
+- 263–285. The support bounds give positive Mellin transform. Each transformed vector is isotropic since κ is unitary, so the local carrying property applies.
+- 286–309. Prescribe slices β(x) times the real group action on Schwartz input. Integral determinant powers remain smooth for negative exponents because the determinants never vanish.
+- 310–323. The induced unitary family is smooth by coordinates. Absorb determinant factors in the scalar and apply mixed-model existence.
+- 324–346. For adapted splittings and even rank choose ρ before the lower v. Lift v through the target zero term, then prescribe source slices, obtaining one v′ before the exponent.
+- 347–362. The upper target weight is one greater. Slice the compact translate and identify the line term with β times a target zero term. A zero bump gives a trivial witness.
+- 363–377. The imported target action along the scaled line supplies a lower translate. Opposite phase powers cancel and leave the chosen real Mellin weight.
+- 378–395. Real target action with the specified twist leaves thetaLarge unchanged by covariance in the integrated variable.
+- 396–412. Seek B positive and analytic on the whole real line. The theta relation itself is for positive z and all standard row tests, characters of the fixed weight and points.
+- 413–437. Integrability at z−1 and z+1 implies analyticity around z. At each parameter the translated lower vector has the same theta integral, so the inner integral is the desired scalar multiple.
+- 438–443. Imported cone-kernel integrability for positive z justifies exchanging the integrations. The remaining integral is B(z).
+- 444–459. Fix z > 0. Each Schwartz v has an upper witness matching all its standard theta evaluations. This conclusion concerns the evaluations, leaving equality of vectors open.
+- 460–475. Apply the uniform construction to v divided by B(z). Its moments stay finite. Homogeneity and strict positivity cancel the factor.
+
+## New/Determinant/Exchange/VanishingDescends.lean | 1–185
+
+- 1–24. Vanishing descends under an even lower rank and index bound −k with k no greater than every weight. Use the uniform cone-image family to continue a product involving the lower test.
+- 25–49. Fix the character and ordering. ThetaLargeVanishes quantifies over every Schwartz vector, every integral row parameter and every point.
+- 50–70. Same-sign transports preserve universal vanishing by a translation and phase. A hyperbolic plane adds one negative sign.
+- 71–88. One-plane descent requires adapted splittings on both spaces. Fix arbitrary eligible lower v,y,g before using upper vanishing.
+- 89–110. Write I for this lower value. Obtain B positive analytic and one v′ valid across positive exponents. Import the L-extension and Tate integral with constant term at e+1 and two branches on x ≥ 1.
+- 111–125. The true branch gives equality near 2 with εPΛBI. Analytic uniqueness extends the product identity to the connected interval x > −k, including possible nonpositive evaluation points.
+- 126–140. The integer e+1 lies strictly inside. The projected completion stays integral, so upper vanishing kills the constant term. Nonzero ε, positive P and B and imported nonvanishing of Λ there force I = 0.
+- 141–159. Iterate for j ≥ 1 with rank increment 2j and both negative increments j. The fixed row count forces the same rank increment on the partner.
+- 160–168. In the one-plane base construct adapted replacements for both upper spaces with the prescribed signs, transport vanishing, then use one-plane descent.
+- 169–185. For the successor descend first to one plane above both lower spaces. Each rank grows by two and the index by one, retaining the lower bound. Remove the last plane at the original bound.

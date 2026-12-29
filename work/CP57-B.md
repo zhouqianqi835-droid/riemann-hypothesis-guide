@@ -1,0 +1,277 @@
+## New/Spanning/Frames/StandardLevel.lean | 1–1009
+
+- 1–30. The finite ring can collect several places. StandardQuadrics, QuadricPlancherel and BesselLevelStructure supply imported facts. The level g is a unit in A, possibly a nonunit over O.
+- 31–63. Use the inverse lattice basis to express x with last entry −t/(ππ̄) in standard coordinates. The distinguished v replaces one x column.
+- 64–97. Push the Gram product back by B. With N=ππ̄, Ns=t cancels in both the norm x*x−t t̄/N and the last component of Je. The latter is a pairing, not e’s last entry.
+- 98–125. Continuity follows coordinatewise. K(g) uses F.levelUnit. Congruence asks for the first vector and the difference divided by g to be integral.
+- 126–145. Both tests are open preimages. Zero qualifies and the compact image (ω,δ)↦(ω,ω−gδ) contains the pairs.
+- 146–166. Lattice data assume unimodularity over O, integral basis and fixed integral level. K has H mass one, top mass at least vol(Oˣ). Positions multiply conjugated U by K(g). A dual vector must have zero z-coordinate.
+- 167–199. Large data at m+1 pairs separately require ζ(m)^n≤1+2⁻ⁿ, m<9n, |ι|≥53n, trace triviality and a two-sided Haar witness. H needs its own supported right invariant measure.
+- 200–228. Normalize inverted Haar on closed H using the compact open inverse box. Push into G and transport right translations. A division lemma puts the admissible h into a single right coset, costing at most one.
+- 229–250. For k=|ι|+2m+1 reserve k₀,z for the first pair. Use an integral norm −1 element to split 2m other coordinates. The inclusion and blocks are integral.
+- 251–276. Check the Gram entries by trace one, norm −1 and self-conjugacy of N. Integral invertibility of the Gram gives determinant modulus one. Read the z row directly and propagate integrality through floor inclusions.
+- 277–310. The support of each floor column excludes indices strictly below b by cases on the embedding. Star stability and finite sums give integral pairings and rank-one matrices.
+- 311–335. In the flat chart require t and t⁻¹ integral. Star stability supplies the conjugate inverse and normalization supplies the skew inverse and trace-one factor.
+- 336–358. For e integral with invertible integral z-coordinate r, compute the top Eichler correction s from integral pairings of e, z and e−z.
+- 359–384. Write the scaled difference from identity using two integral rank-one maps and r⁻¹. Unimodularity puts it in K. The top measure requires the dual vector integral and the special basis row.
+- 385–413. Chart φ multiplies by the floor basis. Its z-coordinate is t, and for t a unit in A the chart norm equation gives the orbit of the measurable Eichler map Φ.
+- 414–436. Integral parameters with t in Oˣ land in K. All images preserve lower floors. Almost every t is an A-unit for the pushforward identity, whereas restricting t to Oˣ yields the lower bound.
+- 437–459. For latticeMiddleGram with self-conjugate integral N,g choose the negative k₀ basis vector dual to z. Use the constructed basis and both measures.
+- 460–483. Put the data together with measurable positions from openness and nonzero H measure from its mass. This proves existence of lattice data only.
+- 484–514. Under the large hypotheses extract closePairs. Integral α gives L=2/|α|≥2. Absorb ζ≤2 and |αʲ|⁻ᵈ into Lᵏ for k≥jd+1.
+- 515–543. Extract K, unimodularity, integral basis and ζ≤2. Integral vectors pair into O by star stability of entries.
+- 544–568. The imported kernel uses trace triviality and ζ≤2. Rank 2m+4 yields each fiber bound ζ|u|⁻⁽²ᵐ⁺³⁾. Unpack two close pairs for the product differences.
+- 569–584. Expand the divided difference with scaled gaps b,d into two cross terms minus g h(b,d). Self-conjugacy passes g through star and integrality handles all three terms.
+- 585–607. Clear 3ϱ rows by an integral change V using the valuation-pair lemma. Outside the exceptions the columns Y kill v, the last rows of N and the first rows of (u⁻¹−1)N.
+- 608–636. The remaining rows vanish by triangular support. Thus the second action reduces to k⁻¹W against integral W. The congruence of k⁻¹ makes every integral combination common.
+- 637–662. Resolve a position as y⁻¹nyk. Ranks allow volumeExponent+m+5 columns after clearing 3ϱ exceptions. Use their adjoint to define the content bound.
+- 663–685. Where content exists the pairing image contains t̄O by integral linear combination. Inverting its volume gives one estimate. Testing individual columns and starring gives the other via integral product differences.
+- 686–710. The imported content moment costs ζ|αʲ|⁻⁽³ϱ⁺ᵐ⁺⁵⁾, absorbed at 99n(j+1). For fixed integral self-conjugate α the gauge measures denominators by αʲ. Ring closure and compactness verify size rules.
+- 711–734. Check finite loss, rank, box, basis and close-pair bounds from data. Given the level denominator bound, scale both vectors by αⁱ⁺¹ so the spare α handles division by g.
+- 735–762. Modulus and volume follow by scaling. Rank allows two blocks, with kernel and common estimates as above. At α=1 every size is integral, giving leading minors through the near cutoff.
+- 763–784. For lower unipotents S rewrite v/g using its zero extension w. Membership after left movement into K(g) will be equivalent to integral w and β/g.
+- 785–809. Read the e* column at gauge one, then add back the integral quadratic term τg h(w,w). Conversely set s=τg h(w,w)−β/g so the Eichler parameter equals gs.
+- 810–834. Factor g from the Eichler difference and use two integral rank-one matrices. Thus the identity in S suffices. Apply the equivalence to measure S·K(g).
+- 835–851. The preimage is a product box. Each vector coordinate gives |g|, the skew coordinate |g|¹ᐟ² since g⁻¹ is self-conjugate. Counting successor indices gives floorModulus.
+- 852–868. Ascending convolution through j≤ϱ gives the product of the moduli by unfolding one factor, starting with the identity mass.
+- 869–886. Both terminal Heisenberg measures are Dirac. Unfolding for any s-finite θ leaves the θ mass of U K(g)c⁻¹ times the product over l<ϱ.
+- 887–911. At scale one choose two disjoint blocks. Solve the quadric in one via the kernel, checking orthogonality and the Hermitian complement.
+- 912–930. Remaining integral coordinates cost one. Unfold level one and bound the near quotient by ζⁿ. For convolution lower bounds use K×K inside the multiplication preimage.
+- 931–955. Restrict the Weyl parameter to Oˣ. Both inverses stay integral and the density is ≥1, giving vol(Oˣ) as lower bound.
+- 956–985. Descend from H and top with product mass ≥vol(Oˣ). Each added floor has two Heisenberg factors of mass one and a Weyl factor, yielding vol(Oˣ)ⁱ⁺¹ for l+i=ϱ.
+- 986–1009. Right invariance gives a multiple of the assumed two-sided Haar. Nonvanishing excludes zero, and finite group mass on open nonempty K excludes an infinite multiplier.
+
+## New/Spanning/Frames/FiberMeasures.lean | 1–524
+
+- 1–37. StandardLevel supplies y=x−N⁻¹tz. The goal is a disintegration by the pairing t on the norm −N quadric, with sphere index in skew elements.
+- 38–61. A continuous compactly supported complex test is integrable on each fiber. Its positive real projections yield continuous finite lintegrals, allowing toReal.
+- 62–85. Subtract the negative part and combine real and imaginary components. normFiberMeasure uses classical choice, with no guarantee until existence is proved.
+- 86–116. δ(t t̄/N−N) is skew and continuous. Multiplication by u pushes |u|dt to volume, canceling the inverse modulus.
+- 117–138. Append ut via the unique coordinate and sum equivalence, rotating the products and retaining s-finite ζ. lastVectorQuadric requires lower coordinates zero and the z norm.
+- 139–164. At fixed t, recover x continuously by the lattice basis followed by restriction, giving a closed embedding. Append π⁻¹z for a convenient middle basis.
+- 165–191. Using N=ππ̄, compute all mixed pairings against the lattice basis by separating k₀ and z. The conjugate inverse times N becomes π.
+- 192–220. Multiplying again gives diagonal (1,…,1,−1). Check each kind of index to express the vector as inclusion of middle coordinates (x,−t/π̄).
+- 221–247. Rank ≥2 at a finite place gives a hyperbolic basis and hence a disintegration. Epsilon now satisfies its predicate. Uniqueness identifies every such chart pushforward.
+- 248–262. Combine the two measurable maps to express each fiber directly from ordinary and skew volumes.
+- 263–286. The norm equation defines a closed set. Almost every first coordinate is an A-unit by two projections. The Gram identity then transfers the chart equation.
+- 287–317. For each t, middle inclusion ensures vanishing below the top. Substitute the almost sure sphere equation into StandardLevel’s norm formula to get −N.
+- 318–341. Compare an alternative basis E with equal cardinalities and Hermitian involutive complement. Inclusion pulls the form back to T and has adjoint left inverse, transporting the disintegration.
+- 342–355. Both families disintegrate the same included volume. Uniqueness at each b permits composition of the measurable chart, basis and inclusion.
+- 356–382. Appending −t/π̄ subtracts t t̄/N from the complement norm. Thus the two charts at −δN and the sphere index solve for the same first coordinate after reassociation.
+- 383–407. Extend the sphere basis with π⁻¹z. The Gram is the direct sum of planeSumGram 1 and −1. The targeted product measure weights dt by |π|⁻¹.
+- 408–440. Regroup to isolate the pair. The new remainder is Hermitian and squares to one. Rank verifies the count and the top default index equals −δN, so chart preservation applies.
+- 441–462. Negation and conjugation preserve modulus. Reindex the vector multiplication to match the sphere chart, and append the scaled coordinate with factor |π|⁻¹.
+- 463–487. For continuous compact support the theorem gives both integrability in t and equality of the weighted iterated and top quadric integrals.
+- 488–506. Pull integrability along the chart using finiteness on compacts. Identify the inner integral for every t by the sphere pushforward.
+- 507–524. Fubini gives integrability against scaled volume. Its scalar is finite and nonzero, so remove it, then transfer the scalar to the integrand and push the product integral forward.
+
+## New/Spanning/Frames/BesselVector.lean | 1–699
+
+- 1–40. Densities and StandardLevel underlie the construction for K(g)≤Z≤K. The phase is the simple root sum divided by g. Correlations and quotient masses must retain the level factor.
+- 41–64. Define χ on U K(g) from a chosen u with u⁻¹z in K(g), and use zero elsewhere.
+- 65–86. The negative branch gives support by contraposition. Both branches have norm ≤1.
+- 87–110. For two witnesses v,u, v⁻¹u belongs to K(g) so its scaled root sum is integral. Self-duality at 1 kills that phase and additivity gives independence.
+- 111–134. For x in the Bessel subgroup and u K(g), conjugate the witness for y by x and multiply by u. Normalization preserves U and additivity preserves the conjugated root sum.
+- 135–155. Off support pull any proposed witness back by inverse conjugation. Right K(g) invariance follows by subgroup cancellation. Taking x=u gives left U equivariance.
+- 156–178. Open K(g) makes χ locally constant and hence continuous. The integral condition alone puts K(g) inside K.
+- 179–205. IntermediateGroup is the subgroup interval. Write f for the product of floor moduli below ϱ. massIntegral squares the modulus after conjugation averaging over Z with group measure.
+- 206–237. Right classes K(g)c are finite by openness and compact ambient K. massRatio is vol(Z)vol(K(g))/f², f positive finite. W(y) has coordinate χ(yc⁻¹).
+- 238–259. Nonzero inner product implies a common nonzero coordinate. Choose both unipotent witnesses and conjugate the quotient by the integral representative to establish closeness.
+- 260–283. Z inherits openness. Right quotient equality gives exactly one matching representative for y in Z. Inverse modulus equals the square of the square root of genIndex by positivity.
+- 284–309. A left inverse of X permits primitive triangularization Xb. For an isolated weight, the inverse row ignores other coordinates when higher weights vanish.
+- 310–329. Apply this to column i to get inverse diagonal units. The integral left inverse L of Xb gives b⁻¹=LX, forcing the leading entry into cO. Scale column i for sufficiency.
+- 330–358. Under large data K is the box, hence its subgroups have finite measure. Openness makes both factors positive, so massRatio is finite and positive.
+- 359–380. For x in K(g) all Z conjugates stay there, so the average has modulus vol(Z). This part contributes exactly vol(Z)²vol(K(g)).
+- 381–402. Finite coordinates bound W and give strong measurability. U equivariance is componentwise and the nonzero self pairing supplies the box witness for IsCut.
+- 403–427. Gauge one converts orbital nonvanishing to integral leading minors at every order. The correlation formula targets f times the pairing with a right translate.
+- 428–446. On ascending convolution ν, split u by S_c testing uyc⁻¹ in K(g). Unfold with Dirac at one to compute each mass. Membership uy∈Z chooses one index.
+- 447–465. In that coordinate both factors have the inverse-u phase, canceling under conjugation. Outside Z none qualifies since K(g)≤Z.
+- 466–488. Ascending measure is carried by U and each S_c has finite mass. Integrate the finite sum. For every contributing coordinate the Dirac condition holds so its mass is f.
+- 489–515. Open Z is closed in compact K. Relative index gives #cosets·vol(K(g))=vol(Z). Enlarging Z to K and unfolding at level one bounds ν{u:uy∈Z} by one.
+- 516–541. At x=1 conjugation is constant. Integrate its indicator using the correlation identity and the unit norm at identity.
+- 542–576. Taking norms with finite measures yields f‖W(y)‖²=ν{u:uy∈Z}≤1. Integrate on the quotient and convolve to recover vol(Z) exactly.
+- 577–604. For W(x) nonzero choose ux integral. The set S of y movable into K(g)ux has quotient mass vol(K(g))/f by right invariance and unfolding.
+- 605–627. A nonzero pairing yields two movers. Conjugate their quotient by ux to reach S. Cauchy–Schwarz with f‖W(y)‖²≤1 and integration give the fixed-x bound with f².
+- 628–657. Integrate in x and multiply by f using the exact quotient norm. Divide by finite nonzero f² to get f·pairingNormSq≤massRatio.
+- 658–679. For fixed x the bounded conjugation average on finite Z yields an integrable indicator. Identify the zero-floor partial correlation as the quotient pairing integral.
+- 680–699. Expand group measure as ascending convolution against quotient and swap integrals. The inner calculation gives the conjugation integral equal to f times the correlation, then take norms.
+
+## New/Spanning/Frames/FiniteDepth.lean | 1–548
+
+- 1–40. BesselVector and OneFrame supply support and stable-product facts. Distinguish the integral group K from the natural exponent used in head weights.
+- 41–78. With B≥2 and nonunit volume ≤B⁻¹, subtract from vol(O)=1 to obtain vol(Oˣ)≥1/2. The descending box bound gives group mass ≥2⁻ⁿ.
+- 79–100. Encode lifts w,w+d by a block matrix X with explicit left inverse. X integrality on (w,d) says exactly that the moved lifts form a close pair.
+- 101–130. Vanishing above the isolated dual coordinate encodes lower orthogonality and agreement outside lower entries. Apply triangularization and convert both ways between d and the second lift to obtain cO.
+- 131–145. Nearness of x at a+1 makes ξw integral via (ξx)(x⁻¹w). The triangular move preserves this dual coordinate by orthogonality.
+- 146–163. Hence the generator lies in O. Pull its ideal image back via the injective subtype and identify inverse volume with cardQuot by scaling.
+- 164–183. Nonorthogonality makes x near independently of y. For every a take the integral A-unit generator with modulus equal to the stable volume, stronger than the requested inequality.
+- 184–206. Movers from a common coordinate place both points in K. Multiplying the scaled congruence difference by ux gives integral (vy−ux)/g.
+- 207–239. Any integral column has size one by self-closeness, hence two. Nonzero formMajorant supplies a common y with two nonzero pivot norms and possibly different floor witnesses σ,τ.
+- 240–261. IsCut gives nearness after removing the floor moves. Commute τ past the Weyl factors to recover both inverse translates. Gauge one then forces each prefix product through j≤ϱ integral.
+- 262–282. Take β as the product of all prefixes including the empty one. Inductively multiplicativity of genIndex on the integral prefixes gives the head weight √genIndex(β) raised to K.
+- 283–296. Erasing a prefix leaves an integral quotient. For an individual rᵢ divide by the next prefix then multiply by the preceding one. The entries themselves need not be integral.
+- 297–326. For |α|=|g|(|β||γ|)², the loss equals the level loss times the fourth power of the two square-root indices’ product. All bases ≥1 so 4E≤K suffices.
+- 327–348. Nonvanishing somewhere targets one common scale for inverse prefixes, inverse differences and the level inverse if j≠0, with loss payable by both head weights.
+- 349–374. Use the common multiples β,γ for the two heads. Form α=g·star(βγ)·βγ, integral and self-conjugate. Size one now tests integrality after multiplication by α.
+- 375–405. Divisors of either multiple and g divide α. Subtract to handle inverse differences. Star preserves modulus so the fourth-power comparison gives the promised loss.
+- 406–428. To place x, nonzero majorant only needs its first pivot once y is extracted. No cutoff on j is used in this implication.
+- 429–444. The common-coordinate movers u,v give the level factor explicitly. Multiply it by (σy)⁻¹(v⁻¹u)(σy) to recover x.
+- 445–472. For i≥j take C=∏dᵢ star(dᵢ). Erasing one factor proves divisibility. Since σ≤1 and |dᵢ|≥σ², at most n factors give |C|≥σ⁴ⁿ.
+- 473–495. Far-position test requires c dividing every integral denominator of (x−1)/g, σ<1 and the stated loss comparison, both heads, inverse level control when j≠0, a nonzero pairing and both Weyl nearness conditions.
+- 496–516. If all tail volumes exceed σ² choose integral generators and C as above. Gauge α¹⁰ⁿC absorbs old size 10n and gives size one to each relevant dᵢ⁻¹.
+- 517–530. Apply the imported stable-product matrix bound using the simultaneous movers. The new scale to power 99n clears the matrix, so c divides it and the original gauge controls C⁹⁹ⁿ/c.
+- 531–548. For X=|C|⁹⁹ⁿ finite nonzero derive X≤σ^(400n²)≤σX using 396n²+1≤400n². Strict decrease contradicts this and forces at least one small tail volume.
+
+## New/Spanning/Frames/FiniteShells.lean | 1–730
+
+- 1–40. FiniteDepth and Shells combine. Classify positions using denominators of (x−1)/g, sum over dyadic heights, then separate the exact level contribution to mass.
+- 41–69. Keep the two rank margins 10⁸n⁴ and 10¹⁰n⁴ distinct. idealShell J requires a position and equality with the whole image of J.
+- 70–91. For arbitrary x append 1 to the entries before taking content t. This supplies a unit coordinate and tests ε itself for integrality.
+- 92–108. Evaluating at t⁻¹ makes c=t⁻¹ integral. Imported ideal existence and the content equivalence give the exact denominator set and nonzero index |c|⁻¹.
+- 109–125. Any occupied ideal shell inherits its generator and index by equality of subtype images and injectivity.
+- 126–156. Cancel nonzero finite |c| against the index and read divisibility from shell equality. Each active y then meets the small-volume test, yielding depth ≥(σ²)⁻¹ somewhere in its tail.
+- 157–183. Empty shells use the original gauge. Otherwise c clears all matrices and star(c)c is an admissible scale with loss twice index squared, ≤ original loss times index squared.
+- 184–197. Collect by ceiling log₂ of nonzero index. For N=1 check directly, otherwise the preceding power lies below N, hence height ≤2N.
+- 198–222. To prove IsShell at H=2ᵗ use ζ(m)≤2. There are finitely many ideals contributing at least H⁻ᵐ, at most 2Hᵐ.
+- 223–250. Filter to index ≤H and image under the gauge choice. The ceiling property ensures coverage, loss ≤ΛH² and count ≤2H⁹ⁿ from m<9n.
+- 251–263. For depth, H≤2·index loses a factor two. Λ≥2 and 990n²+1≤1200n² absorb it. Cancel two before applying the ideal-shell bound.
+- 264–286. For f dominated by the majorant the squared gain is required only for e<1. Rank margin 10⁸n⁴ gives volumeExponent≥r+9·10⁷n⁴.
+- 287–305. Nonzero f forces a position and hence shell coverage. Gauge one supplies floor mass allowance 2^(99·13n), harmless in the gain. Pairing norm controls shellNormalization by massRatio.
+- 306–318. Apply the imported shell sum. Replace 2 by Λ and combine exponents into 10⁹n⁴, leaving min(1,e)ʳ times massRatio.
+- 319–344. If the majorant is nonzero somewhere, its adapted gauge with K=0 and gain e=1 yields a finite bound. Nonzero density permits removal. The identically zero case is immediate.
+- 345–372. A valuation-pair idempotent gives d dividing ξ,β integrally. Use ed=eβ and ξ=dx to rewrite d=ξ+(e−xe)β with inverse ξ⁻¹x, proving both division and congruence.
+- 373–402. For the diagonal character or the unweighted successor with prescribed unit frequency, seek η dividing ξ, a denominator w, and square gain (kernelBound/|η|)^#FreeIndex plus an index comparison.
+- 403–421. Put β=α^(200n²). For the character take η congruent to ξ mod βO and w=β/η. Self-duality preserves the phase on the tested box, so the character estimate applies.
+- 422–431. For the unweighted successor, ξ has size two by inverse-level and difference bounds. Take η=ξ and w=β. The imported estimate for heads supplies the gain.
+- 432–448. Integral w,ξw imply wO lies inside O∩ξ⁻¹O. The compact/open relative index formula bounds |w| by inverse denomIndex.
+- 449–466. Since ξ/η is integral, genIndex(η)≤genIndex(ξ). Split min(1,e)^(t+12) into t powers and six squared factors to extract the inverse sixth denominator power.
+- 467–490. The floor bound needs j≤ϱ, k≥t+10¹⁰n⁴ and K≥10¹⁰n⁴, plus either weight condition. Its factors include both the generalized and denominator indices.
+- 491–517. Bound by the majorant and dispatch the zero case. Otherwise use the adapted scale and choose η,w simultaneously for all positions.
+- 518–538. With kernelBound=1 and e<1 reduce the exponent from free rank to volumeExponent. Pay for β⁻¹ by Λ^(200n²). Six such costs and the shell exponent fit 4E≤K.
+- 539–551. Sum with r=t+12. Apply the index comparison and exchange Λᴱ for the level power and both head weights, retaining massRatio.
+- 552–578. If c is integral but c⁻¹ is not, then 1 cannot belong to its ideal. A lower bound Q for proper finite indices gives |c|≤Q⁻¹. Q=2 always works.
+- 579–590. Also cO contains only nonunits since inverting ca integrally would invert c. Its volume thus bounds |c| by the nonunit volume.
+- 591–615. Outside K(g), suppose at an active y all stable volumes exceed the modulus bound e for such c. Then every generator has integral inverse, giving size one at scale one.
+- 616–638. Empty heads and both near tests force (x−1)/g integral by the stable-product theorem. Unimodularity and integral g give the contradiction. This depth gain targets the complementary integral.
+- 639–659. Restrict the zero-floor majorant with an indicator. On K(g) it vanishes and off K(g) use the deep-vector estimate. Apply the shell sum at scale one and remove the measurable indicator.
+- 660–684. For Q≥2 and k≥t+2·10⁹n⁴ take r=t+10⁹n⁴, e=Q⁻¹. The extra powers absorb the factor 2^(10⁹n⁴).
+- 685–710. Compare the squared conjugation average with the zero-floor majorant times unipotentMass² via the pairing kernel. This same factor cancels the massRatio denominator.
+- 711–730. Split on measurable K(g), retaining its exact contribution. Apply complementary decay to get at most vol(Z)vol(K(g))(vol(Z)+Q⁻ᵗ).
+
+## New/Spanning/Frames/FixedLines.lean | 1–897
+
+- 1–29. Combine FiniteShells with filling data and reduction. For selected w above the first level prime, seek an intermediate subgroup containing the fixer images with mass per volume reduced by b^(6k) per w.
+- 30–56. Distinguish the base b, two level primes, M and the conjugate choice in a nonzero frame vector. vectorFixer fixes that vector, stronger than preserving its span.
+- 57–85. chosenPlacesAndConj is a union of pairs above both primes. Residue size survives conjugation and is at least b¹⁰ by the filling assumptions.
+- 86–100. Count each pair by two and the original family by twice numInfPlaces. The filling bound implies #T≤b.
+- 101–121. Assume admissibility, Weil data and star-stable T inside those pairs. Put a uniformizer at one component only. b≥1000 implies b⁹≥2.
+- 122–140. Almost every element is an ambient unit. For integral such y lacking integral inverse some valuation is <1, hence dividing that component by its uniformizer leaves all entries integral.
+- 141–165. Product norms give volume q⁻¹≤b⁻¹⁰ for the corresponding multiples. Union bound over ≤b places gives nonunit volume ≤b⁻⁹.
+- 166–177. For B≥2 and B^(t+1)z≤k multiply the desired inequality by two. Replace two on the left by B so each expanded summand costs at most k.
+- 178–200. Integral adelic elements project into K by the off-set criterion. Conversely lift every local integral matrix integrally away from T and combine both conditions.
+- 201–223. Reduction of M at w is zero by self-divisibility. Factor r=M(M⁻¹r) to deduce vanishing whenever the second factor is integral there.
+- 224–235. If M⁻¹ is integral off T₀ every chosen w belongs to T₀, since otherwise even 1 would reduce to zero.
+- 236–261. Project M⁻¹(k−1) entrywise using the filling level equality. Membership in K(g) at T guarantees integrality at w∈T, so the matrix reduces to identity.
+- 262–283. Frame inclusion is injective and the residue component, with either identity or inverse adjoint, is onto. Imported reduction surjectivity and the GL vector orbit give index pᵢʳ−1.
+- 284–300. Choose t=k−10¹⁰n⁴. The filling power chain leaves room for t+1+n+2·10⁹n⁴≤k, 6k≤9t and t+1<r.
+- 301–325. For an intermediate Z of index p₀ʳ−1 on a chosen subset compare mass integrals cross-multiplied by group volumes. Only K needs a lower bound for the mass integral.
+- 326–348. Put B=b⁹≤p₀. From t+1<r get B^(t+1)≤index, hence B^(t+1)μZ≤μK by the relative index formula. The nonunit estimate gives μK≥2⁻ⁿ.
+- 349–373. Apply FiniteShells with exponent t+1+n, spending B⁻ⁿ on μK. The level contribution bounds K from below. Pay for both Z terms with the spare B, retaining Bᵗ≥b^(6k).
+- 374–397. For an optional selected w, M⁻¹ is assumed integral off T₀. In the some case T is the intersection with {w,w̄}. Require containment of all simultaneous fixers and the one-place gain.
+- 398–415. If none take K directly. Otherwise w lies in T and T is within chosenPlacesAndConj. Projection p of the lattice stabilizer has range K.
+- 416–438. Take H the inverse image of the single fixer. The preimage of K(g) lies in H by reduction, so K(g)≤pH≤K. In particular ker p≤H preserves the index. Invoke the mass comparison.
+- 439–464. Filter T by blk and restrict the product ring using each retained component. The component formula is definitional.
+- 465–487. Quantifying over each fiber is equivalent to quantifying over T by taking blk w. Thus equality and integrality can be checked componentwise on all fibers.
+- 488–505. The adele extended by zero is the sum of the extensions from each fiber. At a place in T exactly one term supplies the component. Additivity gives the product of characters.
+- 506–535. For star-stable fibers each ring map preserves star and the Gram. Form toFibers as a group homomorphism. Entries project and adelic restriction commutes definitionally.
+- 536–558. Glue a matrix by reading the designated fiber at each w. Its Gram equation holds after every projection and hence globally, proving surjectivity.
+- 559–587. Test the matrix, its inverse and u⁻¹(x−1) separately. All three commute with projection, giving both directions of the level condition.
+- 588–614. Rewrite the level subgroup as a pullback of a product. For U project the prescribed identity entries and exchange the quantifiers.
+- 615–635. Coordinate continuity gives continuity of toFibers. Joint detection of equality of entries gives injectivity and hence the measurable embedding here.
+- 636–659. Assuming each ψ is the filling character, project a global U witness and its level condition. The scaled root sum projects entrywise, giving the product formula on support.
+- 660–689. Outside support, if every local factor survived, glue the chosen local witnesses by surjectivity and recover a forbidden global one. Local levels agree by projection of the same idele.
+- 690–705. For arbitrary subgroup families seek one scalar t shared by all. Volume gets t and mass gets ‖t.toReal‖²t. Replacing this by t³ requires finiteness.
+- 706–722. Each local Haar is sigma finite. Surjectivity and semiconjugation transfer right invariance to the image. Haar comparison supplies the common scalar without specifying its value.
+- 723–751. The inner integral uses the factored phase, restricted product and measurable embedding to yield t.toReal times a product. Squaring norms and Tonelli give another t outside. Map application gives the volume identity.
+- 752–773. To multiply local comparisons apply both identities with the same t to each of the two subgroup families. Keep products cross-multiplied.
+- 774–789. Collect the common factor ‖t.toReal‖²t² and use product monotonicity. This avoids cancellation or any assertion of normalized product Haar.
+- 790–816. Label each place by an optional element of Sg. A chosen place’s conjugate is excluded from the chosen set, so membership in a selected pair determines its label uniquely.
+- 817–842. For arbitrary star-stable T with M⁻¹ integral outside, seek one intermediate subgroup containing all adelic fixer images and gaining b^(6k) raised to #Sg.
+- 843–863. Choose the labels simultaneously. Star leaves the label unchanged and the some fibers have the required pair description. Use imported filling data existence independently on each fiber.
+- 864–887. Apply the one-place theorem including the residual none block. Pull back the product of subgroups. Both endpoints K and K(g) are corresponding pullbacks so containment holds.
+- 888–897. Projection commutes with taking adelic components, giving fixer containment. Multiply the comparisons, with one factor b^(6k) per selected pair and one for the entire remainder.
+
+## New/Spanning/Frames/TopCorrelation.lean | 1–760
+
+- 1–28. Imports BesselVector. The top-floor program needs compact support in the link, local constancy, integrable pairings and the unfolded form. No shell decay hypothesis appears here.
+- 29–54. H fixes z in addition to the lower pairs. The variable l represents the inverse link. For integrable entries, finite matrix-weighted sums commute with integration.
+- 55–82. Transfer pointwise nonnegativity of the sum through the integral. Use integrability of its real part and nonnegativity to identify its ofReal lintegral.
+- 83–101. Compactness of C×L makes local constancy along Q uniform for x and x+bv near each center, provided both lie on Q.
+- 102–120. A-units are dense by almost sure membership. Choose a small unit u and substitute v=u⁻¹(x−y) to compare values in one class.
+- 121–145. The extension assumes support in C∩Q, local constancy along Q at all C and H invariance at nonzero values for integral H. Take L=Oⁿ compact open and choose u.
+- 146–165. Near x y asks for y in the support in x+uL. Fill each class by one witness or zero. Subtract gaps to show witness independence. Forward value preservation and backward existence suffice.
+- 166–186. Integral H transports witnesses. Support stays inside compact C+uL and translations by the open lattice uL leave witnesses unchanged.
+- 187–199. Apply the inverse matrix for the reverse correspondence. On Q any witness gives the correct value, and absence of witnesses forces zero since x could witness itself.
+- 200–231. Expand the orbital tensor coordinatewise. Only translated values over nonzero original W matter. If there were no jointly nonzero pair then every coordinate integral would vanish.
+- 232–247. A quotient in Oˣ and its inverse both have modulus ≤1, so the ratio has modulus one and the two moduli coincide.
+- 248–268. Scale the orbital tensor at wₚl⁻¹ by headDensity(p,1). Each W coordinate is χ at x times the inverse representative.
+- 269–289. For left action by H∩K(g) use Bessel subgroup equivariance with identity witness and trivial root phase. This passes to every coordinate.
+- 290–309. Right multiplication by K(g) conjugates the level element by an integral representative, preserving membership and χ. Continuity is coordinatewise.
+- 310–338. unfoldedPairing multiplies the original inner product by the translated one in reversed order q,p. It is jointly continuous. The final Gram entry is unchanged by H on both sides.
+- 339–350. Commute the floor element through the inverse Weyl factor to cancel s in evaluating the translated variable at a·s⁻¹.
+- 351–383. Find one gauge valid near both heads. At scale star(a)a all finite prefix tests hold near (0,p) and (0,q) since O is open. Choose an ambient unit there. The empty prefix ensures integral scale.
+- 384–410. Near (p,1), compactness of the size-60n² box gives uniform membership of y⁻¹wₚswᵣ⁻¹y in K(g). Nearby head ratios lie in Oˣ by openness.
+- 411–437. Ratios preserve the density. If translated W values differ where W(y)≠0, one is nonzero, forcing y into the common box. Their arguments then differ by right K(g), contradiction uniformly in l.
+- 438–463. A nonzero tensor supplies y,y′=lwₚ⁻¹y with both values nonzero. Reverse their roles using star p to bound both. Thus l=y′y⁻¹wₚ lies in a compact image for floor links.
+- 464–486. Multiply the two single-head densities to obtain the joint one. Apply the gauge orbital inner-product theorem with common heads, continuity, cut support and inverse floor link. Conjugate symmetry fixes order.
+- 487–507. Nonzero unfoldedPairing forces four nonzero W values. Applying the matrix estimate to each matched pair puts both original arguments in the size-60n² box.
+- 508–532. Over quotientMeasureFrom i the second pairing is a translated unit frame correlation with uniform finite bound from the pairing kernel. Pull the first norm outside.
+- 533–555. For i≥ϱ and floor l choose the common gauge. The unfolded integrand is measurable and its k norm integral is bounded by a finite multiple of the continuous original pairing norm.
+- 556–574. A nonzero k integral gives k in floor i, hence kl in floor ϱ. This restricts the other pair to a compact product. Reverse Tonelli and compact integrability give joint integrability.
+- 575–591. At i=ϱ+1 the quotient is measureH. Integrate out the pair, multiply by density and identify the scaled inner product almost everywhere by H support.
+- 592–610. Rewrite unfoldedPairing at (as⁻¹,sy,syx). Both floor elements commute with Weyl factors, leaving the second pairing with w_q⁻¹wₚ acting on awₚ⁻¹y.
+- 611–635. For a measurable bi-H invariant weight compare the weighted three-variable and six-variable laws by all nonnegative measurable tests. Use l=kτ(gσ)⁻¹, y₁=gσy, y₂=y₁x.
+- 636–653. Right-translate the top measure by (gσ)⁻¹ and split kτ. Almost sure floor support permits the preceding identity, while H invariance reduces φ(l⁻¹) to φ(στ⁻¹).
+- 654–678. Change the group pair via multiplication and swap. Split the first group measure by descending convolution, apply the fiber identity and restore the sixfold product by Tonelli.
+- 679–704. Iterate reversed Fubini four times for integrable functions. The top form targets the character of the final Gram entry with arbitrary ξ in A and the weight evaluated at l⁻¹.
+- 705–731. The Gram identity makes the character bi-H invariant. The equal-law theorem applies. Top quotient equals the two-floor measure, so bounded character times unfoldedPairing is integrable.
+- 732–760. Identify the density-scaled inner integral almost everywhere. Expand four variables in the other law into formIntegrand with conjugation. Transfer integrability and integrals by equal laws, then Fubini yields the weighted link integral.
+
+## New/Spanning/Frames/TopFloor.lean | 1–746
+
+- 1–29. FiberMeasures and TopCorrelation connect a pairing on the last-vector orbit to a continuous density, a Fourier identity, a positive semidefinite sum and a bound over separated links.
+- 30–57. A floor link l fixes lower pairs. H fixes z also. The scaled orbital integral lives on pairs of congruence cosets and uses wₚl⁻¹.
+- 58–76. Define fiberPairing by integrating at kl over H for a chosen orbit representative, zero elsewhere. Equal orbit points imply l′l⁻¹ in H by the final intersection identity.
+- 77–100. Right-translate k by l′l⁻¹ to replace the choice with any floor representative l. The measure-preserving embedding justifies substitution.
+- 101–122. Floor matrices preserve the last quadric by identity rows and unitarity. Define headSumNormSq as the matrix-weighted sum of link pairings.
+- 123–147. Expand the inner products, conjugating the first head. Reorder by coordinate pair to get a sum of v*Rv, nonnegative for positive semidefinite R.
+- 148–168. z is on the quadric, hence so is l⁻¹z. The basis rank identity with m+1 gives at least two standard coordinates.
+- 169–185. Pairwise integrability from TopCorrelation and positivity give the H lintegral of the real norm sum as ofReal of the weighted fiber sum’s real part.
+- 186–202. On the orbit the complex sum itself is nonnegative by integration of the pointwise sum. Off the orbit all terms vanish.
+- 203–216. Left multiplication of the inverse link by H∩K(g) preserves the scaled tensor using the left invariance of W in the translated argument.
+- 217–232. If gβθ and gβθ′ both belong to K, their quotient βθ⁻¹βθ′ belongs too. Separation forces equality of indices. The indicator sum thus has either one bounded term or none.
+- 233–250. The application assumes links over one e, separated by lθ lθ′⁻¹∈K(g) implying θ=θ′. Empty families cost zero. Otherwise select l₀ from the family.
+- 251–264. Set βθ=l₀lθ⁻¹ in H. For g in H and gβθ in K(g), gl₀ and lθ give equal tensors. Inverting βθ on the left recovers exactly the assumed order of separation.
+- 265–281. Right H invariance makes each indicator integral measureH(K(g)) times the selected value. Move the finite sum inside and use disjointness almost everywhere. Integrating the norm sum gives the fiber bound.
+- 282–312. For k∈H∩K(g), moving the point by k replaces l by lk⁻¹. Substitute ky in each orbital coordinate by left Haar invariance and commute k past the Weyl element.
+- 313–346. Intersect compact support for the first scaled tensor with the closed floor group. Nonzero fiber pairing implies a kl in this set for some k∈H. Its orbit point agrees since k fixes z.
+- 347–366. For a local section assume IsOpenUnits. Use the isotropic dual and carry x near l⁻¹z to lx near z.
+- 367–392. Openness ensures a unit last coordinate and continuity of inverse near 1. Conjugate the top Eichler map of lx by l to get σ→1. For nearby quadric points lσ sends x to z.
+- 393–421. Uniform local constancy in the link for each head means both scaled tensors at klσ agree with those at kl for almost every k. Hence constancy along the quadric near each orbit point.
+- 422–443. Request a compact extension invariant under small translations and H∩K(g). The support sits inside a compact orbit image and K(g) acts through integral matrices.
+- 444–455. Apply the step extension there, using orbit membership for support and the two invariances just proved. This only identifies the extension on the quadric.
+- 456–477. Start with TopCorrelation’s integrable weighted link formula. The top partial group measure is H convolved with floor ϱ, enabling fiber integration.
+- 478–494. For k∈H remove k⁻¹ on the right of l⁻¹. The last diagonal becomes the z component of J times l⁻¹z. The orbit map preserves the target quadric measure.
+- 495–513. Fubini puts k inside. On almost every floor link replace the fiber integral by any continuous extension and pull the constant phase out. The orbit pushforward gives the quadric integral.
+- 514–534. lastEntryDensity uses |π|⁻¹ and the sphere indexed by pϱ alone. Equality with qϱ is intended for common-entry applications and is absent from the definition.
+- 535–553. With ππ̄=N, open units and any ξ∈A, update both heads at ϱ by unitOrOne(t). Seek integrability and equality of the positive-sign character integral with the weighted top form.
+- 554–569. Take a compact step extension and multiply by the continuous phase in ⟨z,e⟩. FiberMeasures disintegrates this compact test into integrable slices.
+- 570–591. Almost every t is a unit. Updating index ϱ leaves earlier Weyl and density factors unchanged. Sphere points are almost surely on the quadric and the pairing is t. Substitute and use the quadric formula.
+- 592–616. For continuity at (p,q), pull a fixed step extension back at pϱ by the closed embedding. Weak continuity holds for this fixed continuous compact test.
+- 617–640. Vary the sphere index continuously. Nearby heads leave scaled integrals fixed uniformly over floor links. This fixes the entire pairing on and off the orbit, while the shift in the vector tends to zero.
+- 641–652. The changed vector is the old vector plus that shift independently of x. Uniform translation invariance on the new sphere identifies the density locally with the weakly continuous expression.
+- 653–680. At every t pull back the compact test by the closed embedding. Finiteness on compact sets gives integrability and almost sure quadric agreement transfers it to fiberPairing.
+- 681–693. For heads with common last entry t, unfold the weighted sum onto one sphere and factor out |π|⁻¹. This algebraic rewrite needs no positivity.
+- 694–710. Pairwise integrability permits integration of the positive semidefinite fiber sum on this common sphere. The nonnegative scaling preserves positivity.
+- 711–728. Retain nonnegativity and target an equality of extended nonnegative reals after taking the real part of the weighted sum.
+- 729–746. The real-part lintegral identity applies by pointwise positivity and entrywise integrability. Move the real scalar outside and recover |π|⁻¹ using its finiteness.

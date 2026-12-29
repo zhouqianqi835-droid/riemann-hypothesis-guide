@@ -1,0 +1,577 @@
+{
+  "overview": [
+    [
+      "Can one polynomial measure all the errors?",
+      "Encode errors",
+      "U_X(g)=\\prod_v(1+X_v)^{a_v(g)}",
+      "One matrix works at many points. Only at suitable points is the twist a character.",
+      "Which dimension is finite?",
+      "The quotient controls the unknown values. The matrix may have infinitely many rows.",
+      [
+        292,
+        295
+      ],
+      [
+        357
+      ]
+    ],
+    [
+      "Which determinant gives the right length?",
+      "Choose a minor",
+      "L(x)=\\min_D v(D(x))",
+      "A determinant exact at one point bounds the length everywhere.",
+      "Why add rows for the modulus?",
+      "Each direction stops accumulating cost when it reaches the available precision.",
+      [
+        288,
+        295
+      ],
+      [
+        358
+      ]
+    ],
+    [
+      "How far can finite precision see?",
+      "Keep a strict gap",
+      "X[a]\\simeq\\operatorname{Sel}(O/a)",
+      "If finite precision sees too few elements to fill one chain, it sees the whole group.",
+      "What goes wrong at equality?",
+      "A longer cyclic chain already has the maximum visible length at that precision.",
+      [
+        289,
+        293,
+        299
+      ],
+      [
+        359
+      ]
+    ],
+    [
+      "How much does dropping an equation cost?",
+      "Price an equation",
+      "\\operatorname{len}(V/(V\\cap W))",
+      "Relative length measures how many errors an additional condition rules out.",
+      "Can two costs overlap?",
+      "If two conditions have the same kernel, imposing the second changes nothing.",
+      [
+        287,
+        289
+      ],
+      [
+        360
+      ]
+    ],
+    [
+      "How do we find the unit needed by the mirror?",
+      "Find a unit",
+      "u\\mapsto\\pi^{k-i}u",
+      "At the true exponent a nonzero group has an error with a unit coordinate.",
+      "Why look at smaller powers?",
+      "At the original level every value could have a common factor.",
+      [
+        298
+      ],
+      [
+        361
+      ]
+    ],
+    [
+      "How can one new prime help every level?",
+      "Choose a slope",
+      "|\\mathbf k|>2de+1",
+      "Avoid bad slopes at every precision to decrease a single integer.",
+      "Can the other systems grow?",
+      "They receive slope zero, so the new ramification buys them no extra solutions.",
+      [
+        298
+      ],
+      [
+        362
+      ]
+    ],
+    [
+      "Why move along a line?",
+      "Drop the ties",
+      "P(x)\\mid P_0(y)P_1(y)",
+      "A line through zero turns each failed tie into a vector in a kernel.",
+      "Why separate the first prime?",
+      "Its zero-slope cost is paid at the origin. The other primes use the varying coordinate.",
+      [
+        296,
+        299
+      ],
+      [
+        363
+      ]
+    ],
+    [
+      "Where is a good point on that line?",
+      "Avoid cancellation",
+      "v_r(F)=\\min_i(v(a_i)+ir)",
+      "Choose a point where the product achieves its coefficient estimate.",
+      "Can evaluation cost more?",
+      "Tied terms of minimum weight can cancel at special residues.",
+      [
+        290,
+        291,
+        299
+      ],
+      [
+        364
+      ]
+    ],
+    [
+      "Which line tests the special values?",
+      "A different line",
+      "v((1+X)^{\\ell^N}-1)\\ge Nr",
+      "For character sums only the first coordinate varies. A congruence replaces exact factorization.",
+      "Why does strictness matter?",
+      "Equal valuations permit cancellation from the correction term.",
+      [
+        297
+      ],
+      [
+        365
+      ]
+    ],
+    [
+      "What does the other Stickelberger file do?",
+      "Track a quotient",
+      "J(t)=j(t)/j(-t)",
+      "The cyclotomic calculation records an order by two floors.",
+      "Is the distribution an exact equality?",
+      "The quotient has finite order. Valuations forget such a factor.",
+      [
+        294
+      ],
+      [
+        366
+      ]
+    ],
+    [
+      "How do we select all powers at once?",
+      "Include the powers",
+      "P_{i,j}(X)=P_i((1+X)^j-1)",
+      "Expand the list of tests before choosing one tuple of roots.",
+      "How do all powers keep ramification?",
+      "A finite upper bound on the valuation of the difference from one excludes equality to one.",
+      [
+        290,
+        300
+      ],
+      [
+        367
+      ]
+    ],
+    [
+      "Is there a circle in the choice of precision?",
+      "Close the choice",
+      "s_0\\to r\\to h_0\\to N",
+      "Bound the root order before the actual polynomials are supplied.",
+      "How can the degree of the roots be fixed first?",
+      "Uniform selection uses size and valuation budgets. The individual polynomials come later.",
+      [
+        299,
+        300,
+        275
+      ],
+      [
+        368
+      ]
+    ]
+  ],
+  "links": {
+    "277": [
+      [
+        "Read the cocycle module",
+        292,
+        127,
+        155
+      ],
+      [
+        "Find a common quotient",
+        295,
+        256,
+        302
+      ],
+      [
+        "Build the matrix",
+        295,
+        306,
+        347
+      ],
+      [
+        "Specialize the equations",
+        295,
+        407,
+        434
+      ]
+    ],
+    "278": [
+      [
+        "Compare kernel lengths",
+        288,
+        75,
+        102
+      ],
+      [
+        "Use the row lattice",
+        288,
+        177,
+        204
+      ],
+      [
+        "Reach the least valuation",
+        288,
+        235,
+        273
+      ],
+      [
+        "Apply to the polynomial family",
+        295,
+        439,
+        469
+      ]
+    ],
+    "279": [
+      [
+        "Inject the quotient",
+        289,
+        90,
+        121
+      ],
+      [
+        "See the hidden chain",
+        289,
+        129,
+        156
+      ],
+      [
+        "Identify the torsion",
+        293,
+        115,
+        142
+      ],
+      [
+        "Bound each element",
+        299,
+        65,
+        79
+      ],
+      [
+        "Prove the reverse bound",
+        299,
+        81,
+        94
+      ]
+    ],
+    "280": [
+      [
+        "Measure the quotient",
+        287,
+        79,
+        121
+      ],
+      [
+        "Multiply determinants",
+        287,
+        516,
+        547
+      ],
+      [
+        "Enlarge by one row",
+        287,
+        678,
+        716
+      ],
+      [
+        "Read the block argument",
+        289,
+        32,
+        56
+      ],
+      [
+        "Check strictness",
+        289,
+        71,
+        82
+      ]
+    ],
+    "281": [
+      [
+        "Embed lower precision",
+        298,
+        137,
+        161
+      ],
+      [
+        "Choose the least exponent",
+        298,
+        165,
+        209
+      ],
+      [
+        "Apply the mirror",
+        298,
+        454,
+        468
+      ],
+      [
+        "Pass through all levels",
+        298,
+        481,
+        505
+      ]
+    ],
+    "282": [
+      [
+        "Tilt two maps",
+        298,
+        67,
+        98
+      ],
+      [
+        "Use zero slope",
+        298,
+        345,
+        370
+      ],
+      [
+        "Bound bad residues",
+        298,
+        419,
+        451
+      ],
+      [
+        "Decrease the sum",
+        298,
+        527,
+        570
+      ],
+      [
+        "Bound the number of steps",
+        298,
+        623,
+        650
+      ],
+      [
+        "Read the quantifiers",
+        298,
+        672,
+        701
+      ]
+    ],
+    "283": [
+      [
+        "Read the line",
+        296,
+        10,
+        33
+      ],
+      [
+        "Check the failure",
+        296,
+        378,
+        430
+      ],
+      [
+        "Add determinant costs",
+        296,
+        505,
+        534
+      ],
+      [
+        "Pay at the first prime",
+        296,
+        535,
+        565
+      ],
+      [
+        "Get the divisibility",
+        299,
+        291,
+        329
+      ]
+    ],
+    "284": [
+      [
+        "Compute by roots",
+        290,
+        347,
+        384
+      ],
+      [
+        "Change coefficient ring",
+        291,
+        46,
+        85
+      ],
+      [
+        "Bound determinant factors",
+        299,
+        195,
+        227
+      ],
+      [
+        "Pick the good point",
+        299,
+        387,
+        434
+      ]
+    ],
+    "285": [
+      [
+        "Identify the line",
+        297,
+        317,
+        336
+      ],
+      [
+        "Apply the norm relation",
+        297,
+        372,
+        405
+      ],
+      [
+        "Clear the inverses",
+        297,
+        407,
+        449
+      ],
+      [
+        "Bound the first prime",
+        297,
+        452,
+        482
+      ],
+      [
+        "Choose a point",
+        297,
+        483,
+        534
+      ]
+    ],
+    "286": [
+      [
+        "Read additive units",
+        294,
+        7,
+        25
+      ],
+      [
+        "See the Galois calculation",
+        294,
+        139,
+        169
+      ],
+      [
+        "Check distribution",
+        294,
+        202,
+        238
+      ],
+      [
+        "Read the conditions",
+        294,
+        243,
+        262
+      ],
+      [
+        "Assemble the family",
+        294,
+        336,
+        373
+      ]
+    ],
+    "287": [
+      [
+        "Lift a point",
+        290,
+        385,
+        413
+      ],
+      [
+        "Control powers",
+        290,
+        475,
+        505
+      ],
+      [
+        "Substitute in the family",
+        300,
+        325,
+        365
+      ],
+      [
+        "Select a tuple",
+        300,
+        425,
+        449
+      ]
+    ],
+    "288": [
+      [
+        "Require enough room",
+        299,
+        491,
+        498
+      ],
+      [
+        "See both kinds of witness",
+        299,
+        503,
+        558
+      ],
+      [
+        "Choose uniformly",
+        299,
+        646,
+        684
+      ],
+      [
+        "Construct the character",
+        300,
+        149,
+        177
+      ],
+      [
+        "Read inertia",
+        300,
+        197,
+        220
+      ],
+      [
+        "Recover both bounds",
+        300,
+        292,
+        316
+      ],
+      [
+        "Finish the choice",
+        300,
+        392,
+        452
+      ],
+      [
+        "Return to the caller",
+        275,
+        417,
+        439
+      ]
+    ]
+  },
+  "labParagraphs": [
+    2,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2
+  ]
+}

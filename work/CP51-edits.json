@@ -1,0 +1,62 @@
+{
+  "A": [
+    [
+      "Left substitution by a rectangular matrix pulls polynomials back to the smaller row space.",
+      "For an n′×n matrix z, substitution f(y)↦f(zy) changes the variable rows from n′ to n in either rank order."
+    ],
+    [
+      "Each Schur row uses a chosen preimage of the substituted basis vector under combination with a common determinant factor. Existence suffices for the displayed reconstruction.",
+      "The Schur row is unspecified unless the substituted basis polynomial admits coordinates with the common determinant factor. Any witness lets invFun_eq reconstruct the polynomial."
+    ],
+    [
+      "An annihilator yields a polynomial vanishing everywhere and hence in the kernel of Fᵀ on coefficient vectors. Evaluations give the reverse inclusion.",
+      "Write the annihilator as dot product with c. Its filling combination vanishes on all arrays, hence is the zero polynomial over the infinite field. Injectivity of basis combination gives Fᵀc=0. Evaluation proves the reverse inclusion."
+    ],
+    [
+      "Comparing the renamed minor with the extremal one requires excluding the first-column case at positive low heights.",
+      "For 0<h≤p the hypothesis k≤j excludes the whole unshifted group j<k, where k will be κ′(h). Thus an unshifted nonempty column contains position p."
+    ],
+    [
+      "Clear the generic new row by upper triangular column operations.",
+      "On the original columns simultaneously set C₀′=t₀C₀ and Cⱼ′=t₀Cⱼ−tⱼC₀ for j>0. The new row (t₀,t₁,…) becomes (t₀²,0,…)."
+    ],
+    [
+      "Apply the earlier hook bound to the shifted γ(h+1), construct B and use its complex restriction at s=1.",
+      "Feed h↦γ(h+1) into the two-kernel lemma. Its multiplier is the hook of κ₀ after deleting p=min(q−1,rank−1) leading rows at each place. Construct B and specialize to ℂ at s=1."
+    ],
+    [
+      "Conjugate the complementary Fock matrix F to J F Jᵀ. Insert KᵀJᵀ=1 to obtain G B=hook′·1.",
+      "Transport the complementary Fock matrix F by congruence to B=JFJᵀ with J from κ′ to κ. Since JK=1, inserting KᵀJᵀ yields GB=Kᵀ(JᵀGJ F)Jᵀ=hook′·1."
+    ]
+  ],
+  "B": [
+    [
+      "Rectangular row substitution pulls polynomials back from the larger array.",
+      "For z of size n′×n, substitution takes polynomials in n′ rows to polynomials in n rows in either rank order."
+    ],
+    [
+      "Rectangular substitutions require rank compatibility.",
+      "FitsRanks guarantees rectangular Schur expansions. Substitution itself preserves weight without that hypothesis."
+    ],
+    [
+      "Otherwise Laplace expansion along the appended row has largest variable in the last column, whose positive cofactor recovers the old determinant.",
+      "Otherwise the last variable ranks highest in the Laplace expansion. Its sign is (−1)^(2k) = 1, so its coefficient is the old determinant, possibly zero."
+    ],
+    [
+      "To test linear maps into a free module apply separating functionals and multiply the resulting basis polynomials by the determinant product D.",
+      "Over a domain test maps into a free module on arrays from an infinite subset with D(y) ≠ 0. Apply separating functionals and multiply the basis polynomials by the determinant product D."
+    ],
+    [
+      "Write both kernels as products and split the column copies at κ′ for each positive height.",
+      "Here κ₀(h) = κ′(h) + γ(h) at positive heights below rank. Split the product there at κ′. IntegralMap 493 later supplies h ↦ γ(h+1) as this lemma family’s γ."
+    ],
+    [
+      "For ultrametric coefficients, matrices bounded by one lift to the valuation ring. Base change of Schur gives sup-norm contraction. HasColumnsBelow also excludes the boundary height.",
+      "Over an ultrametric field lift entries bounded by one to the valuation ring. Under FitsRanks, Schur base change gives sup-norm contraction. HasColumnsBelow further excludes height |N| only if |N| < |n|."
+    ],
+    [
+      "Schur orthogonality would make its value times the positive Gram square divided by dimension zero, a contradiction.",
+      "Schur orthogonality would force the product of its nonzero value, a positive Gram square and the reciprocal dimension to vanish."
+    ]
+  ]
+}

@@ -1,0 +1,818 @@
+{
+  "overview": [
+    [
+      "What does one surviving orbit cost?",
+      "Price one orbit",
+      "i=\\min(j,\\varrho)",
+      "The same motion can be presented many ways. A bound on one summand would miss the rest.",
+      "Why can the cell rank never be zero here?",
+      "Rank zero would give the same norm-one pair from the beginning. Chapter 820 excludes every such term from Γ*.",
+      [
+        664,
+        665,
+        672,
+        670,
+        652
+      ],
+      [
+        901
+      ]
+    ],
+    [
+      "Why attach the negative vector to the minor?",
+      "Restore the last column",
+      "|\\mathrm{Nm}(\\delta_*)|=N^{2f}m",
+      "A shared vector tells us exactly how much restoring the last row changes the determinant.",
+      "Does the border always multiply the determinant by a new factor?",
+      "At top rank the last row is already present. The definition of the normalized minor accounts for that.",
+      [
+        665
+      ],
+      [
+        902
+      ]
+    ],
+    [
+      "Can a denominator move outside a maximum?",
+      "Choose the denominator",
+      "x=\\max(D,N^f m)/(II')",
+      "The two branches make a generally invalid manipulation of a maximum valid here.",
+      "Where does equality at the threshold go?",
+      "The open-cell test uses a strict inequality. At equality the proof takes the Schur estimate.",
+      [
+        665,
+        652
+      ],
+      [
+        903
+      ]
+    ],
+    [
+      "How can one estimate separate the two frames?",
+      "Split the kernel",
+      "A_\\gamma^2\\le S_\\gamma S_{\\gamma^{-1}}",
+      "A weight and its reciprocal cancel pointwise before Cauchy–Schwarz separates the integrals.",
+      "Why is it safe to insert the box indicators?",
+      "Where the original integrand is nonzero, the cut kernel gives both length bounds and the two cutoffs force reduction.",
+      [
+        666,
+        667,
+        672
+      ],
+      [
+        904
+      ]
+    ],
+    [
+      "What does a volume ratio measure here?",
+      "Project the frames",
+      "R\\ge c\\,\\det(1+vv^*)",
+      "A displacement in the positive space forces an increase in projected volume relative to a fixed scale.",
+      "Why can shared columns be omitted?",
+      "The triangular shared relations contribute factors of modulus one after projection. The negative vector is kept.",
+      [
+        666
+      ],
+      [
+        905
+      ]
+    ],
+    [
+      "Why choose exactly the power k+i?",
+      "Integrate a local bound",
+      "\\phi(A)=C\\,\\det(G+T^*T)^{-(k+i)}",
+      "All the moving columns enter one integrable function. The last column stays fixed.",
+      "Does every cell pay the full length penalty?",
+      "Only at the top is j−i equal to one. Below it an exact last-column identity removes that penalty.",
+      [
+        666
+      ],
+      [
+        906
+      ]
+    ],
+    [
+      "How can a rational orbit turn into a lattice sum?",
+      "Sort by row residues",
+      "\\Delta X=M\\ell\\Xi",
+      "At most Iᵏ residue classes are needed. Within one class the shifts have lattice columns.",
+      "Do all shifts of the lattice occur?",
+      "The proof needs only containment. Adding missing shifts is safe because the weight is nonnegative.",
+      [
+        672,
+        671
+      ],
+      [
+        907
+      ]
+    ],
+    [
+      "What if ten motions land on one lattice point?",
+      "Control repeated shifts",
+      "\\sum_{\\ell_p=q}w_p\\le\\tau C_q",
+      "When a shift repeats, the remaining frame differences are confined to the isotropic space.",
+      "Does the proof count at most τ motions?",
+      "It bounds their weighted contribution. The class cutoffs account for repeated descriptions of a frame.",
+      [
+        672,
+        660
+      ],
+      [
+        908
+      ]
+    ],
+    [
+      "Why is a lattice cell at least one unit in volume?",
+      "Check the half trace",
+      "4\\mid p^2+q^2\\ \\Rightarrow\\ 2\\mid p",
+      "An even trace makes the real inner products integral and forces the cell volume to be at least one.",
+      "Can we just divide an integer trace by two?",
+      "An odd trace would give a half-integer. The extra square root of −1 supplies a second trace and proves parity.",
+      [
+        669
+      ],
+      [
+        909
+      ]
+    ],
+    [
+      "Who gave us permission to average?",
+      "Average over one cell",
+      "\\int_E\\sum_{q\\in L}\\phi(q+x)\\,dx=\\int\\phi",
+      "Translations tile the parameter space. The average applies under the integral in y.",
+      "Is a lattice sum at zero always bounded by the integral?",
+      "A narrow peak on a lattice point can make that false. The proof first justifies replacing a weighted integral by an average.",
+      [
+        667,
+        672
+      ],
+      [
+        910
+      ]
+    ],
+    [
+      "Where does the power of the level come from?",
+      "Track the powers of M",
+      "P=\\prod_v|\\Phi_v(\\delta)|",
+      "The frame scale cancels against the change of variables. Each complex shift contributes two real dimensions.",
+      "Must every embedding of δ have modulus at least one?",
+      "Only the product is bounded below by integrality. One small factor can be offset by a large conjugate.",
+      [
+        672
+      ],
+      [
+        911
+      ]
+    ],
+    [
+      "Do the two halves give the promised orbit bound?",
+      "Reunite the two sums",
+      "II'/m=N^f/x",
+      "The costs from the two row lattices combine into exactly the denominator selected in chapter 823.",
+      "Why does the inverse use the same m?",
+      "Inversion conjugate-transposes the pairing matrix. The leading minor is conjugated, preserving its absolute norm.",
+      [
+        665,
+        667,
+        672
+      ],
+      [
+        912
+      ]
+    ],
+    [
+      "What changes when the discriminant wins?",
+      "Pay for the open cell",
+      "D>H\\ \\Longrightarrow\\ j=\\varrho+1",
+      "The full pairing and the error of cutting it each fit half the allowance.",
+      "Does the proof bound every absolute amplitude this way?",
+      "It reweights a stable family and estimates the resulting integral for a chosen representative. Cancellation inside that integral can matter.",
+      [
+        670,
+        652
+      ],
+      [
+        913
+      ]
+    ],
+    [
+      "When do two residues describe the same motion?",
+      "Undo a congruence",
+      "V=M\\eta\\,\\Xi_0",
+      "A sufficiently strong congruence forces an actual frame-fixing move on the positive coordinates.",
+      "Does smallness at one place force a vector to vanish?",
+      "The proof needs an integral lattice vector and strict smallness at every complex place.",
+      [
+        671,
+        668
+      ],
+      [
+        914
+      ]
+    ],
+    [
+      "How is the last discrepancy removed?",
+      "Match the full frames",
+      "\\sigma P=\\delta\\bar\\delta X",
+      "The extra conjugate factor lets the proof preserve skew symmetry while clearing the remaining difference.",
+      "Why can equal frames identify the original labels?",
+      "They identify a double coset after the class and position checks. Equality of the chosen representatives then gives equality of labels.",
+      [
+        668
+      ],
+      [
+        915
+      ]
+    ],
+    [
+      "What has chapter 793 gained?",
+      "Return to the block",
+      "\\|A_{\\rm cut}\\|\\le\\nu\\sum_{\\rm near}B_j(x)",
+      "The bound now assigns a size to each eligible representative. Squaring it introduces a new counting problem.",
+      "Why can the next step involve pairs if every orbit is bounded?",
+      "Squaring a sum introduces all cross terms. A bound on one orbit gives no bound on how many pairs share a link or residue.",
+      [
+        652,
+        672,
+        654
+      ],
+      [
+        916
+      ]
+    ]
+  ],
+  "links": {
+    "821": [
+      [
+        "Recall the exclusion",
+        664,
+        864,
+        879
+      ],
+      [
+        "Locate the two fixing groups",
+        665,
+        450,
+        465
+      ],
+      [
+        "Check what survives a move",
+        672,
+        52,
+        90
+      ],
+      [
+        "Read the target",
+        670,
+        47,
+        60
+      ],
+      [
+        "Apply the rank test",
+        652,
+        746,
+        776
+      ]
+    ],
+    "822": [
+      [
+        "Pad the rows",
+        665,
+        373,
+        389
+      ],
+      [
+        "Define the two minors",
+        665,
+        416,
+        433
+      ],
+      [
+        "Recover a shared vector",
+        665,
+        516,
+        549
+      ],
+      [
+        "Replace one row",
+        665,
+        654,
+        666
+      ],
+      [
+        "Calculate its factor",
+        665,
+        681,
+        708
+      ],
+      [
+        "Prove nonvanishing",
+        665,
+        718,
+        738
+      ]
+    ],
+    "823": [
+      [
+        "Identify the row index",
+        665,
+        402,
+        408
+      ],
+      [
+        "Read both definitions",
+        665,
+        435,
+        448
+      ],
+      [
+        "Check the top indices",
+        665,
+        470,
+        485
+      ],
+      [
+        "Prove uniqueness",
+        665,
+        550,
+        580
+      ],
+      [
+        "Inspect the case split",
+        665,
+        747,
+        778
+      ],
+      [
+        "Find the strict comparison",
+        652,
+        654,
+        693
+      ]
+    ],
+    "824": [
+      [
+        "Check positivity and inversion",
+        666,
+        112,
+        125
+      ],
+      [
+        "Name all three weights",
+        667,
+        37,
+        61
+      ],
+      [
+        "Locate the support",
+        667,
+        66,
+        83
+      ],
+      [
+        "Insert reciprocal factors",
+        667,
+        106,
+        146
+      ],
+      [
+        "Sum over the orbit",
+        672,
+        876,
+        902
+      ]
+    ],
+    "825": [
+      [
+        "Make the volume positive",
+        666,
+        73,
+        106
+      ],
+      [
+        "Reduce to the subframe",
+        666,
+        382,
+        429
+      ],
+      [
+        "Choose a triangular basis",
+        666,
+        453,
+        494
+      ],
+      [
+        "Measure displacement",
+        666,
+        607,
+        643
+      ],
+      [
+        "Control the determinant",
+        666,
+        644,
+        692
+      ]
+    ],
+    "826": [
+      [
+        "Shift the displacement",
+        666,
+        693,
+        712
+      ],
+      [
+        "Compare the local determinants",
+        666,
+        767,
+        799
+      ],
+      [
+        "Bound the fixed column",
+        666,
+        897,
+        916
+      ],
+      [
+        "Read the quantifiers",
+        666,
+        928,
+        955
+      ],
+      [
+        "Apply the matrix integral",
+        666,
+        960,
+        1008
+      ]
+    ],
+    "827": [
+      [
+        "Identify the allowed row changes",
+        672,
+        91,
+        131
+      ],
+      [
+        "Specify a lattice translate",
+        672,
+        220,
+        229
+      ],
+      [
+        "Find the right inverse",
+        672,
+        354,
+        392
+      ],
+      [
+        "Recover the integral coefficients",
+        671,
+        55,
+        102
+      ],
+      [
+        "Count residue classes",
+        672,
+        413,
+        474
+      ]
+    ],
+    "828": [
+      [
+        "Identify the possible differences",
+        672,
+        479,
+        510
+      ],
+      [
+        "Apply packing",
+        672,
+        511,
+        532
+      ],
+      [
+        "Review the weight hypotheses",
+        660,
+        450,
+        496
+      ],
+      [
+        "Match the shifts",
+        672,
+        285,
+        314
+      ],
+      [
+        "Sum over each point",
+        672,
+        595,
+        631
+      ]
+    ],
+    "829": [
+      [
+        "Define the column lattice",
+        669,
+        73,
+        101
+      ],
+      [
+        "Check integrality and discreteness",
+        669,
+        104,
+        146
+      ],
+      [
+        "Check full span",
+        669,
+        147,
+        179
+      ],
+      [
+        "Choose the embeddings",
+        669,
+        181,
+        213
+      ],
+      [
+        "Prove parity",
+        669,
+        214,
+        237
+      ],
+      [
+        "Conclude the volume bound",
+        669,
+        239,
+        273
+      ]
+    ],
+    "830": [
+      [
+        "Preserve an integral",
+        667,
+        148,
+        194
+      ],
+      [
+        "Read the averaging hypotheses",
+        667,
+        251,
+        267
+      ],
+      [
+        "Use the cutoff on each orbit",
+        667,
+        281,
+        322
+      ],
+      [
+        "Prove invariance of the sum",
+        672,
+        782,
+        792
+      ],
+      [
+        "Unfold the lattice",
+        672,
+        828,
+        855
+      ]
+    ],
+    "831": [
+      [
+        "Read the scaled determinant",
+        672,
+        156,
+        179
+      ],
+      [
+        "Change complex variables",
+        672,
+        551,
+        579
+      ],
+      [
+        "Compare the two scale factors",
+        672,
+        638,
+        674
+      ],
+      [
+        "Cancel the scale",
+        672,
+        675,
+        715
+      ],
+      [
+        "Take the product",
+        672,
+        728,
+        778
+      ]
+    ],
+    "832": [
+      [
+        "Invert the minor",
+        665,
+        670,
+        679
+      ],
+      [
+        "Integrate the Bessel norm",
+        667,
+        207,
+        230
+      ],
+      [
+        "Make the forward estimate",
+        672,
+        806,
+        816
+      ],
+      [
+        "Multiply the two estimates",
+        672,
+        876,
+        913
+      ],
+      [
+        "Compare the rank budgets",
+        672,
+        921,
+        954
+      ],
+      [
+        "Conclude the Schur branch",
+        672,
+        963,
+        1001
+      ]
+    ],
+    "833": [
+      [
+        "Read the discriminant power",
+        670,
+        146,
+        158
+      ],
+      [
+        "Bound the constant",
+        670,
+        324,
+        361
+      ],
+      [
+        "Use D at least one",
+        670,
+        363,
+        390
+      ],
+      [
+        "Fit the tail",
+        670,
+        111,
+        134
+      ],
+      [
+        "Select a larger orbit",
+        652,
+        489,
+        513
+      ],
+      [
+        "Pay the two halves",
+        652,
+        514,
+        551
+      ]
+    ],
+    "834": [
+      [
+        "Construct an allowed shear",
+        671,
+        261,
+        292
+      ],
+      [
+        "Prove shortness",
+        668,
+        60,
+        88
+      ],
+      [
+        "Exclude a short nonzero column",
+        668,
+        90,
+        113
+      ],
+      [
+        "Compare the two images",
+        671,
+        516,
+        548
+      ],
+      [
+        "Clear denominators",
+        671,
+        559,
+        594
+      ],
+      [
+        "Align the positive coordinates",
+        671,
+        604,
+        618
+      ]
+    ],
+    "835": [
+      [
+        "Record shared coordinates",
+        668,
+        325,
+        349
+      ],
+      [
+        "Check invariance and size",
+        668,
+        370,
+        403
+      ],
+      [
+        "Construct the skew solution",
+        668,
+        470,
+        492
+      ],
+      [
+        "Remove the last column",
+        668,
+        564,
+        594
+      ],
+      [
+        "Match the remaining rows",
+        668,
+        672,
+        735
+      ],
+      [
+        "Recover the selected label",
+        668,
+        116,
+        145
+      ]
+    ],
+    "836": [
+      [
+        "Exclude rank zero",
+        652,
+        757,
+        770
+      ],
+      [
+        "Split at the strict threshold",
+        652,
+        654,
+        692
+      ],
+      [
+        "Check the Schur conclusion",
+        672,
+        956,
+        978
+      ],
+      [
+        "Restore the near sum",
+        652,
+        746,
+        784
+      ],
+      [
+        "Return to the pair expansion",
+        654,
+        1,
+        34
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+  ]
+}

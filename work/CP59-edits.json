@@ -1,0 +1,58 @@
+{
+  "A": [
+    [
+      "The nonempty product of absolute κ gives Q≥1.",
+      "Each |κᵥ|≥1, so their product Qᶠ≥1. With Q≥0 and f>0 this gives Q≥1."
+    ],
+    [
+      "seek full amplitude νM in output class c′ only",
+      "fix output class c and seek full amplitude νM at input class c′, zero at other inputs"
+    ],
+    [
+      "For nonnegative positive-type β on a subgroup assume each vector fixer at one place has mass ≤total/b^(6k), allowing either conjugation label.",
+      "Restrict ambient nonnegative positive-type β and its representing vectors to a subgroup Γ. Assume each vector fixer at one place has Γ-mass ≤total/b^(6k), allowing either conjugation label."
+    ]
+  ],
+  "B": [
+    [
+      "Blocks require integral conjugated elements with specified reduction.",
+      "A block requires h_c⁻¹γh_c′ integral with specified reduction. The two class representatives can differ."
+    ],
+    [
+      "A chosen representative failing nearness promotion excludes every eligible element by maximality, so the weighted kernel vanishes.",
+      "If the chosen term fails IsNearRepresentative, maximality excludes every eligible term of that larger coset and the weighted kernel vanishes. The sum over all smaller representatives is an upper bound."
+    ],
+    [
+      "Q≥1 from the product.",
+      "Each |κᵥ|≥1, f>0 and Q≥0 give Q≥1 from Q^f=∏ᵥ|κᵥ|."
+    ],
+    [
+      "The same R is Gram for each σ on the fibre.",
+      "The same R is Gram for each σ in a tail fibre. Multiple distinct tuples can have that tail, contributing separate squares on the left."
+    ],
+    [
+      "Avoiding nontrivial integral norm-one scalar cosets",
+      "Avoiding cosets for ζ∈E integral in Ô with ζ·star ζ=1 and ζ≠1"
+    ],
+    [
+      "Outside remainingTerms, disagreement defines",
+      "Among off-Bessel terms outside remainingTerms, disagreement defines"
+    ],
+    [
+      "This neighborhood avoids nontrivial scalar cosets",
+      "This neighborhood avoids cosets for nonidentity integral norm-one scalars from E"
+    ],
+    [
+      "Define reducedChar via a chosen integral unipotent lift and zero otherwise. Its conjugacy average is invariant by reindexing.",
+      "Define reducedChar via a chosen integral unipotent lift and zero otherwise. Its conjugacy average is invariant by reindexing without admissibility or Weil data."
+    ],
+    [
+      "For s trivial in one component and admitting a unipotent lift, translate the identity blocks at s⁻¹ to obtain trace r(s)=D·reducedChar(s).",
+      "With admissibility and Weil data, take s trivial in one component with a unipotent lift. Trace reads the s⁻¹ blocks, where right unipotent translation gives reducedChar(s) times the identity blocks. Thus tr r(s)=D·reducedChar(s)."
+    ],
+    [
+      "Take exactly the chosen places and conjugates, verify star stability and level integrality, choose lifts of all reductions and obtain a filling datum.",
+      "Take exactly the chosen places and conjugates, verify star stability and level integrality, choose lifts of all reductions by admissible surjectivity and obtain a filling datum under Weil data."
+    ]
+  ]
+}

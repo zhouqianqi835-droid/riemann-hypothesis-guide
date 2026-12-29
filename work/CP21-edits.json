@@ -1,0 +1,42 @@
+{
+  "A": [
+    [
+      "Rewrite the local pairing as the lift of the conjugate product.",
+      "Integrate the lift of conj(Ψ)·Ψ′ against lattice measure restricted to vectors integral off the selected places."
+    ],
+    [
+      "Radical action fixes the frame and middle, so dividing out the added twist gives unchanged zero term.",
+      "The radical fixes k and the i-coordinate of its action on i. Dividing out the added twist gives unchanged zero term."
+    ],
+    [
+      "Assume nonempty target and target kernels with continuous weighted moments sending projected Φ to projected v at each place.",
+      "Assume nonempty target and continuous local k with k(g)·‖g‖^(card ι) integrable. The target operator integrated against k must send the source projection of the harmonic vector to the source projection of v."
+    ],
+    [
+      "Disjoint supports force zero norm",
+      "Disjoint supports force zero Hermitian self-pairing"
+    ],
+    [
+      "reverses the first norm.",
+      "negates the first Hermitian self-pairing."
+    ]
+  ],
+  "B": [
+    [
+      "Recover disjointness and surjectivity via global representatives.",
+      "The modulus excludes conjugate prime pairs, giving disjointness. Global representatives give surjectivity."
+    ],
+    [
+      "Define the primitive trace character and the diagonal Fock coefficient of a polynomial.",
+      "Evaluate a primitive residue character at tr(yu), trivial as a function of y when u = 0. Define the diagonal Fock coefficient of a polynomial."
+    ],
+    [
+      "Combine original and multiplier characters to obtain b⁻¹υ^rank(W), a′⁻¹υ^rank(V) at h and neg g.",
+      "At (h, neg g) combine the characters into b⁻¹υ^rank(W) on det g divided by a′⁻¹υ^rank(V) on det h."
+    ],
+    [
+      "Nonzero normalization permits a unit constant, absorbing a change to arbitrary a′ via its determinant ratio at the fixed shifted k.",
+      "A nonzero complex constant of squared modulus N𝔪^(−n) absorbs the change to arbitrary a′ via its determinant ratio at fixed shifted k."
+    ]
+  ]
+}

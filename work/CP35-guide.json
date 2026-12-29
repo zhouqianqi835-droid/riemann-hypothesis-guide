@@ -1,0 +1,1100 @@
+{
+  "overview": [
+    [
+      "Why are there two ways to measure smallness?",
+      "Two scales",
+      "\\operatorname{ord}_t(p)=0",
+      "A p-adic denominator and a missing Taylor coefficient require different tests.",
+      "Why are two coordinates needed?",
+      "Multiplying by p changes the size of a nonzero constant without making it vanish.",
+      [
+        323,
+        341,
+        352,
+        331
+      ],
+      [
+        415
+      ]
+    ],
+    [
+      "Which constants survive completion?",
+      "Find the constants",
+      "r_k\\ge\\varepsilon/16",
+      "A uniform distance bound survives induction on finite sets of conjugates.",
+      "Must each conjugate stay put?",
+      "The set must be preserved. Its individual members may move.",
+      [
+        337
+      ],
+      [
+        416
+      ]
+    ],
+    [
+      "What does evaluation forget?",
+      "Shift a test",
+      "\\varphi(\\tau)=\\xi\\tau=\\mu",
+      "Moving the first test by one changes the divisor.",
+      "Can the test at zero be omitted?",
+      "The element τ passes all positive tests and fails at zero.",
+      [
+        338
+      ],
+      [
+        417
+      ]
+    ],
+    [
+      "Why introduce the fraction ξ/p?",
+      "Gain a power",
+      "\\xi^{n+1}/\\xi^n=pX",
+      "The error has one more factor of ξ than the equation needs.",
+      "Why quantify over a set?",
+      "The next approximation can require a different member of the same set.",
+      [
+        339
+      ],
+      [
+        418
+      ]
+    ],
+    [
+      "How does a period record a weight?",
+      "Read the weight",
+      "g(t^n)=\\chi(g)^nt^n",
+      "A power of the period converts an order into a transformation law.",
+      "What happens to a negative exponent?",
+      "A pole is allowed in the field. The character is raised to the same negative exponent.",
+      [
+        340
+      ],
+      [
+        419
+      ]
+    ],
+    [
+      "When is an almost fixed reading a constant?",
+      "Recover a constant",
+      "gx-x\\in S\\ \\forall g",
+      "An obstruction would force both a unit and its zero-residue difference to be units.",
+      "Which constant breaks the contradiction?",
+      "Use the residue of x as the second candidate after testing zero.",
+      [
+        341
+      ],
+      [
+        420
+      ]
+    ],
+    [
+      "Can different weights imitate each other?",
+      "Separate weights",
+      "\\chi^{k_i-u}g(c_i)=c_i",
+      "Independent forms turn one equality of sums into separate tests on coefficients.",
+      "Can any presentation be compared term by term?",
+      "First pass to an independent spanning subfamily so the coordinates are unique.",
+      [
+        342,
+        341
+      ],
+      [
+        421
+      ]
+    ],
+    [
+      "How do the weights emerge from a matrix?",
+      "Expose a hidden order",
+      "UY=W\\,\\mathrm{diag}(t^{k_i})",
+      "A column operation can expose a power of t invisible in either column alone.",
+      "Why must the relation use one weight?",
+      "Then the column operation and the diagonal powers can be used together.",
+      [
+        343,
+        341
+      ],
+      [
+        422
+      ]
+    ],
+    [
+      "What is a chart doing here?",
+      "Choose a coordinate",
+      "E_n\\mid x\\iff\\theta(\\varphi^{-n}x)=0",
+      "A remainder modulo the shifted divisor has degree below epⁿ.",
+      "Why can the index sign matter?",
+      "All backward tests together detect zero. The forward tests all vanish on μ.",
+      [
+        344
+      ],
+      [
+        423
+      ]
+    ],
+    [
+      "Which scalars can pass through every coordinate map?",
+      "Move scalars safely",
+      "G(yx)=yG(x)",
+      "Commuting with all permitted maps is equivalent to approximation with a uniform denominator.",
+      "Would one projection test be enough by definition?",
+      "The definition quantifies over every permitted map. The distinguished coordinate becomes decisive only after the range theorem.",
+      [
+        345
+      ],
+      [
+        424
+      ]
+    ],
+    [
+      "How can the value of z stay fixed while z moves?",
+      "Move the roots",
+      "\\theta(gz)=\\theta(z)",
+      "Agreement after evaluation is compatible with a moving root system.",
+      "Which index must be prime to p?",
+      "The transfer uses the subgroup inside Γ. The field degree ef is a different index.",
+      [
+        346,
+        328
+      ],
+      [
+        425
+      ]
+    ],
+    [
+      "When does a small difference identify a unique constant?",
+      "Read the finite twist",
+      "1\\otimes k\\in S\\Rightarrow k=0",
+      "Existence and uniqueness play separate roles in recovering the cochain.",
+      "Can constants vanish in the error submodule?",
+      "Only the zero constant can, which lets the proof recover exact identities.",
+      [
+        347,
+        328
+      ],
+      [
+        426
+      ]
+    ],
+    [
+      "When is a fraction already in the ring?",
+      "Descend a fraction",
+      "b\\,g(a)=g(b)\\,a",
+      "A fixed ratio of periods has a representative with only p denominators.",
+      "Why keep b nonzero?",
+      "At b = 0 the cross products agree for every a but do not define a fraction.",
+      [
+        348
+      ],
+      [
+        427
+      ]
+    ],
+    [
+      "Why does a spanning condition give a fixed basis?",
+      "Choose fixed columns",
+      "w_i=b a_i",
+      "The fixed-ratio theorem supplies the missing division in the maximal-family argument.",
+      "What is wrong with maximal independence alone?",
+      "A nonzero multiplier of a vector may be in the span while the vector itself is outside it.",
+      [
+        349
+      ],
+      [
+        428
+      ]
+    ],
+    [
+      "Why does the height double?",
+      "Pay for both ends",
+      "UU'=(E\\tau)^{a+b}I",
+      "The lower endpoint clears one matrix and the upper endpoint clears its inverse.",
+      "Why does a symmetric bound j give height 2j?",
+      "Each side needs j in the uniform estimate, and their product adds exponents.",
+      [
+        350
+      ],
+      [
+        429
+      ]
+    ],
+    [
+      "Where do the integral columns come from?",
+      "Build the columns",
+      "UZ=E^hQ",
+      "A constrained system of solutions has a square spanning matrix that turns out to be nonsingular.",
+      "Where can we divide by p?",
+      "The entries on the integral side must first be divisible. On the partner side p is a unit.",
+      [
+        350
+      ],
+      [
+        430
+      ]
+    ],
+    [
+      "Why is a nonzero determinant still insufficient?",
+      "Cancel the determinant",
+      "p\\nmid\\det Q",
+      "The adjugate works integrally only after the proof checks the required numerator divisibility.",
+      "Is det Q automatically a unit?",
+      "A nonzero element of the tilt can be a nonunit. Divisibility still has to be proved.",
+      [
+        353
+      ],
+      [
+        431
+      ]
+    ],
+    [
+      "Which level sees a zero?",
+      "Isolate a level",
+      "\\iota_a(E_b)\\in F^1\\iff a=b",
+      "Distinct shifted divisors control distinct orders.",
+      "Can the coordinate map be applied to arbitrary periods?",
+      "It acts on the integral coefficients of a relation with specified value-field entries.",
+      [
+        351
+      ],
+      [
+        432
+      ]
+    ],
+    [
+      "Where does the exponent 4δ come from?",
+      "Account for 4δ",
+      "p^{2\\delta}p^{2\\delta}=p^{4\\delta}",
+      "Approximating a matrix and its inverse produces two factors of the same size.",
+      "Does the scaled vector itself have to be good?",
+      "It only needs to belong to the S-span of good columns. The residual matrix supplies the missing term.",
+      [
+        352
+      ],
+      [
+        433
+      ]
+    ],
+    [
+      "Why are there letters on a circle?",
+      "Split into letters",
+      "\\sum_i P_i=I",
+      "A finite average cuts out each letter. Frobenius permutes the parts.",
+      "Are all letters on a single orbit?",
+      "A permutation can have many orbits. The argument follows one at a time.",
+      [
+        354
+      ],
+      [
+        434
+      ]
+    ],
+    [
+      "Which vectors belong to the Kisin module?",
+      "Test membership",
+      "N\\subseteq M\\subseteq T[1/\\tau]",
+      "Positive levels control poles. Level zero controls the field of values.",
+      "Is a jump set the same as a multiplicity list?",
+      "An allowed set can contain unused weights. The multiplicity sums actual dimensions at the selected embeddings.",
+      [
+        354
+      ],
+      [
+        435
+      ]
+    ],
+    [
+      "How does the frame pay for the long gap?",
+      "Return to the lift",
+      "\\tau^j M\\subseteq T,\\quad\\tau^j T\\subseteq M",
+      "The scaled columns explain both lattice bounds and the precision used in coefficient extraction.",
+      "Is every linear combination fixed to that precision?",
+      "The coefficients can move. What is supplied is a spanning statement with controlled generators.",
+      [
+        323,
+        331,
+        328,
+        310
+      ],
+      [
+        436
+      ]
+    ]
+  ],
+  "links": {
+    "335": [
+      [
+        "See the required frame",
+        323,
+        690,
+        734
+      ],
+      [
+        "Find the order test",
+        341,
+        439,
+        461
+      ],
+      [
+        "Inspect the radius hypothesis",
+        352,
+        458,
+        495
+      ],
+      [
+        "Return to the gap",
+        331,
+        308,
+        347
+      ]
+    ],
+    "336": [
+      [
+        "See the radii",
+        337,
+        380,
+        405
+      ],
+      [
+        "Halve the size bound",
+        337,
+        419,
+        451
+      ],
+      [
+        "Apply the contradiction",
+        337,
+        477,
+        513
+      ],
+      [
+        "Use openness",
+        337,
+        515,
+        533
+      ]
+    ],
+    "337": [
+      [
+        "Construct the roots",
+        338,
+        136,
+        183
+      ],
+      [
+        "Evaluate the factors",
+        338,
+        607,
+        652
+      ],
+      [
+        "Find the kernel",
+        338,
+        745,
+        765
+      ],
+      [
+        "Compare both tests",
+        338,
+        861,
+        895
+      ]
+    ],
+    "338": [
+      [
+        "Build the rings",
+        339,
+        54,
+        105
+      ],
+      [
+        "Check p cancellation",
+        339,
+        128,
+        152
+      ],
+      [
+        "Classify orders",
+        339,
+        891,
+        949
+      ],
+      [
+        "Apply Frobenius",
+        339,
+        1019,
+        1058
+      ],
+      [
+        "Pass to the limit",
+        339,
+        1059,
+        1089
+      ]
+    ],
+    "339": [
+      [
+        "Read the first-order law",
+        340,
+        68,
+        99
+      ],
+      [
+        "Build the correction",
+        340,
+        150,
+        209
+      ],
+      [
+        "Compare t and ξ",
+        340,
+        312,
+        331
+      ],
+      [
+        "Prescribe both outputs",
+        340,
+        396,
+        441
+      ]
+    ],
+    "340": [
+      [
+        "Find the trace obstruction",
+        341,
+        181,
+        214
+      ],
+      [
+        "Realize the difference",
+        341,
+        215,
+        246
+      ],
+      [
+        "Use a neighborhood",
+        341,
+        247,
+        285
+      ],
+      [
+        "Identify K",
+        341,
+        418,
+        431
+      ],
+      [
+        "Subtract twice",
+        341,
+        500,
+        549
+      ]
+    ],
+    "341": [
+      [
+        "Test on generators",
+        342,
+        74,
+        96
+      ],
+      [
+        "Compare coefficients",
+        342,
+        107,
+        151
+      ],
+      [
+        "Count the weights",
+        342,
+        152,
+        179
+      ],
+      [
+        "Use the local vanishing",
+        341,
+        247,
+        263
+      ]
+    ],
+    "342": [
+      [
+        "Read the sign",
+        343,
+        80,
+        95
+      ],
+      [
+        "Minimize divisibility",
+        343,
+        211,
+        231
+      ],
+      [
+        "Change the column",
+        343,
+        245,
+        288
+      ],
+      [
+        "Normalize a relation",
+        341,
+        344,
+        390
+      ],
+      [
+        "Use the inverse rows",
+        343,
+        401,
+        448
+      ],
+      [
+        "Check the dual",
+        343,
+        583,
+        605
+      ],
+      [
+        "Twist the action",
+        343,
+        647,
+        655
+      ]
+    ],
+    "343": [
+      [
+        "Define a chart",
+        344,
+        108,
+        128
+      ],
+      [
+        "Identify E",
+        344,
+        319,
+        340
+      ],
+      [
+        "Compute a remainder",
+        344,
+        569,
+        602
+      ],
+      [
+        "Read the tilt",
+        344,
+        636,
+        659
+      ],
+      [
+        "Detect zero",
+        344,
+        670,
+        701
+      ]
+    ],
+    "344": [
+      [
+        "Read the universal test",
+        345,
+        89,
+        102
+      ],
+      [
+        "Extend a coordinate",
+        345,
+        186,
+        217
+      ],
+      [
+        "Check its range",
+        345,
+        265,
+        283
+      ],
+      [
+        "Fix one denominator",
+        345,
+        323,
+        340
+      ],
+      [
+        "Prove the equivalence",
+        345,
+        369,
+        408
+      ]
+    ],
+    "345": [
+      [
+        "Distinguish the data",
+        346,
+        263,
+        295
+      ],
+      [
+        "Move roots",
+        346,
+        303,
+        319
+      ],
+      [
+        "Use one symmetry at every level",
+        346,
+        207,
+        256
+      ],
+      [
+        "Compute the field index",
+        346,
+        338,
+        365
+      ],
+      [
+        "Check the chosen subgroup",
+        346,
+        438,
+        452
+      ],
+      [
+        "Revisit transfer",
+        328,
+        251,
+        273
+      ]
+    ],
+    "346": [
+      [
+        "Define the small part",
+        347,
+        299,
+        315
+      ],
+      [
+        "Separate two errors",
+        347,
+        337,
+        364
+      ],
+      [
+        "Compare constants",
+        347,
+        415,
+        466
+      ],
+      [
+        "Check the full statement",
+        347,
+        496,
+        515
+      ],
+      [
+        "Use it on the path",
+        328,
+        345,
+        384
+      ]
+    ],
+    "347": [
+      [
+        "Control poles",
+        348,
+        47,
+        72
+      ],
+      [
+        "Find the ambiguity",
+        348,
+        87,
+        109
+      ],
+      [
+        "Preserve the ratio",
+        348,
+        242,
+        258
+      ],
+      [
+        "Select a coordinate",
+        348,
+        331,
+        372
+      ],
+      [
+        "Choose the subgroup",
+        348,
+        390,
+        399
+      ]
+    ],
+    "348": [
+      [
+        "Divide the coordinates",
+        349,
+        157,
+        177
+      ],
+      [
+        "Choose a fixed basis",
+        349,
+        214,
+        249
+      ],
+      [
+        "Define the linear action",
+        349,
+        354,
+        381
+      ],
+      [
+        "Descend past inertia",
+        349,
+        727,
+        763
+      ]
+    ],
+    "349": [
+      [
+        "Check all four fields",
+        350,
+        200,
+        213
+      ],
+      [
+        "Use invariant columns",
+        350,
+        723,
+        751
+      ],
+      [
+        "Identify the unit",
+        350,
+        700,
+        709
+      ],
+      [
+        "Control both matrices",
+        350,
+        792,
+        825
+      ],
+      [
+        "Build the transition",
+        350,
+        841,
+        864
+      ],
+      [
+        "Verify the height",
+        350,
+        954,
+        989
+      ]
+    ],
+    "350": [
+      [
+        "Define the basis",
+        350,
+        319,
+        334
+      ],
+      [
+        "Compare relations",
+        350,
+        475,
+        499
+      ],
+      [
+        "Check saturation",
+        350,
+        500,
+        522
+      ],
+      [
+        "Pad the family",
+        350,
+        523,
+        543
+      ],
+      [
+        "Transfer divisibility",
+        350,
+        624,
+        640
+      ],
+      [
+        "Eliminate a zero row relation",
+        350,
+        641,
+        663
+      ]
+    ],
+    "351": [
+      [
+        "Normalize a relation",
+        353,
+        74,
+        107
+      ],
+      [
+        "Find the fixed vector",
+        353,
+        171,
+        201
+      ],
+      [
+        "Propagate and test",
+        353,
+        202,
+        248
+      ],
+      [
+        "Use the adjugate",
+        353,
+        426,
+        440
+      ],
+      [
+        "Assemble the frame",
+        353,
+        452,
+        488
+      ]
+    ],
+    "352": [
+      [
+        "Bound the derivative",
+        351,
+        89,
+        119
+      ],
+      [
+        "Compare remainders",
+        351,
+        120,
+        150
+      ],
+      [
+        "Separate the factors",
+        351,
+        157,
+        176
+      ],
+      [
+        "Define the value field",
+        351,
+        247,
+        257
+      ],
+      [
+        "Compute the order",
+        351,
+        291,
+        319
+      ],
+      [
+        "Preserve relations",
+        351,
+        374,
+        405
+      ],
+      [
+        "Apply to sums",
+        351,
+        445,
+        471
+      ]
+    ],
+    "353": [
+      [
+        "Define good columns",
+        352,
+        219,
+        236
+      ],
+      [
+        "Check the tail",
+        352,
+        179,
+        205
+      ],
+      [
+        "Estimate the tail",
+        352,
+        237,
+        260
+      ],
+      [
+        "Use both matrices",
+        352,
+        261,
+        283
+      ],
+      [
+        "Match the exponents",
+        352,
+        376,
+        400
+      ],
+      [
+        "Track the coefficients",
+        352,
+        347,
+        370
+      ],
+      [
+        "Evaluate inverse series",
+        352,
+        508,
+        531
+      ],
+      [
+        "State the factorization",
+        352,
+        458,
+        482
+      ],
+      [
+        "Normalize Z",
+        352,
+        483,
+        511
+      ]
+    ],
+    "354": [
+      [
+        "Identify the labels",
+        354,
+        130,
+        155
+      ],
+      [
+        "Define the projector",
+        354,
+        293,
+        306
+      ],
+      [
+        "Move by Frobenius",
+        354,
+        440,
+        456
+      ],
+      [
+        "Transport the part",
+        354,
+        472,
+        496
+      ],
+      [
+        "Sum the projections",
+        354,
+        622,
+        645
+      ]
+    ],
+    "355": [
+      [
+        "Read the lattice inputs",
+        354,
+        173,
+        188
+      ],
+      [
+        "Distinguish M and N",
+        354,
+        234,
+        266
+      ],
+      [
+        "Allow more denominators",
+        354,
+        268,
+        279
+      ],
+      [
+        "Compare type and multiplicity",
+        354,
+        308,
+        327
+      ],
+      [
+        "Extract the leading term",
+        354,
+        648,
+        681
+      ],
+      [
+        "Keep the coefficients fixed",
+        354,
+        689,
+        719
+      ],
+      [
+        "Remove a missing type",
+        354,
+        709,
+        735
+      ]
+    ],
+    "356": [
+      [
+        "Read the frame coordinates",
+        323,
+        197,
+        228
+      ],
+      [
+        "Apply the radius lemma",
+        323,
+        560,
+        597
+      ],
+      [
+        "Check the exact scope",
+        323,
+        684,
+        729
+      ],
+      [
+        "Extract a coefficient",
+        331,
+        308,
+        346
+      ],
+      [
+        "Use the cochain",
+        328,
+        345,
+        384
+      ],
+      [
+        "Return to the local cost",
+        310,
+        621,
+        647
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    5,
+    2,
+    3,
+    1
+  ]
+}

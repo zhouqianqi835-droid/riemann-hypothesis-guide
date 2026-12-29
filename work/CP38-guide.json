@@ -1,0 +1,815 @@
+{
+  "overview": [
+    [
+      "Can two different operators give the same answer?",
+      "Two spaces, one test",
+      "a\\,G(U)y=b\\,y",
+      "The link is an equality of weighted actions on a specified vector.",
+      "Why keep the extra trace?",
+      "It may be zero, and the two operators act on different spaces.",
+      [
+        303,
+        404,
+        392
+      ],
+      [
+        479
+      ]
+    ],
+    [
+      "What does moving a form to a larger field preserve?",
+      "Two kinds of place",
+      "P_{g,u}=P_{f,w}",
+      "Ordinary matched places and the chosen exceptional prime have different guarantees.",
+      "Where does the unique place go?",
+      "In the exceptional set. Its local conclusion comes from a separate operator calculation.",
+      [
+        399,
+        391,
+        403
+      ],
+      [
+        480
+      ]
+    ],
+    [
+      "Why put a twist inside a trace?",
+      "Go around once",
+      "N_\\sigma(\\delta)=\\prod_{i=0}^{p-1}\\sigma^i(\\delta)",
+      "Interior coordinate changes cancel in the ordered product.",
+      "Why is the right-hand change σ(x)?",
+      "It cancels the left-hand change in the next conjugate factor.",
+      [
+        398
+      ],
+      [
+        481
+      ]
+    ],
+    [
+      "Why was an integer of trace one worth finding?",
+      "Stay inside the level",
+      "\\sum_i\\sigma^i(e)=1",
+      "Trace one supplies an integral weighted sum for the congruence calculation.",
+      "Why not just average equally?",
+      "Division by the extension degree may fail in the integral ring.",
+      [
+        392,
+        395
+      ],
+      [
+        482
+      ]
+    ],
+    [
+      "What does it mean for two test functions to match?",
+      "Match the tests",
+      "a^{-1}\\delta\\in K",
+      "The matching condition controls every contributing representative with the same norm.",
+      "Is one trace comparison enough?",
+      "No. Stability under applying operators lets the comparison cover products.",
+      [
+        395,
+        396,
+        398
+      ],
+      [
+        483
+      ]
+    ],
+    [
+      "How can local polynomial roots be used globally?",
+      "Correct a root",
+      "aZ^*=Z",
+      "A self-adjoint correction can change an input while preserving its root quotient.",
+      "Why mention the radical?",
+      "Agreement modulo distinct factors controls evaluations on matrices annihilated by their product.",
+      [
+        397,
+        398
+      ],
+      [
+        484
+      ]
+    ],
+    [
+      "Why is an invertible solution still insufficient?",
+      "Repair the form",
+      "h^*g^*gh=I",
+      "A correction defined downstairs changes the Gram matrix while leaving the twisted equation intact.",
+      "Why must the correction be fixed by σ?",
+      "The factor h divided by its conjugate must cancel in the twisted product.",
+      [
+        393,
+        398
+      ],
+      [
+        485
+      ]
+    ],
+    [
+      "What does rotating the factors accomplish?",
+      "Close the cycle",
+      "\\operatorname{tr}(S(A\\otimes B))=\\operatorname{tr}(AB)",
+      "Closing a chain of indices performs matrix multiplication.",
+      "Which terms survive a swap for diagonal matrices?",
+      "Only pairs with equal indices return to their starting position.",
+      [
+        398,
+        394
+      ],
+      [
+        486
+      ]
+    ],
+    [
+      "Can the traces agree when the samples have different sizes?",
+      "Count moves twice",
+      "b\\,c=d\\,a",
+      "The two counts of one weighted sum give a common trace factor.",
+      "Is matching the move counts enough?",
+      "Values must also agree whenever a permitted move contributes.",
+      [
+        398
+      ],
+      [
+        487
+      ]
+    ],
+    [
+      "How can a trace find a single eigenform?",
+      "Find a live eigenspace",
+      "(H-\\lambda I)^m v=0",
+      "A family of trace tests can detect a common eigenvector.",
+      "Why allow generalized eigenvectors first?",
+      "A whole block can contribute to the trace even when only one line consists of eigenvectors.",
+      [
+        399,
+        235
+      ],
+      [
+        488
+      ]
+    ],
+    [
+      "How do we control the place that weak base change skipped?",
+      "Match the missing place",
+      "a^{-1}\\delta\\in K",
+      "Every contributing root must land in the specified coset.",
+      "What can go wrong when two sizes coincide?",
+      "Size alone no longer identifies which root belongs to which coordinate.",
+      [
+        400,
+        403
+      ],
+      [
+        489
+      ]
+    ],
+    [
+      "Where did the size of the double coset go?",
+      "Cancel the degree",
+      "\\theta'_i=\\theta_i\\circ N",
+      "The same coset count occurs on both sides.",
+      "Why can a strict test handle weakly ordered generators?",
+      "Multiplication adds the order gaps. A positive gap plus a nonnegative gap stays positive.",
+      [
+        401,
+        403
+      ],
+      [
+        490
+      ]
+    ],
+    [
+      "Which number gets smaller when the field gets bigger?",
+      "Count missing patterns",
+      "J(y)=J(x)^m",
+      "One exponent must explain both the order and all the character values.",
+      "Can each coordinate use a different exponent?",
+      "No. Positive k fixes m from the order, and the characters have to agree with that choice.",
+      [
+        404
+      ],
+      [
+        491
+      ]
+    ],
+    [
+      "Why can a more symmetric vector be found?",
+      "Save the average",
+      "g=\\mathrm{Avg}_K(u)\\ne0",
+      "Sorting rules out the one ratio that could obstruct the argument.",
+      "Does an arbitrary nonzero vector survive averaging?",
+      "No. The exponent and its order condition are essential to this argument.",
+      [
+        404,
+        402
+      ],
+      [
+        492
+      ]
+    ],
+    [
+      "Where do the roots of the Hecke polynomial come from?",
+      "Restore the factors",
+      "q^{\\binom j2}t_j=e_j",
+      "Counting produces a denominator that the polynomial convention removes.",
+      "What changes if you use the raw eigenvalue as a coefficient?",
+      "For j = 2 the coefficient would be too small by the factor q.",
+      [
+        401,
+        404
+      ],
+      [
+        493
+      ]
+    ],
+    [
+      "How do you choose an extension that will help?",
+      "Choose a missing class",
+      "\\chi(x)=1,\\quad\\chi(x_0)\\ne1",
+      "The local label does two jobs through a carefully chosen global character.",
+      "Why distinguish x from x₀?",
+      "We need to retain the class of x while excluding the class of x₀ from all norms.",
+      [
+        404,
+        392
+      ],
+      [
+        494
+      ]
+    ],
+    [
+      "Why does the induction return the same polynomial?",
+      "Shrink the quotient",
+      "[H':D']<[H:D]",
+      "A missed coset forces progress while the measured roots stay fixed.",
+      "Does the positive order have to fall?",
+      "No. Strictness is proved for the index. The order may remain unchanged.",
+      [
+        404
+      ],
+      [
+        495
+      ]
+    ],
+    [
+      "How do we get back to order zero?",
+      "Return to units",
+      "\\prod_i(S-\\alpha_i I)=0",
+      "Positive twists supply the missing zero-order case.",
+      "Can we set m = 0 in the hypothesis directly?",
+      "The hypothesis only covers m > 0. A separate implication is needed.",
+      [
+        404
+      ],
+      [
+        496
+      ]
+    ],
+    [
+      "How does inertia pick the correct root?",
+      "Isolate one root",
+      "F\\Delta=\\alpha_0\\Delta",
+      "Twisting the same polynomial family separates the desired root.",
+      "Why not use just the untwisted polynomial?",
+      "Any of its roots could work. The changing first label distinguishes one slot.",
+      [
+        404
+      ],
+      [
+        497
+      ]
+    ],
+    [
+      "Why does the weighted identity hold even at zero?",
+      "Test the error",
+      "a\\,G(U)y=b\\,y",
+      "Choose a functional after forming the alleged error.",
+      "What if all you know is that one functional kills the error?",
+      "That alone is insufficient. A nonzero error would have supplied a functional detecting that very vector.",
+      [
+        404,
+        303
+      ],
+      [
+        498
+      ]
+    ]
+  ],
+  "links": {
+    "399": [
+      [
+        "See the earlier use",
+        303,
+        576,
+        590
+      ],
+      [
+        "Read the multiplied identity",
+        404,
+        664,
+        680
+      ],
+      [
+        "Recall the field construction",
+        392,
+        920,
+        934
+      ]
+    ],
+    "400": [
+      [
+        "Read both implications",
+        399,
+        60,
+        80
+      ],
+      [
+        "Check the matched condition",
+        391,
+        89,
+        96
+      ],
+      [
+        "Find the additional conclusion",
+        403,
+        763,
+        779
+      ]
+    ],
+    "401": [
+      [
+        "Check cancellation",
+        398,
+        457,
+        476
+      ],
+      [
+        "Conjugate the norm",
+        398,
+        701,
+        722
+      ],
+      [
+        "Find the twisting operator",
+        398,
+        935,
+        957
+      ]
+    ],
+    "402": [
+      [
+        "Recover trace one",
+        392,
+        398,
+        426
+      ],
+      [
+        "Check both outputs",
+        395,
+        294,
+        326
+      ],
+      [
+        "Read the level requirements",
+        395,
+        431,
+        457
+      ],
+      [
+        "Find the actual trace input",
+        395,
+        784,
+        811
+      ],
+      [
+        "Choose the modulus",
+        395,
+        840,
+        867
+      ]
+    ],
+    "403": [
+      [
+        "Check the indicator",
+        395,
+        431,
+        441
+      ],
+      [
+        "Read stability",
+        396,
+        213,
+        234
+      ],
+      [
+        "Act by a Hecke operator",
+        396,
+        470,
+        492
+      ],
+      [
+        "Choose the places",
+        396,
+        548,
+        577
+      ],
+      [
+        "Inspect the coset conclusion",
+        398,
+        629,
+        641
+      ]
+    ],
+    "404": [
+      [
+        "Use the norm test",
+        397,
+        134,
+        154
+      ],
+      [
+        "Recover the unitary quotient",
+        397,
+        285,
+        299
+      ],
+      [
+        "Move along factor orbits",
+        397,
+        516,
+        537
+      ],
+      [
+        "Read the output carefully",
+        397,
+        920,
+        949
+      ],
+      [
+        "Use the corrected polynomial",
+        398,
+        508,
+        529
+      ]
+    ],
+    "405": [
+      [
+        "Pass from local frames to a field frame",
+        393,
+        375,
+        397
+      ],
+      [
+        "Compare Hermitian forms",
+        393,
+        438,
+        458
+      ],
+      [
+        "Correct the Hilbert 90 solution",
+        393,
+        536,
+        568
+      ],
+      [
+        "See both splitting conditions",
+        398,
+        857,
+        883
+      ]
+    ],
+    "406": [
+      [
+        "Rotate the tensor factors",
+        398,
+        340,
+        358
+      ],
+      [
+        "Inspect the sample weights",
+        394,
+        127,
+        146
+      ],
+      [
+        "Pass to traces on forms",
+        398,
+        221,
+        247
+      ]
+    ],
+    "407": [
+      [
+        "Read the conditional count",
+        398,
+        51,
+        70
+      ],
+      [
+        "Construct the return moves",
+        398,
+        857,
+        885
+      ],
+      [
+        "Find the common constant",
+        398,
+        935,
+        965
+      ]
+    ],
+    "408": [
+      [
+        "Check the quantifiers",
+        399,
+        209,
+        221
+      ],
+      [
+        "Revisit the trace lemma",
+        235,
+        577,
+        596
+      ],
+      [
+        "Extract the nonzero vector",
+        399,
+        800,
+        843
+      ],
+      [
+        "Use the matching family",
+        399,
+        869,
+        892
+      ]
+    ],
+    "409": [
+      [
+        "Act at one place",
+        400,
+        55,
+        73
+      ],
+      [
+        "Keep the eigenform data",
+        400,
+        129,
+        158
+      ],
+      [
+        "Check all three root conditions",
+        403,
+        317,
+        355
+      ],
+      [
+        "Follow the local construction",
+        403,
+        537,
+        553
+      ],
+      [
+        "Match the local operators",
+        403,
+        673,
+        693
+      ]
+    ],
+    "410": [
+      [
+        "Count the cosets",
+        401,
+        201,
+        219
+      ],
+      [
+        "Read both outputs",
+        403,
+        763,
+        784
+      ],
+      [
+        "Check stability, trace and cancellation",
+        403,
+        789,
+        834
+      ]
+    ],
+    "411": [
+      [
+        "Bound the unit characters",
+        404,
+        72,
+        99
+      ],
+      [
+        "Prove finite index",
+        404,
+        224,
+        245
+      ],
+      [
+        "Read the induction invariant",
+        404,
+        354,
+        386
+      ]
+    ],
+    "412": [
+      [
+        "Derive the unramified case",
+        404,
+        266,
+        285
+      ],
+      [
+        "Inspect the swap obstruction",
+        402,
+        518,
+        543
+      ],
+      [
+        "Propagate vanishing",
+        402,
+        596,
+        635
+      ],
+      [
+        "Construct the surviving vector",
+        404,
+        146,
+        166
+      ]
+    ],
+    "413": [
+      [
+        "Count by hyperplanes",
+        401,
+        491,
+        510
+      ],
+      [
+        "Recover symmetric sums",
+        401,
+        584,
+        614
+      ],
+      [
+        "Use the pairing",
+        404,
+        165,
+        196
+      ],
+      [
+        "Apply spherical compatibility",
+        404,
+        326,
+        350
+      ]
+    ],
+    "414": [
+      [
+        "Choose a prime order character",
+        404,
+        292,
+        305
+      ],
+      [
+        "Revisit the global step",
+        392,
+        928,
+        934
+      ],
+      [
+        "Apply both local conditions",
+        404,
+        378,
+        397
+      ]
+    ],
+    "415": [
+      [
+        "Identify the measured data",
+        404,
+        246,
+        264
+      ],
+      [
+        "Choose a new representative",
+        404,
+        396,
+        423
+      ],
+      [
+        "Exclude the witness class",
+        404,
+        308,
+        319
+      ],
+      [
+        "Apply induction and descend",
+        404,
+        424,
+        441
+      ]
+    ],
+    "416": [
+      [
+        "Raise the order",
+        404,
+        452,
+        483
+      ],
+      [
+        "Separate the two settings",
+        404,
+        111,
+        136
+      ],
+      [
+        "Inspect the imported lemma",
+        "Lib/General/Algebra/LevelModulus",
+        368,
+        389
+      ]
+    ],
+    "417": [
+      [
+        "Unpack compatibility",
+        404,
+        512,
+        526
+      ],
+      [
+        "Select a detecting exponent",
+        404,
+        537,
+        564
+      ],
+      [
+        "Derive commutation",
+        404,
+        574,
+        606
+      ],
+      [
+        "Interpolate on the image",
+        404,
+        607,
+        654
+      ]
+    ],
+    "418": [
+      [
+        "Build the error in the same type",
+        404,
+        664,
+        694
+      ],
+      [
+        "Cancel and extend by induction",
+        404,
+        696,
+        730
+      ],
+      [
+        "Compare the scalar case",
+        303,
+        512,
+        528
+      ],
+      [
+        "Return to chapter 292",
+        303,
+        576,
+        590
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3
+  ]
+}

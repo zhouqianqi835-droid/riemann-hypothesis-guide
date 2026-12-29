@@ -1,0 +1,50 @@
+{
+  "A": [
+    [
+      "The two diagonal Gram blocks against F and F′ select complementary rows, so",
+      "FᴴJF negates the last row of sectionCoeff and the cross block FᴴJF′ selects the earlier rows of diagLast s, so"
+    ],
+    [
+      "Require measurable word functions with invariant norms and quotient squared mass ≤K only through length 2n².",
+      "Every word must satisfy the derivative rule, measurability and S invariance of its norm. Only the quotient squared mass bound K stops at length 2n²."
+    ],
+    [
+      "Assume bounded measurable derivative functions with a curve rule and integrable weights satisfying the recursion.",
+      "Assume R>0 and continuous derivative functions with bounded measurability and the curve rule. Every recursive weight must be integrable."
+    ],
+    [
+      "Joint continuity now supplies absolute convergence.",
+      "Joint continuity supplies almost everywhere strong measurability, completing absolute convergence with that finite estimate."
+    ],
+    [
+      "Alternatively assume bounded V through index 2ϱ with triangular pairings.",
+      "Alternatively extend the moved frame to V bounded by M≥1 through index 2ϱ with triangular pairings."
+    ],
+    [
+      "With speed bounded by P²/4 and ‖k‖≤P²⁰",
+      "With P≥8, cell control by P at p(t), speed bounded by P²/4 and ‖k‖≤P²⁰"
+    ]
+  ],
+  "B": [
+    [
+      "State the alternative criterion using only triangular pairings.",
+      "The alternative requires M≥1 and a continuation of the moved frame bounded by M through 2ϱ with triangular pairings."
+    ],
+    [
+      "The tuple has target Gram coordinates whenever the shifted corner is nonnegative.",
+      "Invertible Z and a nonnegative shifted corner ensure the tuple has the target Gram coordinates."
+    ],
+    [
+      "Differentiate the section times k locally. With ‖k‖≤P²⁰",
+      "For P≥8 and cell control by P at p(t), differentiate the section times k. With ‖p′‖≤P²/4 and ‖k‖≤P²⁰"
+    ],
+    [
+      "and normalize the coefficient vector at identity.",
+      "and deduce unit norm of the coefficient vector from its identity value."
+    ],
+    [
+      "Require integrability of every weight and bounded derivative functions.",
+      "Require R>0, integrability of every recursive weight and continuous bounded derivative functions with the curve rule."
+    ]
+  ]
+}

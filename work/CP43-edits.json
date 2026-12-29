@@ -1,0 +1,102 @@
+{
+  "A": [
+    [
+      "Regularity requires separability wherever that coefficient survives.",
+      "Regularity requires separability whenever the Hecke coset coefficient is nonzero, even before testing signedness."
+    ],
+    [
+      "Goodness also assumes avoidance of padded norm and dual order.",
+      "This lemma assumes the place avoids both padded norm and dual order. For the constructed level both divide N, so safety ensures avoidance."
+    ],
+    [
+      "Evaluate on the identity to relate Picard pulls and multiply the multiplier by the Frobenius degree on coordinates.",
+      "Evaluate on the identity and apply absolute Frobenius pullback to the Picard class, changing its multiplier from r to ℓ^f r."
+    ],
+    [
+      "Base equality gives a level element whose inverse translation trivializes the frame discrepancy at every depth.",
+      "Base equality gives an isomorphism z and a level element κ. After translating the source by κ⁻¹ the same z gives an isomorphism at every depth."
+    ],
+    [
+      "For weights supported on irreducibles, product-one signs provide an orbit permutation by changing the frame with a centralizer-commuting matrix U.",
+      "The sign product one gives a permutation of all orbit classes via an adelic matrix U commuting with the rational centralizer. Here the weight vanishes on reducibles."
+    ],
+    [
+      "Set N to total degree sum and apply the test eigenform result for any qualifying CM base.",
+      "Set N to the sum of the degrees over embeddings. Apply the test eigenform result with N + 1 marked vectors in total for any qualifying CM base."
+    ],
+    [
+      "The family F must intertwine, span, convert operators to scalars and admit all such scalar factorizations.",
+      "The maps F intertwine the group, have spanning images and turn operators into scalars. Every family satisfying just the scalar equations must factor through F, without any equivariance requirement on that family."
+    ],
+    [
+      "At the chosen embedding the indicated jumps are included with no multiplicities promised.",
+      "If the place over ℓ induced by the chosen embedding and ιℓ is safe, the indicated jumps occur there with no multiplicities promised."
+    ],
+    [
+      "Pair conjugates to evaluate the twist and combine exponents, giving μ minus B for the conjugate exponent.",
+      "Pair conjugates to evaluate the twist. For the conjugated scalar, the powers at s₀ and its conjugate are −μ and −(μ−B), respectively."
+    ],
+    [
+      "Identifying the second prime excludes inertia and gives prime norm and the exact fibre.",
+      "Identifying the second prime rules out the inert case and gives prime norm and the exact fibre."
+    ]
+  ],
+  "B": [
+    [
+      "Quadratic decomposition then excludes inertia and identifies the other factor and prime norm.",
+      "Quadratic decomposition identifies the other factor as the distinct conjugate. This excludes the inert case and gives prime norm."
+    ],
+    [
+      "A rank-power times the dual order kills each required point by the subgroup index.",
+      "For l ≤ j the padded norm power r^l times the dual group order kills each required point by the subgroup index."
+    ],
+    [
+      "The scaled factorization criterion requires injective kernel label families, a primary annihilator and equality of section counts after the respective Frobenius weights.",
+      "Both families inject into place torsion. Scaling sends the labels killed by ψ into the range of c, while ψ′ kills c′. Require the scaled kernel bound and equality of Frobenius-weighted section counts."
+    ],
+    [
+      "Odd parity permits an orbit permutation changing marked signs to definite for irreducible-supported weights.",
+      "Odd rank gives an even number of negative signs and hence a permutation of all classes. Matching marked and definite terms uses weights supported on irreducibles."
+    ],
+    [
+      "Count a minus one variable factors at the conjugate and a at other CM embeddings.",
+      "Multiply a−1 roots by X at the conjugate and all a roots at the other selected CM embeddings."
+    ],
+    [
+      "Each ends in p so trace vanishes, contradicting nilpotence on finite forms.",
+      "Each positive power ends in p and thus has trace zero. Nilpotence on the finite-dimensional space of forms follows, contradicting survival of φ."
+    ],
+    [
+      "Combining the inverse twist and B gives central exponents μ and μ minus B.",
+      "The central parameters are μ and μ−B. On the conjugated input the actual powers of the two embedded values are −μ and −(μ−B)."
+    ],
+    [
+      "Apply cancellation on the W component and transfer along coincident indices.",
+      "Apply cancellation to the twisted Y-images of the W-point and transfer along coincident indices."
+    ],
+    [
+      "Assume finite total dimension and continuity after arbitrary linear coordinates.",
+      "Assume a finite family of finite-dimensional spaces, commutation of each T with the group action and continuity after arbitrary linear coordinates."
+    ],
+    [
+      "Verify the group law on spanning images and take matrix units.",
+      "Verify the group law on spanning images and use invertibility to obtain a homomorphism into GL."
+    ],
+    [
+      "Write a localisation element times a denominator as an integer.",
+      "Write a localisation element times a denominator as an algebraic integer."
+    ],
+    [
+      "Away from ℓ assume an injective identity leg and a pullback formula grouped by subspace dimension on levels carrying all inverse isogenies.",
+      "Away from ℓ assume injectivity of pullback along the identity leg and a pullback formula grouped by subspace dimension on levels carrying all inverse isogenies."
+    ],
+    [
+      "At each place prove integrality, get crystallinity from the empty relation and restrict equivariance to the decomposition group.",
+      "At each safe place prove integrality and restrict equivariance to the decomposition group. At places over ℓ get crystallinity from the empty relation."
+    ],
+    [
+      "Triviality on inertia descends on spanning images.",
+      "Away from ℓ triviality on inertia descends on spanning images."
+    ]
+  ]
+}

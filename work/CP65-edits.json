@@ -1,0 +1,66 @@
+{
+  "A": [
+    [
+      "A primitive triangular change and its parabolic inverse preserve the flag.",
+      "The primitive matrix Z⁻¹b belongs to integral GL, while triangularity and inverse closure make b and b⁻¹ preserve the flag."
+    ],
+    [
+      "The corresponding unit of T isolates the k entry of any row vanishing above that grade.",
+      "The corresponding unit of T isolates the k entry of any row vanishing above the target grade of k."
+    ],
+    [
+      "For consecutive string lengths the unfolded function inherits continuity and rational invariance. Full target equivariance additionally uses equal generic constants.",
+      "For consecutive lengths the unfolded function is rational target Bessel invariant for every W. Equivariance of W gives continuity and matching constants then give target equivariance."
+    ],
+    [
+      "Normalize finite Bessel Haar on its compact open intersection with A and integrate the proper-action cutoff there.",
+      "Give the compact open intersection with A Haar mass one. Integrate the cutoff over the entire finite Bessel subgroup with this measure."
+    ],
+    [
+      "For odd-under-reversal d below the prescribed maximum, express the agreeing sum as a weight-independent mean.",
+      "For d odd under reversal with d≤max(target grade,0), express the agreeing sum as a weight-independent mean."
+    ],
+    [
+      "Under reversal-odd weights the mixed-model expression proves joint continuity.",
+      "For equivariant W and weights odd under reversal the mixed-model expression proves joint continuity."
+    ]
+  ],
+  "B": [
+    [
+      "Distinct columns of an integral invertible matrix admit the corresponding inverse rows as integral left inverse.",
+      "For a matrix in GL over Ô both it and its inverse are integral. Select matching inverse rows to left-invert distinct columns."
+    ],
+    [
+      "Identical intersections give identical tests for integrality of its coefficients, hence primitivity for the second frame and equal Gram matrices.",
+      "Identical intersections transfer the integral coefficient test and hence primitivity. Independently the inverse frame formula gives Gram BᴴJB for every point."
+    ],
+    [
+      "Taking the identity target multiplier bounds the sum of norms on the finite Bessel quotient.",
+      "Take the identity target multiplier for a uniform norm sum bound. The source Bessel quotient has finite measure."
+    ],
+    [
+      "Unfold the transitive coset action to obtain integrability on the target Bessel quotient.",
+      "Unfold the transitive coset action to obtain integrability of unfoldStep times y on the full target adelic group modulo its rational Bessel subgroup."
+    ],
+    [
+      "Both membership in T and property W yield a representative from D, transferring index divisibility by orbit invariance.",
+      "For points in T or satisfying W, transfer divisibility from D by orbit invariance. The exponent may depend on the point and q is any natural number."
+    ],
+    [
+      "The final formula requires rational invariance, integrability, stable T, nonzero multiplicity on support and a factored period on T.",
+      "The final formula requires continuity, rational invariance, integrability, stable T, nonzero multiplicity on support and a factored period on T."
+    ],
+    [
+      "Choose finite Bessel Haar normalized at A and a cutoff from properness. Its finite average defines α and fixes κ as the α-weighted integral of a before J or T is chosen.",
+      "Normalize finite Bessel Haar to give its intersection with A mass one. Integrate the cutoff over the whole finite Bessel subgroup for α. The α-weighted integral of a defines κ independently of J and T, with no nonvanishing claim."
+    ],
+    [
+      "The unfolded integral should be continuous, rational Bessel invariant and equivariant for matching constants.",
+      "The unfolded integral is rational Bessel invariant for any W. Equivariant W gives continuity and, with matching constants, equivariance on target Bessel translates."
+    ],
+    [
+      "With survival at actual target grades, induct on target weight to exclude a lowering discrepancy.",
+      "Assume partial agreement and survival at actual target grades. Induct on target weight to exclude a lowering discrepancy."
+    ]
+  ]
+}

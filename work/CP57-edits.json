@@ -1,0 +1,106 @@
+{
+  "A": [
+    [
+      "positions U-conjugates times K(g)",
+      "positions given by conjugates of elements of U times K(g)"
+    ],
+    [
+      "normalized integral parameters give the unit-volume lower bound.",
+      "restricting t to ring units gives top mass on K at least vol(Oˣ)."
+    ],
+    [
+      "For fixed integral N,g with g invertible in A and the rank identity",
+      "For self-conjugate integral N,g with g invertible in A and k=|ι|+2m+1"
+    ],
+    [
+      "This existence statement leaves the extra large-data hypotheses separate.",
+      "The next section assumes large data at parameter m+1 separately."
+    ],
+    [
+      "the Z conjugacy average",
+      "the unnormalized conjugacy integral over Z"
+    ],
+    [
+      "Require a nonzero pairing, two heads and both transformed near conditions.",
+      "Require j≤ϱ, both heads in the gauge of self-conjugate integral α, g⁻¹ of size one if j≠0, a nonzero pairing and both transformed near conditions."
+    ],
+    [
+      "Assume Q≥2 bounds reciprocal nonunit moduli from below",
+      "Assume Q≥2 with |c|≤Q⁻¹ for each integral ambient unit c having nonintegral inverse"
+    ],
+    [
+      "intermediate groups fixing prescribed vectors",
+      "intermediate groups containing the projected vector fixers"
+    ],
+    [
+      "Conjugate the Eichler map of lx by l⁻¹. It tends to identity. For nearby quadric points its coordinate is invertible, so it gives a floor correction σ with orbit(lσ)=x.",
+      "Set σ(x)=l⁻¹E(lx)l using the Eichler map E. This tends to identity. For nearby quadric points the z-coordinate of lx is an A-unit, so orbit(lσ(x))=x."
+    ],
+    [
+      "Almost every t is an ambient unit. The orbital pairing ignores head index ϱ.",
+      "Almost every t is an ambient unit, so replacing the other inputs by one needs no continuity of unitOrOne. The pairing ignores head index ϱ."
+    ]
+  ],
+  "B": [
+    [
+      "The finite ring can collect several places.",
+      "A finite-place ring can represent several places and may be infinite."
+    ],
+    [
+      "Use the inverse lattice basis to express x with last entry −t/(ππ̄) in standard coordinates.",
+      "Apply the inverse lattice basis to the standard vector with X₀ part x and z coefficient −t/(ππ̄)."
+    ],
+    [
+      "The latter is a pairing, not e’s last entry.",
+      "The source calls this pairing (Je)_z=t the last entry. The lattice z-coordinate e_z can differ."
+    ],
+    [
+      "Chart φ multiplies by the floor basis. Its z-coordinate is t,",
+      "In this separate chart φ the special basis row makes t the lattice z-coordinate,"
+    ],
+    [
+      "after conjugation averaging over Z with group measure.",
+      "after conjugation integration over Z with unnormalized group measure."
+    ],
+    [
+      "Right classes K(g)c are finite by openness and compact ambient K.",
+      "There are finitely many right classes K(g)c by openness and compact ambient K."
+    ],
+    [
+      "so the average has modulus vol(Z).",
+      "so the inner integral has modulus vol(Z)."
+    ],
+    [
+      "the bounded conjugation average on finite Z",
+      "the bounded conjugation integrand on finite-measure Z"
+    ],
+    [
+      "the squared conjugation average",
+      "the squared modulus of the unnormalized conjugation integral"
+    ],
+    [
+      "For Q≥2 and k≥t+2·10⁹n⁴ take",
+      "Assume Q≥2 and |c|≤Q⁻¹ for every c∈Aˣ with c∈O and c⁻¹∉O. For k≥t+2·10⁹n⁴ take"
+    ],
+    [
+      "Apply FiniteShells with exponent t+1+n,",
+      "Since cO lies in the nonunits for integral c with nonintegral inverse, |c|≤B⁻¹. Apply FiniteShells with exponent t+1+n,"
+    ],
+    [
+      "A floor link l fixes lower pairs.",
+      "The inverse link l fixes lower pairs. The link is l⁻¹."
+    ],
+    [
+      "Conjugate the top Eichler map of lx by l to get σ→1.",
+      "For the top Eichler map E take σ(x)=l⁻¹E(lx)l, tending to 1."
+    ],
+    [
+      "This only identifies the extension on the quadric.",
+      "Agreement holds on the quadric. Only the compact orbit image needs local sections, so transitivity is unnecessary."
+    ],
+    [
+      "Each W coordinate is χ at x times the inverse representative.",
+      "Each W coordinate is χ(xc⁻¹) for the chosen representative c."
+    ]
+  ]
+}

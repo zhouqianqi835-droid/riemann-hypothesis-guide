@@ -1,0 +1,710 @@
+{
+  "overview": [
+    [
+      "Which local data can we use together?",
+      "Choose the places",
+      "|t|_v=1\\quad(v\\notin T)",
+      "One set of exceptions covers both directions of division.",
+      "Why include inverse entries?",
+      "A numerator can become a denominator in the head comparison.",
+      [
+        646
+      ],
+      [
+        853
+      ]
+    ],
+    [
+      "Where does the fixed-vector saving go?",
+      "Normalize once",
+      "J_0\\le(1+b^{-6})b^{-6ks}",
+      "The translation mass cancels before the subgroup gain is used.",
+      "Does an upper bound on the modulus imply positivity?",
+      "No. Positivity comes from the square integral.",
+      [
+        650,
+        641
+      ],
+      [
+        854
+      ]
+    ],
+    [
+      "How can one link supply a finite list of heads?",
+      "Name one link",
+      "\\Delta_i\\ne0",
+      "Bound the minors, then form their ratios.",
+      "Do we sum squares separately over heads?",
+      "The amplitudes for one link are added before squaring.",
+      [
+        646,
+        648
+      ],
+      [
+        855
+      ]
+    ],
+    [
+      "Why does a Kloosterman sum appear?",
+      "Count phases",
+      "\\chi(u)\\overline{\\chi(u')}",
+      "A congruence selects terms and a character weights them.",
+      "Is the result a count?",
+      "Only when the retained phases all equal one.",
+      [
+        647
+      ],
+      [
+        856
+      ]
+    ],
+    [
+      "How does the same sum occur on both sides?",
+      "Match both factors",
+      "A_p(a,b)V_p=h_p\\mu(L)C_p",
+      "Match a product even if one factor vanishes.",
+      "Why avoid division by the sum?",
+      "A vanishing sum makes both sides zero and is allowed.",
+      [
+        648
+      ],
+      [
+        857
+      ]
+    ],
+    [
+      "What makes the squared amplitude appear?",
+      "Keep the cross terms",
+      "v^*Rv=\\|\\sum_p v_p\\rho_p V_p\\|^2",
+      "The same coefficient must work for every head.",
+      "Why a Gram matrix?",
+      "It produces the square of a sum and makes the omitted coordinates nonnegative.",
+      [
+        649,
+        643
+      ],
+      [
+        858
+      ]
+    ],
+    [
+      "What prevents counting an orbit twice?",
+      "Separate two counts",
+      "\\ell_i\\ell_j^{-1}\\in L\\Rightarrow i=j",
+      "First group residues, then separate the lifts.",
+      "Does distinctness of residues separate the lifts?",
+      "No. Several residues may contribute at a single lift.",
+      [
+        649,
+        643
+      ],
+      [
+        859
+      ]
+    ],
+    [
+      "How can a discrete sum be bounded by a sphere integral?",
+      "Sum the sphere points",
+      "Nx^*x=t\\bar t-N^2",
+      "The arithmetic counting theorem supplies a comparison that integration alone cannot give.",
+      "Why require a nonnegative test?",
+      "Every omitted class contributes a nonnegative amount.",
+      [
+        649,
+        637
+      ],
+      [
+        860
+      ]
+    ],
+    [
+      "Why does the large sphere factor disappear?",
+      "Cancel only a positive factor",
+      "GBY/D\\le (1+b^{-6})CGQ",
+      "The weight injects the same gap power into both sides.",
+      "What goes wrong at a zero gap?",
+      "Both sides vanish regardless of the proposed bound on Y.",
+      [
+        649,
+        643
+      ],
+      [
+        861
+      ]
+    ],
+    [
+      "Which sum does the sieve actually reduce?",
+      "Sum at a shared entry",
+      "D_{i+1}=\\sum_t\\operatorname{Re} F_i(x_i(t))",
+      "Only the newest input is required to agree.",
+      "How many prefixes are paired?",
+      "All ordered pairs are included, even with different earlier entries.",
+      [
+        645
+      ],
+      [
+        862
+      ]
+    ],
+    [
+      "Why keep just three powers of a denominator?",
+      "Pay for the labels",
+      "d\\cdot d^{-3}=d^{-2}",
+      "One power accounts for residue labels.",
+      "Can different frequencies share a label?",
+      "Yes. They must differ by an integer of the number field.",
+      [
+        650,
+        644,
+        645
+      ],
+      [
+        863
+      ]
+    ],
+    [
+      "Why do inadmissible frequencies vanish?",
+      "Use translation invariance",
+      "(1-\\chi(a))H=0",
+      "A surviving frequency is trivial on the allowed shifts.",
+      "Where is division legitimate?",
+      "Only after assuming the complex coefficient H is nonzero.",
+      [
+        645
+      ],
+      [
+        864
+      ]
+    ],
+    [
+      "Why does each step have two errors?",
+      "Two separate errors",
+      "D_{i+1}\\le P_i(D_i+2\\varepsilon W_i^2)",
+      "Sampling and pairing cost one allowance each.",
+      "Why does exact descent leave an error?",
+      "The descent is exact. Restricting its independent pairs to matching entries requires an additional bound.",
+      [
+        645
+      ],
+      [
+        865
+      ]
+    ],
+    [
+      "Why count products instead of entries?",
+      "Count active prefixes",
+      "W_i^2\\le\\Gamma\\prod_{a<i}P_a",
+      "Every earlier product is needed for reconstruction.",
+      "Why do ratios recover a head?",
+      "The previous product is nonzero and cancels every earlier factor.",
+      [
+        645
+      ],
+      [
+        866
+      ]
+    ],
+    [
+      "How do the two comparisons meet?",
+      "Bring the estimates together",
+      "400+2002+1=2403",
+      "Common scales keep the error linear in the number of steps.",
+      "Can the final set be enlarged term by term?",
+      "Positivity is used after summing all pairs at a shared last entry.",
+      [
+        645,
+        650
+      ],
+      [
+        867
+      ]
+    ]
+  ],
+  "links": {
+    "773": [
+      [
+        "Match the level and character",
+        646,
+        94,
+        103
+      ],
+      [
+        "Collect the exceptions",
+        646,
+        117,
+        146
+      ],
+      [
+        "Build the place structure",
+        646,
+        400,
+        422
+      ],
+      [
+        "Check rank and large lattice conditions",
+        646,
+        532,
+        557
+      ],
+      [
+        "Preview the two steps in the caller",
+        "New/Spanning/MainTerm/EnergyEstimate",
+        581,
+        596
+      ]
+    ],
+    "774": [
+      [
+        "Estimate the full integral group",
+        650,
+        64,
+        89
+      ],
+      [
+        "Compare the bottom with mass",
+        650,
+        147,
+        170
+      ],
+      [
+        "Cancel the normalization",
+        650,
+        172,
+        208
+      ],
+      [
+        "Select one subgroup",
+        650,
+        215,
+        236
+      ],
+      [
+        "Assemble every floor",
+        650,
+        280,
+        330
+      ],
+      [
+        "Check the direction of the fixer condition",
+        641,
+        827,
+        844
+      ]
+    ],
+    "775": [
+      [
+        "Define the coset amplitude and finite set",
+        646,
+        49,
+        83
+      ],
+      [
+        "Bound the minors and ratios",
+        648,
+        173,
+        225
+      ],
+      [
+        "Identify the data of a link",
+        648,
+        275,
+        294
+      ],
+      [
+        "Check uniqueness and the entries",
+        648,
+        317,
+        351
+      ],
+      [
+        "Regroup one link",
+        648,
+        383,
+        454
+      ]
+    ],
+    "776": [
+      [
+        "Integrate over the quotient",
+        647,
+        41,
+        65
+      ],
+      [
+        "Read the test and the conjugate",
+        647,
+        80,
+        96
+      ],
+      [
+        "Match the contributing pairs",
+        647,
+        155,
+        184
+      ],
+      [
+        "Restore the volume of each class",
+        647,
+        216,
+        252
+      ]
+    ],
+    "777": [
+      [
+        "Reduce the block condition and choose lifts",
+        648,
+        715,
+        748
+      ],
+      [
+        "Compare the characters",
+        648,
+        785,
+        804
+      ],
+      [
+        "Separate the infinite vector",
+        648,
+        845,
+        868
+      ],
+      [
+        "Identify both tests and phases",
+        648,
+        884,
+        914
+      ],
+      [
+        "Compare without dividing",
+        648,
+        922,
+        940
+      ]
+    ],
+    "778": [
+      [
+        "Choose the Gram matrix and common weight",
+        649,
+        551,
+        578
+      ],
+      [
+        "Read the matching coordinate and prove injectivity",
+        649,
+        579,
+        606
+      ],
+      [
+        "Keep selected nonnegative terms",
+        649,
+        607,
+        615
+      ],
+      [
+        "Recall the quadratic form",
+        643,
+        120,
+        149
+      ]
+    ],
+    "779": [
+      [
+        "Recover the right class and the motion",
+        649,
+        476,
+        514
+      ],
+      [
+        "Read the common point hypotheses",
+        649,
+        637,
+        665
+      ],
+      [
+        "Group by pairs and apply separation",
+        649,
+        671,
+        701
+      ],
+      [
+        "Use the stabilizer integral",
+        643,
+        238,
+        258
+      ]
+    ],
+    "780": [
+      [
+        "Split the norm density",
+        649,
+        182,
+        202
+      ],
+      [
+        "Bound the part outside T",
+        649,
+        423,
+        454
+      ],
+      [
+        "Extend the positive sum",
+        649,
+        516,
+        547
+      ],
+      [
+        "Read the sphere comparison",
+        649,
+        738,
+        770
+      ],
+      [
+        "Recall the local sphere measure",
+        637,
+        476,
+        494
+      ]
+    ],
+    "781": [
+      [
+        "Compare the mass ratio with the volume factors",
+        649,
+        249,
+        271
+      ],
+      [
+        "Locate the common weight hypothesis",
+        649,
+        846,
+        879
+      ],
+      [
+        "Match the sphere and remove the scale",
+        649,
+        928,
+        966
+      ],
+      [
+        "Use positivity on the common entry",
+        643,
+        718,
+        744
+      ]
+    ],
+    "782": [
+      [
+        "Read the product system",
+        645,
+        485,
+        509
+      ],
+      [
+        "Scale and update the common entry",
+        645,
+        521,
+        553
+      ],
+      [
+        "Check positivity and regularity",
+        645,
+        580,
+        616
+      ],
+      [
+        "Multiply the local systems",
+        645,
+        1168,
+        1190
+      ],
+      [
+        "Preview the imported common-entry law",
+        "New/Spanning/MainTerm/SieveSystem",
+        263,
+        284
+      ]
+    ],
+    "783": [
+      [
+        "Weaken six powers to three",
+        650,
+        126,
+        141
+      ],
+      [
+        "Produce at most d labels",
+        644,
+        68,
+        97
+      ],
+      [
+        "Pack the complex embeddings",
+        644,
+        198,
+        225
+      ],
+      [
+        "Sum over ideals",
+        644,
+        253,
+        279
+      ],
+      [
+        "Compare the actual decay",
+        645,
+        140,
+        192
+      ],
+      [
+        "Obtain the uniform allowance",
+        645,
+        818,
+        847
+      ]
+    ],
+    "784": [
+      [
+        "Normalize the character",
+        645,
+        242,
+        265
+      ],
+      [
+        "Translate the integral",
+        645,
+        270,
+        295
+      ],
+      [
+        "Define the extension",
+        645,
+        299,
+        342
+      ],
+      [
+        "Check the surviving scale",
+        645,
+        369,
+        389
+      ],
+      [
+        "Isolate admissible terms",
+        645,
+        440,
+        468
+      ]
+    ],
+    "785": [
+      [
+        "Read the Poisson inequality",
+        645,
+        416,
+        433
+      ],
+      [
+        "Pay for nonzero Fourier terms",
+        645,
+        620,
+        648
+      ],
+      [
+        "Choose a singleton frequency",
+        645,
+        653,
+        688
+      ],
+      [
+        "Separate the last entries",
+        645,
+        693,
+        727
+      ],
+      [
+        "Combine the bounds",
+        645,
+        731,
+        741
+      ]
+    ],
+    "786": [
+      [
+        "Recover a list from its prefix products",
+        645,
+        862,
+        891
+      ],
+      [
+        "Restrict the support",
+        645,
+        974,
+        1004
+      ],
+      [
+        "Control an individual weight",
+        645,
+        1006,
+        1027
+      ],
+      [
+        "Count the contributing heads",
+        645,
+        1043,
+        1065
+      ],
+      [
+        "Include previous Poisson scales",
+        645,
+        1103,
+        1126
+      ]
+    ],
+    "787": [
+      [
+        "Iterate the density estimate",
+        645,
+        748,
+        772
+      ],
+      [
+        "Identify the product family",
+        645,
+        1145,
+        1181
+      ],
+      [
+        "Enlarge the last set and add exponents",
+        645,
+        1190,
+        1204
+      ],
+      [
+        "Check the finite input",
+        650,
+        286,
+        327
+      ],
+      [
+        "Preview the matching step",
+        "New/Spanning/MainTerm/EnergyEstimate",
+        581,
+        614
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ]
+}

@@ -1,0 +1,806 @@
+## New/UpperBound/Seesaw/NeighbourLattice.lean | 1–1041
+
+- 1–30. The goal is a unitary image of the standard Hom lattice with scaled rows away from N and explicit residue representatives at split N. Recall finite adelic conventions.
+- 31–55. Choose β on source indices and its conjugate on target indices. Weighted translations test the product of valuations away from q.
+- 56–78. Expand adjoint action into rows. Integral entries preserve equal valuation bounds and vanishing at the conjugate place handles mismatched weights.
+- 79–103. Reindex and conjugate translations with an integral multiplier by testing at the conjugate place. Name the final source and target indices.
+- 104–124. Gluing requires δ to fix c, integrality off the distinguished pair, denominator π̄ everywhere and two congruences after division by π.
+- 125–145. Row factors are one or a norm-one δ trivial above N. Require β a unit there and common and blockwise denominator bounds.
+- 146–168. Form the axis ρ using the conjugate idempotent and norm minus one unit η. Set γ equal to identity plus Aρρ* and specify column coefficients.
+- 169–188. Residues give conjugate-supported translations in the distinguished rows with factors η and minus one. Set up unitarity hypotheses.
+- 189–211. A unit vector gives a Hermitian idempotent projection. The norm identity for 1+A cancels its coefficient in γ*γ. Extract disjointness and N = ππ̄.
+- 212–236. Valuations give integrality of π and its conjugate and of π⁻¹ cut off P. Record conjugated idempotence and inverse cancellation.
+- 237–258. Both possible scalings have norm one. Split level places force δ to act trivially on the two idempotents.
+- 259–280. Clear the denominator of A with π̄ by cancelling the conjugate inverse. Evaluating away from both supports gives zero.
+- 281–309. Factor 1+A over disjoint idempotents. Pair each localized factor with its inverse after conjugation to obtain norm one.
+- 310–338. Check integrality of the axis by cases. Expand γ entrywise and recover identity and zero coefficients away from the conjugate closure.
+- 339–365. Trivial scaling on the two supports fixes A and each coefficient. Isolate the source diagonal correction to the first congruence.
+- 366–387. Restrict A off the conjugate support to compute the source correction as minus the patched inverse. Set up the corresponding target formula.
+- 388–411. On P use A = π−1, disjointness and η̄η = −1 for the target diagonal. All other columns simplify directly.
+- 412–437. The conjugate closure idempotent fixes each coefficient. For column gluing establish integrality of Kronecker deltas and the patched inverse.
+- 438–460. The axis vanishes away from the last rows. Clear A by π̄ and apply the two diagonal corrections to finish column membership.
+- 461–487. The axis pairing extracts the source coordinate plus η times the P-part of the target. Disjointness gives unit length and the outer product gives the action of γ.
+- 488–511. Bundle γ as a finite unitary using the two norm identities. Each row factor restricts to one on P.
+- 512–539. The same holds on conjugate places. As every factor fixes A, diagonal scaling commutes with γ and defines another unitary.
+- 540–563. Define vanishing above N as an idempotent kernel stable under matrices. Subtracting the projected component lands in it.
+- 564–589. Tensor the product of neighbour and scaling unitaries with identity. Map the standard lattice by this action and intersect with the vanishing subgroup.
+- 590–612. Quotient the away part by integral elements. Expand the Kronecker matrix action as left multiplication on each column.
+- 613–637. Conjugate residue fractions are supported on conjugate P. There the translated action differs from the input by an axis multiple determined by the source row.
+- 638–661. Verify this formula by four row cases using disjoint idempotents and the norm of η. Formulate a scalar criterion selecting residues.
+- 662–684. Twisted conjugation squares to negation and preserves integrality. Transform the criterion to subtraction of residue fractions on P and simplify Nz.
+- 685–706. An integral localized inverse cancels π̄ on P, giving the scalar equivalence. Extend the desired criterion to an integral box for matrices.
+- 707–726. Choose residues columnwise from the source row. That row forces uniqueness and integrality there, then integral axis corrections transfer every other entry both ways.
+- 727–753. The conjugate idempotent fixes translations. Tensor scaling multiplies each row, and commutation also gives the matrix with scaling on the left.
+- 754–773. Express the action by scaling first. Finite relative index for the full image implies finiteness of the away quotient.
+- 774–792. Vanishing on the conjugate closure kills A times each entry. The rank-one correction drops out, leaving row scaling.
+- 793–812. Conjugate scaling preserves vanishing and gives the unique preimage by injectivity. Its integrality characterizes lattice membership there.
+- 813–837. Insert κκ̄ to bound away denominators by the chosen block weights at every place. Introduce divisibility by the size of a matrix residue space.
+- 838–865. Reduce conjugated preimages modulo β. Kernel elements factor through integral β̄κ, so subgroup index divisibility yields the cardinal bound.
+- 866–896. Pull back the negative translation through γ. The zero sum forces local integrality, making the negative conjugate projection an integral preimage unaffected by scaling.
+- 897–925. On P the translation vanishes. Expand γ there using π−1 and the two integral projected coordinates to preserve integrality.
+- 926–944. Write a lattice element using a scaled integral input. Both projections above N remain integral since scaling is trivial there.
+- 945–969. Cancel the automatic P condition to recover unique residues from conjugate places. The combined idempotent fixes translations.
+- 970–987. Add a residue translation to a chosen away representative. Both summands belong to the neighbour lattice.
+- 988–1011. Split z with the conjugate closure idempotent, which preserves the image lattice. Choose residues by applying local uniqueness to −z.
+- 1012–1041. Project the difference and split off the remaining away part. Its integrality is quotient equality, so the two conditions determine a unique pair.
+
+## New/UpperBound/Seesaw/NeighbourVacuum.lean | 1–379
+
+- 1–31. The residue sum should glue the two edge vacua, leaving one translated tensor per away class. Recall the denominator and conjugate norm conditions on admissible combinations.
+- 32–57. Set the standard pair space to Hom from the middle space to the flipped sum of the two enlarged endpoints.
+- 58–77. Glue the tensor of separately translated finite vacua. Evaluation should admit one common scalar across levels prime to N.
+- 78–94. Quantify over weighted inputs and arbitrary bound propositions. Both outputs use denominator β̄, with coefficient denominator the matrix residue count and absolute sum bound one.
+- 95–123. Conjugate support kills the self-pairing and hence the semicharacter phase. Moving the conjugate closure idempotent across a pairing proves orthogonality with away vectors.
+- 124–149. The Heisenberg multiplication and commutation phases both vanish by orthogonality, so neighbour shifts split off and commute with away shifts.
+- 150–175. Both weights are units above N. Seek a translate vanishing there with the same weighted bounds and vacuum value up to a root of unity.
+- 176–201. Coprimality makes the projected component integral. Subtract it using the vacuum shift identity and retain the weighted condition by subtraction.
+- 202–223. Evaluate arrowTensor on pure tensors. A vacuum shift becomes the tensor of the η-twisted adjoint and second block shifts times the first semicharacter squared.
+- 224–249. Identify gluing under arrowTensor with a sum of neighbour shifts by tensor induction, distributing sums over addition.
+- 250–269. On pure tensors the twisted adjoint supplies the negative pole column and the second block the pole row. Conjugate support removes the phase.
+- 270–288. Formulate the residue sum for a weighted initial shift as a single glued tensor image up to a finite-order scalar.
+- 289–301. Conjugation changes the first denominator to β̄, matching the second. Factor out the squared semicharacter and apply the gluing identity.
+- 302–317. Normalize glued generators by the number K of away classes so the combination can have total coefficient size one.
+- 318–347. Apply the tensor left inverse to the translated representative sum. Group terms by away class and commute the initial shift past residue shifts.
+- 348–360. Insert reciprocal weights 1/K. Quotient cardinal divisibility gives integrality after clearing the stated denominator, and every automorphism preserves the weights.
+- 361–379. Compose the two away shifts, retain their character phase and apply gluing to the weighted sum vector. Multiply the roots of unity and cancel arrowTensor.
+
+## New/UpperBound/Seesaw/AdmissibleEvaluation.lean | 1–812
+
+- 1–25. The evaluation argument uses an integral lift annihilating string shifts under its adjoint. Recall the odd string lattice with the last definite vector glued to the middle.
+- 26–52. Describe the double lift, neighbour congruences and auxiliary scaling constraints needed to identify the quotient lattice.
+- 53–80. Given odd length and lattice spanning, take coordinates x on ordinary indices, π̄ times the last entry and c at the string middle. These are integral by hypothesis.
+- 81–104. Expand the graded basis by blocks. Reversal fixes precisely the middle, where the glue contributes uπ⁻¹ times the last entry. Apply the integral inverse change of basis.
+- 105–133. Set up three graded spaces and extract the finite flip scalar as η̄ times the ratio of conjugate α to α.
+- 134–159. Split the inverse point into diagonal blocks, dividing the source by the flip scalar. Define grade-zero rows by selecting middle-space point rows.
+- 160–186. Even length makes the selected rows those of an integral change of basis. Their adjoint selects inverse point columns because the graded Gram restricts to identity.
+- 187–212. Lift scaled coordinates with a plane coefficient and source flip. Require lattice membership for all neighbour vectors and matching weight valuations on the inclusion support.
+- 213–240. Lift each neighbour column in lattice coordinates. Record its plane coefficients and tensor with transposed grade-zero rows for the full Hom lift.
+- 241–263. The stacked string map vanishes on the definite inclusion. Vectorize the adjoint Kronecker action and cancel point factors to kill the shift.
+- 264–290. For split level and admissible scaling decompose the lift into the embedded lattice unitary and a correction in the isotropic basis.
+- 291–305. In grade zero combine the scaled neighbour matrix with plane coefficients. Check each column before applying the inclusion and inverse point.
+- 306–323. Both embedded contributions have the same transposed row factor. Expand the composite splitting and distribute the Kronecker product to recombine them.
+- 324–349. Neighbour gluing and even middle length give integral entries in both tensor factors. This prepares inclusion into the zero-term lattice.
+- 350–375. The decomposition and integrality give inclusion, upgraded to equality by self-duality. Consider vanishing away from both level supports.
+- 376–398. Evaluate the lift sum locally. Plane contributions vanish and identity columns leave only the designated inclusion entry. Introduce the weight mismatch criterion.
+- 399–412. Mismatched valuations exclude places above N because all weights and scalings there are units. Expand the inverse point action into summands.
+- 413–440. A zero inclusion entry kills the local lift, while a nonzero entry forces different blocks and zero inverse point entry. Thus the integral adjoint preserves weights adjusted by κ.
+- 441–470. Relate the projected away vector to the lattice unitary times the adjoint lift. Its isotropic coefficient matrix is supported above N by the neighbour coefficients.
+- 471–501. The supported correction pairs to zero and unitarity cancels the main factor. On vanishing vectors the remaining action scales rows, restoring the original denominator weights.
+- 502–525. Finite evaluation shifts, takes the zero term and separates the tensor. For shifts vanishing above N seek zero or the translated constant term up to a root of unity.
+- 526–548. The lift adjoint kills the stacked shift. Apply the zero-term translation formula to the combined vector and include the composition phase.
+- 549–576. Substitute the neighbour lattice for the quotient lattice. Representative membership and uniqueness give the vacuum constant term as a nonzero scalar times their translated sum.
+- 577–603. State admissibility under middle lattice spanning, lifting and denominator matching. One scalar works uniformly over allowed shifts and coprime levels.
+- 604–625. Take the zero-term scalar times the away quotient cardinal. Remove the integral component above N and evaluate the remaining shift via projection.
+- 626–644. Projection preserves denominators and vanishing. Map the admissible neighbour sum by scalar multiplication and absorb both possible phases including zero.
+- 645–665. For the middle pair require consecutive strings, odd first length exceeding one, even combined dimension and a relation tying endpoint units to the flip scalar.
+- 666–683. Both endpoint strings are odd. Expand the middle inclusion to get the scaled source, unchanged target and equal coefficients at both central string positions.
+- 684–709. Divide the source by the flip scalar. On the target use δc = c and the unit relation, applying each glued lattice test. Block preservation gives weight matching.
+- 710–739. The last scaling changes only the extra target coordinate. A principal split factor identifies this coordinate with the normalized single string vector, with no plane contribution.
+- 740–760. Expand the last lift with empty plane indices. Add η times the target congruence to the source congruence to cancel c by the norm identity.
+- 761–780. The inverse flip times δ equals −ηu, giving precisely the required middle coordinate. Standardness and the empty target string give remaining integrality.
+- 781–812. Check six block cases for matching weights. Only the extra target index crosses to the source, using equality of the valuations of β̄δ and β.
+
+## New/UpperBound/Seesaw/GoodDatum.lean | 1–575
+
+- 1–31. Target a uniform tensor expansion of the moved chain data into glued translates. Recall the local level and conditional coefficient bounds.
+- 32–59. Define the ratio of the chosen idele to its conjugate. Inverse cancellation gives norm one, and neither place over N is chosen in a conjugate pair.
+- 60–81. Compare πM with the chosen idele placewise. It is a unit above N and multiplying its conjugate by the ratio restores its valuation.
+- 82–108. Cancel α and its conjugate to compute flipScale times divStar ideleA. Set up scalings trivial on the source and choosing one or the ratio elsewhere.
+- 109–134. The valuation identity ensures conjugate denominator integrality. Triviality on the source supplies the block bound and covers the constant scaling.
+- 135–151. Check the final row scaling by cases. The chain length formula makes the lattice exponent drop by one across a pair.
+- 152–179. Apply finite evaluation admissibility to each pair. Combine the flip and exponent identities for the unit relation and use middle lifting and matching before the last pair.
+- 180–207. At the endpoint standardness holds and latticeScale is one. Use the principal πN idele and ratio valuation to apply the last lifting and matching lemmas.
+- 208–229. Sum matrix columns to see that local level preserves the common denominator subgroup. An integral weight includes all integral vectors.
+- 230–252. For a finite Weil action rewrite the normalized coefficient as the reciprocal inverse multiplier. Its norms away from q are one by local integrality.
+- 253–277. When the bound hypothesis forces q = 1, global integrality gives multiplier one. Prepare the conversion of arrow products to weighted vacuum shifts.
+- 278–304. Join the negative η-twisted adjoint with the second shift. The norm identity recovers the first shift, and inverting the squared semicharacter gives the product phase.
+- 305–325. Each place norm belongs to its ideal. Multiply these memberships with the principal ideal of πM to put πM times normQ in the twist modulus.
+- 326–350. Express the chain point datum as a lifted inclusion-class indicator acting on the vacuum. The residue function vanishes off the vectorized inclusion.
+- 351–378. Its conjugate absolute sum is one, so the Schrödinger expansion gives the residue denominator. The moved version requests the size bound only for empty tame support.
+- 379–398. Separate the pair action into the finite Hom action and a character quotient. Local levels pass to Hom and character weights give integrality and conjugate bounds.
+- 399–413. Map the original combination by the Weil operator. Substitute the individual admissible images using empty support to force normQ one, then restore the character.
+- 414–441. Bound all involved ranks by the endpoint rank r. The two edge entry counts and paired evaluation count sum to at most 4r².
+- 442–458. Convert the adelic quotient cardinal to a norm and compare exponents to obtain divisibility by the fourth power. Introduce the product of consecutive moved data.
+- 459–480. Bilinearity multiplies the two denominators. Replace each product generator by the joined weighted translate, absorbing its root of unity.
+- 481–503. Formulate a uniform evaluated pair scalar independent of tame character and local movers, with both translations bounded by conjugate πM.
+- 504–525. Choose that scalar from double lift admissibility. Map the product expansion through evaluation and substitute using coprimality and the three-count divisibility.
+- 526–547. For the whole chain target a tensor with denominator exponent 2m. Select constants for the individual pairs before fixing the twist.
+- 548–575. Divide each pair constant by both integral vacuum scales. Pull their product out of the pure tensor and rewrite the accumulated exponent 4(ϱ+1) as 2m.
+
+## New/UpperBound/Seesaw/UnfoldingStages.lean | 1–1170
+
+- 1–29. Two unfoldings should recover the finite evaluation double lift. Subsequent stages produce equivariant functions with lattice support bounds under ramification.
+- 30–58. Recall grading, splitting means and the stacked adjoint and string maps. Set conventions for definite quotients and algebraic coefficients.
+- 59–90. Cocompactness of both definite quotients gives integrability using continuity and invariance of the algebraic coefficient and translated theta.
+- 91–114. Joining polynomial Fock data multiplies renamed polynomials with the first variables transposed. The finite factor is the arrow tensor by coordinate and box product identities.
+- 115–138. Given two theta lift families with rank twists, seek one terminal linear functional representing the double integral uniformly for fixed initial functional and Fock vector.
+- 139–167. Form the composite by tensor linearization. Define the coefficient-weighted theta functional for each pair of integration points.
+- 168–196. Integrability identifies its strong integral with the ordinary product integral. Membership in the range of the terminal coefficient map suffices by Fubini.
+- 197–218. The finite-dimensional range is closed. Use polynomial density, decomposition into products from disjoint variable blocks and additivity. Apply both lift hypotheses with theta normalization on Q.
+- 219–235. For pure tensors reverse integration order and expand both lifts. Reorder scalars, combine kernels and identify polynomial arrow products. Extend by addition.
+- 236–261. Express two constant terms as a single zero term up to the inverse theta factor. Define the additive map stacking the first adjoint and second matrix on positive degrees.
+- 262–290. Verify continuity and rational preservation. Extend entries and take the first adjoint for surjectivity, then transport quotient means and check positive-degree translations agree.
+- 291–315. A stacked adjoint negates the first block. Decompose the stacked string map times n−1 into positive degree and plane coordinates from the grade-one block.
+- 316–345. Subtract the plane contribution in rational coordinates. Degree bounds −1 and 1 exclude negative entries, and the explicit stacked map cancels the degree-zero ones.
+- 346–361. The isotropic frame recovers the positive remainder. Consecutive lengths and common generic constant cancel both signed Gram products of the stacked map.
+- 362–384. Move a right argument unipotent into inverse left multiplication on the string map, and a left argument unipotent into direct right multiplication by constant-term covariance.
+- 385–409. Odd string length forces degree at least two for n−1, so the equivariant character cancels the first kernel character. Introduce the plane evaluation identity.
+- 410–436. Evaluate the first zero term at the grade-one plane block. Insert the ignored positive-degree translation using orthogonality to obtain the full stacked displacement.
+- 437–456. Isotropy eliminates the next phase. Combine shifts into the stacked map times n and factor back into two constant terms. Formulate integration over both Bessel groups.
+- 457–478. Seek a uniform scalar converting the iterated Bessel integral into a definite double theta integral after stacked translation and the composite zero term.
+- 479–505. Choose the product of the two measure constants divided by the theta factor. Establish continuity, rational invariance on both groups and first unipotent invariance.
+- 506–530. The first mean is constant. Cocompactness justifies interchanging integrals. Incorporate the scalar factors into a joined datum for the second mean.
+- 531–551. Move the middle unipotent into both frequencies and use plane evaluation. Composing zero terms and intertwining actions gives the triple kernel, continuous and rationally invariant.
+- 552–581. For chain stages the finite definite embedding preserves the chosen level by lattice spanning and separation of chosen places and conjugates from N.
+- 582–607. Move the outer point into the source argument of each datum. Representation multiplication also absorbs a right factor of the target in constant terms.
+- 608–633. Start the Bessel recursion at the source function. Each successor restricts the full unfolded step evaluated after right translation by the next point.
+- 634–654. Inductively, updating either family of outer points at a later index leaves the current Bessel function and full unfolded step unchanged.
+- 655–677. Source equivariance propagates through the steps. Apply the unfolding lemmas for continuity and rational Bessel invariance on the next group.
+- 678–704. With an automorphic rapidly decreasing test, apply single-step unfolding to the moved datum. This yields absolute convergence and equality over the rational Bessel quotient.
+- 705–726. For a double lift realizing the finite evaluation fix archimedean points and seek one common Fock vector for all twists and finite points.
+- 727–746. Split the actions, arrow product and translated zero term into real and finite factors. Fixed character weights leave the real vector independent of the twist.
+- 747–774. Given an even stage specified by a source function, seek a terminal linear form independent of twist, finite points and forms that computes the next pair at embedded definite points.
+- 775–798. Choose the Bessel mean constant and common real vector. Feed their product into the composite lift formula and expand both stages to match the iterated integral.
+- 799–824. Induct on pairs starting with t. The previous source formula gives the next coefficient on the definite group, and equivariance determines the entire Bessel restriction.
+- 825–853. Combine the even-stage source function with a further double step for any compatible final grading. Evaluate the chain coefficient at the specified definite embedding.
+- 854–879. Reduction to identity at both levels fixes the finite point datum. State equivariance of evaluation for the target action before the last pair.
+- 880–903. Use the middle pair with identity terminal embedding. Conjugate a target element through the translated datum and apply the original stabilizer identity.
+- 904–930. Transfer that conjugated stabilizer to the second tensor factor of the evaluated datum through finite evaluation equivariance.
+- 931–951. Level-coset representatives differ by stabilizers and thus leave evaluations unchanged. Define the twist idele by dividing the modulus generator by the chosen idele.
+- 952–972. Count distinct tame factors with multiplicity one. Cancel the chosen contribution to get uniformizer valuations exactly on Q and units elsewhere.
+- 973–992. Expand the point datum using the reduction Schrödinger operator and the generator itself as denominator, obtaining shifts integral after multiplying by the conjugate generator.
+- 993–1011. Self-duality makes generator shifts commute with each summand and fix the vacuum. Introduce even-stage vanishing for a ramified source under a conjugated level condition.
+- 1012–1039. Update the next outer point and use the source coefficient formula. The last evaluated tensor is fixed by the scaling generator, so ramification kills the chain.
+- 1040–1062. Apply the graded lattice spanning identities to map the projected string lattice onto the next intersection scaled by ideleA. Tame support avoids places above N.
+- 1063–1092. Splitting at w puts the conjugated scalar in a maximal compact subgroup. Neither w nor its conjugate is in the level support, so scaling vanishing applies.
+- 1093–1114. For ramified input and initial chosen level, claim two twist-power inclusions for every graded Bessel representative at a nonzero stage. Begin strong induction.
+- 1115–1137. Choose a point with nonzero previous function and kernel. Obtain a bounded orbit from the initial level or induction and transfer the movement to the kernel arguments.
+- 1138–1153. Generator invariance and the frequency lemma constrain the projected string image. Combine the standard string identity with the previous upper bound for the next lower bound.
+- 1154–1170. The twist is a unit over N. The lattice alternative gives both bounds or splitting at an even stage, where inverse Bessel translation and ramification contradict nonvanishing.
+
+## New/UpperBound/Seesaw/Cut.lean | 1–373
+
+- 1–32. Seek weighted finite sets of outer level classes stable under definite levels. Recall normQ, chosen places and local integrality.
+- 33–53. For a point integral off the tame places and their conjugates, openness and finiteness give one congruence depth whose conjugates are locally integral on Q.
+- 54–66. Raise level elements to the normQ power repeatedly to reach that depth. Transfer integrality by conjugation and use subgroup closure elsewhere.
+- 67–89. A stage cut must be stable under integral Bessel elements, integral off normQ, have multiplicities dividing powers of normQ and cover bounded orbits.
+- 90–114. Choose finitely many standard cosets meeting bounded orbits. Support on Q and conjugates gives integrality away from normQ for their entire union.
+- 115–135. Apply compact covering with the conjugated power property. Divisibility by a nonzero power ensures coverage. Choose these cuts after stage zero, where the chosen level image suffices.
+- 136–162. Set initial multiplicity one and subsequent multiplicities by Bessel translates. Level inclusion identifies initial membership and both cases give local integrality.
+- 163–183. Multiplicity divisibility follows separately at zero and successors. Embedded definite elements belong to the finite Bessel subgroup.
+- 184–204. At zero use chosen level cancellation and later use integral Bessel stability. Every embedded definite element preserves the multiplicity.
+- 205–225. With Q empty all representatives are integral. Inclusion of the principal πM level lets one distinguish classes by their representatives modulo that smaller level.
+- 226–248. Bound cardinality by the principal relative index and then the endpoint matrix residue count. Define the single-coordinate sum with reciprocal multiplicities.
+- 249–266. Recursively sum the first k variables with identity classes elsewhere. Linearity commutes with each finite weighted sum by induction.
+- 267–288. Reindex the last sum by the level action permutation. Update that group entry to identity using stability and unchanged multiplicities.
+- 289–311. Iterating this removal proves invariance for tuples of embedded level elements trivial beyond the summed coordinates.
+- 312–335. For locally integral input tuples express a single coordinate sum as an admissible combination. Divisibility makes reciprocal multiplicities integral away from normQ.
+- 336–348. For empty Q bound each conjugate weight by one and use the cardinal estimate. Lift each term to an updated tuple of locally integral points.
+- 349–373. Start the iterated combination with the identity tuple and substitute the individual coordinate combinations. Denominator one persists and the size bound multiplies to the kth power.
+
+## New/UpperBound/Seesaw/SeesawIdentity.lean | 1–666
+
+- 1–26. Pair the lower chain applied to a Poincaré series with a terminal form. Move the Bessel period through the chain using weighted finite cuts and real integrals.
+- 27–51. Clarify twist and real variable conventions. Relate the ramified transfer and conductor-controlled reciprocals to period transfer and arithmetic theta lift literature.
+- 52–80. Define terminal restriction in automorphic coordinates, transporting along any equality M = m. The algebraic form equivalence transfers a lower-chain identity back.
+- 81–107. Seek a scalar relating the terminal product integral to the restriction pairing. Apply branching spanning to the highest vector and introduce the dimension and branch factors.
+- 108–129. Express the conjugate form by its Gram pairing and identify the shared finite average. Relabel the empty-string grading to describe all points and the whole rational group.
+- 130–153. Standard level has index one. Compare the coefficient integral and inner product through the common mean and cancel the nonzero dimension and branch scalar.
+- 154–176. Define conjugate-type forms and the transposed lift with swapped theta kernel and the original level index.
+- 177–195. The swapped arrow property evaluates descent as the index times the integral against the theta kernel.
+- 196–223. Pull out the level index, use the two arrow hypotheses to transpose the form lift, and absorb the same index into descent.
+- 224–246. Trivial reductions fix the finite point datum. Commutation of the finite action with integration preserves the harmonic factor as well.
+- 247–265. Move a level factor into the datum inside the descent integral. Rapid decrease for conjugate forms follows from the swapped arrow for the trivial twist.
+- 266–295. Define the unfolded period on the rational Bessel quotient. Single-step unfolding with the rapid automorphic conjugate form gives absolute convergence.
+- 296–321. Pair the incoming Bessel function with translated descent. Pull out the normalizing index and identify the remaining theta integral with the next unfolded period.
+- 322–346. Right level invariance removes representative choices. Construct a bijection from the chosen subgroup quotient to the initial cut using quotient equality and membership.
+- 347–375. For the first lift introduce the relative level index. Its product with the chosen-level index equals the full index, ensuring a finite quotient.
+- 376–399. Descent invariance makes the source period constant on classes. Multiply by the relative index, transpose, unfold the Poincaré map, reindex and cancel indices.
+- 400–425. Assume period factorization into real and finite functions for initial chosen level and terminal identity. Seek a scalar independent of twist, ramified form and finite function.
+- 426–445. Updates commute with quotient projection. For the base case apply the first lift formula and the factorization on the initial cut where all multiplicities equal one.
+- 446–470. Choose the real contribution for the next coordinate and descend the test form. Rational invariance and ramified lattice bounds ensure coverage on the product support.
+- 471–485. Update the outer point without changing earlier stages. Apply period recursion then the cut integral formula using continuity, integrability and coverage.
+- 486–505. Form the pure tensor from level representatives, independent of choices by evaluation invariance. Define the seesaw datum as its full weighted cut sum.
+- 506–533. Reindex by the embedded level tuple. Tensor action reduces to evaluation equivariance for middle pairs and the last pair, whose terminal actions are identities.
+- 534–556. Seek equality of the lower Poincaré chain with a scalar times upper restriction. Introduce the terminal coefficient on the block embedding with last finite point one.
+- 557–580. Apply the last pair formula with real point one. Pair with arbitrary terminal forms, factor the period by branching and commute the resulting linear functional through the cuts.
+- 581–610. Substitute the locally integral tensor expansions into the cut combination. This keeps denominator B^(2m) and gives absolute sum bound B^m when Q is empty.
+- 611–634. For actual twists seek admissible chain data with one common nonzero scalar. Normalize the product of the two constants divided by the denominator using normUnit, allowing a zero product.
+- 635–647. Clearing the denominator enlarges the bound. Replace every translation by a supported one with identical glued vacuum to obtain a finitely supported coefficient function.
+- 648–666. Rewrite the bound as the required M power. Invariance survives rescaling, then convert the automorphic equality back to algebraic forms and cancel the normalizing unit.
+
+## Lib/Weil/Construction/HeisenbergModel.lean | 1–740
+
+- 1–31. Set up a common real and adelic L¹ reproducing model, aiming for vacuum superposition and scalar uniqueness of invariant forms and commuting operators.
+- 32–61. Define the Heisenberg datum as a jointly continuous complex bicharacter of modulus one trivial on the diagonal.
+- 62–79. Representations consist of linear isometries with twisted multiplication by β and jointly continuous action.
+- 80–97. A vacuum is normalized at zero, even, real, continuous and integrable. Its twisted self-convolution must factor as two vacuum values.
+- 98–123. A multiplier action preserves measure and β. Require continuous normalized Δ respecting inverse conjugation and a double integral identity with prescribed factor c.
+- 124–154. Unit norm excludes zero. Expand the diagonal bicharacter of a sum to show opposite order factors multiply to one.
+- 155–178. Negating a slot or conjugating interchanges the arguments. The origin operator is an idempotent isometry, hence identity.
+- 179–204. Evaluate twisted convolution at the origin for unit L² norm. On the diagonal its integrand has norm equal to the vacuum square, bounding each value by one.
+- 205–235. Precompose the operators with a continuous group action preserving β. This preserves the representation axioms and recovers the original at identity.
+- 236–261. Introduce superposition via integrated actions and the expected rank-one formula. Work over a second countable Borel topological additive group.
+- 262–285. Unit modulus and the vacuum bound make kernel multiplication contractive pointwise, hence integrability preserving by domination.
+- 286–309. For additive Haar measure take the submodule of integrable functions reproduced at every point. Equip it with function evaluation and the linear map to L¹.
+- 310–338. Almost everywhere equality gives identical reproducing integrals everywhere. Induce the normed structure by this injection and record pointwise operations and extensionality.
+- 339–361. Unpack integrability, reproduction and the L¹ norm formula. Dominate the reproducing integral to bound every evaluation by that norm.
+- 362–381. Dominate the continuous-in-x kernel integrands by the integrable absolute value of v. Reproduction then gives continuity of each model function.
+- 382–402. Translation with bicharacter phase preserves reproduction by changing the integration variable. Haar invariance and unit modulus give an L¹ linear isometry.
+- 403–423. Verify twisted multiplication and use uniform Lipschitz control for joint continuity. A difference of pointwise norms dominated by the fixed translate controls variation in the group parameter.
+- 424–446. Package the vacuum and bounded evaluations. For a strongly continuous contraction family, bound the semilinearly weighted integrand by the product of norms.
+- 447–471. Integrate to a bounded semilinear operator family. Conjugation and evaluation give the model inner product. Record formulas for the vacuum and twisted translations.
+- 472–497. Bounded integrable vectors have integrable squared norm. Integral conjugation gives Hermitian symmetry and phase cancellation gives translation invariance.
+- 498–526. Pairing with a vacuum translate reproduces evaluation by reality and evenness. A nonzero continuous vector has positive squared norm integral, proving definiteness.
+- 527–547. For completeness identify the L¹ sum of an absolutely convergent series with its pointwise sum almost everywhere. Kernel contraction bounds the integrated norms summably.
+- 548–560. Exchange sum and reproducing integral. The resulting model vector represents the L¹ limit and the induced topology transfers convergence.
+- 561–580. Integrate any isometric representation against model functions by kernelIntegral. Bounded maps pass through by norm domination.
+- 581–609. Translate the integration variable to intertwine the model and represented actions. Intertwiners commute with integration, and evaluation yields a scalar integral.
+- 610–631. Applying the integrated model action to its vacuum gives reproduction. Pass a bounded operator through this identity to obtain superposition and uniqueness on vacuum translates.
+- 632–650. Reduce the integrated action in both arguments to translated vacua by bounded bilinearity. Twisted convolution then gives w(0) times v.
+- 651–677. A commuting operator passes through superposition and is scalar by the rank-one identity. Strong integration of a bounded continuous family gives a lift respecting compatible maps.
+- 678–700. For locally compact W consider pointwise integrable sesquilinear families with invariant integral. Strong integration supplies the right functional and invariance moves shifts inversely to the first slot.
+- 701–723. Construct the conjugated functional at the vacuum. Expand in translates, negate variables and apply the integrated rank-one identity, then extend from translated vacua to all second arguments.
+- 724–740. Integrate a constant family against a point mass to deduce uniqueness of a single bounded invariant form with scalar its vacuum value.
+
+## Lib/Weil/Construction/WeilData.lean | 1–193
+
+- 1–31. Fix CM arithmetic data for the signed adelic bicharacter and a sign-independent Gaussian times a twisted finite lattice indicator.
+- 32–57. Frame the splitting character by prescribing the product of archimedean phases whenever the finite component is an integral unit.
+- 58–85. Require conjugation to invert the character. Extend by a primitive root hypothesis, imaginary j positive in the CM type and an idele α compensating for the different.
+- 86–110. Require integral traceOne and character value minus one at fixed-place uniformizers. Build the scale idele from reciprocal archimedean square roots and α.
+- 111–137. Positive imaginary part at an infinite place excludes j = 0. Establish notation for adelic components and signs.
+- 138–158. Define the Gaussian times a character on αÔ vectors, zero elsewhere. The simplified finite phase should have coefficient −1/4.
+- 159–170. Rewrite the coefficient as (j−1)/4 and average with its conjugate. The sum of finite coordinate norms is fixed by conjugation.
+- 171–193. Apply the standard character to j/2 times the signed Hermitian pairing. The skew diagonal has zero symmetrization, and circle values and continuity finish the datum.
+
+## Lib/Weil/Construction/WeilOperators.lean | 1–881
+
+- 1–30. Introduce projective Weil operators and the genuine representation for trivial cocycle. Preview continuity, norm bounds, tensor products and transport in the L¹ model.
+- 31–62. The scalar in the product rule comes from three vacuum factors. The discussion locates its later evaluation at real, split and inert places.
+- 63–94. Define each operator as Δ times twisted integration against the vacuum. Intertwining composes integrated twists with the product group element.
+- 95–117. A measure-preserving substitution moves the action into the inverse argument of the weight. Pairing with the vacuum evaluates at zero.
+- 118–148. Lift the vacuum through a surjective unitary intertwiner. Its preimage at zero is the conjugate overlap, giving the twisted integral. Three Weil factors commute with all translations.
+- 149–168. Record composition and evaluation for twisted integrals. Evaluate the two inner vacuum operators at −x and zero to recover the cocycle integral.
+- 169–190. Rearrange three integrations until the identity twist collapses to a rank-one operator. Apply the multiplier axiom and Schur uniqueness. Bound the flipped integrated operator.
+- 191–207. Test the identity operator on vacuum translates. Normalization c(g,1) = 1 supplies the inverse needed to deduce the projective product rule.
+- 208–229. Inverse and adjoint coincide by rewriting both pairings as the same integral using conjugate multipliers. This proves inner product preservation.
+- 230–250. Apply associativity to the vacuum and pair with its unit image to get the scalar cocycle equation. It closes the radical subgroup and trivial cocycle yields a representation.
+- 251–280. Specialize invariance and intertwining to the genuine representation. Change variables for the inverse-weight expression and evaluate the original integral pointwise.
+- 281–298. Vacuum preservation transports the reproducing kernel to the inverse point. Thus the action reduces to inverse substitution multiplied by Δ.
+- 299–323. Use the inverse representation for surjectivity. Compare the defining action with the intertwiner overlap formula on the unit vacuum image to identify its value at zero.
+- 324–347. The flipped integration bound gives the operator estimate after multiplying by |Δ|. For joint continuity use a Lipschitz bound uniform before multiplication.
+- 348–372. Isometric translation provides integrable domination for continuity at fixed v. Multiply by the continuous multiplier and introduce Wiener bounds and product models.
+- 373–403. An orthogonal sum is a topological additive equivalence carrying both bicharacter and vacuum to products of those on the two factors.
+- 404–429. With an integrable translated norm profile and u nonzero at zero, seek a uniform sampled sum bound. Choose compact K around zero and difference set −K+K.
+- 430–450. Continuity gives a positive integral over K. Choose a multiplying integer and handle infinite cardinal separately. Subtract a fixed index to bound translate overlap by the difference-set preimage.
+- 451–466. Integrate the nonnegative majorant G by swapping variables. Translation invariance of the profile integral leaves its L¹ mass times the model norm.
+- 467–486. Apply the sampled operator to the integrated rank-one identity. Ignore unit phases in norms and integrate over K to bound each sample by a translated integral of G.
+- 487–498. Sum the restricted measures and use the overlap bound. The total mass formula supplies the claimed uniform constant.
+- 499–525. Restrict representations to each factor by zero extension. Define tensor multiplication by applying the two integrated actions successively to the vacuum.
+- 526–554. Transport the product vacuum along the equivalence. All axioms hold factorwise, in particular the convolution integral separates into the product of the two twisted convolutions.
+- 555–577. The unit squared vacuum integral fixes Haar normalization. Deduce change of variables and formulate the tensor evaluation on inverse coordinates.
+- 578–599. The translated vacuum splits into two reproducing kernels. Evaluate the first integral at a then the second at b, giving v(a)w(b).
+- 600–623. Pull the pairing integral to the product. Regroup conjugates by coordinate and use the product integral identity for multiplicative inner products.
+- 624–650. The same change of variables gives multiplicative L¹ norms. For compatible group actions and a factored multiplier seek factorization of the Weil action.
+- 651–672. Evaluate at a product point. Factor the translated kernel using compatibility of action, vacuum and bicharacter, then separate integrals and multipliers.
+- 673–698. Bound the product integrand by isometry. Orthogonality lets restricted actions compose without phase, so Fubini gives iterated integrated action.
+- 699–721. Pointwise formulas identify the tensor vacuum and separate Heisenberg translations, expressing every translated vacuum as a tensor.
+- 722–748. Restrict translated vacua at first coordinate zero. Their norms are uniformly bounded, so continuous lifting and evaluation produce a bounded restriction map.
+- 749–767. On tensors restriction evaluates the first factor at zero. Intertwining with the first action gives the integrated identity by rank one, extended by vacuum superposition.
+- 768–793. Set up transport by a topological group equivalence and isometric complex ring map, requiring matched vacua and transformed bicharacters.
+- 794–819. Comparing vacuum squared integrals identifies Haar measures. Identity and conjugation are the two continuous ring maps, both commuting with integrals.
+- 820–840. Reality of the target vacuum gives its transformation under either ring map. Package both change-of-variable facts independently of the cocycle condition.
+- 841–864. Construct the continuous semilinear pullback. Apply σ to the reproducing formula at the mapped point and use bicharacter compatibility and norm preservation.
+- 865–881. Record pointwise transport and deduce exact L¹ norm equality by integrating the unchanged norms through the measure-preserving equivalence.
+
+## Lib/Weil/Construction/FiniteMultiplier.lean | 1–1050
+
+- 1–25. Plan the finite lattice vacuum and multiplier via elementary divisors, including a congruence test for the sign of a real root-of-unity sum.
+- 26–52. Recall the different condition, imaginary j, integral trace-one element and inert character signs. Set up a modulo four orbit argument.
+- 53–76. With f² equal to negation and no two-torsion, assume a real invariant sum and normalization by powers of r congruent to one. Conjugation forces the unit scalar to be ±1.
+- 77–101. Assuming minus one, isolate the nonzero sum divided by four. Group by orbits, using oddness of f and its square to identify each fibre.
+- 102–123. No two-torsion gives four distinct points in each fibre. Each divided fibre sum is an algebraic integer, forcing four to divide a sum congruent to two.
+- 124–148. Define the integral vector subgroup and the complex additive character ψ₀ by shifting ψf by jαᾱ.
+- 149–175. Introduce the adelic trace-one element and half. The character is continuous of modulus one and conjugating its argument has the effect of negation.
+- 176–194. Use a finite idele generating the different. Its valuations cancel those of the character shift, proving self-duality of integral adeles.
+- 195–219. Trace-one and half identities imply useful simplifications. Self-duality and the conjugation law make ψ₀ insensitive to integral and trace summands.
+- 220–245. Define the semicharacter from the trace-one quadratic expression. Rescale by α and remove the purely imaginary summand to get the negative quarter-norm phase.
+- 246–264. The phase has finite order and is trivial on isotropic vectors. Restrict it to the lattice and extend by zero as the finite vacuum.
+- 265–287. Define the finite bicharacter using half the Hermitian pairing. The diagonal is a trace by the trace-one identity, so its character is trivial.
+- 288–317. Coordinatewise integrality yields a compact lattice, open in finite dimension. Normalize additive Haar measure using this compact open set.
+- 318–342. Record unit mass and preservation of the pairing by finite unitaries. Integral scalars preserve the lattice and pairings of lattice vectors are integral.
+- 343–357. Expand the semicharacter at a sum and cancel a trace. The remaining correction character uses the conjugate trace-one element times the cross pairing.
+- 358–378. A lattice shift makes the cross correction integral, while outside the lattice both indicators vanish. Apply the addition formula at opposites for the sign property.
+- 379–405. Test duality with conjugated single-coordinate vectors. Character orthogonality on the open lattice now integrates the pairing to its indicator.
+- 406–425. Clopen support gives continuity and compact support gives integrability. On the lattice the squared vacuum is one, proving reality and preparing convolution.
+- 426–452. Expand the shifted vacuum. Opposite phases cancel and the squared phase becomes the full pairing character. Integrate over the lattice and apply the addition formula again.
+- 453–475. Introduce the multiplier through a matrix generating the intersection of the lattice with its inverse image. The character combines splitting and inverse square root of norm.
+- 476–501. Saturation means u and gu lie in the subring and u⁻¹ is l+mg there. This controls inverse multiplication, passes through ring maps and swaps with gu under inversion.
+- 502–526. Integral invertible factors on both sides change the saturating element by the inverse right factor. Identity suffices for integral g.
+- 527–554. Evaluate saturation locally. Two local choices differ by an integral invertible matrix, hence give identical determinant valuations. Specialize the two-sided change rule.
+- 555–579. Smith form expresses a matrix via integral units and diagonal ideles. Patch one and the inverse over complementary idempotents to obtain each denominator.
+- 580–605. Denominator valuation is reciprocal to the maximum of one and the original valuation. Diagonal integrality and the idempotent inverse expression give saturation.
+- 606–631. Compare locally with the diagonal denominator choice. The integral right factor contributes a unit determinant, giving the valuation product and existence of a saturating matrix.
+- 632–654. Choose a saturating element and compare its determinant valuation with any local choice. At identity components this valuation equals one.
+- 655–682. Form the adelic character from υ times inverse square root of idele norm. Its finite restriction depends only on valuations.
+- 683–707. Apply the finite character to a saturating determinant. Local uniqueness makes the choice irrelevant and triviality on integral determinants gives bi-invariance.
+- 708–717. Remove integral factors and evaluate the diagonal saturating determinant to express the multiplier as a product of denominator characters.
+- 718–744. The maximum valuation formula relates denominators under inversion. Splitting character conjugation and conjugate-place valuations give both character conjugation identities.
+- 745–767. Invert a Smith decomposition, reverse integral factors and multiply the diagonal formulas for the inverse law. Transposition keeps the same diagonal.
+- 768–789. Read a transposed multiplier from any saturation. Entrywise conjugation preserves integral factors and conjugates the diagonal characters.
+- 790–815. Combine transpose and conjugation for adjoints. For disjoint supports compare saturating determinant valuations using local agreement of the matrices.
+- 816–836. At each place one factor is identity, yielding multiplicativity. Verify integrality for reindexed block sums of integral units and their inverses.
+- 837–855. Assemble Smith decompositions of both blocks into a single decomposition and reindex the diagonal character product to separate the factors.
+- 856–882. Combine adjoint and inverse laws into a squared norm formula. For single-place support compare the determinant with a uniformizer power using integral local saturation.
+- 883–909. The reciprocal uniformizer norm is the residue size, giving the explicit local multiplier. Use both directions of saturation to identify the lattice intersection.
+- 910–937. Push Haar measure along the inverse saturating matrix. Intersection volume is the determinant norm, hence inverse multiplier square. Compare with the relative index formula.
+- 938–964. Restrict the multiplier to finite unitaries, whose inverse is adjoint. Prepare comparison of a saturating determinant with its conjugate using Smith factors.
+- 965–983. The product γy saturates the inverse. Its determinant valuation equals that of y at the conjugate place. Identity saturation gives value one on standard level and characters never vanish.
+- 984–1011. Specialize the squared norm index identity. A unitary determinant has idele norm one, so multiplication by its splitting character conjugates the multiplier.
+- 1012–1034. Cut a supported unitary to the chosen disjoint half of places. Local unitarity recovers the other half as the inverse adjoint of the cut.
+- 1035–1050. Check the factorization placewise using disjointness and identity off support. Apply disjoint multiplicativity and the adjoint inverse formula.
+
+## Lib/Weil/Construction/FiniteCocycle.lean | 1–475
+
+- 1–31. Plan to convert the projective cocycle to a finite module sum and remove it. Recall the normalized lattice vacuum and saturating determinant multiplier.
+- 32–58. Compact support and invariance under an open submodule will permit finite summation. Set universe parameters for field and index set.
+- 59–84. Define the cocycle directly by the multiplier integral. Unitarity preserves pairing and Haar measure, while open level invariance gives local constancy of Δ.
+- 85–109. On simultaneous lattice support, unitary invariance and the semicharacter law leave one cross character since the remaining phase squares to one. Else the product vanishes.
+- 110–137. For pairs differing by lattice vectors, express the pairing difference using four integral pairings, two by unitary transport. Integral trace-one scaling preserves character equality.
+- 138–163. Package the three lattice constraints as a submodule. On integral pairs the sum constraint is automatic, giving volume as a product of inverse multiplier squares.
+- 164–186. Cancel volume factors with conjugate multiplier products. State the desired quotient sum, Hermitian scaling rule and annihilation by integral denominators of the inverse.
+- 187–209. Take the quotient of the compact support module by its intersection with the open lattice product. Compactness and openness ensure finite index.
+- 210–226. Express the integrand as a restricted character of a cross pairing. Difference congruence gives coset invariance, and continuity on compact support gives integrability.
+- 227–250. Fubini and finite coset integration give the volume-weighted sum. After cancellation, compare representatives under scalar multiplication to obtain quadratic scaling.
+- 251–278. Integrality of ts⁻¹ forces the first scaled coordinate integral, then also the second by their sum. Outline reduction to standard and single-place generators.
+- 279–301. For standard level the unit annihilates the quotient, leaving the single term one. Right invariance cancels multipliers and normalizes the cocycle.
+- 302–333. Apply the triple product to the vacuum and use inner product preservation for modulus one. At a split pair cancel determinant characters to prove nonnegativity of the multiplier ratio.
+- 334–362. At a conjugation-fixed place with residue size r², the multiplier is a power of −r by the inert character value. Set up the sign criterion for r congruent to three.
+- 363–382. Scaling by a norm minus one unit conjugates the sum by permutation, proving reality. Odd residue size makes the annihilating idempotent minus two a unit, excluding two-torsion.
+- 383–404. A fourth root acts by a norm-one rotation squaring to negation. Apply the four-point orbit sign lemma since −r is one modulo four. Introduce radical membership.
+- 405–425. Reduce to generators supported on one conjugate pair. At split places use a saturating matrix and subgroup cancellation to assume inverse integrality on one side.
+- 426–447. Factor g into supported and complementary parts, cancelling the latter multiplier. The complementary idempotent kills the quotient, so at split places its norm-zero complement trivializes the summands.
+- 448–475. Split positivity and unit modulus imply one. At inert places rewrite all three multipliers as powers of −r and use the sign lemma. Package the genuine finite action.
+
+## Lib/Weil/Construction/AdelicRepresentation.lean | 1–1075
+
+- 1–29. Build the adelic action from real and finite models. Distinguish theta evaluation after translation from the underlying integrable coefficient against the translated vacuum.
+- 30–55. Preview invariant functional uniqueness and quotient identities. Recall the signed standard form and inverse point used for rational vectors.
+- 56–81. Archimedean scaling has squared modulus reciprocal to 2π times the positive imaginary part of j. Extend coordinate signs to place-coordinate pairs.
+- 82–109. Join real and finite coordinates by the scale idele, invert by division. Pure imaginary j and the scale identity separate the real and finite character factors.
+- 110–130. The scaled Gaussian and finite lattice condition give product vacua. Matrix action splits into the archimedean block matrix and the finite component.
+- 131–152. Define the adelic multiplier as the product of all real multipliers and the finite multiplier.
+- 153–184. Push normalized real volume times lattice measure through the sign-independent coordinate map. Orthogonal sum supplies the vacuum and adelic matrices give a continuous action.
+- 185–212. Use form preservation and conjugacy to the product action for β and measure. Combine both cocycle identities by separating the double integral and block multipliers.
+- 213–240. Record conjugate inversion and deduce multiplier nonvanishing from its cocycle identity. Introduce notation for the model indexed by a pointed space.
+- 241–267. Define the Banach space of data from the signed reproducing model, with Heisenberg and Weil actions, sesquilinear form and distinguished vacuum.
+- 268–295. Embed real and finite coordinates with their respective scale factors. Recover the vector from real coordinates plus its unscaled finite component using nonzero archimedean scales.
+- 296–318. Relate real embedding to the orthogonal sum. Expand the diagonal form into a sum and use the additive character to factor the bicharacter over lines.
+- 319–338. Factor the Gaussian, indicator and phase independently to obtain the coordinate product of line vacua. Set up adelic representation laws.
+- 339–357. In superposition replace the integrable coefficient by its translated vacuum pairing. Joint continuity follows from the abstract Weil representation.
+- 358–378. Intertwining and invariance specialize to the adelic operators. Inner definiteness is inherited and evaluating the vacuum at zero gives inner square one.
+- 379–403. Reproduction and reality identify the vacuum translation coefficient. The Weil overlap is the reciprocal conjugate multiplier and the L¹ operator norm carries its absolute value.
+- 404–424. Pull a Heisenberg shift past a Weil move using inverse matrix action. A second Weil move instead conjugates the group element in the overlap formula.
+- 425–445. Superposition makes bounded maps agreeing on all translated vacua after one fixed Weil move equal after composition. Undo that move using the inverse.
+- 446–477. Define rational points by inverse point coordinates. Multiplication by the point tests rationality and the induced quotient homeomorphism proves compactness.
+- 478–501. Rational pairings have trivial character. Define rational invariance of bounded functionals and impose mean squared vacuum coefficient one for theta functionals.
+- 502–532. Square the bicharacter to remove the half and build a dual family indexed by rational vectors. Record continuity, multiplicativity and unit modulus.
+- 533–555. Isotropy gives periodicity. Testing with inverse Gram applied to single coordinates detects rationality, and testing on arbitrary scaled form vectors gives injectivity.
+- 556–582. The vacuum coefficient norm is the absolute value of the first model vector. Apply the Wiener bound and finiteness of rational points in compact sets to obtain summability.
+- 583–608. Opposite phases cancel in the product of one translated invariant functional and the conjugate of another, giving a periodic continuous function. Introduce its mean.
+- 609–632. Apply uniqueness of integrated invariant forms using translation invariance of the mean. The vacuum average is the scalar for the inner product and subsequent Fourier coefficients.
+- 633–657. Commuting rational shifts produces the squared bicharacter. Fourier inversion at zero gives the sum formula, and summability gives pointwise convergence of partial functionals.
+- 658–678. Package the limit as a continuous linear rational sum. Translating by a rational vector reindexes terms without phase by isotropy.
+- 679–705. If no theta functional exists, any invariant functional vanishes. Zero vacuum mean forces this by summation, while nonzero mean allows normalization by a square root.
+- 706–719. Evaluate rational sums on the same vacuum translated by −a in both slots. The resulting Fourier series with vacuum coefficients must vanish identically.
+- 720–747. The mean extracts the coefficient at γ = 0, contradicting the vanishing series since that coefficient is one. Choose u with θ u = 1 using nonvanishing.
+- 748–769. Compare summation for ℓ and θ with summation for θ paired with itself. Evaluating the proportionality on u fixes the scalar as ℓ u.
+- 770–793. Equality of translated evaluations forces the mean square of the difference to vanish and hence equality by definiteness. Introduce the standard phase choice.
+- 794–817. Choose a theta functional on each signed line and define lineTheta by vacuum translation. Require their product on the standard space.
+- 818–840. Start with arbitrary normalized θ. Apply the line summation formula and remove the singleton function index.
+- 841–866. The diagonal vacuum and bicharacter formulas factor each summand. Along cofinal finite boxes, finite product limits and the full summation limit agree.
+- 867–882. Pick a nonvanishing value of the original coefficient. The ratio there has norm one and corrects every coefficient, preserving invariance and mean.
+- 883–902. Transport theta by an isometric involutive scalar homomorphism and a semilinear intertwiner. Rational preservation gives invariance.
+- 903–926. Move the periodic mean along the surjection and use inner square one of the transformed vacuum. Define rawTheta by standard transport with an existence fallback.
+- 927–951. Insert translation by zero for definitional evaluation. Verify the chosen branch by Weil intertwining and preservation of vacuum norm, and the fallback by choice.
+- 952–978. Injectivity gives a function coercion. Define real integrated action, semicharacter adjusted finite translations, averaging over conjugation closure and real vacuum projection.
+- 979–1005. Express rational maps between frames by conjugating the embedded matrix. Distinguish theta evaluation from the underlying model function.
+- 1006–1025. Applying rawTheta to the Heisenberg law gives twisted translation. Evaluation is linear and continuous and detects equality.
+- 1026–1049. Rational invariance yields quasi-periodicity with the phase in front. The normalized quotient mean computes the inner product.
+- 1050–1075. Evaluating a translate gives the theta value and a uniform operator bound. Specialize Fourier summation with mean one to recover the product of theta values.
+
+## Lib/Weil/MixedModel/SchwartzBruhat.lean | 1–621
+
+- 1–28. Set up finite functions depending on S and the Schrödinger law for S disjoint from its conjugate. Recall the self-dual character, lattice and trace-one normalization.
+- 29–56. Pull the standard lattice back along the S idempotent to define the integral box and take its complex indicator.
+- 57–81. Require dependence on S, local constancy and compact containment of projected support. Cut GL before taking determinants and dilate translated boxes by ideles.
+- 82–107. Box membership is coordinatewise and open by continuity. Evaluating the cut determinant gives the local determinant on S and one elsewhere.
+- 108–131. Compare components to factor a finite cut determinant into single-place ideles. Set the CM type context.
+- 132–155. Define the Schrödinger shift with its half pairing phase, finite combinations of moved boxes and the inner integral over vectors integral off S.
+- 156–179. Complementary boxes intersect in the lattice. The character is locally constant by integral periods and the clopen box projects into the compact lattice.
+- 180–207. For an affine map with linear left inverse B, bound projected support by applying B after subtracting the projected shift. Idempotence proves dependence on S.
+- 208–233. Specialize to translations and invertible matrices. For a fixed period t form the discrete quotient by the scaled box.
+- 234–257. Only finitely many representative values survive since projection to S preserves classes. Use the period hypothesis from either nonzero endpoint to recover each value.
+- 258–278. On vectors integral off S, support lies in the compact sum of projected support bound and lattice. Thus multiplication by any continuous function is integrable there.
+- 279–305. Reduce submodule membership to sufficiently small cosets. Apply a Lebesgue entourage to the compact bound and shrink the lattice by a common nonzero integer.
+- 306–320. Each supported coset projects into a single control neighborhood. Compare with its own center to deduce the required constancy.
+- 321–340. Expand into those cosets, transfer nonvanishing to the neighborhood center and invoke membership using the integrality of the integer idele.
+- 341–362. Affine closure gives the coset instance. Conjugate disjointness forces orthogonal idempotents whose sum cuts out the conjugation closure.
+- 363–393. Expand the two Schrödinger phases. Idempotence and orthogonality leave the finite bicharacter on the closure plus a trace term invisible to the character.
+- 394–411. Insert the semicharacter to replace the half shift by the trace-one multiple. Isolate the discrepancy as an element plus its conjugate.
+- 412–436. Combine the half identity, trace-one relation and self-adjoint quadratic pairing to remove the discrepancy. Prepare the box stabilizer calculation.
+- 437–460. Integral shifts on the closure preserve the box and pair integrally with the projected corrected vector. Thus the phase is one wherever needed.
+- 461–481. An S-supported vector acts by translation alone since its exponent vanishes and projection preserves the translated value.
+- 482–505. A conjugate-supported shift is invisible to Ψ while its phase simplifies to the linear character by orthogonality.
+- 506–524. The operator preserves the function class. Multiply the translate by a locally constant phase depending only on S and retain its compact bound.
+- 525–546. Reduce spanning by moved boxes to the integral-scale coset indicators via the small neighborhood criterion.
+- 547–565. Quotient the lattice by its intersection with the conjugate scaled lattice. Form a finite sum of translated modulations, each in range by the composition law.
+- 566–578. Evaluate at x + z and commute conjugation through the pairing to express each summand as a character times the box.
+- 579–595. On the box, differences within a quotient class pair integrally with the scaled projection, proving constancy of the character.
+- 596–621. Compute the integral by self-duality and by the common coset mass times a finite sum. Outside the box integrality of t forces both sides to vanish.
+
+## Lib/Weil/Construction/VacuumProjections.lean | 1–981
+
+- 1–24. Introduce the finite lattice average over the conjugation closure, the semicharacter normalization and the algebraic span of finite vacuum translates.
+- 25–50. List projection covariance, spanning and uniqueness assertions. Recall the framed hermitian space and the reproducing L¹ model with tensor vacuum.
+- 51–76. Distinguish the underlying function projection from real integration. Allow an auxiliary bounded map into any complete complex normed space.
+- 77–98. Restriction of the representation to the split factors gives realVec and finVec translations. Finite composition has the half pairing factor.
+- 99–123. Semicharacter addition changes that factor to a conjugate trace-one pairing. Unit modulus preserves the inner product and prevents vanishing.
+- 124–145. Record the finite-order correction, trivial on isotropic vectors. Swapping translations squares the alternating bicharacter.
+- 146–161. Pure finite shifts commute with integration because they commute with every real shift. Real translation acts on the integrated Fock input.
+- 162–184. Split an adelic translation into its real and finite actions with trivial cross phase. Absorb the inverse finite correction into a real datum independent of f.
+- 185–205. Matrix multiplication on finVec sees only finite components. Weil covariance and unitary invariance of the quadratic pairing intertwine normalized finite translations.
+- 206–226. The universal idempotent is one. At each selected place an integral invertible matrix preserves and reflects lattice membership, hence box membership globally.
+- 227–249. Continuous finite orbits are integrable over the compact lattice. Commute a bounded map through the strong integral and specialize to the identity.
+- 250–275. Allow replacement of the integrand on the lattice. If a shift vanishes above the closure then the relevant pairing vanishes and it commutes with the projection.
+- 276–298. Real integration consequently commutes with finite projection. Restriction to finite coordinates evaluates the inner real tensor at zero in a double integral.
+- 299–320. The global multiplier factors over the two actions. Use this to compute Weil action on pure tensors and then on their integrated versions.
+- 321–345. Extend to all data by testing bounded compositions on moved vacua, which are pure tensors. Split the vacuum integral to identify the rank-one projection.
+- 346–370. Rewrite the finite vacuum as a lattice indicator times semicharacter. Real integration commutes with finite operators, whose commutator uses the full pairing by trace one.
+- 371–389. The normalized cocycle is trivial on integral pairs. A bounded image constant on all averaged vectors survives projection by mass one.
+- 390–404. Convert a lattice shift after projection into translation of the integration variable, preserving the average.
+- 405–427. Pair a projected vector with another average using unitary invariance and fixedness. Conjugate to obtain self-adjointness and record the reproducing coefficient.
+- 428–447. Evaluate the vacuum on the finite axis. The semicharacter cancels against its conjugate, leaving the lattice indicator as inner coefficient.
+- 448–475. Integral translates have inner product one with the vacuum and equal norm, so their difference vanishes. Both projections fix the vacuum and inverse Weil action is adjoint.
+- 476–500. Self-duality integrates the projected character to a box indicator. Commuting finite shifts past the average therefore gives that scalar on translated fixed vectors.
+- 501–519. Express any adelic vacuum translate by real integration on a finite translate. The latter is fixed or annihilated according to box membership.
+- 520–536. Simultaneously translate by the negative second shift. Outside the lattice the difference has zero vacuum coefficient, so the original pair is orthogonal.
+- 537–561. Quotient representatives give orthonormal translates. Move the projection to the reproducing vector to read the box indicator on underlying function values.
+- 562–581. Pointwise integrality gives identity for the empty set and composition for unions. Idempotence follows from self-union.
+- 582–604. For a unitary element integral on S, its cut component is everywhere integral by conjugate symmetry, hence preserves both the lattice and measure.
+- 605–616. Intertwine the averaged shifts and change variables by that cut component to commute the Weil operator with projection.
+- 617–640. To test vanishing on fixed vectors, compose with the projection and test vacuum translates. Density of polynomial vectors extends the hypothesis to arbitrary Fock inputs.
+- 641–655. Projection kills nonintegral shifts. In the surviving case subtract the integral closure part, which fixes the vacuum, leaving a shift vanishing above the closure.
+- 656–675. Apply this test to the difference between compressed supported Weil action and the reciprocal inverse multiplier scalar. The supported matrix fixes shifts away from its support.
+- 676–699. Split full projection into real, closure and complementary factors. Apply the polynomial tensor and commuting shift to the vacuum coefficient formula and simplify the remaining real value at zero.
+- 700–720. For a supported standard-level element commutation and multiplier one imply fixedness. Apply compression to the inverse at all places to recover the moved vacuum.
+- 721–746. Conjugating lattice additivity by Weil action removes integral shifts whose images remain integral. Thus the moved translates depend only on the intersection quotient.
+- 747–768. Express the moved vacuum by a finite sum over the lattice modulo its intersection with the inverse image lattice, an open subgroup.
+- 769–792. Compute the mean by coset constancy and intersection volume equal to inverse squared multiplier norm. Introduce smoothness of the finite part.
+- 793–821. Define the span of normalized finite translates, containing the vacuum at zero. The composition law proves stability on generators and hence by span induction.
+- 822–848. Replace each shift by a quotient representative up to a phase using lattice fixedness. Nonvanishing of the correction also gives stability under ordinary finite translations.
+- 849–871. Real projection fixes each generator by commutation. For local constancy of finite orbits reduce linear combinations to the generator case.
+- 872–894. Near x insert a stabilizing shift by x − d. Composition gives a fixed vector times a locally constant character of a continuous phase.
+- 895–907. Projection multiplies generators by box indicators. Extend membership by linearity and span induction.
+- 908–924. Finite Weil action sends generators to shifts of the explicit finite vacuum sum, proving stability using finite sum induction.
+- 925–943. Undo a lattice move by inverse Weil action. Both finite and real projections then fix the vector, so the rank-one formula gives a scalar multiple of the moved vacuum.
+- 944–962. Reduce smoothness at the group identity by span induction and use continuity of the matrix orbit with local constancy of vacuum translations.
+- 963–981. Near one the standard level fixes the vacuum, while unitarity preserves the semicharacter. Intertwining completes smoothness and finitePart is marked irreducible.
+
+## Lib/Weil/Construction/ProductsAndTransport.lean | 1–439
+
+- 1–23. Introduce sign-compatible block products and vacuum-preserving transport, distinguishing exact product compatibility from scalar-twisted Weil transport.
+- 24–46. Recall the frame, coefficient model and vacuum. Parametrize coordinate splitting by a sum equivalence preserving the given signs.
+- 47–70. Set up the block embedding and multiplicative products with renaming as an empty second summand. Fix the three index types and sign equality.
+- 71–89. Compose block sum with reindexing. For all positive signs, rational membership separates into the two blocks by the range characterization.
+- 90–105. Compose closed embeddings of the block sum and reindexing, using a continuous inverse to handle reindexing.
+- 106–127. Distribute infinite-place indices across the split to match real signs. Define the bilinear product by the orthogonal tensor construction.
+- 128–154. Join and relabel adelic vectors. Coordinatewise product formulas verify the bicharacter and vacuum identities and give underlying function multiplication.
+- 155–175. The tensor action splits a shift and conversely joins component shifts. The pair of vacuum vectors maps to the vacuum.
+- 176–193. Tensor inner products multiply. Formulate compatibility with real Fock insertion via the induced sign-compatible real splitting.
+- 194–206. Expand integrated tensor action into two integrals and move each through its factor, checking that the other component shift is zero.
+- 207–232. Principal minors split at infinity and the finite GL multiplier splits after inverse relabeling. Recombine these identities into the global multiplier law.
+- 233–254. Apply the Weil tensor theorem with that multiplier law. The block matrix formula on joined vectors verifies the required action.
+- 255–276. Introduce coordinate changes that reverse the finite quadratic value, preserve the lattice and transport bicharacters up to a scalar field map.
+- 277–303. Specify additive homeomorphisms on adelic, real and finite coordinates, product compatibility, Gaussian invariance and separate twisted bicharacter identities.
+- 304–325. For the combined bicharacter split both inputs by adelicSum and multiply the real and finite identities.
+- 326–348. Reversing the quadratic value conjugates the real-valued finite vacuum, leaving it unchanged. Evaluate the product change at zero real coordinate to transport finVec.
+- 349–371. Pull coefficient functions back along φ and apply σ. Pointwise bicharacter compatibility gives Heisenberg intertwining and general transport preserves norms.
+- 372–391. The vacuum transport lemma gives the vacuum image. Assume matrix intertwining and a specified multiplier ratio c for Weil transport.
+- 392–411. Change variables by φ inside the Weil integral to extract c. Define the analogous semilinear Fock map and state integrated compatibility.
+- 412–439. Change variables by the real equivalence and use shift intertwining on each integrand. Construct a reindexed involution multiplied by units with explicit inverse.
+
+## Lib/Weil/MixedModel/NamedData.lean | 1–608
+
+- 1–25. Introduce operators named by functions on conjugate-disjoint places, with product and inner laws. General Weil action changes both function and datum, while supported action introduces a determinant character.
+- 26–47. Recall the local integral normalization, framed spaces and Weil data including the self-dual finite scaling and splitting character.
+- 48–72. Transfer finite box combinations to an operator combination of ordinary shifts restricted to the closure after projection.
+- 73–95. Choose a generalized linear inverse for naming. Commutation with supported shifts immediately applies to each projected-coordinate translation.
+- 96–112. Move the bounded operator through the lattice mean and remaining finite sum. Real integrated operators satisfy the commutation criterion.
+- 113–136. Shifts away from the closure pair trivially with every supported shift and commute with naming. Idempotence lets naming absorb prior projection.
+- 137–161. Scalar multiplication passes to the function. Disjointness from another set implies vanishing above its closure, so projection there fixes a named vacuum.
+- 162–181. Compute the box overlap with its matrix pullback via the volume of the intersection lattice for the cut matrix.
+- 182–197. Compare the whole-space indicators componentwise using the matrix on S and identity elsewhere to identify the local integral.
+- 198–225. Integrate the shifted box character by translating away the S-part of m. Lattice self-duality supplies the conjugate integrality condition, completing the closure indicator.
+- 226–250. State the factorization of the inner product of operator combinations. Expand both sides into double sums using integrability of continuous multiples.
+- 251–276. Write the shifts as y and y + z. Compute their local pairing by the box Fourier integral and translate back globally. Integral z gives matching stabilizer phases.
+- 277–295. Nonintegral z is killed after projecting again. Apply the resulting factorization to the difference from the chosen lift and use definiteness for independence of coefficients.
+- 296–315. A single coefficient names a translated projection. Taking its index zero identifies the box operator with projection and prepares equivariance.
+- 316–341. Expand both Schwartz–Bruhat functions in moved boxes. Matching composition laws give Heisenberg equivariance, and independence of lifts gives inner factorization. Hide the naming definition.
+- 342–365. Set up two coordinate systems for transport and a sign-compatible product. Check finVec sends zero to zero.
+- 366–388. Assume the finite equivalence preserves both selected and closure projections. Transport the finite expansion by twisting coefficients and taking inverse images of shifts.
+- 389–410. Shift intertwining and vacuum transport prove the naming rule. Box membership splits into the two coordinate tests, so projection respects box products.
+- 411–426. Every named operator preserves the finite part by expansion into shifts after projection. Supply a default membership argument.
+- 427–450. For a product of named vacua expand both functions. Reindexing the pairing and splitting the integrality predicate identifies each function product with a single joined translate.
+- 451–471. Joining commutes with closure projection followed by finVec, so both double sums agree termwise. Set up composition over disjoint places.
+- 472–491. Disjoint S and T with conjugate-disjoint union each meet the separate hypotheses. Expand by bilinearity to one shift in each set.
+- 492–513. Disjoint closures give the twice-shifted union box with matching phases. Commute the T shift through S projection and combine projections by union.
+- 514–532. Identify the finite matrix entries. Define u by applying Weil action to the name of the forward box pullback and state inverse pullback covariance.
+- 533–548. Form the linear map T combining forward pullback, naming and Weil action. Lift a shift through the invertible matrix and intertwine it to show T maps moved boxes to moved u.
+- 549–567. Corrected lattice shifts fix the box, hence fix u after T. Average for projection fixedness and expand the inverse pullback to obtain covariance.
+- 568–586. For supported g set v equal to the named forward box input. The general rule makes its Weil image fixed. Compute the projection of v using the local overlap.
+- 587–608. Definiteness gives the overlap scalar times projected f. Compress the inverse Weil move for a second expression and combine multiplier and volume into the conjugated partial determinant character.
+
+## Lib/Weil/MixedModel/IsotropicSplitting.lean | 1–1193
+
+- 1–25. Set up Witt decomposition into dual isotropic frames and an orthogonal residual space. Outline the hyperbolic frame and orthonormal integrality conditions.
+- 26–50. List Levi and radical factorization, adapted points, generation in the zero residual case and cocompactness. Recall the signed standard form and place evaluation.
+- 51–75. Give opposite signs to the two halves and use the hyperbolic off-diagonal Gram matrix. Choose finite constants of norm minus one and trace one.
+- 76–103. Verify the normalized real block frame and explicit finite block frame have two-sided inverses. Check the Gram condition separately at real and finite components.
+- 104–125. Define orthonormal columns at infinity with integral finite entries. For the hyperbolic frame the two half contributions sum to one and the finite entries are integral.
+- 126–146. Repeat the calculation for the inverse and package both properties, using ordinary definite orthonormality even for opposite signs.
+- 147–172. The standard form and identity satisfy the predicate. Expose its infinite Gram and finite integrality consequences.
+- 173–193. Matrix products preserve orthonormality by cancellation and integrality by finite summation. Block diagonal sums preserve both componentwise.
+- 194–220. Injective column selection restricts the identity Gram matrix to an identity. Follow by multiplication and add a version with automatic injectivity.
+- 221–248. Record unitary preservation of the standard form, its involutivity and the inverse matrix formula by signed conjugate transpose.
+- 249–267. Rational maps commute with point-coordinate vectors. Pull the standard pairing back along the inverse frame to obtain the embedded rational Gram matrix.
+- 268–285. Package the embedded Gram product with right association, including a variant with an extra matrix factor. Set the residual rank and signs.
+- 286–310. Define Splitting by two mutually dual isotropic frames and an isometric residual inclusion orthogonal to both. Require the full rank count.
+- 311–340. Form the hyperbolic sum and recover a splitting from a matrix with that Gram and correct dimensions. Read every relation from the corresponding block.
+- 341–366. Express k and l in inverse-frame coordinates and i by the rational map between the two framed spaces.
+- 367–393. Conjugate the rational Gram relations to reverse their arguments. Exchange k and l while retaining the residual inclusion and rank.
+- 394–416. Define k and l coordinates via the opposite frame and i coordinates by the signed adjoint. Reduction to rational Gram pairings proves duality.
+- 417–435. Pair each isotropic coordinate against the three frames. Duality selects its own frame while isotropy and orthogonality kill the others.
+- 436–460. For i coordinates cancel the ambient frame and use the residual Gram and involution for the identity block. Package all nine coordinate products.
+- 461–483. Conjugate-transpose the coordinates to obtain signed frame matrices. Prepare right-associated products with extra factors.
+- 484–514. Reassociate to contract the nine coordinate-frame products against arbitrary additional columns. Each returns the input or zero.
+- 515–536. Pairing with k and l gives the opposite coordinate. Pairing with i gives the residual standard form times its coordinate.
+- 537–558. Collect right-associated contractions and pairings into a simplification lemma uniform in the number of columns.
+- 559–579. Stack coordinates and concatenate frames. The rank count reverses the one-sided inverse to resolve the identity. Define action on k by a matrix.
+- 580–603. Rewrite k as g k a⁻¹ then use unitarity to obtain inverse-adjoint action on l coordinates. Compress g inverse to obtain a left inverse even without assuming a invertible.
+- 604–624. Build the Levi homomorphism by the three diagonal actions in splitting coordinates. Vanishing cross products and identity resolution prove unitarity and multiplication.
+- 625–644. Apply the Levi matrix to each frame to recover inverse adjoint on l, residual unitary action on i and direct GL action on k.
+- 645–670. Compose splittings by adjoining the transported inner frames and composing residual inclusions. Calculate the joined Gram blockwise and introduce the unipotent parameters.
+- 671–693. Build the upper triangular radical element from c and the hermitian part of b. Imaginarity of j cancels central terms and two halves cancel the quadratic term. Matrix expressions give continuity.
+- 694–717. The radical fixes k and shears the residual frame by k cᴴ ε₀. Expansion gives addition of c and a central correction j cᴴ ε₀ c′ in b.
+- 718–731. Negation gives inversion. Levi conjugation acts by the residual matrix on c from the left and aᴴ from the right, and by congruence on b.
+- 732–756. Scalar Levi dilation by two doubles c and quadruples b. Choosing b divided by three realizes the commutator since the self correction has zero hermitian part. Record central addition.
+- 757–778. Identity resolution proves equality from agreement on all frames. State the stabilizer decomposition with prescribed GL and residual blocks.
+- 779–799. Lift the frame action to a unit and resolve g using row blocks X and Y and the known l component. Apply form preservation to residual and l columns.
+- 800–819. Construct the residual unitary from Y i and the radical parameters from Y l and X l. Compare on each frame using the two form identities to eliminate adjoints.
+- 820–836. Characterize radical membership by fixing k and identity residual block. In the reverse direction the prescribed Levi factors are both identities.
+- 837–859. Define the mixed evaluation law using the old plus new argument in the phase, a translated argument and residual shift. Pure l translation shifts only the argument.
+- 860–881. Form the inverse-translated frame with contragredient l and directly scaled k. Unitarity gives its fixed Gram. Adaptation requires orthonormality at infinity and integral finite entries.
+- 882–907. Multiply by the hyperbolic frame and residual identity to give signed standard Gram. Seek an adapted point by reordering these columns.
+- 908–925. Evaluate at one infinite place and apply Sylvester inertia after matching cardinalities. Reindex by the resulting sign bijection to construct the unitary γ.
+- 926–944. Cancellation expresses the adapted frame as a reordered inverse hyperbolic block plus identity. Apply column selection and block integrality, then introduce rationality.
+- 945–957. For rational GL and residual points conjugate the Levi element by the ambient frame. Frame cancellation produces an embedded matrix over E, giving rational membership.
+- 958–974. The same calculation for residual inverse-frame c and rational b expresses the radical in rational Gram coordinates, proving membership.
+- 975–987. State cocompactness as a compact target reached by left rational radical multiplication. Plan successive reductions of c and b.
+- 988–1005. Use compact covers of both rational matrix lattices. Reduce the framed first parameter, then reduce b including the Heisenberg correction. The continuous product image supplies the compact set.
+- 1006–1029. The adelic k frame maps rational coordinates to framed rational vectors by matrix functoriality. Turn to generation by opposite parabolics.
+- 1030–1052. Embed the CM field in ℂ for anisotropy of the definite form. For a pair with vanishing mixed Gram sum expand the Gram of a + c.
+- 1053–1078. A kernel vector of a + c yields a zero-norm joined image and hence a common kernel vector. The determinant pencil is nonzero at one, so some natural multiple of j avoids its roots.
+- 1079–1099. With empty residual space define the rational Siegel parabolic by invertible frame action. Products and inverses give the subgroup laws.
+- 1100–1124. A skew-hermitian shear fixes k and adds k b to l while preserving the form. Isotropy of g k gives the mixed Gram relation for its blocks.
+- 1125–1145. When a is invertible, −c a⁻¹ is skew-hermitian. The corresponding opposite shear cancels the l component, placing the product in the parabolic.
+- 1146–1166. Reverse the two-block coordinate inverse by the rank count. Resolve arbitrary g k into k and l blocks for the generation argument.
+- 1167–1193. Pair with g l to obtain trivial common kernel. A scalar shear makes the first block invertible, then an opposite shear suffices. Cancel both inside the subgroup join.
+
+## Lib/Weil/MixedModel/RealTheta.lean | 1–551
+
+- 1–28. Introduce real insertion and entire theta after Gaussian division. Distinguish positive sign and real projection hypotheses from the adapted mixed model evaluation results.
+- 29–54. Recall the normalized real embedding, Gaussian and mixed model law involving both isotropic coordinates. Set the framed space and Fock variables.
+- 55–79. Pass bounded maps through real integration. Restrict to finite coordinates to express each insertion as a pure tensor and factor the inner product.
+- 80–105. Unit Gaussian norm identifies the finite factor with the projected inner product. Nonzero projected f makes insertion injective in the real vector. Apply theta under the integral.
+- 106–131. Record continuity of realVec and define entireTheta by dividing the translated theta coefficient on the real slice by the Gaussian.
+- 132–160. Strong approximation gives density of vectors with rational finite part. In inverse-frame coordinates subtract that rational part by quasi-periodicity. Continuity extends vanishing everywhere.
+- 161–184. For all positive signs and real projection fixedness, insert the translated Gaussian. Cancel its nonzero y factor to obtain the exponential kernel integral.
+- 185–210. Near y bound the exponent by a constant times the integration norm. Gaussian decay and uniform theta evaluation bounds allow holomorphic differentiation under the integral.
+- 211–240. For positive signs the polynomial is evaluated on conjugate coordinates. Replace f by entireTheta times the vacuum and combine two Gaussians into the full weight.
+- 241–263. Turn to the real mixed model for an adapted point, recalling the scaled frame and specifying the bounded evaluation maps.
+- 264–285. Assemble the infinite component matrices as one block diagonal complex matrix. Joining Fock coordinates respects realVec and begin checking matrix action.
+- 286–311. Expand both components of the real embedding. Reordering preserves the block orthonormality calculation. Identity resolution splits the adelic bicharacter into two cross pairings and a residual factor.
+- 312–334. A k-invariant residual intertwiner followed in its input by l shifts defines a mixed family. Insert the negative k component, reorder the sum and match the three phases.
+- 335–362. Evaluate the Gaussian bicharacter integral by a shift and completion of the square. The parallelogram identity isolates the factor exp(−|x|²).
+- 363–387. For adapted g the real frame is square orthonormal by rank, hence preserves the Gaussian and normalized measure. Aim to separate the argument in projected mixed evaluation.
+- 388–410. Split off the residual real coordinates then the two isotropic parts. Compose the measure-preserving equivalences to apply Fubini and identify the restricted real character.
+- 411–431. In adapted coordinates the mixed law contributes a phase, residual translation and shifted argument. Factor the Gaussian and bound the vector integrand by the vacuum times operator norms.
+- 432–451. Integrating w gives residual real projection, integrating b gives the Gaussian formula, and translating c removes the remaining dependence on x from the integral.
+- 452–471. Compare at zero with the residual projection to determine the constant. Next seek a bounded Fock map implementing evaluation after the adapted move.
+- 472–491. Build K from the scaled l-coordinate Gaussian, mixed phase and translated residual vacuum. It is continuous and uniformly bounded by the vacuum norm.
+- 492–511. Apply the bounded lifting lemma. On translated vacua the previous Gaussian law, mixed law and Weil covariance identify the two maps, extending the equation to all v.
+- 512–532. Strengthen the factorization by requiring preservation of the Gaussian. Start from the previous lift and test its vacuum value on projected evaluations.
+- 533–551. If all such evaluations vanish, choose the rank-one vacuum map. Otherwise a nonzero evaluation is fixed by residual projection and insertion injectivity forces the lift to preserve the vacuum.
+
+## Lib/Weil/MixedModel/FockSections.lean | 1–412
+
+- 1–26. Introduce mixed Fock slices and their rapid moment bounds. Aim to realize a compact smooth factor times a smoothly varying unitary Weil translate of a Schwartz vector.
+- 27–51. Recall the Gaussian reproducing L¹ model and signed real bicharacter. Fix the two signatures and isotropic dimension.
+- 52–78. Specify three directional matrices, bounded slices, linear decompositions of every translation, mixed covariance and the small Gaussian vacuum value.
+- 79–100. For weighted slice decay choose linear decomposition matrices with norm bounds. Transfer the external polynomial weight to the translating vector by a triangle estimate.
+- 101–123. Bound the squared Gaussian by the vacuum, then apply Gaussian and translation moment estimates to the slice of a translated vacuum. The phase has modulus one.
+- 124–150. The constant is finite by vacuum moments. Integrate the estimate against arbitrary v and set external weight zero to preserve Schwartz vectors under slicing.
+- 151–173. Write coherent values as a phase times a Gaussian. Seek a smooth exponent homogeneous of degree two jointly in translation input and evaluation point.
+- 174–201. Add their exponents and check smoothness and scaling directly. State the Fourier decay estimate with growth degree 2M + n in y.
+- 202–225. Bound the operator family on compact support and apply the nonstationary phase estimate for a rescaled exponent. Set ρ to one plus both norms and control it by distance from the Gaussian center.
+- 226–249. Gaussian decay supplies the reciprocal power of ρ. Rescale the pair by ρ⁻¹ and the phase parameter by its square, then cancel powers with m = 2M + n.
+- 250–273. Define the Fourier transform of the compactly supported coherent superposition weighted by ξ y. Seek finite integrated moments after the frequency-dependent translation.
+- 274–295. Choose integrable reciprocal weights by temperate growth and reserve powers for translation. Evaluation commutes with Fourier integration, leaving ξ y times the scalar transform.
+- 296–321. Absorb the norm of k using its ceiling in the frequency exponent. Dominate by the product of a finite Schwartz moment and integrable reciprocal weights, then compare extended integrals.
+- 322–346. Identify β at doubled x and −π i b with the Fourier character. Plan a double integral of modulated transforms giving the prescribed slices.
+- 347–369. Normalize d by the conjugate principal minor and reciprocal Gaussian. Smoothness and compact support give integrable coherent families for A = I S and a measurable transform.
+- 370–385. Moment bounds make the translated transform integrable with Schwartz integral. Isometry gives integrability of frequency sections when the translated sections are integrable.
+- 386–412. K translation supplies the inverse Fourier character. Apply inversion inside slices, integrate in y and use I covariance. The Gaussian cancels to recover the prescribed Weil action.
+
+## Lib/Weil/TameGaussSum.lean | 1–304
+
+- 1–25. Introduce the inverse character cut to integral units in the semilocal setting. Tameness gives a primitive residue character, and the local Fourier transform has a specified support and squared modulus.
+- 26–48. Recall conductor and lattice measure conventions. The scalar result uses the finite matrix Fourier relation and leaves the exact phase undetermined.
+- 49–74. Translation by a uniformizer multiple of an integer vanishes under reduction. Off the integer ring both translated and original functions vanish.
+- 75–96. Finite order of the reduced unit gives norm one. The open subgroup of uniformizer multiples supplies local constancy of the cutoff.
+- 97–127. Define an integral frame by K, I, L and their dual row blocks. Require integral entries and both inverse identities for the assembled matrices.
+- 128–145. Selecting rows commutes with multiplication. Division by the cutoff equals multiplication by χ on integral units and vanishes elsewhere by zero division.
+- 146–169. Assume integral additive conductor and tame multiplicative character. Obtain primitive additive and multiplicative characters of the residue ring to compute the integral.
+- 170–190. Use the one-dimensional matrix Fourier identity and divide its constant by residue cardinality. For integral ϖ t choose residue representatives and factor the integrand through reduction.
+- 191–206. Translate over all representatives to recover the finite matrix sum. Integrate the finite sum by continuity on the compact integers, then use mass one.
+- 207–230. For nonintegral ϖ t, a nonzero integral would force the additive character trivial on its integer multiples by translation, contradicting conductor. List integral block requirements.
+- 231–248. Specify the nine products between dual rows and frame columns. The diagonal blocks are identities and the off-diagonal blocks vanish.
+- 249–277. Read integrality from the assembled matrices. Specialize the entry formula for Q P = 1 to each pair of sum indices to establish all block relations.
+- 278–304. Define the standard datum by testing the first two column blocks on integral inputs. For integral factors, the unit criterion on their product gives multiplicativity of the cutoff.
+
+## Lib/Weil/MixedModel/Slices.lean | 1–645
+
+- 1–29. Introduce real and finite slice factorization for identity-adapted splittings. State the local reading, integral frame and standard datum goals.
+- 30–50. Recall the Witt ranks, scaled adaptation, base adaptation and inverse integral frame blocks. The local frame will be read in k, i, l order.
+- 51–75. Set the real integration and real projection conventions. Fix a scaled splitting and note that the infinite scale components are nonzero.
+- 76–89. Choose the nonzero vacuum factor as a unit. The adapted vacuum slice equals this factor times the squared vacuum norm at the adjoint-scaled argument times the residual vacuum.
+- 90–106. Test equality of residual insertions on the ambient vacuum. Its nonzero zero term lets the integrated inner product detect equality of the residual Fock vectors.
+- 107–129. Choose the Fock map implementing the zero term. Define the real model by scaled l and k matrices, residual embedding and l translation before that map.
+- 130–152. Use injectivity of realVec to transfer the adelic identity decomposition. Restrict mixed covariance to real vectors and invoke the adapted Gaussian result for the vacuum.
+- 153–174. At zero recover the chosen insertion formula. State the factorization at an inverse-adjoint-scaled point into a real slice and a finite slice of projected data.
+- 175–194. Split the l shift into real and finite parts. Absorb the first into the Fock vector, commute the second past projection and apply zero-term factorization.
+- 195–218. For base-adapted line splittings introduce the real line-term map and the target weight given by half the source dimension rounded down minus character weight.
+- 219–235. Define the line-term operator by slicing the chosen real mixed model at a point supported on the last coordinate.
+- 236–261. For a source splitting define realSlice by the infinite components of the vectorized matrix in the induced Hom model. Introduce local reading into a semilocal ring.
+- 262–285. Choose a continuous additive section of the reading map. It is a right inverse and its opposite composite cuts out the S components.
+- 286–303. Extract both section equations and compose the finite self-dual character with the section. On read elements this evaluates at the idempotent projection.
+- 304–327. Lift variables by surjectivity. Transfer the integral conductor equivalence in both directions by self-duality and idempotence. Introduce the normalized measure pushforward.
+- 328–351. Coordinatewise reading admits translation lifts preserving the complementary box. The preimage of integral vectors there is the full lattice, so proportional Haar measures agree by mass one.
+- 352–373. Assume Φ separates on frame vectors with prescribed first block. Introduce the local integrand with frequencies obtained by reading conjugate finite components.
+- 374–392. Continuity permits the measure change. Convert the character of a sum to a product, use the factorization hypothesis and integrate the individual integer cutoffs.
+- 393–416. State the resulting local datum slice with real slice, product Fourier factors and vacuum factor cut off by integrality outside the closure.
+- 417–437. Verify the scale idele converts to raw infinite coordinates and finVec. The squared vacuum norm gives the complementary cutoff and the previous integral formula gives the finite factor.
+- 438–450. Apply mixed covariance for named vectors to the vacuum and reinsert the real slice. Finite-part membership removes the real projection.
+- 451–480. Read the three adelic frames and dual coordinates into local matrices. Base adaptation and conjugate integrality handle entries, while identity resolution and dimensions give both inverse laws.
+- 481–502. Specialize to standard data on matrices with one prescribed first block. Set up the source splitting and local ring context.
+- 503–524. Integral frame coordinates detect matrix integrality by reconstruction with integral dual rows. Multiplication by K extracts the first block.
+- 525–542. Contract against I and L as well. Evaluate the standard datum as G on the joined first and middle blocks when all three are integral.
+- 543–565. Character orthogonality on O is its integrality indicator by conductor and mass. Separate adelic integrality into the complement, the conjugate read part and the ordinary read part.
+- 566–588. Assume Φ agrees with standard data only on the required K block. State the source slice as the residual local datum cut off by full finite integrality.
+- 589–606. Choose coordinate factors testing the prescribed block and restrict G to integral middle blocks. Expand the Hom frame to identify the evaluation point in dual coordinates.
+- 607–623. Extract the first block to apply the local agreement hypothesis. Combine coordinate indicators to factor Φ and set up the remaining scalar computation.
+- 624–645. Each character integral enforces conjugate integrality. Combine the three tests and apply the scaled adapted slice formula, identifying the real component definitionally.
+
+## Lib/Weil/MixedModel/ZeroTerm.lean | 1–817
+
+- 1–26. Define the zero term by a quotient average along k and slices by prior l translation. Outline stage independence, summability, theta reconstruction and the adapted vacuum formula.
+- 27–50. Recall the signed reproducing model, dual frames, mixed action phase and Weil data determining the finite character.
+- 51–77. Along the residual plus k directions rational quasi-periodicity becomes genuine periodicity since k is orthogonal to both. Continuity is inherited.
+- 78–99. Choose adapted block coordinates and define a bounded functional by a strong integral at residual zero after Weil action. A residual translation shifts the base of the mean.
+- 100–116. On box products rational residual shifts leave the functional unchanged. Uniqueness of invariant functionals yields the factor c(w) times residual rawTheta.
+- 117–134. Define a bounded kernel on moved vacua from c and residual translates. Apply the lifting lemma with translated theta tests, then undo the adapted move.
+- 135–157. Choose the resulting bounded zero-term map. Translation invariance of the quotient mean gives k invariance while the residual shifts intertwine by the pairing formula.
+- 158–180. Precompose with l translation for the slice. Its value at zero is the zero term and the two shift identities imply the mixed law.
+- 181–208. Cancel intermediate frames to compose rational maps and act on embedded rational matrices. Entrywise embedding commutes with matrix-vector products and preserves rationality.
+- 209–230. The composite k frame concatenates the first frame with the embedded second. Use the continuous swapped joining map that preserves rational vectors for iterated means.
+- 231–248. Check the joined argument and use surjectivity for the iterated mean formula. A second frame with zero l component and matching residual coordinates lies in the k span.
+- 249–268. Equal residual inclusions identify residual coordinates. Mutual k orthogonality gives the two spanning identities by conjugating the Gram relation.
+- 269–285. The resulting coordinate change is surjective and given by an embedded rational Gram matrix. Pull back the mean along it to identify the two zero terms.
+- 286–306. Introduce the adapted-point analysis for arbitrary mixed-law families, covering finite projection, vacuum coefficients and naming by partial Fourier transform.
+- 307–326. Define finite frame vectors from the finite matrix and joined coordinates. Integrate in b over the complementary box with the S-character for sliceDatum.
+- 327–340. Scalars pass through finite frame formation. Begin the adjoint calculation recovering the coordinates with isotropic positions exchanged.
+- 341–366. The finite standard form is identity, so the adjoint product swaps the first two blocks. Its explicit section and equal ranks imply bijectivity by the Orzech property.
+- 367–393. Compute the finite pairing by the swapped coordinates. For adapted frames integrality of the frame and its adjoint makes box membership equivalent to membership of all three parts.
+- 394–410. State the mixed law for a finite frame translation after Weil action. The three components give argument shift, residual shift and half pairing phase.
+- 411–433. Recover the three coordinates after moving through g. Scaling by α converts the global character to the finite self-dual one and the t factors cancel.
+- 434–457. For projected inputs, integral frame components on the closure give normalized stabilizing shifts. Set up the integral and nonintegral argument cases.
+- 458–484. When x is integral there, subtract its closure part and average residual shifts. Otherwise a nonzero evaluation would force every integral test character trivial, contradicting self-duality.
+- 485–506. State the adelic version retaining the real part and removing only the finite closure components. Move the real shift into the argument of the projection.
+- 507–529. Pull the real l shift back by g inverse, commute it through projection and apply the finite formula. Reassemble the remaining real and complementary finite point.
+- 530–554. For arbitrary mixed families seek a possibly zero vacuum scalar. Choose the vacuum coefficient of the zero evaluation and split tᴴ x into real and finite parts.
+- 555–583. A finite l shift changes only the argument. Real projection contributes the Gaussian, full finite projection the lattice cutoff, and together they project onto the residual vacuum line.
+- 584–612. For conjugate-disjoint S seek the partial Fourier name on the complementary evaluation. Expand Ψ into shifted boxes and begin passing the finite sum through sliceDatum.
+- 613–633. Use the projected k-coordinate left inverse for integrability of each affine pullback. Apply box Fourier inversion to one frame shift using additivity of its coordinates.
+- 634–649. Adapted integrality identifies the supports. The phase discrepancy is a trace killed by the character. A closure shift leaves the complementary point unchanged.
+- 650–670. Decompose each finite shift into frame coordinates and apply mixed translation and projection to match the transformed name. Introduce uniform sums along additive maps.
+- 671–695. Select a point adapted to one. Its moved vacuum has slices proportional to the squared vacuum norm, an integrable function suitable for the Wiener estimate.
+- 696–717. The mixed law identifies translated zero-term norms with that majorant translated by the l coordinate. Wiener bounds the sum by compact preimage cardinality, finite for rational vectors.
+- 718–737. Identify the squared bicharacters of the standard space as a dual family. Express residual theta on each rational slice by its defining quotient mean.
+- 738–759. Commuting the rational l translation through k produces the character and theta absorbs the rational shift. Fourier inversion gives the sum. A zero zero-term map would annihilate theta and hence the unit vacuum.
+- 760–777. Specialize the adapted vacuum formula to actual slices. A vanishing scalar would kill the zero term on all moved vacuum translates and therefore everywhere.
+- 778–795. State the integral formula for arbitrary adapted slices as a superposition weighted by the reproducing coefficient, mixed phase and shifted squared vacuum norm.
+- 796–817. Compute each translated vacuum slice using Weil covariance and the nonzero scalar formula. Apply bounded-map superposition and extract the common scalar.
+
+## Lib/Weil/MixedModel/TargetZeroTerm.lean | 1–357
+
+- 1–26. Set up two line splittings and the zero term along Hom into the target isotropic line. Outline slice compatibility, Schwartz lifting and weighted covariance with even source rank.
+- 27–50. Recall the induced Hom splittings, real mixed model and line term. The true choice places the target zero term after the source slice.
+- 51–73. Choose the target basis as the Kronecker product with the transposed inverse dual frame. State the resulting three column blocks with a source sign factor on l.
+- 74–92. Expand the induced l frame and contract the transposed frame pairing to the source standard form. The k and residual blocks have identity second factors.
+- 93–113. Reorder the Kronecker frame columns and multiply by a signed diagonal matrix to prove adaptation. Define the real target zero term by slicing at zero.
+- 114–128. For a purely infinite argument, scaling restores its raw real coordinates and leaves finite part zero. The integrated source slice therefore uses a finite zero term.
+- 129–151. Compare the true line term in one and two steps via insertion tests. At argument zero the composite zero term agrees with the single splitting.
+- 152–172. The first zero term retains real projection fixedness. Compute the last-coordinate real slice and the scaled source slice separately, then apply target insertion to identify them.
+- 173–198. Prescribe slices by a compact smooth bump times the given Schwartz vector with constant identity unitary. Its value at zero realizes the desired target zero term.
+- 199–225. Introduce the real target group laws. Changing the weight multiplies by the product of determinant powers because all determinants are nonzero.
+- 226–242. For slice covariance discard finite components of the point and its inverse transform. Prepare the base case of weights one and zero.
+- 243–260. Apply the adelic Levi law to integrated data and detect the real factors by insertion tests. Restore arbitrary weight by matching determinant powers. Define the line vector.
+- 261–281. Levi decomposition supplies a residual unitary block for a line-preserving real point. Its finite component is the identity by coordinate duality.
+- 282–304. Under even source cardinality and a placewise line eigenvalue, seek the phase and modulus formula. Lift the eigenvalue to a scalar adelic GL element.
+- 305–326. Obtain the real residual block. The determinant ratio is a divided by its conjugate, hence the squared unit phase. Raise this to the negative character weight.
+- 327–357. For the half-rank weight evenness trivializes the induced space character. Apply the adelic zero-term law inside insertion tests, then change both weights to recover the phase and modulus.
+
+## Lib/Weil/MixedModel/ThetaInvariance.lean | 1–642
+
+- 1–21. Outline integrability and Levi intertwining for the mixed model. Obtain the scalar from its modulus and phase, then establish rational theta invariance by opposite parabolics and doubling.
+- 22–47. Recall the data and vacuum normalization. The introductory zero-term integral is understood as the rational quotient mean defined in ZeroTerm. Compare the parabolic law with the cited models.
+- 48–71. Discuss the polarization-free construction and finite cocycle normalization. Plan to derive integrability from compact quotient and rational slice bounds.
+- 72–99. Slice continuity follows from bounded zero term and continuous l translation. Apply the rational norm bound to a translated vector, using translation isometry.
+- 100–121. Unfold the norm integral over the finite measure quotient and reindex the countable lattice integral by rational vectors. The uniform bound yields finiteness.
+- 122–147. Construct the hyperbolic Levi element by conjugating the inverse-adjoint and direct GL blocks into the standard frame. Seek nonnegative multiplier after twisting by υ.
+- 148–168. At each infinite place compute the lower block as half the sum of a and its inverse adjoint. Its adjoint times a has a positive semidefinite determinant.
+- 169–194. Reindex the negative-sign minor to identify the real multiplier. Integral frame factors drop out at finite places and the conjugated determinant character cancels the splitting phase.
+- 195–213. Bound one paired slice by the zero-term operator norm and integrate the other. Seek a constant relating this integrated pairing to the ambient form.
+- 214–235. The mixed action translates the integration variable while unit phases and residual unitary operators cancel. Apply uniqueness of the integrated invariant form and introduce parabolic proportionality.
+- 236–261. Conjugate the zero term by the two Weil actions and verify k invariance and residual covariance. Compare vacuum scalars at an adapted point and extend via translated vacuum tests.
+- 262–282. Adjoint substitution scales volume by inverse determinant modulus. Set up multiplier factorization of a Levi element conjugated into adapted block coordinates.
+- 283–301. Use the three Levi frame actions and reindexed inverse identity to display the two diagonal blocks, then apply the multiplier product theorem.
+- 302–321. A positive phase equation and nonnegative twisted multiplier force c times υ to equal its norm. The norm square determines inverse χ. Record the l-coordinate transformation.
+- 322–335. For the Levi law take the provisional proportionality constant and plan to compare diagonal and mixed integrated pairings on an adapted vacuum.
+- 336–360. Take an adapted vacuum u and its Levi image v. The slices of v involve adjoint substitution. The squared-profile integral I is positive by evaluation at zero and scales by inverse determinant modulus.
+- 361–382. Evaluate the integrated pairings of u and v in all three combinations. The cross coefficient involves the conjugated block multipliers and the real overlap integral J.
+- 383–403. Cancel common vacuum factors for the phase and norm equations. Nonnegativity yields the inverse character, and moving an l shift through the action gives the Levi slice law.
+- 404–427. Decompose a frame-preserving element into radical and Levi with specified determinant and residual block. Each radical element acts on zero terms by a scalar.
+- 428–444. Compare the scalar products in the Levi commutator identity. Surjectivity of the auxiliary Weil move lets the radical be removed, proving the full parabolic law.
+- 445–463. For hermitian z simplify the central radical matrix and construct the preimage of the l shift by adding k times j⁻¹ z x.
+- 464–484. The central element fixes the zero term. The mixed law on that preimage and conjugation of j give the negative half quadratic character. Turn to rational invariance.
+- 485–508. Define the subgroup fixing theta via rational Weil action. Representation composition gives closure under products and inverses. Begin with the split parabolic.
+- 509–531. Move the splitting by γ. Its zero term agrees by the common k span and empty residual space. The rational determinant has trivial χ, so corresponding slices agree and theta sums coincide.
+- 532–553. The theta stabilizer contains two generating opposite parabolics, proving split invariance. Set up the diagonal and scaled antidiagonal frames of V plus its negative.
+- 554–576. Opposite forms cancel in each self-pairing while the inverse Gram gives mutual duality. The rank count supplies a split space. Fix a second datum to test product theta.
+- 577–592. Rational shifts in the first factor become rational shifts with second component zero. Uniqueness expresses the resulting functional as a multiple of theta.
+- 593–612. Some product must have nonzero theta, since otherwise all translated product vacuum values vanish against its unit inner square. State general rational invariance.
+- 613–630. Choose such a second datum on the negative space. Block covariance realizes γ on the first factor, and split invariance on the double gives the result after cancelling the nonzero scalar.
+- 631–642. Express evaluation by translated theta. Apply rational invariance and Weil intertwining to obtain substitution by the inverse rational matrix.

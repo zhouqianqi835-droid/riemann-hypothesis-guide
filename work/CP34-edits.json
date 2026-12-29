@@ -1,0 +1,78 @@
+{
+  "A": [
+    [
+      "Separate compact selection, ultrametric matrix bounds used in HodgeExpansion and Weyl Gram norms.",
+      "Separate compact selection used in HodgeExpansion, ultrametric matrix bounds and Weyl Gram norms."
+    ],
+    [
+      ", used in CupOrthogonalityBounds.",
+      ". CupOrthogonalityBounds imports this file without invoking the factorial norm bound directly."
+    ],
+    [
+      "The shifted image of [ε] is primitive of order p^a.",
+      "The value θ(φ^(−a)[ε]) is primitive of order p^a, including order one for a=0."
+    ],
+    [
+      "Saturation cancels divisors of p_a.",
+      "In kisinLocAinf any Ainf scalar dividing p_a can be cancelled."
+    ],
+    [
+      "If all listed jumps ≤n with n natural",
+      "If all listed jumps at every letter are ≤n with n natural"
+    ],
+    [
+      "The imported radical criterion supplies a common z power.",
+      "Intersect liftIdeal(p^κ,0,i) over all letters. Each ideal contains p^κ and τ^h, so the radical criterion supplies a common z power."
+    ],
+    [
+      "Count bad indices including zero.",
+      "Apply the root bound to 0 through ν. Zero is bad since Q(1)=0 but costs no actual lowering step."
+    ],
+    [
+      "Span induction gives a linear family with the same range and coboundary.",
+      "Span induction gives a linear family taking values in W with the required coboundary."
+    ],
+    [
+      "or unramified s<β and κ+s≥s₀.",
+      "or an unramified chart with p≥5, s<β and κ+s≥s₀."
+    ],
+    [
+      "restricting to the subgroup makes inertia trivial, hence the lattice crystalline there.",
+      "restricted inertia acts trivially on the periods, hence the lattice is crystalline over the subgroup."
+    ]
+  ],
+  "B": [
+    [
+      "Used in HodgeExpansion.",
+      "HodgeExpansion line 609 uses the earlier Auerbach lemma."
+    ],
+    [
+      "CupOrthogonalityBounds uses factorial estimates.",
+      "CupOrthogonalityBounds imports this file. Its chart construction at lines 491–495 uses divisibility by a factorial."
+    ],
+    [
+      "Saturation cancels divisors of pₐ.",
+      "In kisinLocAinf cancel any r∈Ainf dividing pₐ=φᵃE."
+    ],
+    [
+      "Correct f by ny−y",
+      "On the chart subgroup add the correction g•y−y to the preliminary cochain"
+    ],
+    [
+      "The intersection with modulus p^κ contains powers of p and τ so the radical argument gives a uniform power of z.",
+      "Intersect the level-zero lift ideals over letters, each the sum of (p^κ) and its colon ideal. This intersection contains p^κ and τʰ, so the radical argument gives a uniform power of z."
+    ],
+    [
+      "The N-th coefficient gains A exactly where the argument gives N<o, with a standard remainder allowed.",
+      "The N-th coefficient gains at least A wherever N<o, with a standard remainder allowed."
+    ],
+    [
+      "meets ruleBound at shift zero.",
+      "meets ruleBound 0 t at distance zero with current shift t."
+    ],
+    [
+      "an opposite thick pivot at the second position.",
+      "an opposite thick pivot at index t=l−(J+1)."
+    ]
+  ]
+}

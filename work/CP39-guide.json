@@ -1,0 +1,655 @@
+{
+  "overview": [
+    [
+      "After sorting, who still hears the original vector?",
+      "Keep the pair",
+      "(a_i,d_i)\\mapsto(a_{\\sigma i},d_{\\sigma i})",
+      "One output detects the original vector. Another has its characters in order.",
+      "Why keep track of the unit labels?",
+      "The twisted roots multiply the uniformizer values by powers of those labels.",
+      [
+        404,
+        410
+      ],
+      [
+        499
+      ]
+    ],
+    [
+      "How does Lean recover a case outside the hypothesis?",
+      "Store the powers",
+      "\\xi=[X]\\in K[X]/(q)",
+      "A single finite algebra records both matrix and scalar powers.",
+      "Why is the constant term important?",
+      "A nonzero constant gives an inverse to the class of X and later allows backward recovery.",
+      [
+        405,
+        404
+      ],
+      [
+        500
+      ]
+    ],
+    [
+      "Why take a tensor product for a recurrence?",
+      "Recover the constant",
+      "c_0L(1)=0",
+      "Independent slots turn an ordered product into a linear map.",
+      "Why is it legal to discard every other term?",
+      "They are images of positive powers, exactly the cases supplied by the hypothesis.",
+      [
+        405,
+        404
+      ],
+      [
+        501
+      ]
+    ],
+    [
+      "What survives reduction to a finite field?",
+      "Count the frames",
+      "\\prod_{i<r}(q^n-q^i)",
+      "Reducing entries can preserve a subspace without fixing a basis of it.",
+      "How many bases are there in a two-dimensional plane over the field of two elements?",
+      "Three nonzero first vectors and two second vectors outside the first line give six.",
+      [
+        405,
+        94,
+        406,
+        118
+      ],
+      [
+        502
+      ]
+    ],
+    [
+      "Which local changes of basis are invisible?",
+      "Discard one factor",
+      "g=u\\,t\\,P_\\sigma k",
+      "Reduction explains both the symmetry of x and the diagonal form used for matching.",
+      "Why demand all integer powers?",
+      "One sign can shrink a particular entry. The other sign eventually enlarges it.",
+      [
+        407,
+        408,
+        403
+      ],
+      [
+        503
+      ]
+    ],
+    [
+      "Why is the average on the opposite side?",
+      "Place the average",
+      "L(D_tPz)=\\xi(t)L(z)",
+      "The identity translation reveals a second assertion inside the definition.",
+      "Does IsExponent rule out the zero functional?",
+      "No. Every equation is linear in L. The detection condition comes separately.",
+      [
+        408,
+        409
+      ],
+      [
+        504
+      ]
+    ],
+    [
+      "How can an average avoid killing a vector?",
+      "Undo a zero mean",
+      "q\\,\\varphi(WPz)=\\varphi(Wz)+(q-1)c",
+      "The zero residue and the nonzero residues contribute differently.",
+      "Why check that c is zero?",
+      "A nonzero correction can cancel the very value one wants to prove vanishes.",
+      [
+        409
+      ],
+      [
+        505
+      ]
+    ],
+    [
+      "How do we find a detector for this particular vector?",
+      "Find the detector",
+      "L(x)\\ne0",
+      "A vanishing assumption spreads to every permutation and then contradicts positivity.",
+      "Do we need one cutoff m for the whole span?",
+      "No. Eventual vanishing for each vector suffices because we can use the particular vector Pw.",
+      [
+        410
+      ],
+      [
+        506
+      ]
+    ],
+    [
+      "Can we swap two characters just by swapping coordinates?",
+      "Enter the kernel",
+      "L'=S\\circ(V_h-\\xi(h)I)",
+      "Subtracting the known eigenvalue turns a rule on a kernel into a rule on every input.",
+      "Why is L′ not automatically good enough?",
+      "The zero functional also satisfies every eigenvalue equation.",
+      [
+        408,
+        410
+      ],
+      [
+        507
+      ]
+    ],
+    [
+      "What stops the new detector from vanishing?",
+      "Keep the correction tied",
+      "qa=qb+(q-1)a",
+      "The same a occurs twice because the local symmetry fixes the correction.",
+      "Could a free scalar c give the same equation while a is smaller?",
+      "Yes. With q = 2, a = 1 and b = 2, the free choice c = −2 works.",
+      [
+        410
+      ],
+      [
+        508
+      ]
+    ],
+    [
+      "Does sorting give a vector or just a functional?",
+      "Recover the vector",
+      "L_{\\rm sort}(Pv)=L_{\\rm sort}(v)",
+      "The sorted functional survives averaging, and its eigenvalues are realized on a vector.",
+      "Did the proof sort x itself into an eigenvector?",
+      "It finds a new eigenvector in the span of translates of x. The original x has a different role.",
+      [
+        410,
+        404
+      ],
+      [
+        509
+      ]
+    ],
+    [
+      "How does a finite character specify the unit labels?",
+      "Recover multiplicities",
+      "\\#\\{i:c(i)=a\\}=m_a",
+      "The block sizes survive even when sorting separates equal labels.",
+      "Why require distinct characters?",
+      "Two different blocks with identical unit actions could be exchanged without being detected by those actions.",
+      [
+        410
+      ],
+      [
+        510
+      ]
+    ],
+    [
+      "Why does a finite field comparison need a whole coset?",
+      "Populate the coset",
+      "r(\\gamma)^d=j(\\gamma)",
+      "The definition gives an implication. A separate construction supplies witnesses.",
+      "Would an arbitrary root for each γ suffice?",
+      "The roots also have to respect conjugation, and no extra kernel elements may connect chosen roots.",
+      [
+        412,
+        411
+      ],
+      [
+        511
+      ]
+    ],
+    [
+      "Why do averages agree across different group sizes?",
+      "Count each root",
+      "[H:j(G)]\\,|G|=|H|",
+      "The conjugation restriction prevents duplicate pairs.",
+      "Why multiply by the index when taking a mean?",
+      "The mean uses every element of E but the summand is zero outside the chosen slice.",
+      [
+        412
+      ],
+      [
+        512
+      ]
+    ],
+    [
+      "Can a difference of characters become a genuine character?",
+      "Patch the restriction",
+      "\\langle Y',\\Phi|_H\\rangle\\equiv1\\pmod p",
+      "A norm test and an integer congruence have distinct jobs.",
+      "Why does prime degree matter here?",
+      "Every nonidentity field symmetry has the same fixed field, so the other slices all contribute the same inner product.",
+      [
+        411,
+        413,
+        412
+      ],
+      [
+        513
+      ]
+    ],
+    [
+      "Where do the two character arguments meet?",
+      "Join the two routes",
+      "\\operatorname{Lift}_{\\mathbb N}(\\Xi_c,\\Xi_{c'})",
+      "The finite field statement carries the label through a field inclusion.",
+      "Is the product of labels evaluated by multiplying two traces on the same matrix?",
+      "The product uses induction from blocks whose ranks add to the target rank.",
+      [
+        413,
+        410
+      ],
+      [
+        514
+      ]
+    ]
+  ],
+  "links": {
+    "419": [
+      [
+        "See exactly what the caller uses",
+        404,
+        548,
+        572
+      ],
+      [
+        "Separate the two outputs",
+        410,
+        515,
+        536
+      ],
+      [
+        "Look at the products after sorting",
+        404,
+        574,
+        606
+      ]
+    ],
+    "420": [
+      [
+        "Build the finite algebra",
+        405,
+        320,
+        339
+      ],
+      [
+        "Read each power twice",
+        405,
+        342,
+        353
+      ],
+      [
+        "See the operators that need this",
+        404,
+        111,
+        136
+      ]
+    ],
+    "421": [
+      [
+        "Map the tensor relation",
+        405,
+        336,
+        365
+      ],
+      [
+        "Restrict to the centralizer",
+        405,
+        368,
+        390
+      ],
+      [
+        "Recover the case of a unit",
+        404,
+        465,
+        482
+      ]
+    ],
+    "422": [
+      [
+        "Expand the translated vacuum",
+        405,
+        251,
+        273
+      ],
+      [
+        "Find the earlier application",
+        94,
+        240,
+        252
+      ],
+      [
+        "Compare the two stabilizers",
+        406,
+        243,
+        260
+      ],
+      [
+        "Count independent columns",
+        406,
+        286,
+        309
+      ],
+      [
+        "Recover the full rank proportion",
+        118,
+        668,
+        681
+      ]
+    ],
+    "423": [
+      [
+        "Compare Hermite reduction",
+        407,
+        126,
+        149
+      ],
+      [
+        "Test the determinant",
+        407,
+        237,
+        250
+      ],
+      [
+        "Read the subgroup definition",
+        408,
+        162,
+        175
+      ],
+      [
+        "Factor a general translate",
+        408,
+        380,
+        402
+      ],
+      [
+        "Exclude off-diagonal entries",
+        408,
+        756,
+        790
+      ],
+      [
+        "See the matching application",
+        403,
+        139,
+        151
+      ]
+    ],
+    "424": [
+      [
+        "Compare the two definitions",
+        408,
+        180,
+        200
+      ],
+      [
+        "Remove the middle average",
+        408,
+        494,
+        523
+      ],
+      [
+        "Use the identity translation",
+        409,
+        384,
+        401
+      ]
+    ],
+    "425": [
+      [
+        "Separate zero and unit residues",
+        409,
+        207,
+        232
+      ],
+      [
+        "Choose the steps",
+        409,
+        301,
+        327
+      ],
+      [
+        "Propagate zero by swaps",
+        409,
+        340,
+        374
+      ]
+    ],
+    "426": [
+      [
+        "Produce the exponent",
+        410,
+        475,
+        505
+      ],
+      [
+        "Extend the character",
+        410,
+        537,
+        577
+      ],
+      [
+        "Rule out vanishing",
+        410,
+        578,
+        605
+      ],
+      [
+        "Control every translate",
+        410,
+        424,
+        451
+      ]
+    ],
+    "427": [
+      [
+        "Find the position weights",
+        408,
+        205,
+        217
+      ],
+      [
+        "Measure the swap correction",
+        410,
+        82,
+        99
+      ],
+      [
+        "Restrict to the kernel",
+        410,
+        218,
+        246
+      ],
+      [
+        "Remove the restriction",
+        410,
+        355,
+        375
+      ]
+    ],
+    "428": [
+      [
+        "Check the different-label case",
+        410,
+        278,
+        313
+      ],
+      [
+        "Compare both readings",
+        410,
+        376,
+        395
+      ],
+      [
+        "Tie the correction to a",
+        410,
+        396,
+        421
+      ]
+    ],
+    "429": [
+      [
+        "Read the sorting invariant",
+        410,
+        329,
+        347
+      ],
+      [
+        "Return to the fixed space",
+        410,
+        600,
+        622
+      ],
+      [
+        "Read the two outputs in use",
+        404,
+        558,
+        581
+      ]
+    ],
+    "430": [
+      [
+        "Extract a block vector",
+        410,
+        679,
+        704
+      ],
+      [
+        "Read the sum and its assumptions",
+        410,
+        843,
+        863
+      ],
+      [
+        "Move the labels with the slots",
+        410,
+        887,
+        916
+      ],
+      [
+        "Preview the determinant case",
+        "Lib/GaloisRep/LocalGlobal/LabelCompatibility",
+        321,
+        339
+      ]
+    ],
+    "431": [
+      [
+        "Separate descent and root choice",
+        412,
+        55,
+        83
+      ],
+      [
+        "Construct simultaneous roots",
+        412,
+        174,
+        202
+      ],
+      [
+        "Compare both fields",
+        411,
+        80,
+        100
+      ],
+      [
+        "Apply the construction to matrices",
+        411,
+        195,
+        216
+      ]
+    ],
+    "432": [
+      [
+        "Prove the parametrization",
+        412,
+        350,
+        383
+      ],
+      [
+        "Compare inner products",
+        412,
+        399,
+        418
+      ],
+      [
+        "Carry induction across the comparison",
+        412,
+        474,
+        503
+      ]
+    ],
+    "433": [
+      [
+        "Multiply by induction",
+        411,
+        380,
+        402
+      ],
+      [
+        "Raise the first possible error rank",
+        411,
+        768,
+        806
+      ],
+      [
+        "Split the inner product",
+        413,
+        614,
+        637
+      ],
+      [
+        "Derive the two tests",
+        413,
+        674,
+        709
+      ],
+      [
+        "Read the extension criterion",
+        412,
+        262,
+        280
+      ]
+    ],
+    "434": [
+      [
+        "Assemble irreducible factors",
+        413,
+        713,
+        744
+      ],
+      [
+        "Revisit determinant blocks",
+        410,
+        907,
+        916
+      ],
+      [
+        "Preview the sorted route",
+        "Lib/GaloisRep/LocalGlobal/LabelCompatibility",
+        324,
+        337
+      ],
+      [
+        "Preview the lifted route",
+        "Lib/GaloisRep/LocalGlobal/LabelCompatibility",
+        440,
+        459
+      ]
+    ]
+  },
+  "labParagraphs": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    1,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ]
+}

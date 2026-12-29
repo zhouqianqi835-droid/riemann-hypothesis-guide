@@ -1,0 +1,134 @@
+{
+  "A": [
+    [
+      "Replace a dual point by its representative a+l. Propagate zero pairing to b−a, then commute shifts to produce the Fourier character and a nonzero constant.",
+      "Write the representative as a+l. Vanishing at zero for the shifted independent tuple s paired with t gives vanishing at b−a for t paired with shifted s. Commuting shifts produces the Fourier character and a nonzero constant."
+    ],
+    [
+      "leaving the character eigenvalue.",
+      "giving the character transformation law even if the sum is zero."
+    ],
+    [
+      "Odd-order T annihilates integral vectors.",
+      "Odd-order T consists exactly of classes pairing trivially with every integral vector."
+    ],
+    [
+      "The group order 2τ+1 already makes the pairing integral.",
+      "Multiplying the chosen lift aₛ by the group order puts it in the period lattice, so (2τ+1)E(l,aₛ) is integral."
+    ],
+    [
+      "Expand the rank-one matrix to place all coordinates on the eigenline.",
+      "The outer product Yξᵀ sends tangent vectors into the eigenline even if ξ vanishes."
+    ],
+    [
+      "so fibre constancy supplies scalar comparisons.",
+      "so fibrewise constancy on the source supplies a scalar for each sign and index."
+    ],
+    [
+      "Solve the additive doubling equation on power series by dividing each degree by 2ⁿ−4. The quadratic obstruction is retained separately.",
+      "Divide by 2ⁿ−4 only for n≠2. Set the quadratic coefficient of the solution to zero and add the negative quadratic term of the input to the right side."
+    ],
+    [
+      "Take the logarithm of the adjusted factor near its normalized value one.",
+      "Take log(c(z)Φ₀(2z)/Φ₀(z)⁴) near zero, where the argument is one."
+    ],
+    [
+      "The good ideal test imposes coprimality with the conjugate and a level condition.",
+      "Require β−b coprime to its conjugate, the level ideal coprime to w·(p,star β−b), and both w and a distinct finite prime to contain p and β−b."
+    ],
+    [
+      "Pullback distributes over multiples.",
+      "Pullback distributes over multiples, so m on the class moves to the first pairing argument."
+    ],
+    [
+      "Over local rings all section evaluations vanish.",
+      "Over local rings the Picard class pulls back to zero along every section."
+    ],
+    [
+      "Paste pullbacks for fibrewise constancy",
+      "Paste pullbacks of the integral abelian variety over a field for fibrewise constancy"
+    ],
+    [
+      "Matching Riemann forms force symmetry of the difference by subtracting skew identities.",
+      "With symmetric real parts, matching Riemann forms force symmetry of the difference by subtracting skew identities."
+    ],
+    [
+      "an integer-linear torsion map",
+      "an O_E-linear torsion map"
+    ],
+    [
+      "a sum of rank-one operators",
+      "a sum of operators of rank at most one"
+    ],
+    [
+      "A maximal valuation among shifted evaluations cannot vanish by expansion. All other values divide by it integrally.",
+      "Expansion shows a shifted evaluation of maximal valuation is nonzero. Each other evaluation divided by it is integral."
+    ],
+    [
+      "Use the ratio of maxima",
+      "Use the ratio of these chosen evaluations"
+    ],
+    [
+      "Dense finite projective data",
+      "Projective data over finitely many dense base points"
+    ],
+    [
+      "Each complex specialization admits a unit fixing the commutator formula on coordinate sections for all m.",
+      "Each complex specialization admits one profinite unit prescribing the commutator scalar on power coordinates for all m and pairs of m-torsion labels."
+    ]
+  ],
+  "B": [
+    [
+      "Lie charts demand additive differentials and scalar matrices after every base map. Signature requires a common eigenvector with a unit entry and rank-one factorization.",
+      "Lie charts demand additive differentials and action matrices after every base map. Signature requires a common eigenvector with a unit entry and an outer product factorization."
+    ],
+    [
+      "Set the second argument to zero to read off scalar matrices",
+      "Set the second argument to zero to read off action matrices"
+    ],
+    [
+      "Symmetry upgrades first-slot linearity and shifts preserve holomorphy.",
+      "Full symmetry B(u,v)=B(v,u) gives complex linearity in the first slot. Shifts preserve holomorphy."
+    ],
+    [
+      "Equal E makes the form difference symmetric and complex bilinear.",
+      "Equal E and symmetric real parts make the form difference symmetric and complex bilinear."
+    ],
+    [
+      "The zero pairing propagates to b−a.",
+      "Vanishing for (shifted s,t) at zero gives vanishing for (t,shifted s) at b−a."
+    ],
+    [
+      "Summing U over negative subgroup elements projects into the zero coordinate line by orthogonality and spanning.",
+      "By orthogonality and spanning, the sum over negative subgroup shifts has image in the span of the zero coordinate."
+    ],
+    [
+      "Divide power-series coefficients by 2ⁿ−4.",
+      "Scale power-series coefficients by (2ⁿ−4)⁻¹, zero in degree two."
+    ],
+    [
+      "A maximal valuation among shifted evaluations divides all others integrally.",
+      "A shifted evaluation of maximal valuation divides all the others integrally."
+    ],
+    [
+      "The ratio of the two maxima supplies γ.",
+      "The ratio of these two complex evaluations supplies γ."
+    ],
+    [
+      "thetaRanks by square roots of preimage cardinalities.",
+      "thetaRanks by the integer parts of square roots of preimage cardinalities."
+    ],
+    [
+      "Goodness excludes r and kernel order and requires a prime, coprime shifted conjugates, level avoidance and a second place.",
+      "The ideal w excludes r and the kernel order. Both w and another finite place contain p and β−b for a prime p. The shifted conjugates are coprime, and the level is coprime to w·(p,star β−b)."
+    ],
+    [
+      "For each complex specialization one profinite unit controls the scalar commutator on all coordinate sections of all powers.",
+      "For each complex specialization a single profinite unit controls the commutator scalar on degree m coordinate sections whenever both torsion classes are killed by m."
+    ],
+    [
+      "Factoring the tangent action as a rank-one matrix puts its image on the Y line.",
+      "Factoring the tangent action as an outer product puts its image on the Y line even if the second factor vanishes."
+    ]
+  ]
+}

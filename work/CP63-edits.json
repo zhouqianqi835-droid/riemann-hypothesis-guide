@@ -1,0 +1,46 @@
+{
+  "A": [
+    [
+      "reduce spanning to one delta per class.",
+      "reduce spanning to all delta forms at each class, allowing arbitrary Weyl vectors."
+    ],
+    [
+      "If support is empty the sum is zero. Otherwise fix δ in support,",
+      "If no δ passes the finite test the sum is zero. Otherwise choose a passing δ,"
+    ],
+    [
+      "Integrate the nonnegative orbit sum over the finite quotient to deduce adelic integrability.",
+      "Integrate the uniformly bounded measurable orbit sum over the quotient of finite volume to deduce adelic integrability."
+    ],
+    [
+      "project the rational class group homomorphically to real points.",
+      "map u in S.classUnipotent c to the real component of h.ratEquiv u."
+    ],
+    [
+      "The common sum cancels vol J′ and the scale moves into t.",
+      "Since vol J′≠0, multiplying the period by vol J/vol J′ matches the pairing and this scale moves into t."
+    ]
+  ],
+  "B": [
+    [
+      "Its Levi projection recovers the chosen tuple.",
+      "Reattaching the Levi factor gives (s,1) in R with Levi projection (a,1), recovering the chosen tuple."
+    ],
+    [
+      "the residual in the transformed kernel. Its finite character is trivial and all real waves equal one.",
+      "ι(η)⁻¹u_latι(η) in principal level. The finite character on u_lat is one by this conjugated test and all real waves equal one."
+    ],
+    [
+      "the degree-two transformation rule",
+      "the character rule when the rational coordinate matrix minus identity has degree at least two"
+    ],
+    [
+      "a degree-two element has trivial Levi projection",
+      "an element whose deviation has degree at least two has trivial Levi projection"
+    ],
+    [
+      "Absolute summability permits grouping, bounds the grouped norm sum and gives convolution invariance at the inverse coset representative.",
+      "Absolute summability permits grouping and bounds the grouped norm sum. Apply the translated class-unipotent identity at the inverse coset representative to obtain convolution invariance."
+    ]
+  ]
+}

@@ -1,0 +1,329 @@
+## Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean | 1–304
+
+- 1–43. Local detection is for actual matrix-valued actions on coefficient vectors. The two test elements are a tame generator and arithmetic Frobenius, with inverse conjugates on the other side.
+- 44–76. Unpack the union of relation systems into the crossed homomorphism law, zero inertia values outside S and obedience to L. Local constancy is imposed separately.
+- 77–100. Weakening relations preserves membership when the newly excluded primes have zero inertial values. This is automatic for an enlarged allowed set.
+- 101–124. The local module is the image of globally defined restrained cocycles with all primes allowed, restricted to one decomposition group.
+- 125–141. The crossed law makes translation by c(g) after ρ(g) into a permutation action. Evaluating at the identity and an inverse pair yields c(g⁻¹)=−ρ(g⁻¹)c(g).
+- 142–159. The affine action is trivial near the identity in inertia by local constancy and the open triviality hypothesis on ρ.
+- 160–170. Its mth power acts by translation, killed by ℓᴹ. When mℓᴹ is a local unit, tame inertia gives a power of the generator. A generator fixing zero forces every such power to fix zero.
+- 171–179. The zero subgroup is open. Inertia and one Frobenius inside it imply containment of the decomposition group.
+- 180–204. Split local length by evaluation at the tame generator. Every element of the kernel has a global lift vanishing on inertia.
+- 205–214. Expand γφ also as φ(φ⁻¹γφ). Both inertial contributions vanish, forcing the Frobenius value into the fixed space for γ.
+- 215–225. Frobenius is injective on that kernel by decomposition detection. Bound the quotient by the whole coefficient space and add the fixed-space length.
+- 226–243. Inertia groups above a prime are conjugate. Trivial action there lets the cocycle terms cancel when transporting zero from one place to all.
+- 244–256. For an action precomposed by an endomorphism, trivial inertia permits m=1. Only the prime-to-ℓ condition remains for the exponent.
+- 257–275. Choose the side and closure place before the cocycle or relation set is specified. A tame zero detects unramifiedness and an additional Frobenius zero detects local vanishing.
+- 276–284. At P apply the identity endomorphism version, spread inertia zeros and then use decomposition detection.
+- 285–304. At the conjugate prime remove inverses using the inverse rule for zeros. Apply the tame test to c composed with conjugation, then transport inertia and Frobenius to the conjugate place.
+
+## Lib/ClassField/GreenbergWiles/SelmerLevels.lean | 1–658
+
+- 1–55. The level N records allowed ramification and class generation. The separate integer m controls the roots in the tame normalization and the module exponent.
+- 56–90. Normalize by requiring an inertia element to carry a root of a uniformizer to that root times the fixed primitive root. Local transitivity on roots gives existence for nonzero m.
+- 91–114. Finite places where N is small and all infinite places form a G-set. Normality ensures changing both coset and orbit representatives preserves the induced quotient action.
+- 115–126. The open subgroup of zeros of a continuous cocycle contains the decomposition group once it contains inertia and one Frobenius.
+- 127–147. selmerZ1 constrains continuous cocycles directly. Outside S∪P require inertia zeros, at S constrain the selected decomposition restrictions, and kill complex conjugations.
+- 148–170. For finite coefficients shrink to an open subgroup acting trivially and fixing cube roots. Only finitely many primes of its fixed field lie above S.
+- 171–187. Enlarge these primes to a finite idele-generating T. Record inverse coset representative values and restrictions at T. Local finiteness makes the available data finite.
+- 188–204. The difference between cocycles with equal records becomes a homomorphism on the subgroup. Class field theory tests vanishing there. No complex conjugation can fix the cube roots.
+- 205–215. Outside T both original cocycles vanish on inertia. Thus the difference is zero on the subgroup and on representatives, hence everywhere by its zero subgroup.
+- 216–229. Specialize to the absolute Galois group. Ramification of the coefficient action itself need not be confined to S for this finiteness statement.
+- 230–256. N-units are units at every valuation where N is a unit. Intersect with U-invariants and transport along preimages of places to obtain a quotient representation.
+- 257–280. Split data include fixed mth roots, m dividing N and distinct chosen primes away from N with specified places and Frobenii inside U.
+- 281–296. I is precisely the union of inertia at other off-level primes. Require all off-level inertia in U and idele generation at level primes in every intermediate field.
+- 297–315. The base-field S-unit condition matches the closure valuation test. A violating valuation is nontrivial on the base, so a prime below it witnesses failure.
+- 316–328. Root detection is an extra condition on the chosen Frobenii. An mth root of a fixed N-unit is automatically an N-unit, with fixedness still to prove.
+- 329–339. Normality carries chosen Frobenius membership to every lift. Together with inertia and openness this puts each decomposition group in U.
+- 340–372. Lift to an open overgroup B and normal Q inside B containing U. Translate places by inverse coset representatives, conjugate Frobenii and inherit level generation by restricting scalars.
+- 373–385. Coincident primes give equal original indices and a stabilizer comparison in B, hence equal cosets. Decomposition containment also ensures unchanged residue cardinality.
+- 386–398. The lifted family covers every prime above each chosen prime by transitivity. Unchosen primes thus correspond exactly under passage downstairs, proving the inertia preimage formula.
+- 399–415. Each element of I lies in U. Conjugating moves the closure place over the same unchosen prime, keeping the element in I.
+- 416–446. The extra integer accounts for the unit rank deficit. Bound rank of an image times ℤ by adding one to the source rank via projection and its kernel.
+- 447–473. For independent place functions choose test units whose orders isolate each finite coordinate after a common nonzero power. At infinity use fundamental units and the simultaneous shift (1,1).
+- 474–495. The lower left block vanishes on ordinary units and the finite block is diagonal with nonzero entries. Weighting infinite columns gives the degree times regulator in absolute determinant.
+- 496–518. Lift finite primes dividing N and infinite places to the closure and take orbits. Infinite lifting uses a right inverse to restriction.
+- 519–539. Orbits cannot mix finite and infinite places. Equal finite orbits have a unique prime below, and equal infinite orbits have identical restrictions.
+- 540–550. Conversely any place above N restricts nontrivially, and transitivity over each finite or infinite base place proves orbit surjectivity.
+- 551–570. S-units of the fixed field map onto the fixed N-units via the base inclusion. Fixedness first descends the element and the valuation criterion then descends the unit condition.
+- 571–600. Normalized order of the inverse translate equals order at the translated place. The target unit theorem asks for finite generation, equivariant independent maps and a rank bound.
+- 601–613. Identify Q-orbits with places of the fixed field, invoke its S-unit theorem and extend the surjection on units by the identity on ℤ.
+- 614–629. Use rational order at finite places and log absolute value plus the integer at infinity. Equivariance and Q-fixedness make these additive functions well defined on orbits.
+- 630–642. Pull back to fixed-field units. Vanishing at a finite place means valuation one. Infinite restriction recovers the shifted logarithm, so the determinant test applies.
+- 643–658. Transfer independence back along the indexing equivalence and precomposition. Surjectivity transfers finite generation and bounds rank with the extra ℤ by the orbit count.
+
+## Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean | 1–937
+
+- 1–54. Work with pairs consisting of a function on places and a continuous group function. The latter becomes a coboundary on each stabilizer through the former.
+- 55–77. Subtraction preserves the transport equation and zeros on I. The count condition includes strict positivity, since an infinite type also has natural cardinal zero.
+- 78–91. An equivariant map acts by postcomposition on both entries, preserving continuity and the transport equation.
+- 92–125. For a short exact sequence lift both components of a kernel element pointwise. An inverse on the image restores continuity, and injectivity reflects the identities. Count the first term times the actual image in the last.
+- 126–143. For nonempty X compute the action of gk at any point in two ways. Cancelling its transported value forces the crossed law for z.
+- 144–164. Given a stabilizer trivialization m per orbit, define the value at ax by a·m−z(a). Two choices a,b differ by the stabilizer b⁻¹a, giving the same value.
+- 165–180. Choose representatives pointwise. Acting by g leaves the orbit index unchanged, and comparison of transporters proves the equation and prescribed base values.
+- 181–202. For transfer from P, the product s(x)⁻¹g s(g⁻¹x) lies in P by the coset equation. Sum its cocycle contributions and translated trivializations with action by s(x).
+- 203–225. Match each term against the term at g⁻¹x. The subgroup transport equation after applying s(x) proves the group equation under the finite sum.
+- 226–237. Elements of I have all conjugates in I inside P. They therefore fix every coset, leaving zero subgroup terms.
+- 238–265. Bound the middle count by the product of the endpoint bounds. If attained, positivity precludes losses in either factor, forcing surjectivity on pairs and saturation for the first term.
+- 266–309. The next calculation uses additive notation for units. An infinite-place stabilizer fixes or conjugates its defining embedding, so consists only of identity or complex conjugation.
+- 310–334. Restrict an inertia-additive locally constant function to local inertia as a homomorphism. For m invertible at the prime, primitive displacement of a uniformizer root ensures all outputs are multiples of the normalized generator value.
+- 335–363. Move arbitrary inertia over a chosen prime to the selected lift by conjugation. The trivial U action gives additivity there and transports vanishing back.
+- 364–381. For a local unit away from m, inertia fixes its mth root when it fixes the unit. Injectivity of the primitive-root parameter makes the Kummer value zero.
+- 382–400. The conjugated tame value of a Kummer character is cyclotomic multiplier times order. Order is negative log of the valuation in these conventions.
+- 401–417. Decomposition containment preserves order upstairs. Subtract the appropriate multiple of the base uniformizer and the residual unit contributes zero on inertia.
+- 418–442. Compute the uniformizer contribution on a translated root. Conversely Hilbert 90 turns a continuous additive character into a root quotient when roots of unity are fixed. Its mth power descends.
+- 443–458. Specify the Kummer formula for every choice of root and lift the split family using U itself, indexed by prime and coset.
+- 459–478. At inverse-translated lifts the tame character gives the order weighted by the inverse representative’s cyclotomic action. Divisibility of N by m supplies local invertibility.
+- 479–499. Apply Frobenius to the translated root then undo the translation. The same inverse cyclotomic weight multiplies the symbol of the translated N-unit.
+- 500–523. A U-element stabilizing any level or infinite place gives zero cocycle value by the transport equation. Complex conjugations in U stabilize their defining infinite places.
+- 524–548. This also kills decomposition groups above N. To control all U start with the idele generation condition in its fixed field.
+- 549–563. Apply the class field vanishing test to z restricted to U. At off-level chosen primes use tame zeros. At remaining primes use membership in I.
+- 564–586. Set up Artin reciprocity for the Kummer character of y and a principal x whose root is fixed at infinity, level decomposition groups and I.
+- 587–601. The character in ℚ/ℤ is killed by m and unramified off N. The cyclic class restricts to zero on the open root stabilizer, enabling the global Artin equation.
+- 602–614. Contributions outside lifted primes vanish by the local power condition at level primes or inertial root fixing together with unramifiedness elsewhere.
+- 615–646. To obtain the vector relation lift both Frobenii and tame generators. Each generator belongs to U by splitting and its conjugates remain there.
+- 647–664. Test against every additive functional into ℤ/m. Its composite with z on U comes from a Kummer root. Translated tame values become the orders of the associated element with cyclotomic weights.
+- 665–681. Wherever z vanishes the root is fixed. Artin’s order sum thus vanishes. Both expansions have identical cyclotomic factors, so injectivity into ℚ/ℤ gives the asserted relation.
+- 682–706. For the converse start with prescribed orders weighted by the forward cyclotomic character, local mth powers at N and unit conditions elsewhere outside the lifted family.
+- 707–724. Choose roots to detect zero Kummer values and record the formula for inverse-conjugated tame generators.
+- 725–739. Multiply the scalar Kummer character of x by a fixed vector a. This gives a U-cocycle since U acts trivially, zero on I by local units.
+- 740–754. At finite level places local powers imply fixed roots. Total complexity removes nonidentity infinite stabilizers. Choose zero at each orbit representative to build a trivialization.
+- 755–765. Corestrict to G. Inertia fixes the cosets and the inverse cyclotomic weight cancels the prescribed forward weight, giving the sum of g acting on f(i,g)·a.
+- 766–794. The remaining task constructs x from a scalar family f orthogonal to all translated symbols, assuming the idele conclusion of Kummer theory.
+- 795–816. Build an idele at lifted primes using local elements of order one with inverse Frobenius Artin images. Weight exponents by the forward cyclotomic character. Orthogonality makes every unit character trivial there.
+- 817–834. Factor into a principal idele and a correction. The latter preserves off-level orders. Distinct primes isolate each exponent, and level components give the required powers.
+- 835–862. The symbol record separates the root formula, detection on U, vector constraints and realization of transferred scalar solutions over a totally complex fixed field.
+- 863–886. Choose Kummer characters in the fixed field where all mth roots of unity are present. The imported existence result also supplies the idele criterion.
+- 887–902. Evaluate these characters on the selected Frobenii to obtain b. Assemble the three deductions, invoking finite level support and class generation for the converse.
+- 903–937. Restate as a conjunction. The necessary relation uses g⁻¹ on the vector and g on the unit, while realization sums g acting on scalar multiples of a single chosen vector.
+
+## Lib/ClassField/GreenbergWiles/CocycleCounts.lean | 1–798
+
+- 1–65. Count pairs trivialized at the level and infinity. The projective proof compares equivariant unit maps. The central case uses that count on subquotients.
+- 66–81. A map killing ker β descends to the range of β and extends linearly to the ambient vector space. Primality is used for this extension.
+- 82–104. For torsion killed by k the integer component vanishes. The cyclotomic character modulo ℓk acts by a representative agreeing with its reduction modulo ℓ.
+- 105–123. The Higman trace sums conjugates of τ to the identity. Reindex by left multiplication to see the translated average of a trivialization has the original additive displacement.
+- 124–144. State the root hypothesis only for roots of fixed N-units fixed by every selected Frobenius. The intended conclusion is divisibility of (z−n)y by ℓ inside fixed units.
+- 145–157. Zero symbols force any chosen root w to be fixed by these Frobenii. Then zw−nw is U-fixed and its ℓ-fold multiple is an N-unit, so it is one too.
+- 158–184. Define j on tame candidates a and a fixed vector c. Sum translated symbols times inverse translates of a and add the integer multiple of c. Right reindexing proves equivariance.
+- 185–209. For surjectivity fix an equivariant x on units times ℤ. Assemble all translated symbol evaluations as β.
+- 210–222. At ker β even untranslated symbols vanish, so z−n sends y into ℓ times fixed units. Its action kills x(y,0) and injectivity forces zero. Factor x on units through β.
+- 223–244. The fixed vector is x(0,1). For each tame candidate sum translated τ applied to images of basis vectors. Reindex the double sum by (δ⁻¹g,i,g) to recover the trace of x.
+- 245–265. If z acts cyclotomically by n modulo ℓ then every equivariant map kills torsion. Its torsion images are n-eigenvectors and ρ(z)−n is injective.
+- 266–289. Conversely an element of ker j has c=0 by evaluating at (0,1). Recovering a uses both the scalar realization theorem and projectivity.
+- 290–313. Take basis coordinates of τ applied to inverse translates of a. Each scalar array satisfies all symbol relations. Sum its realizations over basis vectors, reconstruct and use trace one.
+- 314–330. Two kernel and index calculations compare the cardinal of pairs against |V|^(#ι+1). Both retain the size of the coboundary image.
+- 331–352. The projective bound uses finite ℓ-killed coefficients, trivial U action, injectivity and the root hypothesis. Exactness additionally assumes the cyclotomic value n and total complexity.
+- 353–378. Obtain the equivariant Dirichlet forms, normalized generators and reciprocity. Descend the action and trace to G/U.
+- 379–392. Define d as coboundary and j as the symbol map. Reciprocity lands tame evaluation r in ker j with fixed coordinate zero.
+- 393–407. On ker r the cocycle vanishes on U, so the first component descends to place orbits. Averaging shows the second component is a coboundary, defining p.
+- 408–424. Surjectivity of j gives finiteness of equivariant maps. Identify ker p with equivariant orbit functions. The lattice comparison counts them by unit maps killing torsion.
+- 425–440. Constants realize all coboundaries. Compare products using the two inclusions of torsion-killing maps into all maps and tame image into ker j. Zero maps give positivity.
+- 441–453. The cyclotomic condition makes the first inclusion equality. The converse over the totally complex fixed field plus the trace makes the second equality.
+- 454–484. Export the upper bound and the exact projective count separately, preserving the two extra hypotheses only for equality.
+- 485–509. To use centrality descend from m to a divisor ℓ. Root detection gives U-fixedness of x from the multiple mx and Frobenius tests.
+- 510–520. Commute z past g on x by a commutator in U. If g fixes ℓx, the difference gx−x is ℓ-torsion fixed by z, hence g fixes zx−x.
+- 521–544. Over an open subgroup B containing U and z the lifted split family multiplies the index count by [G:B] before adding one. Projectivity here is relative to Q containing U.
+- 545–554. Choose the identity representative of the identity coset so all original Frobenii occur. Q-fixedness of ℓx implies U-fixedness and the root criterion applies.
+- 555–575. Given lifting of pairs through each relevant quotient, compare the actual count to |W|^(#ι+1) on ℓ-killed modules by a nonnegative rational ratio.
+- 576–589. Lifting gives multiplicativity by the short exact count. Projective equality and the imported multiplicative criterion make the ratio one throughout.
+- 590–599. A trivialization determines the cocycle on nonempty X by evaluating the transport equation at one point.
+- 600–624. To obtain lifting assume a common upper bound attained by projectives. Saturation of a middle term forces lifting onto its quotient and saturation of the submodule.
+- 625–640. Embed W as constant functions in a diagonal permutation module. The identity indicator supplies projectivity. Apply saturation twice, first to this embedding then to the given sequence.
+- 641–660. For prime-to-ℓ index B restrict a pair and lift it there. Its lifted first coordinate projects to the original function at every point.
+- 661–673. Corestriction introduces a constant sum of representative cocycle values. Lift this sum and subtract the corresponding constant pair, then undo [G:B] using Bézout. First coordinates suffice.
+- 674–694. The normalizer of P contains z by the commutator condition. Multiplicativity of indices keeps both resulting indices prime to ℓ.
+- 695–719. The main central theorem seeks a positive upper bound for a finite module killed by ℓʳ under root detection, trivial cyclotomic value and injectivity of ρ(z)−1.
+- 720–736. Since r is positive, reduce splitting and cyclotomic conditions to ℓ. Choose the preimage P of a Sylow subgroup and derive the root condition.
+- 737–747. Pass to its normalizer B and restrict U, I and z. The exponent now counts split indices times the number of cosets plus one.
+- 748–763. Filter by P-invariants. Projectivity over B/P follows from its order prime to ℓ. An ℓ-power of each P-element belongs to U, so its mod ℓ cyclotomic value is one.
+- 764–771. Modules projective over B/U attain the same bound by the restricted projective calculation at U.
+- 772–790. Restrict the short exact sequence, apply the saturation argument over B and transfer lifting to G using prime-to-ℓ index and trivial action on I.
+- 791–798. The ratio argument yields exact counts for eligible ℓ-killed factors. Filter V and combine only the upper bounds along extensions.
+
+## Lib/ClassField/GreenbergWiles/SelmerRelations.lean | 1–488
+
+- 1–45. Here relations are families of additive characters annihilating the tame evaluations of all cocycles in the enlarged Selmer problem.
+- 46–64. If a Selmer cocycle has prescribed coboundary primitives at every level prime, seek a trivialization taking these and arbitrary infinite values at orbit representatives.
+- 65–78. Use the orbit constructor. Inertia in I is outside both allowed sets. At infinity the stabilizer has only identity and possibly conjugation, where both action and cocycle are trivial.
+- 79–100. The count comparison assumes unramified action off S, trivial action at conjugations and local conditions containing coboundaries. Each local factor counts only functions also satisfying the continuous cocycle law.
+- 101–120. Put T equal to all divisors of N. Choose Frobenii and check that restrictions and local coboundaries lie in the indicated intersection J at S.
+- 121–134. Attach one coefficient per place in T and infinity. Subtract its coboundary and record full restrictions on S but only Frobenius readings at T outside S.
+- 135–145. In the kernel the residual cocycle away from S has zero inertial and Frobenius values since chosen split primes avoid N. Hence it vanishes on the decomposition group.
+- 146–160. Extend the attached data to a trivialization. Representatives recover all coefficients, giving an injection of the kernel. Local finiteness bounds the index by target cardinality.
+- 161–173. Multiply the two bounds. Cancel the positive power for T outside S, leaving the exponent #S plus the number of infinite places.
+- 174–194. Bézout prevents a prime dividing two coprime integers. Seek a level containing m, S and all ramification, generating intermediate class groups and avoiding divisors of p.
+- 195–208. Products of positive integers up to k coprime to p eventually include each desired factor. A rational prime below each place ensures simultaneous coverage of any finite allowed set.
+- 209–220. Finite Galois correspondence gives finitely many intermediate fields. Choose class-generating primes away from p in each and enlarge the product uniformly.
+- 221–235. Ramified primes are finite and avoid p by assumption. Take one k large enough for them, S, m and all field tests, with product still nonzero and coprime to p.
+- 236–255. The group of roots of fixed q-units is finitely generated by controlling its image under multiplication by m and the finite kernel of roots of unity.
+- 256–264. A common open normal subgroup fixes the generators. Linearity then makes the action on every root depend only on the coset.
+- 265–290. Choose q before the auxiliary quotient O. Use representatives in U matching the desired cosets whenever those cosets meet U.
+- 291–303. Chebotarev supplies a Frobenius in the specified open intersection avoiding q, p and any further finite exclusions.
+- 304–318. Construct successive families avoiding earlier families and assign different stages to distinct cosets. This makes the selected primes distinct.
+- 319–336. Define the remaining inertia set and package the level conditions, selected places and Frobenii. The coset match is promised only on U.
+- 337–355. A product relation on Frobenius actions on roots permits a three-term tame prescription. Contributions add at repeated indices.
+- 356–378. Absence of conjugations in U gives total complexity upstairs. Expand the product action on a root to obtain bᵢ(y)=bⱼ(y)+χ(g)bₖ(g⁻¹y).
+- 379–393. Use scalar terms supported at (i,1), (j,1), (k,g⁻¹). Triviality on U makes coset representatives interchangeable, yielding a, −a and −χ(g)ρ(g⁻¹)a.
+- 394–414. Return from trivialized pairs to Selmer cocycles via the stabilizer coboundary identity.
+- 415–428. Off S, level inertia acts trivially and other unchosen inertia belongs to I. At S the coboundary lies in L. At infinity trivial action kills the stabilizer value.
+- 429–453. For the lower bound on relations require the old Selmer group to embed in the enlarged one with all chosen values zero. No equality of the two kernels is needed.
+- 454–470. Pair enlarged cocycles with character families by summing evaluations. Restricted ramification finiteness permits comparing its left kernel with the old group by inclusion.
+- 471–488. The annihilator size times enlarged size equals |M|^#ι times the left kernel size. Apply the enlarged upper bound and cancel this power, leaving one factor |M| and the local product.
+
+## Lib/ClassField/GreenbergWiles/Relations.lean | 1–619
+
+- 1–46. A relation encodes only the properties of a restricted dual cocycle used here. The plan extends a family annihilator to a function tested at every new split family outside a finite set.
+- 47–69. A split record specifies a place, arithmetic Frobenius in U and a normalized tame generator. Prime exclusions are separate.
+- 70–89. The setting allows general nonzero m killing M. U fixes M and roots, excluding complex conjugations, whose action on M must be trivial.
+- 90–115. Require unramified action off S and local conditions containing coboundaries at S. The local count uses their intersection with cocycles.
+- 116–138. A locally constant zero extension must add on U and transform by the cyclotomic character and inverse action. Off T impose inertia zeros and all distinct finite split-family tests.
+- 139–165. The zero and sum relations satisfy every clause pointwise. Split the reciprocity sum by additivity to verify the last clause.
+- 166–178. Scalar multiplication on characters acts on inputs. Transfer the scalar into the test cocycle, which stays in the submodule.
+- 179–203. Restrict to U and view the finite character group with trivial action. Restricted ramification above T gives finiteness there and extension by zero makes restriction injective.
+- 204–219. Enlarging allowed ramification preserves the cocycle conditions. The representative of one mod m acts as identity by the exponent hypothesis.
+- 220–231. A selected prime lies outside S since it avoids q. If also absent from P the tame value in Z(P) vanishes.
+- 232–251. Apply the three-value construction then forget the trivialization to get a Selmer cocycle. Convert modular multiplication into repeated addition for the third term.
+- 252–272. Test an annihilator ν on the prescription. The additive relation between three coefficients includes the cyclotomic multiplier and inverse action, even for coincident indices.
+- 273–295. The identity coset Frobenius acts trivially on roots. Taking all three indices there forces its coefficient to equal its own double, hence zero.
+- 296–317. At an off-level prime inertia lies inside U and m is invertible. The Frobenius at the identity index lies in O.
+- 318–332. Inertia fixes the relevant roots of units. Its indexed Frobenius therefore acts like the product of two identity-index Frobenii, so the coefficient vanishes.
+- 333–358. For a disjoint new family outside q, seek reciprocity with coefficients indexed by the cosets of its Frobenii, starting from annihilation only on the original family.
+- 359–375. Join the families by disjoint sum of indices. Injectivity uses disjointness of the underlying primes. Retain their normalized generators.
+- 376–390. For each new prime construct a cocycle matching its tame value and zero at other new primes. The old contributions are negatives at the matching Frobenius index and at identity, whose coefficient vanishes.
+- 391–402. Subtract these cocycles from x. At each new prime a zero tame value forces zero on all inertia, so the difference belongs to the original enlarged group.
+- 403–409. The original x has zero tame readings at old primes. Interchanging the sums evaluates the desired new relation as the old annihilator on the difference.
+- 410–433. Extend ν of the O-coset by zero outside U. T must include both level divisors and the old family to apply transport to all remaining tests.
+- 434–454. The three-term formula for a·gbg⁻¹ uses normality and the matching Frobenii on U. Dependence on the two discrete quotients by U and O gives local constancy.
+- 455–468. Taking g=1 gives additivity and a=1 gives conjugation equivariance. Off T inertia vanishing and disjoint-family transport give the last two conditions.
+- 469–495. The Frobenius at i is in U even if i has no U representative. Compare its root action with the Frobenius indexed by its own coset times the identity-index Frobenius. The zero identity coefficient recovers νᵢ.
+- 496–511. Avoiding p requires coprimality to m, no divisors in S and inertia containment over p. The value one is always admissible.
+- 512–539. The existence theorem chooses one family and T working for all its annihilating character arrays. It also requires detection of roots and avoidance of p.
+- 540–558. Pick q first, then an open normal O controlling all roots of fixed q-units. Use the coset construction at O and choose normalized generators.
+- 559–576. Let T include the level divisors and family. Both avoid p. Every element of U acts on roots as its matched Frobenius. Extend forms and recover all coefficients.
+- 577–594. For finite ℓʳ-killed M with r positive, total complexity and the special central element, compare the original cocycle count to relations off some such T.
+- 595–607. No fixed vectors gives injectivity of ρ(σ)−1, enabling the central pair bound. Apply annihilator counting using monotonicity and old tame zeros.
+- 608–619. Choose an extension for each annihilator. Its values on the original Frobenii recover the coefficients, yielding an injection. Replace the annihilator count by the larger relation count.
+
+## Lib/ClassField/GreenbergWiles/RelationsModL.lean | 1–471
+
+- 1–38. The reduced count works with characters on ℓ-torsion and uses the special size |M[ℓ]|=ℓ for the final estimate.
+- 39–53. A finite quotient has no more ℓ-torsion points than its source. Compare indices of multiplication images, which map onto one another. Lifting individual torsion points is unnecessary.
+- 54–69. Reductions are the image of the relation module under pointwise character reduction. Finiteness follows from that of relations.
+- 70–79. Characters congruent modulo ℓ agree on ℓ-torsion, since their difference evaluates through multiplication by ℓ on the argument.
+- 80–102. Let B be the image of tame evaluation for the enlarged group. Map X=M[ℓ]^ι to M^ι/B, with kernel the intersection X∩B.
+- 103–119. Extend each character on X modulo this kernel to the ambient quotient, then decompose it along single-coordinate inclusions. It annihilates the tame image and hence is realized by a relation.
+- 120–131. Equal reductions of chosen realizations agree on each torsion input. Summing recovers the original character and proves injectivity.
+- 132–146. Bound the kernel through B[ℓ] and the finite quotient inequality. Counting quotient characters times kernel bounds |X| by reductions times torsion cocycles.
+- 147–168. For a larger O fixing ℓth roots, seek two new primes with Frobenii in specified inverse U-cosets. Chebotarev avoids level divisors, existing primes and one further prime.
+- 169–178. Pick the second to avoid the first. Boolean indexing records distinctness and the required cosets.
+- 179–195. Extend the split family over O at modulus ℓ by disjoint sum. Inertia containment and intermediate class generation descend because U lies inside O.
+- 196–209. Detection at m implies U fixes roots of O-fixed units tested at ℓ dividing m. Multiply the ℓ-fold value by m/ℓ before applying detection.
+- 210–227. Form the stable kernel M[ℓ]. Record its action jointly with the cyclotomic action modulo ℓ.
+- 228–243. The joint kernel fixes the two objects by projection and contains U since ℓ divides m.
+- 244–257. For M[ℓ] of prime order its automorphism group has order ℓ−1. The joint image thus has order dividing (ℓ−1)², prime to ℓ.
+- 258–273. Pull back allowed functions by the torsion inclusion. The comparison allows enlargement from P to finite P′.
+- 274–286. Lift each ℓ-killed cocycle pointwise to the torsion subtype. The inclusion reflects all identities and makes this an injection into the larger finite group.
+- 287–299. For continuous κ congruent to one modulo four the imported procyclic lemma provides a generator modulo the kernel on any closed subgroup.
+- 300–318. Require the exact local condition of vanishing everywhere away from ℓ and on ker κ above ℓ. It transfers to torsion coefficients.
+- 319–327. Above ℓ a zero on the generator makes the open zero subgroup all of the decomposition group. Evaluation is injective. Away from ℓ only zero is allowed.
+- 328–344. For a detecting family seek a new one for the torsion module. Assume ker κ lies in U together with the coset Uc⁻¹.
+- 345–355. Take O as joint action kernel, open since it contains U. Prescribe inverse cosets for a generator modulo ker κ and for c if present, otherwise identity.
+- 356–370. Old tests put U inside the root stabilizer. The extra tests include the generator and cover the second kernel coset, since gc∈U for g∈O forces c∈O. Openness finishes detection.
+- 371–381. Apply the projective upper bound at z=1 and n=0, using the prime-to-ℓ index. Two new indices plus the usual extra one yield #ι+3.
+- 382–407. Bring in four infinite places and the exact local constraints. Compare ℓ-killed cocycles with torsion-valued ones allowing both extra primes.
+- 408–417. Unramified action, triviality at conjugations and inclusion of coboundaries descend to torsion. Apply the local comparison with the enlarged family.
+- 418–434. With k off-ℓ primes and k′ above ℓ, local factors cost at most ℓ^k′. Four infinite places offset the three extra powers. Cancel ℓ^(k′+3) to leave tℓ^(k+1)≤ℓ^#ι.
+- 435–454. The final statement requires ℓ dividing m, one-dimensional torsion, the two-coset kernel constraint and at least four infinite places. It asks for one T containing S.
+- 455–471. Use avoidance of one to get both detection and extension of annihilators. Trap ℓ^#ι between tℓ^(k+1) and the reduction count times t. Positivity from the upper comparison permits cancelling t.
+
+## New/Congruences/FirstOrder/EvenClasses.lean | 1–264
+
+- 1–50. Specialize to twists by inverse cyclotomic powers over a CM field containing a primitive 5040th root. The reciprocity application is deferred to KummerMaps.
+- 51–61. Even classes are actual cocycles unramified outside ℓ and the conjugate closure of S, invariant under conjugation and zero on the specified cyclotomic kernel above ℓ.
+- 62–81. Each family member specifies an off-ℓ tame generator and a φ fixing the indicated roots. Frobenius is not part of this predicate. Double the indices by inverse conjugation.
+- 82–103. The triangle orders positive exponents below t monotonically and requires a common testing budget for the auxiliary family and additional points.
+- 104–117. The tests with a detect all unramified-off-ℓ twists. For each test and exponent one φ realizes twice its value uniformly on even classes. Products of power differences must divide ℓʰ.
+- 118–124. Earlier tame zeros and same-exponent φ zeros force the next tame value to be killed by ℓʰ. A second divisibility requirement controls four times a squared difference.
+- 125–136. Auxiliary twisting requires auxiliary primes and origin on the norm-one torus. Some choice of tame generators must keep the sum of valuations of ψ−1 within budget.
+- 137–154. At ℓ=2 use the fixed primitive 5040th root and 4 dividing 5040 to force cyclotomic congruence mod four. For odd ℓ the divisor is a unit.
+- 155–171. The twist is trivial on the cyclotomic kernel. The doubled family will give exact triviality on tame elements and a congruence on φ.
+- 172–185. Inertia away from ℓ fixes all ℓ-power roots. For φ only the prescribed order is needed. Apply the modular criterion to inverse powers and transfer divisibility to O.
+- 186–204. State ramification removal for general matrix action and coefficients mod ℓᵉ. The exponent need not equal the family precision ν. Assume triviality on off-S inertia with trivial cyclotomic character.
+- 205–217. Every prime being removed comes from one side of the family and avoids ℓ. Thus the cyclotomic value and representation are trivial on its inertia.
+- 218–225. Quotient torsion allows the side detection lemma. Both tame readings vanish, providing whichever one the lemma selects, with the old relations retained.
+- 226–244. To separate an arbitrary coefficient b test additive maps into ℤ/ℓ^ν carrying c to a continuous scalar twist cocycle.
+- 245–255. Every ℚ/ℤ character factors through the finite cyclic target by the exponent. Local constancy passes through any additive map.
+- 256–264. The inverse cyclotomic scalar to power e passes through the additive map by reduction at (gᵉ)⁻¹. Thus every such test is available. This step only uses the cocycle and local constancy parts of evenness.
+
+## New/Congruences/Selmer/Count.lean | 1–559
+
+- 1–49. For tied classes the comparison goes through functions on a reduction kernel. Separate the lattice quotient, the normalized tied condition, and the local restriction modules.
+- 50–66. Since a divides ℓᴹ the coefficient quotient is a module over O/ℓᴹ. Reduced triviality passes to it and reduced local constancy gives locally constant orbit maps.
+- 67–83. Give the quotient the discrete topology. Take U as the open normal intersection of the representation kernel mod ℓᴹ and the cyclotomic kernel mod ℓᴺ.
+- 84–96. Membership in U fixes all quotient vectors. The commutator subgroup H defined by the datum lies in U since its representation and abelian images are trivial.
+- 97–107. All primes above ℓ lie in the datum support. Off that support inertia acts trivially on roots and on the lattice, hence lies in U.
+- 108–119. The formal tie relations are exactly the two slope equations, one at the original elements and one at their inverse conjugates.
+- 120–141. Coboundaries vanish at both tame readings by unramifiedness. A zero slope disposes of the other side of the equation, and for a nonzero slope V implies trivial Frobenius action on the quotient.
+- 142–156. Coboundaries thus obey the local conditions and ties, remain unramified outside the original places and are locally constant. This leaves out normalization at γ_*.
+- 157–166. First slope zero makes both tame values vanish for every tied cocycle regardless of the permitted ramification set.
+- 167–190. Removing P₀ from the allowed set can only affect it and its conjugate. There the action is unramified and the side test promotes tame zeros to all inertia above the removed primes.
+- 191–208. Build the relation setting with later tied primes and their conjugates added to S. Keep the full family J for the equations defining the allowed local restrictions.
+- 209–226. The exponent ℓᴺ kills the module, U fixes it and the roots, and total complexity removes conjugation cases. Global coboundaries witness inclusion of local ones by restriction.
+- 227–246. A global cocycle obeying at least the local and tie equations and meeting the ramification bound lies in the corresponding Z(P). This implication suffices without a converse.
+- 247–269. Avoid the first norm. Its congruence gives coprimality and the tied-prime exclusions cover original and later places and their conjugates. Inertia over its divisors therefore belongs to U.
+- 270–280. Define the dual by relations off R with both first primes removed from the exception set, ensuring unramifiedness at both.
+- 281–302. For an added tie select the original or conjugate lift using the detection lemma. Consider global cocycles with ties and local equations, allowing all primes.
+- 303–321. At the selected side a zero Frobenius reading implies a zero tame reading by the tie. Thus the kernel of this evaluation lies inside the restriction kernel and the local image costs at most one quotient length.
+- 322–340. In Z(∅) evaluation at γ_* is onto the entire coefficient module via coboundaries and bijectivity of ρ(γ_*)−1.
+- 341–351. Tied classes lie in the kernel because first-prime erasure puts them in Z(∅) and normalization kills the evaluation. Additivity gives the coefficient length plus tied length as a lower bound.
+- 352–373. With any fixed choice of closure places seek the length comparison for some R. The multiplier d counts local primes after erasure and infinite places.
+- 374–389. Reverse the commutator by inversion to establish centrality modulo U. Injectivity of the distinguished difference gives no nonzero fixed vectors. Apply the cardinal theorem avoiding the first norm.
+- 390–405. Both first primes divide that norm, so removing them from R leaves R unchanged. Repackage products and powers as module cardinalities and invoke restricted ramification finiteness.
+- 406–414. Compare lengths over the coefficient ring and expand products. Drop the extra intersection with continuous local cocycles by inclusion.
+- 415–433. At ℓ the bound for each restriction uses the rank of the specified integral local module. The aggregate rank hypothesis pays one quotient length per prime above ℓ plus one per infinite place.
+- 434–453. Split the original support into ℓ and non-ℓ parts. All primes above ℓ occur, so use the preceding estimate directly at the fixed lifts.
+- 454–470. Away from ℓ drop the local equations. Each excess over one coefficient length is bounded by its supremum over nonzero moduli. Add to obtain the original support bound with placesTerm.
+- 471–498. Choose closure places keeping the fixed lifts on S and taking the detecting lifts at the added ties. This choice precedes selection of R.
+- 499–518. On S extra ties can only shrink the images. On the difference each costs one quotient length. Sum over the disjoint decomposition to recover d times the quotient length plus placesTerm.
+- 519–542. For a dividing ℓᴹ and M<N, select A using the local estimate, then R using the cardinal comparison for this A. The conclusion is existential in both choices.
+- 543–559. Insert the lower bound from normalization and the upper bound for local costs. The common (1+d) quotient lengths are finite, so cancellation in extended naturals is valid even if a remaining term is infinite.
+
+## New/Congruences/Selmer/Mirror.lean | 1–707
+
+- 1–41. The proof splits into finding new primes, killing a character-valued form, and constructing a map to the conjugate Cartier dual. H is generated by commutators. The dual functions are homomorphisms only on U.
+- 42–66. To normalize the conjugate place take the conjugate of δr as the root above the conjugate uniformizer. The inverse conjugate of δ sends it back to the conjugate of r. This reversal cancels inversion of the root of unity.
+- 67–85. Characters are additive. To conclude vanishing from a spanning set, carry all scalar multiples in the induction predicate and set the final scalar to one.
+- 86–114. The intersection of U and its conjugation preimage is open. Stability of H under complex conjugation puts H inside the intersection.
+- 115–137. Inertia at a place outside S₀ lies there if its conjugate prime is also outside S₀. Apply this to the first tame generator γ₀.
+- 138–166. Exclude ℓ and the conjugate closure of later ties. The remaining primes retain P₀ as well as both halves of the non-ℓ datum support. Their inertia normally generates a group containing γ₀H.
+- 167–191. To realize a neighborhood of γ₀h avoid J, S₀, its conjugates, R and divisors of the first norm. The previous normal closure supplies the input to auxiliary prime existence.
+- 192–205. Require the Frobenius to stay inside both reduction kernels, inside X and on the same fibers of finitely many old characters. Avoidance applies also to the conjugate.
+- 206–221. Characters kill H, so old readings equal those at γ₀. Only the first is additive one. Kernel membership supplies V both at Frobenius and at its inverse conjugate.
+- 222–243. The coefficient module is killed by ℓᴺ since a divides ℓᴹ and M < N. Package z(g) and z((gᶜ)⁻¹) together in one locally constant function.
+- 244–255. Inertia acts trivially on both components. Inversion reverses the factors, harmless after addition. Normalized tame generation supplies one common natural multiplier k.
+- 256–274. Ψₜ evaluates y(h′) on t z(h), subtracting the reversed conjugate pairing. The Frobenius test asks for one witness for both coordinates, adding allowed ramification at P and its conjugate while keeping only the old ties.
+- 275–295. Reduction of the cyclotomic character suffices on this torsion module. Move the integer multiplier inside evaluation to recover equivariance with inverse action on the input.
+- 296–308. The dual ramification exceptions omit both first primes, so y kills γ₀ and γ₀ᶜ even if R contains them.
+- 309–326. If y kills H, multiply the conjugate of g by its commutator with γ_* to recover g. Additivity inside U identifies their values.
+- 327–340. Equivariance and trivial cyclotomic value now give y(g)(ρ(γ_*)m)=y(g)(m). Surjectivity of ρ(γ_*)−1 kills y(g) on U. Off U it vanishes by definition.
+- 341–363. For a new prime avoid R in both orientations and assume both Frobenii lie in U. The intended reciprocity sum uses ordinary conjugate Frobenius and inverse conjugate tame generator.
+- 364–377. Choose normalized δ independently of the supplied generator. Use the common multiplier k and take the two split records with δ and (δᶜ)⁻¹.
+- 378–394. Erase the first prime to place t·k·z in the permitted module. Apply the dual relation at two distinct primes. Substitution transfers k into the tame values without dividing by k.
+- 395–414. Diagonal vanishing requires membership of z in the Frobenius preimage for every admissible new prime. This quantifier permits choosing a prime after fixing h, y and t.
+- 415–430. The first zero slopes kill z on γ₀ and its conjugate, using inversion for the second coordinate. The dual zero values and trivial action let γ₀h replace h on the diagonal.
+- 431–444. Local constancy gives an open neighborhood preserving the diagonal and both kernel conditions. Prime selection supplies an actual Frobenius there avoiding both halves of R.
+- 445–461. Extract z′ matching the two values. The cocycle inverse rule and kernel membership turn the inverse conjugate Frobenius value into a negative. The difference becomes the reciprocity sum.
+- 462–492. Expand at hh′ inside H. Both functions add on these inputs and their conjugates, so three diagonal zeros leave the sum of the two cross terms zero.
+- 493–512. Conjugating the first argument by γ_* multiplies t by ζ. On z use scalar action. On y of the conjugate use inverse conjugate scalar action and trivial cyclotomic value.
+- 513–545. Conjugating the second argument removes a supplied ζ factor. Cancel inverse matrix action against the scalar in each evaluation using the two prescribed scalar identities.
+- 546–565. For arbitrary t write t=(ζ²−1)s by the unit hypothesis. Vanishing of the diagonal by itself gives only antisymmetry.
+- 566–578. Compare swaps at s and at ζs after conjugating the first argument. Normality keeps it in H. The reversed term agrees and subtraction leaves Ψₜ=0.
+- 579–604. On the free module indexed by H take π from z(h) and θ from y(hᶜ). The spanning hypothesis makes π onto.
+- 605–615. Induct on finitely supported sums. The mirror equation at t times a coefficient shows θ(α) on t z(h′ᶜ) agrees with y(h′) on t π(α).
+- 616–626. Conjugation permutes H, so π(α)=0 forces θ(α) to kill all scaled spanning elements. Factor through the quotient by ker π to get η.
+- 627–652. Verify equivariance on z(h) using trivial H action, normality and the dual transformation at gᶜ. The cyclotomic factor accompanies the inverse conjugate action.
+- 653–658. Extend to arbitrary vectors by span induction, commuting scalar multiplication through the action.
+- 659–679. A unit coordinate somewhere, with z(γ_*)=0 and the cocycle law, supplies spanning via the datum lemma. The bound assumes the simultaneous pair test at every new prime.
+- 680–690. Choose η for each y. Values on z(H) determine η, so these choices respect addition and scalar multiplication.
+- 691–707. A zero map forces y to vanish on H by conjugation, hence everywhere by the commutator argument. Injectivity bounds length by the equivariant Hom length at a and hence the supremum over nonzero moduli.

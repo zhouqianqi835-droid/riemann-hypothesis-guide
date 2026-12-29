@@ -1,0 +1,863 @@
+{
+  "overview": [
+    [
+      "Why do we need a local pairing?",
+      "What vanishes?",
+      "B(g,h)=P(a(g),g b(h))",
+      "A nonzero table can represent the zero cohomology class.",
+      "What must the proof find?",
+      "A single continuous cochain must account for the whole scaled pairing.",
+      [
+        313,
+        328,
+        336
+      ],
+      [
+        397
+      ]
+    ],
+    [
+      "Why change coordinates before doing the pairing?",
+      "Compare lattices",
+      "E^h\\varphi N\\subseteq N",
+      "A common frame relates integral and period coordinates.",
+      "Can we run the Frobenius inclusion backwards?",
+      "The reverse finite-height assertion is stronger. The file explicitly separates it.",
+      [
+        323,
+        327
+      ],
+      [
+        398
+      ]
+    ],
+    [
+      "How close is a reading to a constant?",
+      "Subtract a constant",
+      "y-c\\in t^nB_{\\rm dR}^+",
+      "Order tests the value and depth tests its variation.",
+      "Is every deep point of high order?",
+      "A nonzero constant can survive at every depth.",
+      [
+        326,
+        327
+      ],
+      [
+        399
+      ]
+    ],
+    [
+      "How many leading coefficients can be independent?",
+      "Count directions",
+      "fn+1",
+      "A primitive relation controls how many independent directions survive.",
+      "Does a sum require both conditions?",
+      "A vector in the sum has a decomposition into pieces meeting the separate conditions.",
+      [
+        324,
+        327,
+        334
+      ],
+      [
+        400
+      ]
+    ],
+    [
+      "What does one more step of depth cost?",
+      "Cancel one term",
+      "C(a,n)=v_p(n)+d+3a",
+      "One operation can serve several weights using the same step.",
+      "What changes at zero?",
+      "The leading eigenvalue difference vanishes. A sum of translates supplies the required invariance.",
+      [
+        326,
+        330
+      ],
+      [
+        401
+      ]
+    ],
+    [
+      "Why does a lift need two kinds of payment?",
+      "Lift a parameter",
+      "p^kE^s c_i\\in\\mathrm{im}(\\pi)",
+      "The parameter scale and permitted poles have different roles.",
+      "Which choices must be uniform?",
+      "A single modulus adjustment works for all parameters. Each parameter may have a different lift.",
+      [
+        328,
+        330
+      ],
+      [
+        402
+      ]
+    ],
+    [
+      "Why move just one side at a time?",
+      "Separate the moves",
+      "P(u,y)+P(x,v)+P(u,v)",
+      "Moving one lift at a time keeps track of the mixed term.",
+      "Why is there a g on the second move?",
+      "The cup product transports the second input. Its move must be tested after that action.",
+      [
+        328
+      ],
+      [
+        403
+      ]
+    ],
+    [
+      "How does a path produce a coboundary?",
+      "Explain the table",
+      "a+b+k\\le N",
+      "The path and a separate cocycle check yield a continuous coboundary.",
+      "How can a subgroup calculation suffice?",
+      "The index and the finite modulus both kill the class and are coprime.",
+      [
+        328
+      ],
+      [
+        404
+      ]
+    ],
+    [
+      "Turn every move into an inequality",
+      "Check the threshold",
+      "o(a,u)+d'(a,u')\\ge R(a)",
+      "Order on one side combines with depth on the other.",
+      "Why include a third lifting bound?",
+      "A Tate dual lift contributes the last order in the pairing estimate.",
+      [
+        327,
+        330,
+        332
+      ],
+      [
+        405
+      ]
+    ],
+    [
+      "How do local moves fit into a single path?",
+      "Walk around an orbit",
+      "l(i)=d(j)+1",
+      "The previous cut and the most recent cut agree off the cuts.",
+      "Why can the paths be added?",
+      "Pairings between distinct letters vanish, so only matching terms survive.",
+      [
+        330,
+        332
+      ],
+      [
+        406
+      ]
+    ],
+    [
+      "What does a long gap buy?",
+      "Extract a coefficient",
+      "s+g\\sum_{j<l}p^j<A",
+      "A strict degree gap protects a coefficient from the unknown remainder.",
+      "Why keep two lifting hypotheses?",
+      "The lift at the current letter gives the expansion. The previous letter supplies a correction for its projection.",
+      [
+        323,
+        331
+      ],
+      [
+        407
+      ]
+    ],
+    [
+      "Why can a polynomial control ramification?",
+      "Count costly roots",
+      "Q(X)=q(X)(X-1)",
+      "The number of expensive steps is limited by the reduced polynomial degree.",
+      "Where is distinctness needed?",
+      "The exponent range must be shorter than the period of the reduced multiplier.",
+      [
+        329,
+        336
+      ],
+      [
+        408
+      ]
+    ],
+    [
+      "How sparse is sparse enough?",
+      "Find a previous cut",
+      "1\\le l\\le 2J+1",
+      "Two short gaps joining three thick visits are forbidden.",
+      "Can a thick letter be a cut?",
+      "Yes. The condition tests its next J successors.",
+      [
+        335,
+        336
+      ],
+      [
+        409
+      ]
+    ],
+    [
+      "What if the thick letters cluster?",
+      "Allow clustering",
+      "s(i)<\\beta(i)",
+      "With suitable shifts there is a cut one or two steps back.",
+      "Where does 51 come from?",
+      "Two lifted parameters cost 25κ each and the dual test costs κ.",
+      [
+        335,
+        336
+      ],
+      [
+        410
+      ]
+    ],
+    [
+      "When can the entire cost vanish?",
+      "Make the cost zero",
+      "[-a,0)",
+      "A gap in the weights and an absence of nearby multiples give separate controls.",
+      "Does the zero exponent kill the cocycles?",
+      "It leaves the cocycles unchanged. Their tested pairings are coboundaries.",
+      [
+        330,
+        333,
+        336
+      ],
+      [
+        411
+      ]
+    ],
+    [
+      "If a few weights interfere, what is lost?",
+      "Pay by multiplicity",
+      "C(a,n)\\, f\\,m_u",
+      "Only the affected weight pays for each step of the length estimate.",
+      "Can we change the submodule with the opponent?",
+      "The source constructs one submodule first. Membership then suffices against all qualifying opponents.",
+      [
+        334,
+        325
+      ],
+      [
+        412
+      ]
+    ],
+    [
+      "How does a parameter become a cocycle again?",
+      "Choose all cocycles",
+      "p^k x\\in\\mathrm{cupOrthogonal}",
+      "The identity map on crystalline cocycles turns the side calculation into a lattice test.",
+      "Are these three formulas interchangeable?",
+      "Each requires its own window, chart and size hypotheses.",
+      [
+        336
+      ],
+      [
+        413
+      ]
+    ],
+    [
+      "Which estimate reaches the projection?",
+      "Return to the projection",
+      "D\\le 2drk",
+      "The local estimates feed the coefficient valuation and hence the determinant bound.",
+      "When does the direct length argument enter?",
+      "Above the small-prime threshold with loss below h³ the proof can use the no-multiple estimate.",
+      [
+        310,
+        311,
+        321,
+        322
+      ],
+      [
+        414
+      ]
+    ]
+  ],
+  "links": {
+    "317": [
+      [
+        "Review local duality",
+        313,
+        150,
+        178
+      ],
+      [
+        "Specify the scaled cup",
+        328,
+        179,
+        185
+      ],
+      [
+        "See the final test",
+        336,
+        215,
+        224
+      ]
+    ],
+    "318": [
+      [
+        "Inspect the frame",
+        323,
+        178,
+        218
+      ],
+      [
+        "Remove one factor",
+        323,
+        460,
+        513
+      ],
+      [
+        "Read the nine properties",
+        323,
+        684,
+        738
+      ],
+      [
+        "Compare over A",
+        327,
+        440,
+        456
+      ],
+      [
+        "Check membership",
+        323,
+        942,
+        964
+      ]
+    ],
+    "319": [
+      [
+        "Specify the orders",
+        326,
+        324,
+        339
+      ],
+      [
+        "Test invariance",
+        326,
+        929,
+        948
+      ],
+      [
+        "Prove the equivalence",
+        326,
+        1001,
+        1037
+      ],
+      [
+        "Connect to standard orders",
+        327,
+        329,
+        352
+      ]
+    ],
+    "320": [
+      [
+        "Maximize the determinant",
+        324,
+        38,
+        82
+      ],
+      [
+        "Use the best coordinates",
+        327,
+        599,
+        646
+      ],
+      [
+        "Find a primitive relation",
+        327,
+        708,
+        757
+      ],
+      [
+        "Count the surviving directions",
+        334,
+        273,
+        309
+      ]
+    ],
+    "321": [
+      [
+        "Define the price",
+        326,
+        70,
+        78
+      ],
+      [
+        "Construct the step",
+        326,
+        169,
+        198
+      ],
+      [
+        "Check the sign",
+        326,
+        1081,
+        1123
+      ],
+      [
+        "Treat zero separately",
+        326,
+        1152,
+        1181
+      ],
+      [
+        "Pay once per step",
+        330,
+        733,
+        755
+      ]
+    ],
+    "322": [
+      [
+        "Make the extension",
+        328,
+        61,
+        104
+      ],
+      [
+        "Read the lifting ideal",
+        328,
+        610,
+        638
+      ],
+      [
+        "Remove the modulus",
+        328,
+        671,
+        694
+      ],
+      [
+        "Check two lifting bounds",
+        328,
+        1130,
+        1165
+      ],
+      [
+        "Allow a pole",
+        330,
+        575,
+        596
+      ]
+    ],
+    "323": [
+      [
+        "Compare the two directions",
+        328,
+        143,
+        177
+      ],
+      [
+        "Read the translated action",
+        328,
+        187,
+        209
+      ],
+      [
+        "Expand the four terms",
+        328,
+        304,
+        352
+      ]
+    ],
+    "324": [
+      [
+        "Transfer to the full group",
+        328,
+        212,
+        273
+      ],
+      [
+        "Track the extra term",
+        328,
+        353,
+        403
+      ],
+      [
+        "Correct the cochain",
+        328,
+        412,
+        454
+      ],
+      [
+        "Check continuity",
+        328,
+        454,
+        487
+      ]
+    ],
+    "325": [
+      [
+        "Add orders",
+        327,
+        540,
+        566
+      ],
+      [
+        "Read the rule",
+        330,
+        261,
+        292
+      ],
+      [
+        "See the dual contribution",
+        332,
+        124,
+        174
+      ],
+      [
+        "Apply both tests",
+        332,
+        349,
+        385
+      ]
+    ],
+    "326": [
+      [
+        "Eliminate cross terms",
+        330,
+        320,
+        371
+      ],
+      [
+        "Compare distances",
+        332,
+        230,
+        249
+      ],
+      [
+        "Construct the stop",
+        332,
+        413,
+        462
+      ],
+      [
+        "Add the paths",
+        332,
+        525,
+        559
+      ],
+      [
+        "Reindex the sum",
+        332,
+        582,
+        639
+      ]
+    ],
+    "327": [
+      [
+        "Price the expansion",
+        323,
+        691,
+        699
+      ],
+      [
+        "Expand in E",
+        331,
+        209,
+        248
+      ],
+      [
+        "Use a monic polynomial",
+        331,
+        283,
+        314
+      ],
+      [
+        "Extract the coefficient",
+        331,
+        375,
+        425
+      ],
+      [
+        "Remove the final error",
+        331,
+        426,
+        467
+      ]
+    ],
+    "328": [
+      [
+        "Specify the tame action",
+        329,
+        56,
+        83
+      ],
+      [
+        "Include the trivial factor",
+        329,
+        228,
+        263
+      ],
+      [
+        "Count reduced roots",
+        329,
+        265,
+        300
+      ],
+      [
+        "Remove powers of z",
+        329,
+        380,
+        427
+      ],
+      [
+        "Choose the chart",
+        329,
+        573,
+        606
+      ],
+      [
+        "Include the tensor dual",
+        336,
+        532,
+        598
+      ]
+    ],
+    "329": [
+      [
+        "Define the previous cut",
+        335,
+        75,
+        114
+      ],
+      [
+        "Find a thin run",
+        335,
+        751,
+        774
+      ],
+      [
+        "Locate the thick letter",
+        335,
+        774,
+        790
+      ],
+      [
+        "Apply sparse cuts",
+        335,
+        805,
+        845
+      ],
+      [
+        "Pass to lattices",
+        336,
+        393,
+        423
+      ]
+    ],
+    "330": [
+      [
+        "Read the size hypotheses",
+        335,
+        136,
+        164
+      ],
+      [
+        "Combine the costs",
+        335,
+        603,
+        657
+      ],
+      [
+        "Find a cut within two",
+        335,
+        933,
+        959
+      ],
+      [
+        "Use natural subtraction",
+        335,
+        991,
+        1022
+      ],
+      [
+        "Pass to lattices",
+        336,
+        379,
+        391
+      ]
+    ],
+    "331": [
+      [
+        "Check the endpoints",
+        330,
+        48,
+        74
+      ],
+      [
+        "Price the steps",
+        333,
+        69,
+        81
+      ],
+      [
+        "Use the jump gap",
+        333,
+        164,
+        189
+      ],
+      [
+        "Check the nonpositive case",
+        333,
+        320,
+        346
+      ],
+      [
+        "Combine the cases",
+        336,
+        233,
+        266
+      ]
+    ],
+    "332": [
+      [
+        "Bound one step",
+        334,
+        273,
+        309
+      ],
+      [
+        "Add the losses",
+        334,
+        318,
+        353
+      ],
+      [
+        "Price a factorial",
+        334,
+        579,
+        597
+      ],
+      [
+        "Compare the digit bound",
+        325,
+        224,
+        255
+      ],
+      [
+        "Check both levels",
+        334,
+        658,
+        696
+      ],
+      [
+        "Fix the submodule first",
+        334,
+        945,
+        975
+      ]
+    ],
+    "333": [
+      [
+        "Make the universal choice",
+        336,
+        81,
+        108
+      ],
+      [
+        "Test the shared endpoint",
+        336,
+        118,
+        128
+      ],
+      [
+        "Check every pairing",
+        336,
+        215,
+        224
+      ],
+      [
+        "Convert lengths",
+        336,
+        287,
+        329
+      ],
+      [
+        "Read the defect estimate",
+        336,
+        351,
+        370
+      ],
+      [
+        "Compare the exponents",
+        336,
+        379,
+        423
+      ],
+      [
+        "Check the tame cost",
+        336,
+        532,
+        553
+      ]
+    ],
+    "334": [
+      [
+        "Use sparse letters",
+        310,
+        371,
+        413
+      ],
+      [
+        "Allow any pattern",
+        310,
+        425,
+        450
+      ],
+      [
+        "Count or vanish",
+        310,
+        515,
+        545
+      ],
+      [
+        "Check the branch order",
+        310,
+        612,
+        647
+      ],
+      [
+        "Treat the level primes",
+        311,
+        487,
+        513
+      ],
+      [
+        "Return to the coefficient",
+        321,
+        318,
+        324
+      ],
+      [
+        "Return to the determinant",
+        322,
+        1246,
+        1259
+      ]
+    ]
+  },
+  "labParagraphs": [
+    2,
+    3,
+    2,
+    4,
+    3,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    3,
+    2,
+    2
+  ]
+}

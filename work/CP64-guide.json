@@ -1,0 +1,1300 @@
+{
+  "overview": [
+    [
+      "What happens to the period vector next?",
+      "Follow the two routes",
+      "\\phi\\mapsto\\#G\\,\\rho(e_0)\\rho(s)P\\phi",
+      "One route starts with the period on Y. The other begins on X and ends with a restriction. Both carry scale factors.",
+      "Can we discard the group order?",
+      "It has no effect on a subspace membership test over the complex numbers. It does affect a norm estimate.",
+      [
+        699,
+        698,
+        17,
+        711
+      ],
+      [
+        964
+      ]
+    ],
+    [
+      "Which pieces does the projection keep?",
+      "Check both prime groups",
+      "(\\forall w,\\ A_w)\\land(\\exists w,\\ P_w)",
+      "Every label must pass a local exclusion. Each prime group also needs a primitive witness.",
+      "Can the same witness cover both primes?",
+      "Each group is tested separately. One good group cannot compensate for the other.",
+      [
+        700,
+        713
+      ],
+      [
+        965
+      ]
+    ],
+    [
+      "How much does that test discard?",
+      "Measure the rejected share",
+      "\\operatorname{Re}[1-E]_1\\le f\\varepsilon+e^{-L}",
+      "The local failure cost grows with the number of places. Missing all primitive witnesses becomes less likely.",
+      "Is this a count of dimensions in every representation?",
+      "The estimate concerns the coefficient at the identity in the group algebra. Applying it requires a separate argument.",
+      [
+        701
+      ],
+      [
+        966
+      ]
+    ],
+    [
+      "How does a local failure erase a whole contribution?",
+      "Erase a hyperplane sum",
+      "H^{(w)}_{\\chi,l}e_0=0",
+      "A special character sum annihilates each retained tuple at the selected place.",
+      "Must every local operator be special?",
+      "A single factor suffices if it has the required functional and character.",
+      [
+        700
+      ],
+      [
+        967
+      ]
+    ],
+    [
+      "How can two chains of different ranks meet?",
+      "Count the extra coordinates",
+      "r_j-n_j=m-1-j",
+      "The string is empty one step before the end. At the last step X has an extra marked coordinate.",
+      "Why does the formula use signed subtraction?",
+      "The final difference is negative. Natural subtraction would return zero.",
+      [
+        700,
+        711,
+        713,
+        717
+      ],
+      [
+        968
+      ]
+    ],
+    [
+      "What must match when a block is inserted?",
+      "Insert a separated block",
+      "y_b=2c+l-1-2b",
+      "An omitted centre contributes signs on one side. Insert it and its contribution disappears.",
+      "Why double the entries?",
+      "A half-unit shift becomes a one-unit change. The parity correction can then be checked on integers.",
+      [
+        702
+      ],
+      [
+        969
+      ]
+    ],
+    [
+      "Why organize the insertions into two grids?",
+      "Track both grid sizes",
+      "r+z+i(t+z)+j(t-z)",
+      "On the diagonal the length changes cancel and the stem contributes one extra entry.",
+      "Is the rank difference enough to imply interlacing?",
+      "The threshold counts must also differ by zero or one at every integer.",
+      [
+        703
+      ],
+      [
+        970
+      ]
+    ],
+    [
+      "Why can one column list serve every X stage?",
+      "Read the weight by rows",
+      "\\mu_j(p)=e_j+\\sum_{p<h<n_j}c_h",
+      "The determinant exponent records full-height columns. Shorter columns contribute to the rows they reach.",
+      "Does a column of height p reach row p?",
+      "Rows start at zero. Height p ends at row p−1.",
+      [
+        704,
+        706
+      ],
+      [
+        971
+      ]
+    ],
+    [
+      "Which boxes disappear at the endpoint?",
+      "Shorten selected columns",
+      "c'_h=K_h+c_{h+1}-K_{h+1}",
+      "Kept columns stay in place. Every shortened column moves down one height class.",
+      "Why track the common shift too?",
+      "With one fewer row, its contribution to the sum of weights changes by one copy of the shift.",
+      [
+        704
+      ],
+      [
+        972
+      ]
+    ],
+    [
+      "How do boxes produce a restriction of functions?",
+      "Restrict the final form",
+      "B\\rho_X(g\\oplus z)=z^b\\rho_Y(g)B",
+      "The branching matrix converts values on the larger space into values on the smaller one, with a specified scalar factor.",
+      "Why does the proof need an integer matrix?",
+      "The same map must respect integral calculations as well as the complex representation law.",
+      [
+        711,
+        704
+      ],
+      [
+        973
+      ]
+    ],
+    [
+      "How does a theta lift become a matrix calculation?",
+      "Read the jet matrix",
+      "L_\\Phi\\phi(h)=\\int J_{g,h}\\phi(g)\\,dg",
+      "Selected Taylor coefficients give a matrix between weights. The level convention relates its class integral to the analytic lift.",
+      "May we divide by the proportionality factor?",
+      "The analytic comparison only supplies a scalar. Its nonvanishing would need proof.",
+      [
+        706,
+        709
+      ],
+      [
+        974
+      ]
+    ],
+    [
+      "When can all the integrals become finite sums?",
+      "Sum over intermediate classes",
+      "\\sum_c J_{m-1}(c)\\cdots J_0(c)\\phi(c_0)",
+      "Joint invariance allows the combined integrand to descend to class representatives.",
+      "Must each tensor be fixed separately?",
+      "The proof tests the weighted combination. Permuted terms may add to an invariant sum.",
+      [
+        707
+      ],
+      [
+        975
+      ]
+    ],
+    [
+      "What keeps the number of class tuples under control?",
+      "Encode a standard class",
+      "C_{\\rm std}\\le(1+2B^3)^{4fn^2}",
+      "The Gram matrix and one additional integral matrix determine a class. Short representatives bound both.",
+      "Do these counts already include finer levels?",
+      "This estimate is for the standard level. Refinements require index factors.",
+      [
+        707,
+        712
+      ],
+      [
+        976
+      ]
+    ],
+    [
+      "Which coefficients may multiply these matrices?",
+      "Combine coefficient lists",
+      "\\sum_x\\lvert\\sigma(r_x)\\rvert\\le B",
+      "Substituting one list into another multiplies the denominator allowances and the conditional absolute bounds.",
+      "Are denominators allowed at all primes?",
+      "After clearing the stated factor, every prime away from q must pass the integrality test.",
+      [
+        708
+      ],
+      [
+        977
+      ]
+    ],
+    [
+      "How do two lifts share one residue vector?",
+      "Share the last column",
+      "(RT)_{\\rm last,last}=R_{\\rm last,*}Te",
+      "Sorting by Te separates the tests on the two matrices and leaves one shared residue vector.",
+      "Is a character value an indicator?",
+      "The last-column indicator selects a vector. The second factor supplies its phase.",
+      [
+        705
+      ],
+      [
+        978
+      ]
+    ],
+    [
+      "Why do some intermediate vectors disappear?",
+      "Kill the missing components",
+      "F(\\psi-x\\psi)=0",
+      "A scalar fixing the test identifies the two evaluations. All remaining intermediate vectors lie in one orbit.",
+      "Does a single coordinate have to work everywhere?",
+      "At each place some coordinate must be nonzero. Different places can use different coordinates.",
+      [
+        691,
+        705,
+        714
+      ],
+      [
+        979
+      ]
+    ],
+    [
+      "How does the mirror test turn back into a direct one?",
+      "Move Up across a lift",
+      "U_{\\rm out}L\\phi=\\gamma L U_{\\rm in}\\phi",
+      "Two ways of evaluating the transformed mirror lift give a rule for commuting Up past a direct lift.",
+      "Is the cost γ a counting factor?",
+      "It comes from changing the marked lattice. Counting primitive columns contributes separately.",
+      [
+        705
+      ],
+      [
+        980
+      ]
+    ],
+    [
+      "Why does an early scale appear repeatedly?",
+      "Count repeated costs",
+      "\\gamma_l^{\\,p-\\lfloor l/2\\rfloor}",
+      "The multiplier at pair i contains the entire prefix of lift factors through stage 2i+1.",
+      "What happens with no pairs?",
+      "Both products are empty and the input is unchanged.",
+      [
+        705
+      ],
+      [
+        981
+      ]
+    ],
+    [
+      "Where does the shared residue come from in the actual data?",
+      "Scale the marked coordinates",
+      "T D_S,\\quad D_{P\\setminus S}R",
+      "The marked column and row carry the denominators on complementary parts of the selected places.",
+      "Why are the two sums indexed differently?",
+      "An identity of functions is proved before passing to tensors. It does not require pairing the summands one by one.",
+      [
+        711
+      ],
+      [
+        982
+      ]
+    ],
+    [
+      "What exactly is the composite lift?",
+      "Define the composite lift",
+      "{\\rm Res}\\circ L_{\\Psi_{\\rm glued}}",
+      "Use a weighted tensor of paired data, apply the successive lifts and restrict once at the end.",
+      "Do weak data relax coefficient integrality above N?",
+      "The relaxation concerns translations. The coefficient test still uses the twist norm.",
+      [
+        711
+      ],
+      [
+        983
+      ]
+    ],
+    [
+      "What travels along the Y route?",
+      "Move the first block",
+      "g'I=Ig",
+      "The old determinant cancels in the character ratio. The new diagonal block is what remains.",
+      "Why can the first block carry the input action?",
+      "A lift supported there has identity on the added diagonal blocks.",
+      [
+        713,
+        715
+      ],
+      [
+        984
+      ]
+    ],
+    [
+      "Which motions preserve the joined lattice?",
+      "Check the last row",
+      "\\iota(h)-1=R^* A R",
+      "The row congruence and its conjugate protect the two marked divisions, including the common corner.",
+      "Why is ordinary integrality insufficient?",
+      "An odd string introduces factors of π and its conjugate in the denominator of the changed basis.",
+      [
+        708,
+        716,
+        715
+      ],
+      [
+        985
+      ]
+    ],
+    [
+      "What would justify exchanging the two lifts?",
+      "Exchange two integrals",
+      "\\sum_i u_{oi}\\,{\\cal P}_{oi}=\\beta c_o",
+      "A matching identity on a spanning family of polynomial tests transports proportionality to the transposed lift.",
+      "Is the common multiplier known to be nonzero?",
+      "The exchange theorem asserts existence. Nonvanishing is an additional question.",
+      [
+        710
+      ],
+      [
+        986
+      ]
+    ],
+    [
+      "Why evaluate two adjacent steps together?",
+      "Split the two outer strings",
+      "(s,s-1,s-2)",
+      "The two outer middle vectors supply one hyperbolic plane. The last pair instead supplies the marked coordinate.",
+      "What happened to the missing plane in the final pair?",
+      "The last string is already empty. A single scaled vector supplies the extra X coordinate.",
+      [
+        717
+      ],
+      [
+        987
+      ]
+    ],
+    [
+      "What survives taking the zero term?",
+      "Find the surviving translations",
+      "L'=\\{w:\\exists b,\\ iw+kb\\in L\\}",
+      "A correction in the isotropic directions can make a retained vector integral. The finite relative index makes the resulting expansion finite.",
+      "Does the formula force every translated vacuum to survive?",
+      "The scalar in the general formula may be zero. The unshifted vacuum has its own nonvanishing proof.",
+      [
+        717
+      ],
+      [
+        988
+      ]
+    ],
+    [
+      "How do the two Y data become X data?",
+      "Invert on the image",
+      "A\\,{\\rm finEval}(F)=Z(F)",
+      "The zero term lies in the finite part, exactly the image on which the left inverse can be used in reverse.",
+      "Does a left inverse work in both directions?",
+      "Only on the image. An arbitrary vector outside it may lose a component.",
+      [
+        717
+      ],
+      [
+        989
+      ]
+    ],
+    [
+      "Why is a period a vector at all?",
+      "Represent the period",
+      "B(\\phi,y)=\\langle y,P_{g,t}\\phi\\rangle",
+      "Conjugate-linearity in the test puts the test in the first slot. Finite-dimensional duality supplies the vector.",
+      "Why did the series proof still choose g and t?",
+      "Representability holds for every permitted pair. Identifying the explicit series required a particular pair.",
+      [
+        717,
+        718,
+        699
+      ],
+      [
+        990
+      ]
+    ],
+    [
+      "What if the test has a different level?",
+      "Trace to the chosen level",
+      "[K:K\\cap J]\\int z\\,v",
+      "Summing translates produces a legal test. The index counts how many equal contributions arise in the ambient integral.",
+      "Must J be contained in K?",
+      "The cosets use the intersection. Finite relative index is the stated requirement.",
+      [
+        718
+      ],
+      [
+        991
+      ]
+    ]
+  ],
+  "links": {
+    "884": [
+      [
+        "Recall the period vector",
+        699,
+        730,
+        755
+      ],
+      [
+        "Locate the projection",
+        698,
+        125,
+        138
+      ],
+      [
+        "Use the translated vector",
+        17,
+        78,
+        107
+      ],
+      [
+        "Compare preimages",
+        17,
+        311,
+        331
+      ],
+      [
+        "Preview the other route",
+        711,
+        980,
+        996
+      ]
+    ],
+    "885": [
+      [
+        "Define primitive",
+        700,
+        49,
+        72
+      ],
+      [
+        "Read the two tests",
+        700,
+        113,
+        157
+      ],
+      [
+        "Assemble the families",
+        700,
+        341,
+        386
+      ],
+      [
+        "Check the projection",
+        700,
+        389,
+        408
+      ],
+      [
+        "Identify its image",
+        713,
+        281,
+        301
+      ]
+    ],
+    "886": [
+      [
+        "Cover forbidden labels",
+        701,
+        46,
+        90
+      ],
+      [
+        "Count primitive roots",
+        701,
+        101,
+        133
+      ],
+      [
+        "Bound both costs",
+        701,
+        137,
+        193
+      ],
+      [
+        "Pass to weights",
+        701,
+        204,
+        225
+      ],
+      [
+        "Estimate the complement",
+        701,
+        228,
+        274
+      ]
+    ],
+    "887": [
+      [
+        "Exclude the roots",
+        700,
+        122,
+        138
+      ],
+      [
+        "Verify the quantifier",
+        700,
+        361,
+        380
+      ],
+      [
+        "Kill the tensor",
+        700,
+        409,
+        427
+      ]
+    ],
+    "888": [
+      [
+        "Count the initial coordinates",
+        700,
+        247,
+        281
+      ],
+      [
+        "Check the last index",
+        711,
+        653,
+        667
+      ],
+      [
+        "Build the earlier spaces",
+        713,
+        178,
+        205
+      ],
+      [
+        "Separate the last grading",
+        717,
+        1144,
+        1179
+      ]
+    ],
+    "889": [
+      [
+        "Read the conventions",
+        702,
+        38,
+        100
+      ],
+      [
+        "Ensure disjointness",
+        702,
+        138,
+        182
+      ],
+      [
+        "Check parity and signs",
+        702,
+        250,
+        291
+      ],
+      [
+        "Treat both directions",
+        702,
+        292,
+        336
+      ]
+    ],
+    "890": [
+      [
+        "Read the indices",
+        703,
+        52,
+        105
+      ],
+      [
+        "Count signs and ranks",
+        703,
+        172,
+        200
+      ],
+      [
+        "Compare thresholds",
+        703,
+        345,
+        372
+      ],
+      [
+        "Select the centres",
+        703,
+        504,
+        537
+      ],
+      [
+        "Read the step conditions",
+        703,
+        920,
+        961
+      ],
+      [
+        "Reverse the pair",
+        703,
+        972,
+        991
+      ]
+    ],
+    "891": [
+      [
+        "Define the columns",
+        704,
+        53,
+        85
+      ],
+      [
+        "Locate possible heights",
+        704,
+        229,
+        279
+      ],
+      [
+        "Recover the diagram",
+        704,
+        291,
+        314
+      ],
+      [
+        "Recover each weight",
+        704,
+        343,
+        370
+      ],
+      [
+        "Check the lift condition",
+        706,
+        78,
+        83
+      ]
+    ],
+    "892": [
+      [
+        "Define the kept columns",
+        704,
+        71,
+        85
+      ],
+      [
+        "Compare rows",
+        704,
+        478,
+        508
+      ],
+      [
+        "Count the two sources",
+        704,
+        523,
+        548
+      ],
+      [
+        "Sum the exponent",
+        704,
+        617,
+        659
+      ]
+    ],
+    "893": [
+      [
+        "State the matrix properties",
+        711,
+        675,
+        696
+      ],
+      [
+        "Construct the map",
+        711,
+        701,
+        749
+      ],
+      [
+        "Border and restrict",
+        711,
+        771,
+        818
+      ],
+      [
+        "Read the exponent",
+        704,
+        562,
+        589
+      ]
+    ],
+    "894": [
+      [
+        "Read the kernel",
+        706,
+        133,
+        163
+      ],
+      [
+        "Integrate class values",
+        706,
+        184,
+        224
+      ],
+      [
+        "Select coefficients",
+        706,
+        324,
+        372
+      ],
+      [
+        "Build the jet map",
+        706,
+        374,
+        414
+      ],
+      [
+        "Compare lifts",
+        709,
+        193,
+        229
+      ],
+      [
+        "Check the scale hypothesis",
+        709,
+        284,
+        324
+      ]
+    ],
+    "895": [
+      [
+        "State joint invariance",
+        707,
+        136,
+        178
+      ],
+      [
+        "Compose the matrices",
+        707,
+        185,
+        224
+      ],
+      [
+        "Fix the last factor",
+        707,
+        225,
+        257
+      ],
+      [
+        "Return to the shorter chain",
+        707,
+        258,
+        278
+      ],
+      [
+        "Verify freeness",
+        707,
+        510,
+        547
+      ]
+    ],
+    "896": [
+      [
+        "Separate sizes and counts",
+        707,
+        284,
+        337
+      ],
+      [
+        "Bound the entries",
+        712,
+        40,
+        85
+      ],
+      [
+        "Identify a class",
+        712,
+        86,
+        121
+      ],
+      [
+        "Choose both records",
+        712,
+        122,
+        155
+      ],
+      [
+        "Count them",
+        712,
+        156,
+        190
+      ]
+    ],
+    "897": [
+      [
+        "Read coefficient conditions",
+        708,
+        97,
+        138
+      ],
+      [
+        "Define a combination",
+        708,
+        501,
+        540
+      ],
+      [
+        "Flatten nested sums",
+        708,
+        541,
+        578
+      ],
+      [
+        "Pass through a map",
+        708,
+        624,
+        652
+      ],
+      [
+        "Expand a residue operator",
+        708,
+        842,
+        907
+      ]
+    ],
+    "898": [
+      [
+        "Reduce at split places",
+        705,
+        50,
+        124
+      ],
+      [
+        "Extend by zero",
+        705,
+        228,
+        258
+      ],
+      [
+        "Factor the corner",
+        705,
+        259,
+        289
+      ],
+      [
+        "Read the lift law",
+        705,
+        291,
+        310
+      ]
+    ],
+    "899": [
+      [
+        "Recover a difference",
+        691,
+        772,
+        808
+      ],
+      [
+        "Remove zero components",
+        705,
+        592,
+        654
+      ],
+      [
+        "Count one orbit",
+        705,
+        777,
+        802
+      ],
+      [
+        "Check the scalar",
+        714,
+        89,
+        128
+      ],
+      [
+        "Extend to tensors",
+        714,
+        152,
+        200
+      ]
+    ],
+    "900": [
+      [
+        "Choose the matrix and Up",
+        705,
+        154,
+        203
+      ],
+      [
+        "Locate both hypotheses",
+        705,
+        296,
+        310
+      ],
+      [
+        "Read the target side",
+        705,
+        693,
+        736
+      ],
+      [
+        "Read the source side",
+        705,
+        737,
+        769
+      ]
+    ],
+    "901": [
+      [
+        "Resolve a double lift",
+        705,
+        808,
+        837
+      ],
+      [
+        "Move past a prefix",
+        705,
+        850,
+        873
+      ],
+      [
+        "Read the product",
+        705,
+        875,
+        905
+      ],
+      [
+        "Verify the induction",
+        705,
+        906,
+        936
+      ]
+    ],
+    "902": [
+      [
+        "Introduce the translations",
+        711,
+        92,
+        128
+      ],
+      [
+        "Check complementary support",
+        711,
+        381,
+        425
+      ],
+      [
+        "Compare function values",
+        711,
+        456,
+        502
+      ],
+      [
+        "Pass to tensors",
+        711,
+        522,
+        570
+      ],
+      [
+        "Join one pair",
+        711,
+        909,
+        921
+      ]
+    ],
+    "903": [
+      [
+        "Form the chain",
+        711,
+        867,
+        896
+      ],
+      [
+        "Compare the two tensors",
+        711,
+        922,
+        956
+      ],
+      [
+        "Read the assumptions",
+        711,
+        960,
+        972
+      ],
+      [
+        "Compare the weak version",
+        711,
+        986,
+        1010
+      ]
+    ],
+    "904": [
+      [
+        "Identify the spaces",
+        713,
+        244,
+        276
+      ],
+      [
+        "Move the point datum",
+        713,
+        399,
+        432
+      ],
+      [
+        "Match the parameters",
+        713,
+        810,
+        874
+      ],
+      [
+        "Define the step",
+        715,
+        82,
+        125
+      ],
+      [
+        "Multiply the characters",
+        715,
+        323,
+        357
+      ],
+      [
+        "Pass the action through",
+        715,
+        411,
+        456
+      ]
+    ],
+    "905": [
+      [
+        "Specify the lattice",
+        708,
+        78,
+        97
+      ],
+      [
+        "Check the Gram matrix",
+        708,
+        244,
+        315
+      ],
+      [
+        "Isolate the denominators",
+        716,
+        46,
+        88
+      ],
+      [
+        "Prove both level tests",
+        716,
+        95,
+        165
+      ],
+      [
+        "Determine the final character",
+        715,
+        357,
+        411
+      ]
+    ],
+    "906": [
+      [
+        "Identify the edge family",
+        710,
+        128,
+        185
+      ],
+      [
+        "Transpose the pairing",
+        710,
+        376,
+        435
+      ],
+      [
+        "Check integrability",
+        710,
+        512,
+        552
+      ],
+      [
+        "Exchange the integrations",
+        710,
+        581,
+        612
+      ],
+      [
+        "Read the spanning premise",
+        710,
+        620,
+        681
+      ],
+      [
+        "Finish by linearity",
+        710,
+        682,
+        741
+      ]
+    ],
+    "907": [
+      [
+        "Separate opposite grades",
+        717,
+        626,
+        694
+      ],
+      [
+        "State the compatibility",
+        717,
+        770,
+        820
+      ],
+      [
+        "Remove one plane",
+        717,
+        1030,
+        1076
+      ],
+      [
+        "Use the final vector",
+        717,
+        1082,
+        1128
+      ],
+      [
+        "Select each case",
+        717,
+        1144,
+        1180
+      ]
+    ],
+    "908": [
+      [
+        "Define the finite zero term",
+        717,
+        90,
+        128
+      ],
+      [
+        "Identify the lattice",
+        717,
+        265,
+        301
+      ],
+      [
+        "Prove nonvanishing",
+        717,
+        316,
+        368
+      ],
+      [
+        "Check the index",
+        717,
+        487,
+        550
+      ],
+      [
+        "Expand the vacuum",
+        717,
+        554,
+        602
+      ]
+    ],
+    "909": [
+      [
+        "Check the range condition",
+        717,
+        836,
+        873
+      ],
+      [
+        "Transport the zero term",
+        717,
+        929,
+        982
+      ],
+      [
+        "Read equivariance",
+        717,
+        988,
+        1026
+      ],
+      [
+        "Evaluate translated data",
+        717,
+        1167,
+        1199
+      ]
+    ],
+    "910": [
+      [
+        "Find the first grading",
+        717,
+        1140,
+        1157
+      ],
+      [
+        "Apply duality",
+        718,
+        36,
+        61
+      ],
+      [
+        "Check integrability",
+        718,
+        131,
+        153
+      ],
+      [
+        "Build the functional",
+        718,
+        155,
+        186
+      ],
+      [
+        "Define its vector",
+        718,
+        188,
+        214
+      ],
+      [
+        "Identify the chosen series",
+        699,
+        695,
+        727
+      ]
+    ],
+    "911": [
+      [
+        "Sum the translates",
+        718,
+        72,
+        101
+      ],
+      [
+        "Extract the index",
+        718,
+        102,
+        127
+      ],
+      [
+        "Build a valid test",
+        718,
+        215,
+        239
+      ],
+      [
+        "Recover the sum of periods",
+        718,
+        240,
+        259
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    2,
+    3,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    2,
+    1,
+    2,
+    2,
+    1,
+    1,
+    2,
+    1
+  ]
+}

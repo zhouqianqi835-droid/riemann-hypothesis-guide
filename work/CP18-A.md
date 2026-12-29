@@ -1,0 +1,317 @@
+## Lib/DiscreteSeries/Holomorphic/ModelFunction.lean | 1–698
+
+- 1–16. Import square integrability. Shift each weight on the positive block so both minor products in the model quotient have dominant weights. A sufficiently large upward jump connects this model to the discrete series.
+- 17–32. The central identities extract the value at one by circle averaging and by integration. Inverse conjugation gives uniqueness up to scale. The coefficient proof compares near one first.
+- 33–56. Fix finite indices and places. Holomorphy here includes an analytic extension with triangular covariance. The injective order puts positive indices first and dominance only compares like signs.
+- 57–73. For constant block weights a ≤ b put c = twice the sum of absolute weights. After shifting, positives dominate negatives. Adding b−a on positives then gives the constant b with the same shift.
+- 74–89. Use the positive principal minor to implement that addition. The constant weight contributes detᵇ. Both denominators are nonzero on the group, giving detᵇ divided by the minor to b−a. The model at one is one.
+- 90–109. Combine the placewise quotients into one fraction. Diagonal circle translation multiplies each weighted minor by its own character, so compare factors one place at a time.
+- 110–126. The character for the shifted numerator splits by exponent addition. Cancel the nonzero shift character to get the original weight. Prepare to prove dominance for the whole order.
+- 127–140. An ordered pair lies within a block or crosses from positive to negative. In the latter case twice the absolute sum covers the difference. This proves full dominance for both shifted weight and shift.
+- 141–159. Apply imported holomorphy of weighted minors separately to the two products with unrestricted blocks. Take the quotient of their extensions.
+- 160–177. At hb each extension evaluates by triangular covariance. Invertibility of the triangular diagonal and nonvanishing of the positive group minor make the denominator nonzero, so division preserves analyticity there.
+- 178–195. Split the numerator character and recover the required quotient law. The next mean uses a common rotation with diagonal entries s raised to the order and inverse character for every place.
+- 196–211. Multiply F by the denominator so its weight is globally dominant. Use the imported weighted minor mean with trivial block restriction and auxiliary factor one. The denominator at identity contributes one.
+- 212–232. Rotation of that denominator contributes its shift character. Cancel against the shifted inverse character, bring the constant denominator inside the integral and use nonvanishing to obtain model times F(1).
+- 233–249. Reproduction assumes integrability of F times the conjugate model. Pull F(1) and the real inclusion through the target integral. Average by measurable left rotations preserving Haar measure.
+- 250–262. Conjugation of each circle factor in the model's rotation law gives its inverse. Take the constant conjugate model outside the inner mean, apply the previous formula and multiply to obtain squared norm.
+- 263–277. If inversion of F gives its conjugate, conjugate the right torus action at the inverse point to obtain left covariance by inverse torus elements.
+- 278–296. The weighted rotated integrand is now constant F(h). Normalization and the mean identify F everywhere with F(1) times the model. Switch to doubled parameters.
+- 297–311. Define corner support by row sign s and column sign −s. With positives first, the s = 1 case is upper right.
+- 312–333. In each triple product a wrong sign kills a diagonal-block factor or the middle corner entry. Thus corner support survives block factors, in particular compact conjugation of x−1 since adjoint equals inverse.
+- 334–349. When the row sign comes first, x has diagonal one and vanishes below the diagonal. Injectivity gives determinant one, and all diagonal characters are trivial.
+- 350–367. A block diagonal Borel matrix stays Borel if the new within-block strict comparisons already held. Next seek a near-identity lower times upper decomposition allowing ties.
+- 368–383. Use the real restriction L of the within-block strictly lower mask. It has the specified support, puts 1+LZ in the block algebra and is idempotent under masking.
+- 384–398. Apply the imported Borel chart for addition to one. Its value zero and continuity there keep both 1+Lψ and 1+(1−L)ψ in the prescribed neighbourhood while the chart supplies their product and upper invertibility.
+- 399–417. For arbitrary matrices choose a neighbourhood where the diagonal-block part lies in P with nonzero determinant. Apply the factorization with constant signs and the two-level order −ε.
+- 418–437. The lower mask selects the lower left corner. Subtract the diagonal part a from the upper factor b to leave only the upper right. Thus a⁻¹b−1 has that support and g=(1+z)a(a⁻¹b).
+- 438–452. With full dominance and invertible middle matrix, successive right Borel and left opposite Borel formulas multiply weighted minors by both diagonal characters.
+- 453–469. Apply this to the shifted numerator and denominator for a block-dominant weight. Addition of exponents splits each shifted character on nonzero diagonals.
+- 470–487. Cancel only the shift characters, nonzero by triangular invertibility. At group points analyticity of the quotient for any weight follows separately from the nonzero positive principal minor.
+- 488–505. To continue local agreement globally, use an imported real analytic path from one to each group point. Restrict the complex analytic functions to real scalars and compose along the path.
+- 506–521. Continuity transfers local equality to path times near zero. Analytic uniqueness reaches time one. A gap and strict decrease of the parameter within blocks imply weak dominance of its lowest K-type there.
+- 522–538. Assume positive parameters lie below negative ones. For the integral based at one it suffices to keep the denominator fixed for every compact conjugation. Its weight is dominant for order l.
+- 539–554. Conjugation preserves corner support, giving Borel factors for −l on the left and l on the right. Split the conjugated product, apply the two-sided minor law and discard both trivial characters.
+- 555–572. For block diagonal a near one use the accretive neighbourhood for the lower and upper factorization. Inside a block strict parameter decrease and injective order imply the converse ordering too.
+- 573–590. The lower factor is invertible by accretivity. Transfer triangularity within blocks to orders l and −l. The imported integral transformation and model transformation give identical characters and share value one at identity.
+- 591–608. To identify the coefficient globally use analytic continuation. Restrict to group points near one where accretivity holds and the block middle factor also lies in the preceding equality neighbourhood.
+- 609–629. Write g=x′ax. The local coefficient is the integral based at one. Drop corner factors in the integral, replace the diagonal value by the model and restore the corners with trivial characters for −o and o.
+- 630–647. For nonempty size n require γ strictly above 500n³+A+n+1, dominance within signs and a jump of at least γ. Set l=2w+twoRho(−o) for all pairs.
+- 648–666. Expand l as twice w plus the number later minus the number earlier. The correction enforces strict decrease within blocks and costs at most 2n across signs, leaving a jump ≥2(γ−n).
+- 667–680. These inequalities ensure injectivity, positive entries below negative ones by sign block, and the doubled required distance. The two counts sum to n−1, giving the required parity.
+- 681–698. In twice the lowest K-type, the noncompact root sum enters positively and the compact one negatively. Compare each pair using the two order laws to cancel the rank correction. The type is w, yielding the claimed coefficient.
+## Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean | 1–621
+
+- 1–17. The first minimum is truncated at one. A peak strictly beats half the norm supremum. The stated target bounds the first minimum at every peak by an inverse square root in weight and level.
+- 18–34. A too short vector supplies an isotropic direction and a period. Shift the complex parameter so identity occurs at i. Triangular covariance and decay at infinity permit a Schwarz estimate.
+- 35–55. Coordinates use the inverse point of the Hermitian space. Rapid forms include rational and level invariance. The argument adapts the half-supremum formulation to bounded forms.
+- 56–75. Maximize sign times weight over nonempty indices. Take the positive maximum weight plus one or the negative minimum weight according to the maximizing sign. Gap one separates them. Injectivity makes the next integer cutoff add just one term.
+- 76–89. Expand the Gram matrix for M=1−t vv*J. Isotropy kills the quadratic term and the linear correction has coefficient −2 Re t.
+- 90–108. For signed squared components x assume positivity of all p(a)=1−τ times the prefix sum with τ=2 Re t. Advancing past k subtracts τx(k).
+- 109–126. Build c upper triangular with diagonal exp(−L/2) for consecutive log increments L. Its determinant is nonzero. Summing column entries against v*J recovers the auxiliary row β by the prefix formula.
+- 127–143. Rewrite the Gram matrix for Mc as c*J(c−τvβ). Hermitian symmetry reduces to ordered entries where both triangular factors allow only the column index to contribute.
+- 144–161. The diagonal product equals one after removing the sign by the recurrence and exponent identities. Other terms vanish by the triangular masks. Take h=Mc and b=c⁻¹ with diagonal exp(L/2).
+- 162–179. For zero-sum L having the prescribed signs use the separating integer as a common weight bound with a saving of one on positives. Summation leaves at most minus the positive-block sum of L.
+- 180–196. For opposite signs use −B on positive indices and B on negatives. The common B term again cancels, leaving −2B times the positive-block sum.
+- 197–219. Every ordered prefix sum of signed x is nonnegative since once a negative appears the complement is nonpositive. Bound above by total absolute sum and split by the sign of τ to obtain positive p.
+- 220–235. Telescope log increments over an initial segment by removing its last index. The smaller segment consists exactly of its predecessors, so the two intermediate log terms cancel.
+- 236–253. Multiplication by a scalar preserves the sign test for log differences of positives by monotonicity in each scalar-sign case. Set up the character estimate with weight bound B ≥ 2 and gap one.
+- 254–277. Put y−η=1−Re(t)‖v‖² for y>1 and 0<η≤1/2. Signed squares sum to zero by isotropy. The parameters give τ∑|x|<1, so all pivots are positive and factorization applies.
+- 278–292. Log increments total zero. The positive block is initial and contributes half the unsigned squared length to the signed sum there, so its log increments total log(y−η).
+- 293–309. Bound log y by log(y−η)+2η. When τ≤0 use the gap estimate, otherwise the bounded-weight estimate, since the signed pivot change equals −τ times the squared component.
+- 310–325. Exponentiation gives character norm ≤ exp(2Bη)/√y. Isotropy also removes the cross term in a product of two transvections on the same vector, adding their parameters.
+- 326–344. For imaginary a take t=a(z−i) and η=Im(a)‖v‖². Then y=1+Im(z)η is greater than one on the upper half plane, yielding the required decaying bound.
+- 345–359. For a periodic holomorphic function vanishing at imaginary infinity, the cusp function on the unit disk takes zero at the origin. The global bound M controls its distance from that value.
+- 360–375. The disk Schwarz estimate at q(i) gives M exp(−2π). Define a peak by bounded range of norms and strict inequality over half the supremum.
+- 376–390. Supremum comparison bounds every norm by twice the peak norm and shows the latter is positive. Increasing the norm preserves being a peak.
+- 391–409. A bounded nonzero function has positive supremum. Approximate it beyond half to obtain a peak without compactness. Rapid decay supplies the bound for rapid forms.
+- 410–421. Each factor cᵢ/√(1+Im(z)ηᵢ) tends to zero for positive ηᵢ. Nonempty finite indexing ensures the product also tends to zero.
+- 422–447. Assume a holomorphic real-group function bounded by C>0 and invariant on the left under the indicated simultaneous imaginary transvections. Gap one, sizes ≤A, A≥2, positive η and A∑η≤1 are needed.
+- 448–466. At shifted parameter ζ each local matrix x satisfies x(ζ+1)=t x(ζ). The total size bound gives each η≤1/2, so choose a unitary and triangular factor at each upper half-plane point and place.
+- 467–481. Compose the analytic extension with x. At i this is F(1). At general z triangular covariance bounds the norm by C times the product of local estimates.
+- 482–498. Dropping denominators gives C exp(2), while retaining them gives vanishing at infinity. For periodicity reuse the factorization at z with unitary part multiplied by t. Outside the half plane the default projection agrees at both arguments.
+- 499–515. Analyticity follows from composing the extension with the explicit parameter map without differentiating chosen factors. Apply Schwarz to get C exp(2−2π). Next relate an adelic transvection to rational points.
+- 516–534. Conjugation by the space point turns the coordinate expression into the rational matrix 1−p yy*J. For integral finite vector entries their products with conjugates remain integral.
+- 535–546. At finite places the form is identity, making each correction to an identity entry p times an integral element. This proves both standard level membership and principal congruence.
+- 547–565. The peak theorem requires left rational and right principal-level invariance, adelic holomorphy with gap one and entries bounded by A≥2, and anti-self-conjugate p with embedded imaginary parts in (0,A′], A′≥1.
+- 566–584. The supremum is positive and the desired inverse square root is at most one. A shorter nonzero lattice vector is isotropic by the imported small-pairing result, and its total squared archimedean length is below 1/(AA′).
+- 585–600. Anti-self-conjugacy and isotropy give a unitary transvection t. In moved coordinates gtg⁻¹ is rational and the finite part has level p. Removing these factors on opposite sides proves invariance of the translated function under t at infinity.
+- 601–621. Each embedding gives an imaginary parameter and isotropic nonzero vector, hence positive local size. Sum using the length and A′ bounds. Apply the analytic estimate to get at most C exp(−1)<C/2, contradicting the peak.
+## New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean | 1–1054
+
+- 1–15. Combine the model, peak and exchange inputs. Rapid decay makes separated theta sums close to their zero term. Coefficient estimates then control an average over peaks.
+- 16–30. The estimates connect first minima on Hom spaces to approximation by a finite datum, then turn vanishing weighted integrals into smallness of the reference function at one.
+- 31–50. Fock inner product conjugates its first entry. Rational coordinates use the inverse space point, and real Fock coordinates additionally scale by √(2π Im τ(j)). The archimedean group is a product over places.
+- 51–67. Set up homogeneous complex polynomial vectors and the real Heisenberg and Weil actions. Decay in displacement must allow polynomial dependence on the acting matrix.
+- 68–79. The triangle inequality for y=(σx+y)−σx, operator norm bound and ‖σ‖≥1 bound ‖y‖² by 2‖σ‖² times the sum of both squared lengths.
+- 80–98. With nonempty coordinates, real homogeneity degree d, A≥d+dimension and y nonzero, seek inverse power 2n decay relative to self-pairing for arbitrary natural n.
+- 99–113. Dilate by c=√(1+n/A). Homogeneity absorbs the polynomial change and separates an exponential denominator. The rescaled squared norm G is integrable and x↦σx+y preserves normalized volume.
+- 114–125. Undo the dilation with real Jacobian c to twice the complex dimension and scalar factor c²ᵈ. Their product is bounded by exp n using the choice of A.
+- 126–143. For the sum e of Gaussian exponents use the two-length inequality to bound the reciprocal exponential power by K. Twice the product of the remaining norms is bounded by the sum of their squares.
+- 144–158. Vacuum reproduction removes phases from the integrand norm. Move the Heisenberg action to the first slot with displacement −y and expand the Weil vector as an integral of translated vacua times the multiplier.
+- 159–174. The two copies of G have equal integral. Apply the multiplier bound and cancel exp n against K, leaving ‖σ‖ to dimension+2n, self-pairing, (4(A+n))ⁿ and inverse displacement to 2n.
+- 175–192. For sparse sums use first minima truncated at one and move each space point. The modular kernel also takes two characters, a residue function and a polynomial.
+- 193–210. For nonempty source and target and nonzero natural N in the different, the desired Hom lower bound divides the product of minima by the short basis constant and both ranks. It respects truncation.
+- 211–227. Choose the imported short source basis. The Hom vector matrix in adelic coordinates acts compatibly, is integral at finite places and has operator norm bounded by the rank product times archimedean length. Some column image is nonzero by invertibility.
+- 228–244. That image belongs to the target lattice. Bound its length from below by the target minimum and above by the operator estimate times the short basis bound. Rearrange with positive source minimum. Introduce trace-character data.
+- 245–260. For equal finite trace characters on both sides the translated pairing splits into a lifted character, real Fock coefficient and finite vacuum factor supported where α⁻¹ times the finite part is integral.
+- 261–278. Lift the transposed test matrix integrally so trace becomes a dot product. Realize its character by translating the finite vacuum. Commuting translations and cancelling the common unitary translate leaves a squared bicharacter phase.
+- 279–294. On integral finite coordinates compute the phase via the self-dual additive character and recover the lifted trace character. Else the vacuum factor is zero.
+- 295–315. The placewise Hom action assembles by a contractive star homomorphism. Bound each Kronecker block by the product of its two operator norms, then by the product of maxima.
+- 316–331. Suppose cy lies in the lattice with c and y nonzero, m>0 and m|τ(c)| bounded by local scale times minimum. Multiply m by the minimum and compare to the length of m times the coordinates of cy.
+- 332–342. At each place use the assumed bound to compare against minimum times the scaled Fock coordinates of y. Sum via the Euclidean norm and cancel the positive minimum.
+- 343–358. Apply the same argument to y−z for distinct points with cy and cz in the lattice. Fock coordinates subtract linearly, giving separation m.
+- 359–377. Restrict to nonzero y with cy in the lattice. For q strictly larger than the complex coordinate count the target is summable inverse powers 2q with sum ≤(5/m)²ᑫ.
+- 378–390. Distance from zero and pairwise separation have both been proved. Twice q exceeds the real dimension by at least two, so the imported packing estimate supplies summability and bound.
+- 391–407. Average equal-character pairings after moving both data by p. The expected surviving term at a rational vector uses its coordinates at the moved point, the real coefficient and a finite unit phase.
+- 408–425. The exact condition for retaining the term is integrality after division by α and zero reduction modulo the ideal. Projection to the places of the modulus preserves reduction on integral entries.
+- 426–440. Move the Weil action across the pairing, conjugate the translation and apply the previous factorization. Primitive trace-character orthogonality selects the zero residue matrix. Off integral support the vacuum vanishes.
+- 441–460. Weight the character average by conjugate kernels at (g,h). At real translates the result equals the average of theta products with the first vector transformed by the twisted real pair action.
+- 461–482. The two common adelic character factors cancel by unit norm. Character weights identify the real action on the integrated datum. Bilinearity expands the kernel of the expectation with division by the matrix count.
+- 483–499. For the approximation assume cα clears every integral vector reducing to zero, and m satisfies the scale bound for the moved Hom space. Use q above complex dimension and homogeneous Q.
+- 500–517. One residue function must work simultaneously for all real translates. Error is proportional to the self-pairing norm, each operator maximum to 3q and (100(d+2q)/m²)ᑫ.
+- 518–533. Choose the conjugate-weighted mean before the translates. Identify the moved Hom with Hom of moved spaces by Kronecker multiplication. Apply packing on the nonzero c-scaled lattice condition.
+- 534–545. Set w to the real transform of v. The imported theta product expansion averaged over finite t gives a converging sum of averaged translated data pairings equal to the mean.
+- 546–562. Apply trace orthogonality. Nonzero terms require zero reduction and integrality, hence lattice membership after scaling by c. Removing the term at zero gives the difference as a sum on the separated set.
+- 563–576. Ignore unit phases in the norm. Apply Fock decay with A=d+dimension, n=q and displacement bounded below by m. At zero the character is trivial, giving the exact reference pairing.
+- 577–592. Sum using the inverse-power majorant. Increase dimension to q using matrix norm ≥1, bound by the pair maxima and combine 4 with 5² to obtain 100.
+- 593–609. Begin isolation with two dominant large-gap weights. The upper size bound 5b concerns the weight defining the squared reference integral. Plain integrability of the other model requires no such bound.
+- 610–629. Nonempty rank gives local group norm ≥1. Choosing any infinite place gives the same lower bound for the maximum.
+- 630–648. For n≤t and L≤10b+t, admissibility bounds 2000(n+L+1)⁶ by b⁷. Enlarge rank exponents to t and absorb 8 into the power of two, obtaining B=2^(13t³)b^(14t²).
+- 649–666. Since b≥2²⁵ and t≥14, the product 2^(6n*) Bᶠ is at most b^n* for n*=2ft³. Register holomorphic continuity.
+- 667–680. Nonempty places and rank at most t yield 2n³≤n*. Positive rank gives the strict integrability threshold 8n²<10n³.
+- 681–695. Gap 300n* exceeds 500n³+8n*+n+1. The model theorem identifies each factor with the coefficient of 2v+twoRho(−o) and supplies large gap with allowance 8n*.
+- 696–714. For |v|≤5b bound each doubled parameter by L=2⌊5b⌋+n using the root-count bound.
+- 715–733. L≤10b+t. Apply the imported tail integral estimate at exponent 10n³ and the bound B. Next allow an extra factor of the maximum norm to 6n*.
+- 734–753. At a maximizing place take 6n* extra powers in coefficient decay, using the large gap at every place. The nonzero maximum cancels that extra denominator leaving 2^(6n*).
+- 754–770. Holomorphy gives continuity. A product of integrable local inverse norm powers times the previous constant dominates the weighted norm and proves integrability.
+- 771–787. Factor the integral of the squared model norm by places. With coefficient identification, the formal degree definition gives the reciprocal of the product of formal degrees.
+- 788–804. Large gap ensures positive formal degree at each place, so the reciprocal product is positive. Prepare to compare the weighted integral for u′ with this squared integral for u.
+- 805–822. Extract positivity and integrability separately under the two sets of dominance and gap hypotheses. Construct parameters from u, whose sizes are controlled.
+- 823–836. Build each tail using the formal degree for u. Its integral is bounded by B. Multiplying the tails by I=∫|mᵤ|² cancels their degree factors and leaves the majorant for u′ after including 2^(6n*).
+- 837–847. Integrate that product, bound each nonnegative local integral and use admissibility to reduce 2^(6n*)Bᶠ I to b^n* I.
+- 848–864. For continuous A bounded by C times the maximum norm to 6n*, seek integrability of A mᵤ′ and absolute integral bound C b^n* I.
+- 865–879. Evaluate at identity to see C≥0. Use continuity for measurability and dominate by C times the preceding weighted norm to get both conclusions.
+- 880–893. The power of the maximum norm is at least one, so its removal gives plain model integrability without a weight size assumption.
+- 894–912. Assume continuous W,K,K′, |W|≤M and equal error envelopes δ times the norm power relative to K₀. Require orthogonality using K′ and integrability for K.
+- 913–931. Bound W(K−K′) by twice the envelope times M and apply the growth estimate. Subtract this integrable difference from the K integrand to use K′ orthogonality. The integral costs at most 2δM b^n* I.
+- 932–948. For holomorphic f take a family W with circle mean conjugate of mᵤc for c≠0. Require joint integrability of fW and a bound B on the integrals of integrable slices.
+- 949–965. The mean and nonzero c give integrability of f times the conjugate model. Reproduction evaluates its integral. Fubini and almost everywhere slice control on the probability circle bound I|f(1)||c| by B.
+- 966–980. In the isolation theorem F has a peak z and adelic holomorphy. Every peak must admit a holomorphic kernel approximating one common bounded K₀ with the specified orthogonality.
+- 981–997. The approximants have weight u−u′ and error δ times the norm power. Target (4b^n*+1)δ at one by fixing one approximant through the averaging argument.
+- 998–1008. I is positive. Right rotation of z changes F only by a character, preserving peak status. Choose a kernel K(θ) at every rotated peak.
+- 1009–1023. Let W be the conjugate rotated translate with its character removed. The extra constant phase preserves the vanishing integral. The circle formula gives mean conjugate of mᵤ F(z).
+- 1024–1040. W is bounded by twice the peak norm. The fixed K(0) has growth constant C+δ, giving joint integrability against model and W. Comparing with K(θ) bounds each integrable slice without joint measurability of the chosen kernels.
+- 1041–1054. The fixed product has weight u and value K(0)(1) at identity. Reproduce and cancel positive I and nonzero peak norm. This gives 4δ b^n* for that value, plus δ to reach K₀(1).
+## New/OneLift/ComparisonOperator/ProductsSpan.lean | 1–911
+
+- 1–18. Import ComplexPlace, the kernel estimates and ThreeExchanges. Detection concerns good forms at principal level in the idempotent image. Orthogonality is tested using all choices and the complementary kernel.
+- 19–32. Reproduce carrier integrals as choice combinations, transfer vanishing to real integrals, approximate a fixed reference at peaks and apply isolation. The construction of the approximants can precede the orthogonality argument.
+- 33–53. Sparse approximation needs product of minima ≥b⁻¹³. The carrier and target have different peak thresholds. Choice functions have the weight of the conjugate target minus kernel weight.
+- 54–75. The intended injectivity uses finite choices. Set S of signature (2m,m), padded W obtained from Wⱼ and two definite summands, and a further definite block of rank 6m+1.
+- 76–100. Split row selections between original and padding indices. Index inequalities prove injectivity within each minor and correct signs for the m negative and 2m positive selections.
+- 101–111. State uniform sparse approximation at modulus ϖ². Real homogeneity degree at most b√b and ranks ≤t allow the preceding error estimate to be specialized.
+- 112–124. For nonempty ranks and given character weights a single datum controls every pair of real translates with factor b^(−20n*) times the product of maxima to 6n* and the coefficient norm at identity.
+- 125–140. Set c=q₁/piM². Zero reduction makes z divisible by piM². Cancel the mapped nonzero denominator and use integrality of q₁α to clear αz.
+- 141–155. The modulus norm identity gives |Φc|=q₁/M. Apply the Hom lower bound with conductor in the different and enlarge both ranks to t. Admissible scales give separation b⁶.
+- 156–170. The complex dimension is less than q=2n*. The base of the error power is ≤b⁻¹⁰ by the degree bound. Apply the kernel estimate, identify the self-pairing at identity and collect powers.
+- 171–187. Every variable in the padded polynomial has matching row and column signs, hence positive Hom sign. Extending a real group point by identity adds no operator norm since the maximum is already ≥1.
+- 188–204. Seek a nonzero identity coefficient and global bound for arbitrary character weights. Realize the untwisted action isometrically with Fock pairing an inner product.
+- 205–216. Distinct rows and columns make every minor nonzero and hence the identity self-pairing nonzero. Remove phases of norm one and use Cauchy–Schwarz and isometry for the uniform bound.
+- 217–235. Count degree at each place by minor sizes times multiplicities. The positive column total is bounded by the determinant index count. Apply the index inequality for a bound 2m·5b per place.
+- 236–248. Sum the place bounds using admissibility to get b√b. Each determinant scales with its size by expansion, giving the claimed real homogeneity for the product.
+- 249–265. Set the flat weight to (−Δ′,6m+1). For μ the determinant index count, the carrier character m−μ shifts the holomorphic coefficient weight to (Δ′,μ+r+2m).
+- 266–283. The conjugated factor has weight (0,μ+r+11m+1) since first-factor rank is r+9m+1. The coefficient at second argument one factors through both models.
+- 284–305. The padded space has m negatives. Sum positive column counts into ν and take κ=μ+first-factor rank+m. Substitution for each full sign-column minor scales by the corresponding principal minor, giving exponents ν and κ.
+- 306–324. Check the holomorphic weight using −ν+μ and the padded rank, and the antiholomorphic weight using κ+m. Apply the imported coefficient identity with sign support and substitution law.
+- 325–347. Block constancy gives dominance in any order. The half-gap bound implies gaps 300n* for flat and antiholomorphic weights. The determinant index estimate bounds the latter’s entries by 5b.
+- 348–365. Rewrite the carrier character weight as m−μ with trivial tame part. Next require carrier rapidity at every level and holomorphy of weight (0,3m).
+- 366–383. Imported nonvanishing and rapid decay give a carrier peak. Gap one, size 5b, rational invariance and level √(−d) with positive imaginary part ≤√b give minimum at least 1/√(5b√b).
+- 384–400. Padding adds j negative and 3m−j positive definite coordinates. Each definite minimum is at least one. The lower bound by the lesser summand minimum preserves the truncated original bound.
+- 401–415. Step one assumes flat-model integrability and rapid carrier. The integral over S with a padded kernel and flat model should equal a combination of choice functions indexed by additive matrices, classes and determinant rows.
+- 416–430. For fixed carrier point and residue function the same coefficients work at every Wⱼ point. Reproduce using the additional definite block then combine the kernels by direct sum.
+- 431–443. Flat rank 6m+1 exceeds twice the carrier rank, allowing an embedding. Use the inclusion matrix indicator δ and paired determinants formed from short rows in each class.
+- 444–456. Define padded, flat and summed-space kernels. The summed polynomial renames rows into separate blocks and multiplies the two polynomials. Pairing this kernel with the carrier is the choice function.
+- 457–473. Use the nonzero holomorphic minor power and invertible short row matrices to span translates. Imported reproduction at level piM² supplies coefficients for every rapid input at that level.
+- 474–485. Primitive finite Fourier expansion expresses the product of Ψ and δ on the two row blocks as a sum of trace characters. Direct-sum factorization and linearity give the corresponding kernel expansion.
+- 486–498. Carrier times either padded or summed kernel is rapid at the specified level. Integrate the finite character expansion to obtain the pairing with each flat kernel as a combination of choices.
+- 499–514. Coefficients multiply the row reproduction and Fourier coefficients. Reindex the double sum and apply reproduction to the carrier times padded kernel. Record b^(−20n*)b^n*=b^(−19n*).
+- 515–528. Use the two minimum thresholds 1/√(5b√b) and 1/√(5b²⁴). Padding preserves the latter and admissibility makes the product at least b⁻¹³.
+- 529–548. Carrier and padded ranks 3m and r+3m fit within t. For a holomorphic f of carrier weight and integrable product plan to evaluate the coefficient integral by reproduction.
+- 549–564. At second argument identity with character weight m−μ the desired value is the squared integral for the antiholomorphic weight times f(1) times the coefficient at both identities.
+- 565–581. Verify dominance of the three models. The third weight equals carrier plus flat plus second weight entrywise. A singleton linear combination absorbs the constant coefficient into the second model.
+- 582–592. Multiply holomorphic factors to obtain the third weight. Factor the integral against the conjugate third model, transport integrability and reproduce using model normalization.
+- 593–610. Choose a single bounded F₀ with nonzero identity value before varying g. Only the choice coefficients may vary with g, and they work for all real h with relative error 2b^(−19n*) times the growth power.
+- 611–624. Imported carrier properties use even m and tameness. Fix a carrier peak g₁ satisfying its minimum bound and the coefficient cP with nonzero identity value and global bound B.
+- 625–640. Define F₀ by integrating translated carrier times cP at the extended h times the flat model. The third model gives J>0. A continuous input with growth constant c costs at most 2|φ(g₁)|c b^n*J by the carrier peak and weighted comparison.
+- 641–652. Apply the bound to cP for uniform integrability and bounded values. Reproduction gives F₀(1)=Jφ(g₁)cP(1,1), nonzero by positivity, peak and coefficient results.
+- 653–668. For each eligible g obtain the uniformly approximating kernel from rank, homogeneity, characters and product of minima. Use flat integrability to turn its integral into a choice combination.
+- 669–682. Apply the growth estimate to the difference of kernel and coefficient with real W input fixed. Compatibility of extension with multiplication and integrability of both difference and reference identify the integral difference.
+- 683–698. The extension adds no norm. Replace J times the carrier and coefficient norms by |F₀(1)| and subtract one power of b^n* from the saving to get the desired estimate.
+- 699–716. Begin separation by pairing with class-indexed Weyl vectors for the negative columns. Conjugating the supplied vector in each class gives conjugate-linearity.
+- 717–728. The pairing is a finite sum of standard kernels at class representatives with inclusion matrix indicator and negative-letter polynomial. Its second character exponent is m/2−j.
+- 729–746. To prove holomorphy of conjugate good forms, use injectivity of the trivial single lift L. The finite-dimensional endomorphism L*L is then onto. Express F by normalized descent from a lifted principal form.
+- 747–765. Imported joint harmonics give a holomorphic highest vector. Equivariance extends this to every polynomial vector. The conjugated descent is a finite linear combination of the resulting holomorphic theta functions.
+- 766–777. Given vanishing against all choices and all class vectors and integrable kernel model, seek real-group vanishing for every translate and every choice combination.
+- 778–795. The formal hypotheses use the quotient measure on Wⱼ. Each product F times a choice is rapid of level piM². The complementary rank exceeds twice r by the admissible rank inequalities.
+- 796–814. Reproduce on Wⱼ with the definite second factor. The highest negative-letter vector is nonzero and holomorphic. Equivariance puts its translates in the span of letter polynomials from the nabla basis.
+- 815–830. Apply reproduction to the rapid linear combination. For each basis kernel choose v mapping to its polynomial and use ζ supported at the chosen class with value conjugate v, so the pairing restores v.
+- 831–843. Every single pairing therefore vanishes. Rapid decay after multiplying by the modular kernel justifies termwise integration of the combination, giving zero.
+- 844–860. The final products theorem quantifies over all choices and class assignments, and concludes F=0 in good forms from those quotient integral identities.
+- 861–878. Fix the common F₀. Suppose the conjugate form is nonzero. It has rapid level M√(−d) via divisibility and conjugation. The large gap implies gap one.
+- 879–892. Apply the peak bound with size 5b and imaginary level bound b²³ to every peak of the conjugate. Obtain at least one peak by rapidity and invoke isolation with both weight estimates.
+- 893–907. At each peak choose the approximating combination, holomorphic of difference weight. Double conjugation restores F in the vanishing integral. With B=b^n*>10 and X=|F₀(1)|>0 isolation gives B¹⁹ X≤2(4B+1)X, impossible since 2(4B+1)<B²≤B¹⁹.
+- 908–911. Close the separation section and data namespace after detecting the good form by the full family.
+## New/OneLift/ComparisonOperator/GluedForms.lean | 1–634
+
+- 1–16. Import the glued lattice construction. The split definite space has first block N, second block m with r marked indices, and a indexing the refined conditions imposed on N.
+- 17–31. The original datum asks for inclusion modulo ϖ, whereas product data use ϖ². Matched columns plus a kernel lattice in the first block and ϖ times the second lattice connect the two. Use the integral scaled inverse ϖγ⁻¹.
+- 32–48. The descent formula separates two kernels and the gauge bound measures cost at the changed lattice. Level modulus includes twist product Q by default. Lifts are supported over the modulus and conjugates.
+- 49–65. Recall inclusion matrices, polynomial and modular kernel inputs and the Weyl coordinate indexing by column counts. Begin the descent calculation.
+- 66–86. Adjointness reads slices of lifts through descent. On the translated class, the scaled inverse gives the new support and twist characters supply the nonzero values there.
+- 87–96. Scalar multiplication in the input scales the first kernel class sum by the same scalar via linearity of the kernel and class summation.
+- 97–114. The column restriction rules out heights from the smaller rank through just below the larger. This removes the determinant factor in Schur substitution. Transposed inclusion then simply renames polynomial rows.
+- 115–130. For both diagram restrictions the Fock polynomial of the Cartan product is defined through its mixed Cartan image. The desired row maps are the two inclusions followed by the splitting.
+- 131–141. That image is the tensor of the included Schur vectors. Transpose and tensor polynomial evaluation produce the positive and negative letters separately. Apply the row-renaming law to both.
+- 142–163. If γ⁻¹x is integral on the level then so is x there. Unitarity makes the conjugate of ϖγ⁻¹ equal to conjugate ϖ times transposed γ, integral. At level places conjugate ϖ is one by disjointness. Multiply back entrywise.
+- 164–181. Compare the extended functions at γ⁻¹x and x. The original condition scales both matrix and inclusion by ϖ modulo ϖ². The supported value is the product of twist characters on marked-row determinants.
+- 182–201. The new condition applies the reduced scaled inverse directly to x. Expand the lifts, reductions and matrix entries. If γ⁻¹x is integral on the level the preceding lemma allows both evaluations.
+- 202–216. Associativity identifies the support conditions. At twist places γ⁻¹ evaluates to identity, preserving every matrix entry and hence each determinant character.
+- 217–227. If γ⁻¹x fails integrality, integral x satisfying the new support would force integrality after multiplying the condition by the generator and using vanishing modulo ϖ². All remaining cases give zero on both sides.
+- 228–242. For a class supported at hγ, the descent should conjugate the product of the lattice Weil scalar and a kernel at h. The scalar uses the determinant on chosen places, and the polynomial takes the conjugate vector.
+- 243–262. State the new datum at full level ϖ²Q. The lattice point is supported at the chosen places and evaluates to identity at twists, so extending the determinant support to all level places makes no change.
+- 263–274. Apply class descent and split off (1,γ). The finite Schrödinger action gives the scalar and inverse substitution. Convert the original inclusion condition and apply the lift equality.
+- 275–294. For Y congruent to identity modulo ϖ assume the stacked row condition on the first block of xY. Relate the original twist determinant product to the full tame character after multiplication by the lifted Y, correcting by inverse twist values.
+- 295–307. Expand the full character over chosen and twist indices using the indexing equivalence. The lower rows of the stack imply ϖ times the transformed first block equals ϖ times the inclusion modulo ϖ².
+- 308–324. The marked submatrix consequently reduces to identity at chosen places. The lifted correction is identity at twist places. Splitting the product and identifying marked rows leaves exactly the original twist factors.
+- 325–342. Assume gluing and b b′=charV. Product descent sums over invertible Y modulo ϖ² reducing to identity. The first kernel uses the stack and tame character, the second uses the inclusion indicator.
+- 343–356. The full-level first kernel uses positive letters of conjugate y. The second uses negative letters of conjugate η at chosen level squared. Both take g multiplied by the same integral lift. Conjugate the entire scalar times sum.
+- 357–368. Apply the class formula on the left, extend the second datum to the larger modulus and combine the block kernels on the right. Move lifted points to finite data. Bilinearity reduces equality to data and polynomial identities.
+- 369–383. The imported glued indicator sum matches supports. On support apply the determinant character comparison. Conjugation commutes with the Cartan map, so the polynomial identity follows from the tensor computation.
+- 384–398. Fix h′ and η. Sum products over first-block classes at the row-fixing level using φ(h), with the same gluing and character product hypotheses.
+- 399–418. Apply linearity of descent and evaluation to each class. Exchange the congruence and class sums, absorbing the conjugated first vector into the first kernel class sum while keeping the second kernel fixed for each Y.
+- 419–434. The p-adic gauge is the sup norm after applying the inverse point via the weight representation and the specified embedding. The denominator bound assumes nonzero natural M divisible by the chosen ideal.
+- 435–454. Define the exponent as the sum over places of the count of divided first indices times the positive column count below first rank, plus the full second rank times the negative column count below second rank.
+- 455–471. For a diagonal matrix M⁻¹ on S and one elsewhere, the Schur matrix is diagonal, so only equal tableau indices require an estimate.
+- 472–484. The exponent counts tableau entries in S. It is bounded by boxes in the first |S| rows, at most |S| times the number of columns. The reciprocal p-adic norm is ≥1, allowing exponent enlargement.
+- 485–498. For one block require restricted heights, the corresponding inverse columns of g to come from h⁻¹, and an invertible column change making the reduced inverse columns outside S annihilated by the generator.
+- 499–511. The desired inequality bounds the Schur image of the chosen columns of (gγ)⁻¹ by the diagonal loss times the untwisted gauge at h.
+- 512–526. Lift the column change to integral k and write the old point as h k⁻¹ without changing gauge. Multiply changed columns in S by M to form A. The compensating diagonal Δ has M⁻¹ there.
+- 527–539. Prove integrality of A via reduction of ϖA. Inside S the factor M vanishes modulo the chosen ideal. Outside S the extra generator kills the scaled inverse after the column change modulo ϖ².
+- 540–550. Use the given block-column identity to compute the new inverse columns. After extending each weight embedding, AΔ restores those changed columns because M is nonzero. The remaining factor is h⁻¹.
+- 551–560. Apply Schur multiplicativity with the height restriction. The integral A acts contractively, Δ has the established bound and the norm of the last transformed vector is precisely the gauge.
+- 561–582. Apply the estimate to the Cartan product at the reindexed block point times γ. The negative input gauge must use conjugated η and the conjugate embedding, while the total gauge includes the determinant twist.
+- 583–596. For positive columns use the glued lattice column-vanishing theorem with exceptional set the image of the divided embedding. The inverse block matrix satisfies the required column identity.
+- 597–607. For negative columns take the exceptional set to be all indices, so the off-set vanishing condition is vacuous. Apply the one-block bound with conjugate place.
+- 608–620. Transport the product to p-adic coordinates and move the inverse action through the Cartan product. Split the exponent additively. Integral coefficients of the tensor map cost at most one. Double conjugation restores the original embedding.
+- 621–634. Unitarity and compatibility of adelic extension with involution identify the inverse-transpose action in the negative factor with the inverse columns under the conjugate embedding. Restriction does not increase sup norm, so multiply the two block estimates.
+## New/OneLift/ComparisonOperator/GluingMaps.lean | 1–1092
+
+- 1–16. Import the chain bound, glued forms, detection, false-lift periods and spanning theorem. The adjoint gluing map applied after a lift becomes independent of twist upon scaling. The comparison operator itself is deferred.
+- 17–34. First factors use the positive diagram, tuple values the negative one. A choice records a matrix, flat class and determinant rows. The second classes are taken at principal level ϖ².
+- 35–55. The introduction relates the construction to low-rank integral pairings. Enter the rows namespace for a fixed lift index j of admissible data.
+- 56–71. Define the negative diagram hook number and give the second-factor Weyl coordinate space its invariant Gram metric and finite-dimensional structure.
+- 72–85. Use the ℓ² product over choices and second classes. Trivial class stabilizers allow plain tables. Integrality takes the gauge of the conjugate vector at the conjugate place to account for the inverse transpose.
+- 86–101. Squared size after automorphism σ sums Weyl squared norms over all entries. The first rank r+9m+1 and full rank 6r are each at most 2nₘ by parameter inequalities.
+- 102–119. Rank arithmetic admits an embedding of the carrier directions into the first block. Vanishing of counts at every height from the smaller rank implies both diagram fit and zero Schur determinant exponent.
+- 120–136. Padding, flat and second indices together have cardinal t by the parameter and j bounds. Begin verifying the positive diagram restrictions for arbitrary twist.
+- 137–154. The first rank fits inside the total rank. At heights at least first rank, h−1 reaches the positive-rank cutoff. Target parameter plus lift weight there is at most minus the half gap, forcing zero positive count.
+- 155–169. The second rank also fits. For heights at least second rank the two truncated row indices r−h−1 and r−h coincide, giving zero negative count.
+- 170–185. Reassociate sums to keep Wⱼ first, number the remaining t indices and choose a carrier embedding for divided directions. The basis choices are independent of twist. Supply both height conditions.
+- 186–205. The gluing level fixes the stack of Λ over ϖ times identity and fixes off-marked columns modulo ϖ²Q. Its containment in the chosen level and the first rank bound force trivial class stabilizers.
+- 206–222. Choose the lattice once for trivial twist via existence of a glued lattice. Reinterpret the structure at any twist because the gluing conditions agree definitionally.
+- 223–241. Transport the chosen gluing proof and obtain the same Weil scalar. Select a common nonzero firstFactorScale from the imported integral and small left-side series assertion.
+- 242–256. Define firstFactor as the conjugate of the scaled series. The class pairing takes its conjugate again in the kernel at the stacked-row level.
+- 257–270. Projecting the stack to its top rows recovers Λ. Rewrite the third exchange as a kernel class sum, undo both conjugations and extract the common scale by linearity.
+- 271–287. Multiplying a good form by the pairing gives a rapid function. Tame parts are trivial off level, so expand the finite class sum and apply preservation of rapid decrease for each kernel product.
+- 288–305. The imported third exchange supplies one c(ϑ) for every choice and point, with squared modulus C divided by the Hecke product. Commute the common scale to obtain c(ϑ)Ξ=firstFactorScale times choiceFn. C may still vanish.
+- 306–320. Choose twistFactor from this simultaneous witness and retain both the common norm identity and the pointwise scaled equation. No division by twistFactor is needed here.
+- 321–341. The selected first factors inherit gauge ≤1 at primes coprime to the twist norm. At trivial twist every field conjugate has squared norm ≤exp(fmb log² b).
+- 342–359. Define glue by summing first-block class sums of product forms over choice and second class. Scale by M to the denominator exponent. Trivial first-block stabilizers and product linearity give additivity and scalar compatibility.
+- 360–375. Test the adjoint against a tuple. The target formula sums Gram pairings of Cartan products with form values at the block point multiplied on the right by the chosen lattice point.
+- 376–396. Move the adjoint across the inner product, expand the scaled sums and use class-form evaluation. For the character product, even m and k−1=r−m combine the two exponents to (r+5r)/2, giving charV.
+- 397–409. Congruence matrices modulo ϖ² reducing to identity modulo ϖ lift into the principal subgroup fixing a good form. Hence these finite right translations preserve its values.
+- 410–424. The conjugate descent of glue is a sum over choices and corrections. A separate twist ϑ′ can index the group, scalar and exponent, whereas the first-factor pairing depends on ϑ.
+- 425–438. Name each class contribution, the lifted translate and the second kernel using conjugated tuple entry. Expand glue with the common exponent.
+- 439–454. Apply the glued class-sum descent and character product to each contribution. Sum the second kernels into thetaKernelPairing, using linearity, double conjugation and exchange of class and correction sums.
+- 455–469. Pair the adjoint on a good lift against ζ. Write the good lift as the quotient integral of the scalar good form times the vector-valued kernel.
+- 470–489. Imported integrability permits passing the inner product through the integral. Reversing the kernel pairing gives conjugate descent. The product of a good form and both block pairings is rapid by expanding the second finite sum.
+- 490–509. The desired period formula contains the denominator-clearing power of M, lattice scalar and congruence group cardinal, all indexed at trivial twist, times an integral per choice.
+- 510–527. Define f as the full product and k as the lifted correction. Continuity, rational invariance and rapid integrability give the same integral and integrability after right translation.
+- 528–545. Invariance of the good form allows translating the entire product in the descent expansion. Integrate termwise, remove the translations and count repetitions by the cardinal of the correction group.
+- 546–562. To preserve integrality assume the prime coprime to the twist norm and tuple gauges ≤1. Trivial first-block stabilizers remove class denominators. The identity M=piM times its conjugate puts M in the chosen ideal.
+- 563–577. Bound each scaled class form by its vector gauge using finite-order level character. Apply the glued Cartan bound and both integral input bounds. The M power absorbs the loss. Negative column counts are at most the gap from the target parameter formula.
+- 578–596. Second rank is at most t. Bound every negative height times its column count by t·gap and sum over at most t heights per place for L=f t² gap boxes at most.
+- 597–608. The imported hook bound gives at most (Lᴸ)³. Apply log L≤L and the admissible bound on 3L² to obtain exp(x^999).
+- 609–625. Count column fillings by (t+1)ᴸ from the rank and box estimates. Bounding the logarithm by L(t+1) gives the same exponential bound.
+- 626–643. For rank ≤2nₘ, containment of principal level piM² implies containment of principal level M² and hence class count ≤exp b. The trivial-twist gluing level satisfies this by its modulus.
+- 644–660. Set up the total cost for scaling, classes, stabilizers and tuple indices. Use the determinant count to bound the positive column sum per place by natB+offWeight+gap+m·gap.
+- 661–674. Bound the exponent by f times 3m times this column bound plus L from the second block. Bound residue cardinal using M² in the ideal and twice the infinite place count as degree.
+- 675–691. Count choices times second classes by residue matrices, two class counts ≤exp b and flat row selections. Replace reduced half gap by half gap and the logarithm of flat rank by flat rank.
+- 692–703. The admissible log bound absorbs twice the denominator cost, output class count and twice the logarithmic cost of indices, first classes and stabilizers into fmb log² b. Exponentiate after collecting products.
+- 704–718. For the trivial twist estimate a single evaluated product form under any automorphism σ, retaining a squared stabilizer bound and one factor exp(fmb log² b) times tuple size.
+- 719–733. Bound the target stabilizer order by divisibility into chosenGroupOrder. The automorphism commutes with Cartan products. First-factor smallness and nonnegativity of every tuple summand bound the two input sizes.
+- 734–750. The class-supported form costs squared stabilizer order, and Cartan squared norm factors exactly. At trivial twist every level place contains piM² since the twist index is empty.
+- 751–764. The target squared norm bound has two copies of exp(fmb log² b). Put one into S with the tuple norm and retain the other for counting and denominator costs.
+- 765–780. For the unscaled value v sum square-root norms over N tuple entries and at most exp b first classes. The single term bound costs chosenGroupOrder times √S. Output classes also number at most exp b.
+- 781–790. Pull the squared M power out of the class norm, bound that sum by class count times squared value bound, and apply the combined cost estimate to obtain exp(2fmb log² b) times tuple size.
+- 791–806. Start the false lift argument. On the e₀ image, a tensor of determinant-weighted hyperplane sums acts by zero when at least one defining vector at a chosen place is nonzero.
+- 807–824. The twist tame part at that place is trivial by disjointness from Q. Use the local character identity and imported hyperplane annihilation of e₀, then algebra homomorphism multiplicativity on an image vector.
+- 825–843. For an e₀ image vector orthogonal to all good lifts, move the self-adjoint projection onto each principal lift. Equivariance puts the result in good lifts, so the descent criterion gives zero.
+- 844–864. Tameness is nontrivial at twist places. The following general false-lift period requires an off-level split Hecke condition, e₀ image, orthogonality to good lifts, a strict rank bound and compatible conjugate-linear pairing.
+- 865–879. State the rank inequality r+2|N|+3<t. Require equivariance of C under the archimedean second block embedded by reindexing, with the appropriate conjugated weight representations.
+- 880–891. Each transformed coordinate of k must be a scalar times a conjugate theta kernel with data fixed by projection off the level closure. For a supported translation, seek rational invariance and vanishing class sum at any fixing level.
+- 892–900. Separate the three false-lift hypotheses and convert the rank bound. Apply the imported PeriodsOfFalseLifts general Gram sum result with tame nontriviality, hyperplane annihilation and zero descent.
+- 901–916. Specialize to the given splitting, arbitrary divided lattice, first point and vector. The slice sum runs over second classes with a conjugated kernel vector built from arbitrary character and residue function.
+- 917–938. Verify the stricter full-rank inequality for first rank r+9m+1. Use the separate imported product-form vanishing theorem with the principal second level piM², the same false-lift deductions and Hecke condition.
+- 939–953. The second level has trivial stabilizers by containment and rank. Its class sum becomes a plain sum and class-form pairing reads off the value. Next test each component of the adjoint applied to a false lift.
+- 954–966. Fix a choice and point. Fill just that choice of a tuple η with the conjugated complementary kernel vectors at the class representatives and put zero elsewhere.
+- 967–981. Each first-block slice sum is zero by the previous lemma for the selected choice and trivially elsewhere. Expand the basis polynomial to express conjugate theta pairing as a sum of inner products with the chosen kernel vectors.
+- 982–994. Insert all zero components to get the tuple inner product. Expand the adjoint by slices, commute class sums and apply vanishing for every first point. This proves zero complementary pairing, without asserting the whole adjoint value is zero.
+- 995–1005. Define glueFactor at trivial twist as M to the exponent times lattice scalar, correction group cardinal and firstFactorScale. All factors are nonzero independently of twistFactor.
+- 1006–1018. Multiply the adjoint-on-lift period by twistFactor. The target is the twist-free sum with glueFactor per choice and integrals of the good form times choiceFn and complementary pairing.
+- 1019–1029. Bring both scalar multipliers into the integrals and apply the pointwise first-factor identity multiplied by the good form and complementary pairing. There is still no division.
+- 1030–1044. Define periodLift by scaling the adjoint composite at the trivial twist. Its pairing with every tuple equals the twist-free sum by specialization and linearity in the second inner product slot.
+- 1045–1064. Equality of all tuple pairings identifies the scaled composite for every twist with periodLift. To show glue of its image orthogonal to false lifts, move glue to the adjoint and apply vanishing of each complementary pairing.
+- 1065–1081. Test periodLift y=0 against a tuple supported at a single arbitrary choice with arbitrary class values there. Other terms vanish. Cancel the nonzero glueFactor and invoke products detection to obtain y=0.
+- 1082–1092. A zero twistFactor at any twist would make periodLift zero by the common identity. Injectivity would then force every good form zero, contradicting the imported target dimension equality and nonzero target dimension. This establishes nonvanishing for division.

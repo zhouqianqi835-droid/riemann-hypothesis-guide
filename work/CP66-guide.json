@@ -1,0 +1,1883 @@
+{
+  "overview": [
+    [
+      "Which part of the weighted sum is still missing?",
+      "Follow the point at each stage",
+      "W_{j+1}(r)=U_{j+1}(r g_{j+1})",
+      "Restrict the new full function to translates of the next point.",
+      "Can a later coordinate change the current full function?",
+      "At step j only the data through j have entered U at j+1.",
+      [
+        732,
+        737
+      ],
+      [
+        1012
+      ]
+    ],
+    [
+      "Why do the steps become simpler in pairs?",
+      "Pair two constant terms",
+      "C_1C_2=z^{-1}Z(H)(0)",
+      "The outer character cancels and the middle average removes planes.",
+      "Which factor can be inverted here?",
+      "The theta product identity supplies a nonzero z. Other integration constants are separate.",
+      [
+        737
+      ],
+      [
+        1013
+      ]
+    ],
+    [
+      "What can be carried unchanged across twists?",
+      "Return to an X coefficient",
+      "W_{2i}=\\mathrm{sourceFn}(\\ell_i,\\psi_i)",
+      "The functional can be fixed before the tame character and finite points.",
+      "Is the X form independent of the finite data too?",
+      "The paired lifts still use evaluated tensors that depend on those points.",
+      [
+        737
+      ],
+      [
+        1014
+      ]
+    ],
+    [
+      "Why does local splitting kill a contribution here?",
+      "Remove the split exception",
+      "L(v-sv)=0",
+      "Odd remaining length means an even stage. A scalar fixes the last data and forces cancellation on the ramified input.",
+      "Does splitting kill every test?",
+      "The difference argument uses the ramified subspace and the specified level.",
+      [
+        731,
+        737
+      ],
+      [
+        1015
+      ]
+    ],
+    [
+      "Why does every nonzero point meet a cut?",
+      "From nonvanishing to both bounds",
+      "U_j(g)\\ne0\\Rightarrow\\text{bounded orbit}",
+      "Choose one nonzero term and use its two factors separately.",
+      "Do we need every integrand value to be nonzero?",
+      "A nonzero integral supplies at least one witness. Its two factors must both be nonzero.",
+      [
+        737,
+        738
+      ],
+      [
+        1016
+      ]
+    ],
+    [
+      "Which coordinates are actually summed?",
+      "Weight a tuple of classes",
+      "D_j S=\\sum_x S(c[j\\leftarrow x])/m_j(x)",
+      "Stage zero uses weight one. Later stages correct the overlap count.",
+      "What is the last coordinate after m cuts?",
+      "The top point stays at the identity. Indices 0 through m−1 have varied.",
+      [
+        738
+      ],
+      [
+        1017
+      ]
+    ],
+    [
+      "How do we use a factorization known only at the top?",
+      "Descend the test",
+      "\\int zL_jf=\\int (L_j^t z)f",
+      "Transpose one lift. Its normalized period has exactly the factor needed in chapter 931.",
+      "Where is the top factorization used?",
+      "It starts the backward induction. Each subsequent stage inherits a real factor and the next finite sum.",
+      [
+        739
+      ],
+      [
+        1018
+      ]
+    ],
+    [
+      "When does agreement of integrals give agreement of forms?",
+      "Recover the form from pairings",
+      "L_\\vartheta P\\phi=c_0 B(A_\\vartheta,\\phi)",
+      "A linear functional of the finite tensor passes through all weighted sums.",
+      "Why test against every x?",
+      "The difference of the proposed vectors can itself be used as a test.",
+      [
+        739
+      ],
+      [
+        1019
+      ]
+    ],
+    [
+      "Where does the common residue in the two arrows come from?",
+      "Change one lattice direction",
+      "G=I+A\\rho\\rho^*",
+      "A single axis moves the two marked rows together.",
+      "Can the two residues vary independently?",
+      "The same c appears in the two congruences, with a fixed multiplier on the second.",
+      [
+        733
+      ],
+      [
+        1020
+      ]
+    ],
+    [
+      "How many choices describe a neighbour modulo integral vectors?",
+      "Classify the fractional parts",
+      "z-r(y,h)\\in L_{\\rm std}",
+      "One residue clears the marked places. One away class accounts for the rest.",
+      "What is unique here?",
+      "The index of the representative is unique modulo the standard lattice.",
+      [
+        733
+      ],
+      [
+        1021
+      ]
+    ],
+    [
+      "Why is this the lattice that the evaluation uses?",
+      "Recognize the vacuum expansion",
+      "Z_{\\rm fin}v=c\\sum_{y,h}H_{r(y,h)}v'",
+      "Integrality identifies the lattice. A separate check controls translated denominators.",
+      "Can evaluation still vanish?",
+      "Yes. A translated input may miss the support even though the vacuum expansion has nonzero scalar.",
+      [
+        735,
+        736
+      ],
+      [
+        1022
+      ]
+    ],
+    [
+      "How do the two translations become one admissible chain?",
+      "Multiply the pair denominators",
+      "(R^4)^{\\varrho+1}=R^{2m}",
+      "One residue sum glues two arrows. Across all pairs the denominator exponents add.",
+      "Does the cut worsen integrality away from q?",
+      "Each weight is already integral there. The conditional absolute bound has a separate factor.",
+      [
+        734,
+        736,
+        739
+      ],
+      [
+        1023
+      ]
+    ],
+    [
+      "Why is simultaneous invariance enough?",
+      "Move both incident arrows",
+      "b A_\\vartheta=\\sum_c w(c)E(bc)",
+      "A joint action permutes the tuples without changing their weights.",
+      "Does every summand have to be fixed?",
+      "Invariance of the sum suffices. The last pair uses the fixed top coordinate.",
+      [
+        738,
+        739,
+        711
+      ],
+      [
+        1024
+      ]
+    ],
+    [
+      "How can a possibly zero constant yield a nonzero one?",
+      "Choose a unit in both cases",
+      "p=c_0C,\\quad d=R^{2m}",
+      "Clear the denominator if p is nonzero. Otherwise use a zero list with unit one.",
+      "Does the final unit prove nonvanishing of the lift?",
+      "A zero coefficient list still gives a valid identity when the output vanishes.",
+      [
+        708,
+        739,
+        711,
+        10
+      ],
+      [
+        1025
+      ]
+    ],
+    [
+      "Why is swapping translations expensive?",
+      "Read the phase on a swap",
+      "\\rho(x)\\rho(y)=\\beta(x,y)\\rho(x+y)",
+      "Switching order changes the ratio by the square of the phase.",
+      "Does commuting imply exact addition?",
+      "At phase −1 the two orders agree but both differ from the translation by the sum.",
+      [
+        740,
+        747,
+        734
+      ],
+      [
+        1026
+      ]
+    ],
+    [
+      "Which functions can be recovered from their translates?",
+      "Reconstruct from probes",
+      "v(x)=\\langle\\rho(x)e,v\\rangle",
+      "A twisted integral reproduces model functions point by point.",
+      "Does changing a representative at one point preserve reconstruction?",
+      "Only the reconstructed value satisfies the identity at that point.",
+      [
+        740
+      ],
+      [
+        1027
+      ]
+    ],
+    [
+      "How can one probe determine a whole operator?",
+      "Determine a commuting map",
+      "P(v)w=w(0)v",
+      "The integrated vacuum projects onto a line. Commutation then determines every image.",
+      "What determines the scalar?",
+      "Evaluate the image of the vacuum at zero.",
+      [
+        740
+      ],
+      [
+        1028
+      ]
+    ],
+    [
+      "What could prevent changes of coordinates from composing?",
+      "Detect a projective action",
+      "U_gU_h=c(g,h)U_{gh}",
+      "Associativity gives a relation among four cocycle values. We still have to prove they are one.",
+      "Why is it enough to consider generators?",
+      "The elements trivial against every first argument form a subgroup.",
+      [
+        740,
+        742
+      ],
+      [
+        1029
+      ]
+    ],
+    [
+      "Why is the finite vacuum more than a box?",
+      "Choose a self-dual scale",
+      "x\\in L\\iff\\psi(L^*x)=1",
+      "The finite vacuum is a character factor supported on a box.",
+      "Why include a phase on integral vectors?",
+      "Its addition law corrects the translation phase and makes the vacuum identity work.",
+      [
+        741,
+        743
+      ],
+      [
+        1030
+      ]
+    ],
+    [
+      "How does a lattice intersection set the multiplier’s size?",
+      "Measure the overlap",
+      "uL=L\\cap g^{-1}L",
+      "The inverse decomposition recovers every integral vector with integral image.",
+      "What information does the index miss?",
+      "It fixes the squared magnitude but leaves the phase undetermined.",
+      [
+        743
+      ],
+      [
+        1031
+      ]
+    ],
+    [
+      "How can a continuous integral reduce to a finite phase test?",
+      "Localize the cocycle",
+      "G=\\sum_{x\\in Q}\\psi(\\gamma(x))",
+      "An annihilator localizes Q. In the split case an idempotent of norm zero forces each term to be one.",
+      "Why does nonnegativity finish this case?",
+      "A nonnegative real number of norm one equals one.",
+      [
+        744
+      ],
+      [
+        1032
+      ]
+    ],
+    [
+      "Why does counting in fours determine a sign?",
+      "Exclude the negative sign",
+      "G=1+4Z",
+      "The nonzero terms occur in fours. A negative sign would make an integer congruent to two divisible by four.",
+      "Why can we count groups of four?",
+      "The rotation squares to negation and no nonzero class equals its negative.",
+      [
+        744,
+        743
+      ],
+      [
+        1033
+      ]
+    ],
+    [
+      "What is a theta functional allowed to choose?",
+      "Normalize theta",
+      "\\operatorname{mean}_x\\lvert\\theta(\\rho(x)e)\\rvert^2=1",
+      "Rational translation invariance leaves a line of functionals. Normalizing mean square still permits a phase.",
+      "Can every invariant functional be normalized?",
+      "The zero functional cannot. A rational translate sum supplies a nonzero witness.",
+      [
+        745
+      ],
+      [
+        1034
+      ]
+    ],
+    [
+      "What does f(x) actually mean in this proof?",
+      "Decode ordinary application",
+      "f_\\theta(x)=\\theta(\\rho(x)f)",
+      "The mean pairing ensures the new reading still distinguishes vectors.",
+      "What does f.1 x access?",
+      "It reads the underlying integrable function. Ordinary f x uses theta and a translation.",
+      [
+        745
+      ],
+      [
+        1035
+      ]
+    ],
+    [
+      "What does projection at a set of places remove?",
+      "Project to the selected box",
+      "P_S H_y f=\\mathbf1_{\\rm box}(y)H_y f",
+      "Averaging integral translations removes off-box frequencies when the input is already projected.",
+      "Why keep the conjugate places?",
+      "The projection tests the closure of S under conjugation.",
+      [
+        747
+      ],
+      [
+        1036
+      ]
+    ],
+    [
+      "How can a local test function specify an operator?",
+      "Check independence of the list",
+      "B(c)=B(d)\\Rightarrow A(c)=A(d)",
+      "Apply the norm identity to the difference of the lists.",
+      "What does the box itself name?",
+      "Its operator is projection at S.",
+      [
+        746,
+        749
+      ],
+      [
+        1037
+      ]
+    ],
+    [
+      "When can two local descriptions be joined?",
+      "Combine the tests",
+      "A_{S\\cup T}(\\Psi\\Phi)=A_S(\\Psi)A_T(\\Phi)",
+      "Disjoint support controls one product. Orthogonal blocks and their multipliers control the other.",
+      "Does a coordinate change always commute exactly?",
+      "A discrepancy between the multipliers leaves a scalar in the transport rule.",
+      [
+        742,
+        748,
+        749
+      ],
+      [
+        1038
+      ]
+    ],
+    [
+      "What are the three directions in a slice?",
+      "Read a dual pair of frames",
+      "l^*Jk=I",
+      "The dual frame reads the coordinate along the first frame. The middle space stores the surviving vector.",
+      "What ensures the directions fill the space?",
+      "The dimension condition complements the Gram relations.",
+      [
+        750
+      ],
+      [
+        1039
+      ]
+    ],
+    [
+      "Why is the average itself a smaller test vector?",
+      "Define the zero term",
+      "Zf(y)=\\operatorname{mean}_b f_\\theta(iy+kb)",
+      "The projected function comes from a bounded linear map. Successive splittings compose.",
+      "Does zero term mean the result vanishes?",
+      "Zero labels the frequency of the mean.",
+      [
+        755
+      ],
+      [
+        1040
+      ]
+    ],
+    [
+      "Where do the other frequencies live?",
+      "Move the slice label",
+      "T_x f=Z\\rho(lx)f",
+      "One direction shifts the argument, another moves the value, and the last supplies the phase.",
+      "Why does a squared phase occur?",
+      "A rational translation can be removed only after it has been commuted across the other operator.",
+      [
+        755,
+        751,
+        750
+      ],
+      [
+        1041
+      ]
+    ],
+    [
+      "Why is summing all the slices legitimate?",
+      "Recover theta by inversion",
+      "\\theta(f)=\\sum_\\xi\\theta_0(T_\\xi f)",
+      "A compact-set estimate gives absolute summability on rational labels. It also rules out a zero averaging operator.",
+      "Must each individual average be nonzero?",
+      "It is enough that some input gives a nonzero average.",
+      [
+        755
+      ],
+      [
+        1042
+      ]
+    ],
+    [
+      "Why does a Gaussian appear in the real variable?",
+      "Evaluate the real vacuum slice",
+      "T_a e=e^{-\\sum_j|a_j|^2}e_0",
+      "A Gaussian controls the real label and a box controls the finite coordinates.",
+      "Is the quotient by the Gaussian always proved entire?",
+      "The stated theorem uses positive signs and real projection invariance.",
+      [
+        751,
+        755,
+        754
+      ],
+      [
+        1043
+      ]
+    ],
+    [
+      "Can a prescribed smaller vector come from a slice?",
+      "Lift a smaller vector",
+      "T_x\\Phi=\\tau(x)\\omega_0(u(x))v",
+      "Take a smooth bump equal to one at zero to realize the requested smaller Schwartz vector.",
+      "Does this select a unique larger vector?",
+      "Different functions away from zero can give the same zero slice.",
+      [
+        752,
+        756
+      ],
+      [
+        1044
+      ]
+    ],
+    [
+      "How do slices affect the tests used in the lift?",
+      "Separate the real and finite actions",
+      "ZI_vf=I_{T_0v}Z(Pf)",
+      "Product input on the selected frame gives local character integrals and a smaller named test.",
+      "What restricts the other finite places?",
+      "The vacuum factor vanishes outside the prescribed integral box there.",
+      [
+        754,
+        755,
+        756
+      ],
+      [
+        1045
+      ]
+    ],
+    [
+      "Which local frequencies survive a tame character?",
+      "Select a frequency shell",
+      "\\varpi t\\in O^\\times",
+      "Residue averaging determines the supported frequencies and the squared magnitude of their Gauss factor.",
+      "Is it enough that the product is integral?",
+      "The product must be a unit, so a frequency of higher valuation can also vanish.",
+      [
+        753,
+        754
+      ],
+      [
+        1046
+      ]
+    ],
+    [
+      "How does the proof determine the missing scalar?",
+      "Determine the Levi scalar",
+      "c=\\chi(\\det a)^{-1}",
+      "The diagonal pairings fix size and a mixed pairing fixes phase.",
+      "Would a change of variables alone determine the phase?",
+      "It supplies the magnitude. Positivity of the normalized multiplier is also used.",
+      [
+        757
+      ],
+      [
+        1047
+      ]
+    ],
+    [
+      "What if the motion also shears the frame?",
+      "Remove the shear",
+      "Z\\omega(g)=\\chi(\\det a)^{-1}\\omega_0(g_0)Z",
+      "A commutator identity makes the radical act trivially after taking the zero term.",
+      "Can a shear affect another slice?",
+      "At nonzero labels even a central shear can produce a quadratic phase.",
+      [
+        750,
+        757
+      ],
+      [
+        1048
+      ]
+    ],
+    [
+      "How can one frame suffice for a whole group?",
+      "Use opposite stabilizers",
+      "\\langle P_k,P_l\\rangle=U(J)",
+      "Rational determinant factors disappear. Moving the frames aligns each term in the expansion.",
+      "Must each isometry preserve one of the two frames?",
+      "Products of elements in the stabilizers suffice.",
+      [
+        755,
+        757,
+        750
+      ],
+      [
+        1049
+      ]
+    ],
+    [
+      "Why does doubling remove the splitting assumption?",
+      "Cancel a witnessed scalar",
+      "\\theta_V(\\omega(\\gamma)f)=\\theta_V(f)",
+      "Choose a product with nonzero theta value before cancelling its scalar. This supplies rational invariance for the original space.",
+      "Why is the zero branch of chapter 945 unavailable here?",
+      "A vanishing multiplier would give no information about the two theta values being compared.",
+      [
+        757
+      ],
+      [
+        1050
+      ]
+    ]
+  ],
+  "links": {
+    "932": [
+      [
+        "Recall the conditional sum",
+        732,
+        367,
+        383
+      ],
+      [
+        "Move a datum",
+        737,
+        584,
+        609
+      ],
+      [
+        "Distinguish the two functions",
+        737,
+        610,
+        636
+      ],
+      [
+        "Change a later point",
+        737,
+        637,
+        674
+      ],
+      [
+        "Unfold once",
+        737,
+        688,
+        709
+      ]
+    ],
+    "933": [
+      [
+        "Multiply the averages",
+        737,
+        245,
+        277
+      ],
+      [
+        "Combine the frequencies",
+        737,
+        307,
+        355
+      ],
+      [
+        "Evaluate at the planes",
+        737,
+        410,
+        456
+      ],
+      [
+        "Identify the two means",
+        737,
+        457,
+        486
+      ],
+      [
+        "Average the middle rows",
+        737,
+        525,
+        554
+      ]
+    ],
+    "934": [
+      [
+        "Convert the triple integral",
+        737,
+        128,
+        159
+      ],
+      [
+        "Separate the real vector",
+        737,
+        716,
+        754
+      ],
+      [
+        "Obtain the new coefficient",
+        737,
+        761,
+        805
+      ],
+      [
+        "Iterate even stages",
+        737,
+        807,
+        837
+      ],
+      [
+        "Restrict the final pair",
+        737,
+        838,
+        855
+      ]
+    ],
+    "935": [
+      [
+        "Recall the alternative",
+        731,
+        208,
+        234
+      ],
+      [
+        "Move a scalar",
+        737,
+        910,
+        933
+      ],
+      [
+        "Kill the coefficient",
+        737,
+        1012,
+        1041
+      ],
+      [
+        "Apply local splitting",
+        737,
+        1069,
+        1103
+      ],
+      [
+        "Check the parity",
+        737,
+        1150,
+        1169
+      ]
+    ],
+    "936": [
+      [
+        "Find the twist scale",
+        737,
+        943,
+        976
+      ],
+      [
+        "Check the standard map",
+        737,
+        1044,
+        1068
+      ],
+      [
+        "Choose a witness",
+        737,
+        1104,
+        1137
+      ],
+      [
+        "Recover both bounds",
+        737,
+        1138,
+        1170
+      ],
+      [
+        "Read the support condition",
+        738,
+        73,
+        91
+      ],
+      [
+        "Construct the cut",
+        738,
+        100,
+        125
+      ]
+    ],
+    "937": [
+      [
+        "Separate stage zero",
+        738,
+        127,
+        155
+      ],
+      [
+        "Control the weights",
+        738,
+        157,
+        172
+      ],
+      [
+        "Sum over a tuple",
+        738,
+        246,
+        273
+      ],
+      [
+        "Check integrality and size",
+        738,
+        321,
+        349
+      ],
+      [
+        "Iterate the bound",
+        738,
+        356,
+        373
+      ]
+    ],
+    "938": [
+      [
+        "Transpose a lift",
+        739,
+        168,
+        210
+      ],
+      [
+        "Establish integrability",
+        739,
+        287,
+        326
+      ],
+      [
+        "Apply the initial trace",
+        739,
+        358,
+        386
+      ],
+      [
+        "Start the induction",
+        739,
+        413,
+        445
+      ],
+      [
+        "Verify all cut hypotheses",
+        739,
+        446,
+        484
+      ]
+    ],
+    "939": [
+      [
+        "Pair the restricted coefficient",
+        739,
+        90,
+        124
+      ],
+      [
+        "Name the evaluated tensor",
+        739,
+        491,
+        508
+      ],
+      [
+        "Evaluate the endpoint",
+        739,
+        540,
+        563
+      ],
+      [
+        "Compare all inner products",
+        739,
+        564,
+        587
+      ]
+    ],
+    "940": [
+      [
+        "Match the marked rows",
+        733,
+        94,
+        125
+      ],
+      [
+        "Separate the auxiliary scale",
+        733,
+        128,
+        148
+      ],
+      [
+        "Define the neighbour",
+        733,
+        149,
+        176
+      ],
+      [
+        "Check each column",
+        733,
+        430,
+        462
+      ],
+      [
+        "Check unitarity",
+        733,
+        464,
+        503
+      ]
+    ],
+    "941": [
+      [
+        "Define the two lattices",
+        733,
+        569,
+        599
+      ],
+      [
+        "Bound the away index",
+        733,
+        838,
+        873
+      ],
+      [
+        "Clear one residue",
+        733,
+        931,
+        962
+      ],
+      [
+        "Build representatives",
+        733,
+        973,
+        995
+      ],
+      [
+        "Prove uniqueness",
+        733,
+        996,
+        1041
+      ]
+    ],
+    "942": [
+      [
+        "Separate two requirements",
+        735,
+        204,
+        220
+      ],
+      [
+        "Identify the lattice",
+        735,
+        329,
+        369
+      ],
+      [
+        "Sum the representatives",
+        735,
+        565,
+        586
+      ],
+      [
+        "Handle translates",
+        735,
+        596,
+        628
+      ],
+      [
+        "Check a middle pair",
+        735,
+        657,
+        682
+      ],
+      [
+        "Check the last pair",
+        735,
+        730,
+        758
+      ],
+      [
+        "Apply to Y",
+        736,
+        167,
+        204
+      ]
+    ],
+    "943": [
+      [
+        "Commute translations",
+        734,
+        118,
+        153
+      ],
+      [
+        "Join the two arrows",
+        734,
+        279,
+        317
+      ],
+      [
+        "Count away classes",
+        734,
+        318,
+        373
+      ],
+      [
+        "Combine point data",
+        736,
+        459,
+        491
+      ],
+      [
+        "Budget one evaluation",
+        736,
+        494,
+        532
+      ],
+      [
+        "Combine all pairs",
+        736,
+        535,
+        575
+      ],
+      [
+        "Include the cut",
+        739,
+        592,
+        617
+      ]
+    ],
+    "944": [
+      [
+        "Preserve multiplicity",
+        738,
+        182,
+        211
+      ],
+      [
+        "Relabel the sums",
+        738,
+        274,
+        317
+      ],
+      [
+        "Intertwine the entire tuple",
+        739,
+        509,
+        535
+      ],
+      [
+        "Read the required symmetry",
+        711,
+        954,
+        965
+      ]
+    ],
+    "945": [
+      [
+        "Separate scalar cases",
+        708,
+        650,
+        680
+      ],
+      [
+        "Choose the common unit",
+        739,
+        624,
+        640
+      ],
+      [
+        "Obtain a supported list",
+        739,
+        641,
+        660
+      ],
+      [
+        "Check the coefficient budget",
+        711,
+        954,
+        965
+      ],
+      [
+        "Choose the scalar",
+        10,
+        168,
+        176
+      ],
+      [
+        "Cancel it in the reduction",
+        10,
+        212,
+        225
+      ]
+    ],
+    "946": [
+      [
+        "Define the phase and action",
+        740,
+        49,
+        78
+      ],
+      [
+        "Invert a phase",
+        740,
+        144,
+        172
+      ],
+      [
+        "Compare the finite convention",
+        747,
+        95,
+        117
+      ],
+      [
+        "Check the special translations",
+        734,
+        118,
+        152
+      ]
+    ],
+    "947": [
+      [
+        "Read the vacuum identity",
+        740,
+        82,
+        99
+      ],
+      [
+        "Normalize the vacuum",
+        740,
+        181,
+        212
+      ],
+      [
+        "Build the model",
+        740,
+        290,
+        310
+      ],
+      [
+        "Bound evaluation",
+        740,
+        347,
+        380
+      ],
+      [
+        "Pair with a translate",
+        740,
+        469,
+        504
+      ]
+    ],
+    "948": [
+      [
+        "Integrate the operators",
+        740,
+        569,
+        596
+      ],
+      [
+        "Recover every vector",
+        740,
+        613,
+        638
+      ],
+      [
+        "Prove scalar uniqueness",
+        740,
+        639,
+        665
+      ],
+      [
+        "Treat invariant pairings",
+        740,
+        727,
+        740
+      ]
+    ],
+    "949": [
+      [
+        "Read the multiplier data",
+        740,
+        100,
+        118
+      ],
+      [
+        "Define the candidate",
+        742,
+        81,
+        104
+      ],
+      [
+        "Compare products",
+        742,
+        198,
+        230
+      ],
+      [
+        "Construct the subgroup and action",
+        742,
+        232,
+        266
+      ]
+    ],
+    "950": [
+      [
+        "Fix the arithmetic data",
+        741,
+        58,
+        98
+      ],
+      [
+        "Separate Gaussian and box",
+        741,
+        141,
+        154
+      ],
+      [
+        "Define the correction",
+        743,
+        225,
+        271
+      ],
+      [
+        "Check its addition",
+        743,
+        348,
+        381
+      ],
+      [
+        "Use orthogonality",
+        743,
+        381,
+        425
+      ]
+    ],
+    "951": [
+      [
+        "Read saturation",
+        743,
+        483,
+        493
+      ],
+      [
+        "Clear denominators",
+        743,
+        560,
+        589
+      ],
+      [
+        "Choose a matrix",
+        743,
+        627,
+        654
+      ],
+      [
+        "Define the character",
+        743,
+        686,
+        708
+      ],
+      [
+        "Compute the volume",
+        743,
+        897,
+        937
+      ],
+      [
+        "Read the index",
+        743,
+        979,
+        995
+      ]
+    ],
+    "952": [
+      [
+        "Identify the subgroup",
+        744,
+        141,
+        185
+      ],
+      [
+        "Form the Gauss sum",
+        744,
+        187,
+        222
+      ],
+      [
+        "Handle the level and norm",
+        744,
+        282,
+        317
+      ],
+      [
+        "Reduce to a pair",
+        744,
+        405,
+        439
+      ],
+      [
+        "Use the idempotent",
+        744,
+        440,
+        454
+      ]
+    ],
+    "953": [
+      [
+        "Restrict the local multiplier",
+        744,
+        340,
+        367
+      ],
+      [
+        "Rotate the nonzero terms",
+        744,
+        368,
+        396
+      ],
+      [
+        "Test the negative sign",
+        743,
+        58,
+        95
+      ],
+      [
+        "Use algebraic integrality",
+        743,
+        96,
+        139
+      ],
+      [
+        "Obtain the finite action",
+        744,
+        454,
+        469
+      ]
+    ],
+    "954": [
+      [
+        "Assemble the action",
+        745,
+        152,
+        205
+      ],
+      [
+        "Specify the functional",
+        745,
+        490,
+        510
+      ],
+      [
+        "Compare means",
+        745,
+        603,
+        642
+      ],
+      [
+        "Prove existence",
+        745,
+        682,
+        731
+      ],
+      [
+        "Identify the line",
+        745,
+        739,
+        775
+      ]
+    ],
+    "955": [
+      [
+        "Multiply line functionals",
+        745,
+        808,
+        837
+      ],
+      [
+        "Choose the functional",
+        745,
+        922,
+        947
+      ],
+      [
+        "Read the convention",
+        745,
+        988,
+        1018
+      ],
+      [
+        "Recover the pairing",
+        745,
+        1023,
+        1055
+      ]
+    ],
+    "956": [
+      [
+        "Average the operators",
+        747,
+        230,
+        249
+      ],
+      [
+        "Test a translate",
+        747,
+        493,
+        525
+      ],
+      [
+        "Compose the projections",
+        747,
+        554,
+        588
+      ],
+      [
+        "Expand a moved vacuum",
+        747,
+        755,
+        784
+      ],
+      [
+        "Define the finite part",
+        747,
+        804,
+        831
+      ],
+      [
+        "Find a fixing neighbourhood",
+        747,
+        947,
+        981
+      ]
+    ],
+    "957": [
+      [
+        "Require local constancy",
+        746,
+        63,
+        86
+      ],
+      [
+        "Name a combination",
+        746,
+        136,
+        157
+      ],
+      [
+        "Use cosets",
+        746,
+        222,
+        252
+      ],
+      [
+        "Span the local tests",
+        746,
+        535,
+        563
+      ],
+      [
+        "Choose an inverse",
+        749,
+        70,
+        84
+      ],
+      [
+        "Factor the pairing",
+        749,
+        240,
+        273
+      ],
+      [
+        "Remove the choice",
+        749,
+        289,
+        316
+      ]
+    ],
+    "958": [
+      [
+        "Factor the abstract action",
+        742,
+        641,
+        661
+      ],
+      [
+        "Form a product",
+        748,
+        126,
+        165
+      ],
+      [
+        "Check the block multiplier",
+        748,
+        214,
+        259
+      ],
+      [
+        "Read the transport data",
+        748,
+        280,
+        305
+      ],
+      [
+        "Track the scalar",
+        748,
+        385,
+        400
+      ],
+      [
+        "Combine places",
+        749,
+        478,
+        510
+      ],
+      [
+        "Substitute inversely",
+        749,
+        574,
+        606
+      ]
+    ],
+    "959": [
+      [
+        "Specify the splitting",
+        750,
+        289,
+        311
+      ],
+      [
+        "Read the coordinates",
+        750,
+        397,
+        446
+      ],
+      [
+        "Reconstruct a vector",
+        750,
+        538,
+        575
+      ],
+      [
+        "Assign the actions",
+        750,
+        846,
+        864
+      ]
+    ],
+    "960": [
+      [
+        "Establish periodicity",
+        755,
+        68,
+        100
+      ],
+      [
+        "Construct the smaller vector",
+        755,
+        101,
+        143
+      ],
+      [
+        "Move the middle action",
+        755,
+        149,
+        160
+      ],
+      [
+        "Compose averages",
+        755,
+        214,
+        252
+      ]
+    ],
+    "961": [
+      [
+        "Build the slices",
+        755,
+        161,
+        180
+      ],
+      [
+        "Derive the mixed law",
+        751,
+        303,
+        337
+      ],
+      [
+        "Read the three parts",
+        750,
+        846,
+        864
+      ],
+      [
+        "Identify Fourier coefficients",
+        755,
+        722,
+        745
+      ]
+    ],
+    "962": [
+      [
+        "Count points of a compact set",
+        755,
+        684,
+        714
+      ],
+      [
+        "Apply inversion",
+        755,
+        715,
+        744
+      ],
+      [
+        "Prove the map is nonzero",
+        755,
+        751,
+        767
+      ]
+    ],
+    "963": [
+      [
+        "Restrict to real coordinates",
+        751,
+        130,
+        163
+      ],
+      [
+        "Check holomorphicity",
+        751,
+        191,
+        227
+      ],
+      [
+        "Compute the real profile",
+        751,
+        368,
+        397
+      ],
+      [
+        "Obtain the finite box",
+        755,
+        441,
+        469
+      ],
+      [
+        "Recover the full vacuum",
+        755,
+        768,
+        785
+      ],
+      [
+        "Name the factor",
+        754,
+        76,
+        93
+      ]
+    ],
+    "964": [
+      [
+        "State the model",
+        752,
+        58,
+        89
+      ],
+      [
+        "Bound the moments",
+        752,
+        90,
+        144
+      ],
+      [
+        "Estimate Fourier decay",
+        752,
+        192,
+        216
+      ],
+      [
+        "Prescribe the slices",
+        752,
+        337,
+        374
+      ],
+      [
+        "Read the target zero term",
+        756,
+        112,
+        126
+      ],
+      [
+        "Lift a Schwartz vector",
+        756,
+        182,
+        199
+      ]
+    ],
+    "965": [
+      [
+        "Separate the two components",
+        754,
+        157,
+        188
+      ],
+      [
+        "Slice a named operator",
+        755,
+        592,
+        613
+      ],
+      [
+        "Evaluate local factors",
+        754,
+        403,
+        431
+      ],
+      [
+        "Read the matrix test",
+        754,
+        574,
+        603
+      ],
+      [
+        "Track the real line factor",
+        756,
+        288,
+        317
+      ]
+    ],
+    "966": [
+      [
+        "Extend the character",
+        753,
+        60,
+        101
+      ],
+      [
+        "Pass to residue classes",
+        753,
+        154,
+        187
+      ],
+      [
+        "Normalize the sum",
+        753,
+        188,
+        210
+      ],
+      [
+        "Check the additive conductor",
+        754,
+        302,
+        327
+      ]
+    ],
+    "967": [
+      [
+        "Control the sign",
+        757,
+        137,
+        167
+      ],
+      [
+        "Integrate slice pairings",
+        757,
+        199,
+        230
+      ],
+      [
+        "Obtain proportionality",
+        757,
+        231,
+        264
+      ],
+      [
+        "Identify the scalar",
+        757,
+        305,
+        343
+      ],
+      [
+        "Compare three pairings",
+        757,
+        366,
+        397
+      ]
+    ],
+    "968": [
+      [
+        "Define the shear",
+        750,
+        675,
+        709
+      ],
+      [
+        "Produce the commutator",
+        750,
+        724,
+        754
+      ],
+      [
+        "Decompose the motion",
+        750,
+        774,
+        814
+      ],
+      [
+        "Eliminate the scalar",
+        757,
+        413,
+        444
+      ],
+      [
+        "Read the phase",
+        757,
+        451,
+        473
+      ]
+    ],
+    "969": [
+      [
+        "Compare zero terms",
+        755,
+        254,
+        287
+      ],
+      [
+        "Align the two expansions",
+        757,
+        505,
+        533
+      ],
+      [
+        "Move the frame",
+        750,
+        1128,
+        1161
+      ],
+      [
+        "Generate the group",
+        750,
+        1162,
+        1193
+      ],
+      [
+        "Apply both stabilizers",
+        757,
+        535,
+        546
+      ]
+    ],
+    "970": [
+      [
+        "Split the doubled space",
+        757,
+        550,
+        571
+      ],
+      [
+        "Fix the auxiliary vector",
+        757,
+        574,
+        596
+      ],
+      [
+        "Find a nonzero product",
+        757,
+        597,
+        607
+      ],
+      [
+        "Cancel the scalar",
+        757,
+        612,
+        631
+      ],
+      [
+        "Read inverse substitution",
+        757,
+        633,
+        642
+      ]
+    ]
+  },
+  "labParagraphs": [
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    2,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2
+  ]
+}

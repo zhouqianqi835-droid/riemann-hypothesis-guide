@@ -1,0 +1,38 @@
+{
+  "A": [
+    [
+      "A level trivial on S gives sphericity outside S and its conjugate.",
+      "For w and star w outside S, maxCompactAt n w lies in stdLevel E n ⊓ trivialOn n S. Fixedness under this intersection implies sphericity."
+    ],
+    [
+      "with a left inverse over a nonzero image ring.",
+      "assuming M mapped by φ has a left inverse over the nontrivial codomain R."
+    ],
+    [
+      "The source character parameter multiplies across summands.",
+      "The pair scalar is (bb′)(det h) divided by a(det g₁)a(det g₂), with h on the target."
+    ],
+    [
+      "For relabelled block target action take determinants of the block equality and split the target parameter similarly.",
+      "For the relabelled target block take determinants of the block equality. The scalar is a(det g₁)a(det g₂) divided by (bb′)(det h), with h on the source."
+    ]
+  ],
+  "B": [
+    [
+      "Test each entry of g−1 and express the level as an open ball via a nonzero uniformizer power.",
+      "Test entries of g−1 in the closed ball of radius v(ϖ^(m+1)). This ball is also open since its radius is nonzero."
+    ],
+    [
+      "Substitute transpose representatives at w and inverse representatives at its conjugate in every degree.",
+      "Use γ_Uᵀ for the w operator and γ_U⁻¹ for the conjugate operator, both embedded from GL at w."
+    ],
+    [
+      "Move the input polynomial onto the operator by evaluation adjointness. Apply transfer, then evaluate the resulting output action at w.",
+      "Evaluation adjointness takes input w to the operator at star w. Transfer there uses both Frobenius values at star w and returns the output polynomial to w."
+    ],
+    [
+      "A right inverse on the restricted product protects the pairing with a nonzero target column. Integer scaling is a finite adelic unit.",
+      "Use the right inverse after mapping the unscaled restriction. Nonzero d cancels as a unit in the finite adeles, even if it fails to be a unit in the completed integers."
+    ]
+  ]
+}

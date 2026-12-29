@@ -1,0 +1,42 @@
+{
+  "A": [
+    [
+      "Unique reduction in the image gives a lift u₀ whose inverse moves y into D. All movers form one right coset of the kernel.",
+      "Choose a lift u₀ of the unique reducing matrix in θ.range. Its inverse moves y into reducedPoints D, meaning that all strict upper triangle entries lie in D. The movers form the right coset (ker θ)u₀⁻¹."
+    ],
+    [
+      "Require injectivity of (class,term), length and cutoff domination by cutoff times x on weight support, and differences in V.",
+      "Require global injectivity of (class,term). On weight support impose the length bound, w(p) ≤ x times the class cutoff at γ(p)⁻¹y, and pairwise differences in V."
+    ],
+    [
+      "A finite sum of lower integrals of norms over countably many indices implies individual integrability and summability of integrals.",
+      "For a countable family of measurable functions, finiteness of the summed lower integrals of norms implies individual integrability and summability of integrals."
+    ],
+    [
+      "The witness need not belong to Γ.",
+      "No normalization of Γ or preservation of the cutoff by the witness is required."
+    ],
+    [
+      "without termwise vanishing of the original weights.",
+      "without asserting termwise vanishing of the original amplitudes."
+    ]
+  ],
+  "B": [
+    [
+      "and prime M is nonzero for rescaling.",
+      "and the product M of the two level primes is nonzero for rescaling."
+    ],
+    [
+      "An elementary lift changes only its own coordinate.",
+      "The elementary multiplier itself is identity away from its prescribed position. Right multiplication may affect higher degrees."
+    ],
+    [
+      "Conclusions include HasSum, each section integrable and transfer of the cut error.",
+      "Conclusions include HasSum, integrability of each weighted kernel section in the block and transfer of the cut error."
+    ],
+    [
+      "If a subspace realizes every tail with last coordinate zero, subtract a matching tail to land in the first j columns. For j ≤ ϱ these columns are isotropic, proving the span equality.",
+      "Suppose I lies in isotropicSpan M and realizes every tail with last coordinate zero. Subtracting a matching tail leaves a vector in the first j columns. For j ≤ ϱ their span lies in isotropicSpan M by the last-coordinate test, proving equality of the sum for arbitrary M."
+    ]
+  ]
+}

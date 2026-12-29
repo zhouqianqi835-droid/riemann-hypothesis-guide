@@ -1,0 +1,50 @@
+{
+  "A": [
+    [
+      "Add all positive-degree rows to T.",
+      "Add rows whose entries all have zero constant term to T."
+    ],
+    [
+      "the open plus kernel",
+      "the open kernel of cyc⁺ modulo ℓ^ν"
+    ],
+    [
+      "on the plus kernel within decomposition groups above ℓ",
+      "on the exact ℓ-adic kernel of cyc⁺ within decomposition groups above ℓ"
+    ],
+    [
+      "It doubles test values for even classes, avoids old and current exclusions and lies in W.",
+      "Its Frobenius doubles the test value for every even class of the current exponent unramified off ℓ. The datum avoids old and current exclusions and lies in W."
+    ]
+  ],
+  "B": [
+    [
+      "Fix representatives h, their sum and inverse sum.",
+      "Fix representatives h, the sum of their images and the sum of the images of their inverses."
+    ],
+    [
+      "Invariance under first-entry and determinant kernels together suffices for pro-Iwahori invariance.",
+      "It suffices to be fixed by the intersection of the first-entry and determinant kernels to get pro-Iwahori invariance."
+    ],
+    [
+      "Twice its coefficient divides n, giving the required tame annihilation.",
+      "In ℤ/ℓ^ν the coefficient 2ψⱼ(φⱼ) divides n, giving the required tame annihilation."
+    ],
+    [
+      "Inverse Frobenius fixes roots of unity, implying q≡1.",
+      "Inverse Frobenius fixes the ℓ^ν-th roots of unity, implying q≡1 modulo ℓ^ν."
+    ],
+    [
+      "Move the Hecke action through the inverse coset sum, transfer the line log to determinant, then replace inertia by diamond.",
+      "Move the Hecke action through the inverse coset sum. At precision ℓ^ν/(2n!), move p from B(log) into the Frobenius trace before transferring the plain line logarithm to the determinant. Then replace inertia by diamond."
+    ],
+    [
+      "A common Ribet element multiplies every β into the trace submodule and has no proper squarefree divisor terms on the selected systems.",
+      "Each β must belong as a constant family to the algebra and vanish on the selected systems. A common Ribet element multiplies every β into the trace submodule and has no proper squarefree divisor terms on those systems."
+    ],
+    [
+      "The outer coset sum supplies the full norm in n∂(g−1) with right factor Z=−ΨB(1)Q.",
+      "Using the shifted weights modulo m and then the outer coset sum gives n∂(g−1) ≡ Nm Z after σ, with Z=−ΨB(1)Q."
+    ]
+  ]
+}

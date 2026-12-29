@@ -1,0 +1,74 @@
+{
+  "A": [
+    [
+      "Hence the kernel admits divided powers, and the lifts themselves determine the point.",
+      "Thus k maps ker π into the divided-power ideal of B. The lifts themselves determine the point."
+    ],
+    [
+      "A family realizing the rank remains independent after extension to Bmax. Finiteness bounds this rank and closes the reduction criterion. The spanning theorem assumes i invertible and finite period groups in all degrees.",
+      "Under kernel divisibility an independent family realizing the S-rank stays independent over Bmax. Finite generation there forces finite S-rank and completes the reduction criterion. Spanning assumes i invertible and period cohomology finitely generated over Bmax in every degree."
+    ],
+    [
+      "To extend field relations to tests the first input is a divisibility estimate for products of ideals in valuation rings.",
+      "To extend field relations to tests, take ideals in a commutative ring T. The divisibility estimate concerns their images under a map to a valuation domain V."
+    ],
+    [
+      "Translate the column by the row unit to diagonalize g(t/s) on character vectors. Nonunits contribute zero. A vanishing integer determinant would give a nonzero complex left kernel vector orthogonal to every character.",
+      "Translating columns by the row unit gives the character-vector identity over any commutative coefficient ring. Nonunits contribute zero. If the determinant vanished, a nonzero complex left kernel vector would pair to zero with every character since all complex eigenvalue sums are assumed nonzero."
+    ],
+    [
+      "Restrict local inertia through a place embedding to realize a prescribed prime-adic unit character value.",
+      "Restrict local inertia through a place embedding to realize a prescribed natural a prime to ℓ as the ℓ-adic cyclotomic character value."
+    ],
+    [
+      "For p-adic tests the almost comparison gives a line and flat base change after forgetting the action.",
+      "For p-adic tests the almost comparison gives a line with the action included. Flat base change is initially available after forgetting the action."
+    ],
+    [
+      "The composition law compares three exponents when gy/y′ is torsion.",
+      "The composition law compares three exponents when gy/y′ is an mth root of unity."
+    ],
+    [
+      "Frobenius with exponent one means inertia.",
+      "The condition IsFrob B 1 γ means that γ belongs to inertia."
+    ],
+    [
+      "CocyclesSplit asks for a K-valued witness trivial off the chosen part, making the twisted conjugate equal to one wherever u=1.",
+      "For norm-one s in K, CocyclesSplit requires t in K satisfying (1−u)t=(1−u)I and u(t⁻¹sτ(t))=uI."
+    ]
+  ],
+  "B": [
+    [
+      "embeds coefficients by x ↦ 1 ⊗ x.",
+      "maps coefficients by x ↦ 1 ⊗ x. The definition makes no injectivity claim."
+    ],
+    [
+      "Every nonzero scalar of S divides a power of p, giving torsion-freeness and flatness of Amax.",
+      "Since p is regular on Amax and every nonzero scalar of S divides a power of p, Amax is torsion-free and hence flat over the discrete valuation ring S."
+    ],
+    [
+      "Inverting one outside the maximal ideal makes ρ kill its prime after β, enough for quotient cancellation.",
+      "Choose ε outside the maximal ideal. For r in its prime, z divides εβ(r). If ρ kills z and inverts ε, then ρβ(r) vanishes, allowing quotient cancellation."
+    ],
+    [
+      "The conjugated version needs these hypotheses at every place above q.",
+      "For conjugation, only the unit and congruence conditions on the m-th powers must hold at every place above q. The original inertia and Frobenius conditions are at B."
+    ],
+    [
+      "Value equality needs both jg = γ and norm a = γ. The coset clause concerns nonzero φ on the norm fibre. Splitting requires a witness in K.",
+      "Test a with u • z, while IsNormRoot uses the twisted norm of z. Value equality needs jg = γ and norm a = γ. The coset clause concerns nonzero φ on the norm fibre. For norm-one s in K, splitting requires t in K with (1−u)t = (1−u)I and u(t⁻¹sτ(t)) = uI."
+    ],
+    [
+      "and finite test cohomology in every degree.",
+      "and test cohomology finitely generated over Bmax in every degree."
+    ],
+    [
+      "Above l, restrict a local inertia element with prescribed cyclotomic value via the embedding into the local algebraic closure.",
+      "For a natural a prime to l, restrict a local inertia element with cyclotomic value a via the embedding into the local algebraic closure."
+    ],
+    [
+      "A nonzero vector in the complex left kernel would pair to zero with every character.",
+      "Assuming all the twisted sums are nonzero, a vector in the complex left kernel pairs to zero with every character."
+    ]
+  ]
+}

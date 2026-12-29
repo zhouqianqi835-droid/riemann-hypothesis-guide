@@ -1,0 +1,860 @@
+{
+  "overview": [
+    [
+      "Which functions can survive both tests?",
+      "Find the intersection",
+      "V=\\{f:Tf=f,\\ f(ry)=f(y)\\}",
+      "A repeated average need not vanish just because it is an average.",
+      "Could two averaging tests share an output?",
+      "Yes. Two ordinary means preserve every constant.",
+      [
+        584,
+        609
+      ],
+      [
+        770
+      ]
+    ],
+    [
+      "Why can we project back after each turn?",
+      "Restore the fixed point",
+      "T^2=T",
+      "Use the translated convolution law at the identity.",
+      "Can we cancel e(1) without checking it?",
+      "The structure explicitly includes e(1) ≠ 0.",
+      [
+        597,
+        221,
+        609,
+        583
+      ],
+      [
+        771
+      ]
+    ],
+    [
+      "How do you stretch a vector of length zero?",
+      "Stretch a paired plane",
+      "a\\cdot a^{-1}=1",
+      "The paired direction absorbs the reciprocal stretch.",
+      "Which choice is uniform?",
+      "Choose the scale once. Recompute the projections in each frame.",
+      [
+        609,
+        584
+      ],
+      [
+        772
+      ]
+    ],
+    [
+      "Why does one translation move so little?",
+      "Cancel the scale",
+      "f(ay)=f(yb_y)",
+      "Compare kernels instead of estimating the oscillation of each function individually.",
+      "Must the choices b vary measurably?",
+      "This estimate chooses one witness at each point and never integrates the witnesses.",
+      [
+        609
+      ],
+      [
+        773
+      ]
+    ],
+    [
+      "How do many tiny turns make a minus sign?",
+      "Accumulate a phase",
+      "(e^{i\\pi/n})^n=-1",
+      "The commutation factor is constant across the group.",
+      "Can n grow without losing the sign?",
+      "Yes. There are n crossings of angle π/n.",
+      [
+        584,
+        609
+      ],
+      [
+        774
+      ]
+    ],
+    [
+      "Why can the turn lose no information?",
+      "Protect the input",
+      "\\pi M<|\\tau|n",
+      "The strict inequality rules out exact annihilation in one step.",
+      "Is equality enough?",
+      "A bound of one is compatible with S sending a nonzero input to zero.",
+      [
+        609,
+        584
+      ],
+      [
+        775
+      ]
+    ],
+    [
+      "How does a sign force a whole space to vanish?",
+      "Work backwards from zero",
+      "S^n=0,\\quad S\\text{ injective}",
+      "An injective power cannot collapse two different inputs.",
+      "Did the argument use a determinant?",
+      "The norm inequality and injectivity suffice in arbitrary dimension.",
+      [
+        609
+      ],
+      [
+        776
+      ]
+    ],
+    [
+      "Which function does the zero theorem kill?",
+      "Return to the mean",
+      "Tf\\in V=\\{0\\}",
+      "A general input can survive even when its projection is zero.",
+      "When do we learn the input vanishes?",
+      "When it is also fixed by T, as the actual mean is.",
+      [
+        609,
+        584,
+        589,
+        585
+      ],
+      [
+        777
+      ]
+    ],
+    [
+      "What information survives a change of frame?",
+      "Same shape",
+      "g^*Jg=J",
+      "Gram data classify the frames under the extension hypotheses.",
+      "Can we discard independence?",
+      "Zero and a nonzero null vector already defeat that shortcut.",
+      [
+        588
+      ],
+      [
+        778
+      ]
+    ],
+    [
+      "How do we move smoothly near a null vector?",
+      "Choose a partner",
+      "y_0=Jx_0",
+      "Choose a denominator that already works at the centre.",
+      "Why real smoothness?",
+      "Conjugation is smooth as a real map. Complex differentiability is unnecessary.",
+      [
+        590,
+        589,
+        135
+      ],
+      [
+        779
+      ]
+    ],
+    [
+      "How can a thin neighbourhood bound one fibre?",
+      "Bound one slice",
+      "0<\\nu(S)<\\infty",
+      "An excessive value would force a whole patch of excessive mass.",
+      "Does a bound almost everywhere suffice by itself?",
+      "A single high spike can be invisible to volume.",
+      [
+        595
+      ],
+      [
+        780
+      ]
+    ],
+    [
+      "Which half of a complex coordinate is free?",
+      "Solve a real constraint",
+      "\\Re(\\bar t\\,ta)=0",
+      "Moving in a skew direction keeps the length fixed.",
+      "Why does one identity almost everywhere suffice here?",
+      "The discarded set concerns the integration variable. Continuity handles individual targets.",
+      [
+        596
+      ],
+      [
+        781
+      ]
+    ],
+    [
+      "Which constraints are coupled?",
+      "Build in order",
+      "h(e_i,y)=(Jy)_i",
+      "Earlier pairings are linear in the new column.",
+      "What changes for the partner?",
+      "One more linear pairing is fixed on its own floor.",
+      [
+        599,
+        598
+      ],
+      [
+        782
+      ]
+    ],
+    [
+      "How much freedom does a shear have?",
+      "Correct a shear",
+      "q+\\bar q=h(v,v)",
+      "The length equation fixes a trace, leaving a skew parameter.",
+      "Do independent parameters imply commuting factors?",
+      "Uniqueness refers to the specified order only.",
+      [
+        600
+      ],
+      [
+        783
+      ]
+    ],
+    [
+      "Where can elimination get stuck?",
+      "Expose the pivots",
+      "\\gamma=u^{-1}(w_p\\sigma)u'",
+      "The same division can be possible over a field and impossible integrally.",
+      "Does uniqueness determine the tail of p?",
+      "The unused indices do not enter the factorization.",
+      [
+        605
+      ],
+      [
+        784
+      ]
+    ],
+    [
+      "Can we solve inside a chosen block?",
+      "Solve a block",
+      "\\|z\\|^2=2t",
+      "The other coordinates select the radius.",
+      "Is there a unique vector?",
+      "A whole sphere can contribute. Its mass is what matters.",
+      [
+        606,
+        608
+      ],
+      [
+        785
+      ]
+    ],
+    [
+      "Where does the Fourier saving come from?",
+      "Reserve inner coordinates",
+      "(K/\\operatorname{mod}(\\xi))^d",
+      "Only the inner block earns the Fourier factor.",
+      "Why insist on distinct coordinates?",
+      "Reusing a solved variable can couple the two residual integrals.",
+      [
+        607,
+        600,
+        593
+      ],
+      [
+        786
+      ]
+    ],
+    [
+      "When can we reconstruct an exact value?",
+      "Check the sign",
+      "\\chi_{-i}(x)a_i",
+      "Inversion and norm control answer different questions.",
+      "Why the minus sign?",
+      "The coefficient already used the positive character.",
+      [
+        591,
+        375,
+        592,
+        204
+      ],
+      [
+        787
+      ]
+    ],
+    [
+      "Why can the size descend to an orbit?",
+      "Forget the rotation",
+      "\\|W(sy)\\|=\\|W(y)\\|",
+      "A common rotation preserves cancellation inside an integral.",
+      "Can each summand rotate independently?",
+      "Opposite vectors could become parallel, changing the norm of their sum.",
+      [
+        601,
+        602
+      ],
+      [
+        788
+      ]
+    ],
+    [
+      "How much of an orbit lies in a tube?",
+      "Control repetition",
+      "\\mu_0(B_y)\\le3\\mu_0(\\Omega)",
+      "The base gives a scale for counting copies.",
+      "Is every slice bounded below?",
+      "Only when the starting element lies in the prescribed ball.",
+      [
+        603
+      ],
+      [
+        789
+      ]
+    ],
+    [
+      "How do we restore the missing columns?",
+      "Restore completions",
+      "2^\\rho/2^{2\\rho+1}=2^{-\\rho-1}",
+      "Averaging over the fixer converts a frame bound into a group bound.",
+      "Why restore a power of two?",
+      "The dual-column estimate used a scaled measure.",
+      [
+        604,
+        598
+      ],
+      [
+        790
+      ]
+    ],
+    [
+      "Which symmetry does the squared norm estimate require?",
+      "Check the action",
+      "F(sy)=c(s)F(y)",
+      "Norm preservation is weaker than scalar transformation.",
+      "Would swapping two basis vectors suffice?",
+      "The swap preserves length but sends the first vector outside its line.",
+      [
+        602,
+        597
+      ],
+      [
+        791
+      ]
+    ],
+    [
+      "How can an integral control a single corner?",
+      "Reach the corner",
+      "D\\text{ steps need words through }D",
+      "Each coordinate costs one level of derivative control.",
+      "Does this bound each parameter separately?",
+      "The parameter is still integrated at the corner.",
+      [
+        594,
+        174
+      ],
+      [
+        792
+      ]
+    ]
+  ],
+  "links": {
+    "690": [
+      [
+        "See the two tests",
+        584,
+        222,
+        249
+      ],
+      [
+        "Identify the vanishing statement",
+        609,
+        255,
+        284
+      ]
+    ],
+    "691": [
+      [
+        "Read every kernel assumption",
+        597,
+        205,
+        224
+      ],
+      [
+        "Get the local identity",
+        221,
+        143,
+        163
+      ],
+      [
+        "Compose the operator",
+        609,
+        106,
+        139
+      ],
+      [
+        "Combine the places",
+        583,
+        118,
+        131
+      ]
+    ],
+    "692": [
+      [
+        "Construct the projection",
+        609,
+        313,
+        332
+      ],
+      [
+        "Write the dilation",
+        609,
+        333,
+        368
+      ],
+      [
+        "Check the distance",
+        609,
+        369,
+        398
+      ],
+      [
+        "Choose across places",
+        584,
+        198,
+        209
+      ]
+    ],
+    "693": [
+      [
+        "Shift the kernel",
+        609,
+        77,
+        90
+      ],
+      [
+        "Restrict translation to V",
+        609,
+        140,
+        157
+      ],
+      [
+        "Cancel in the subgroup",
+        609,
+        158,
+        178
+      ],
+      [
+        "Choose the neighbourhood",
+        609,
+        276,
+        305
+      ]
+    ],
+    "694": [
+      [
+        "Read the logarithm",
+        584,
+        182,
+        199
+      ],
+      [
+        "Make the phase",
+        609,
+        217,
+        236
+      ],
+      [
+        "Move U through n copies",
+        609,
+        237,
+        245
+      ]
+    ],
+    "695": [
+      [
+        "Estimate the phase error",
+        609,
+        91,
+        105
+      ],
+      [
+        "Test the zero input condition",
+        609,
+        179,
+        202
+      ],
+      [
+        "Choose a strict margin",
+        609,
+        245,
+        254
+      ],
+      [
+        "Control the increment",
+        584,
+        187,
+        198
+      ]
+    ],
+    "696": [
+      [
+        "Use the sign",
+        609,
+        50,
+        60
+      ],
+      [
+        "Apply injectivity n times",
+        609,
+        239,
+        254
+      ]
+    ],
+    "697": [
+      [
+        "Put the output in V",
+        609,
+        267,
+        307
+      ],
+      [
+        "Fix the mean and kill it",
+        584,
+        222,
+        262
+      ],
+      [
+        "Iterate either bound",
+        589,
+        70,
+        93
+      ],
+      [
+        "The positive floor",
+        585,
+        767,
+        791
+      ],
+      [
+        "The zero floor",
+        585,
+        885,
+        905
+      ]
+    ],
+    "698": [
+      [
+        "Field extension",
+        588,
+        277,
+        286
+      ],
+      [
+        "Integral correction",
+        588,
+        510,
+        529
+      ]
+    ],
+    "699": [
+      [
+        "The safe denominator",
+        590,
+        48,
+        72
+      ],
+      [
+        "Compose the two motions",
+        590,
+        87,
+        111
+      ],
+      [
+        "Real smooth operations",
+        589,
+        232,
+        245
+      ],
+      [
+        "Use on the cone",
+        135,
+        239,
+        252
+      ]
+    ],
+    "700": [
+      [
+        "Cancel the open mass",
+        595,
+        47,
+        62
+      ],
+      [
+        "Read the implication",
+        595,
+        63,
+        82
+      ]
+    ],
+    "701": [
+      [
+        "The flat chart",
+        596,
+        239,
+        267
+      ],
+      [
+        "Uniqueness at every level",
+        596,
+        434,
+        455
+      ],
+      [
+        "Why units suffice",
+        596,
+        616,
+        649
+      ]
+    ],
+    "702": [
+      [
+        "Paired directions",
+        599,
+        69,
+        82
+      ],
+      [
+        "Fix earlier floors",
+        599,
+        176,
+        189
+      ],
+      [
+        "Read the frame entries",
+        599,
+        862,
+        884
+      ],
+      [
+        "Frame bound",
+        598,
+        219,
+        238
+      ],
+      [
+        "Partner bound",
+        598,
+        410,
+        418
+      ]
+    ],
+    "703": [
+      [
+        "Preserve length",
+        600,
+        70,
+        102
+      ],
+      [
+        "Ordered product and inverse",
+        600,
+        447,
+        464
+      ]
+    ],
+    "704": [
+      [
+        "Integral pivots",
+        605,
+        243,
+        260
+      ],
+      [
+        "Field pivots",
+        605,
+        289,
+        307
+      ],
+      [
+        "Exact uniqueness",
+        605,
+        340,
+        360
+      ]
+    ],
+    "705": [
+      [
+        "Exchange the block",
+        606,
+        224,
+        248
+      ],
+      [
+        "Sphere mass and box bound",
+        608,
+        52,
+        79
+      ]
+    ],
+    "706": [
+      [
+        "Separate both blocks",
+        607,
+        431,
+        455
+      ],
+      [
+        "Inner squared norm",
+        600,
+        1103,
+        1121
+      ],
+      [
+        "Products of contractions",
+        593,
+        294,
+        324
+      ]
+    ],
+    "707": [
+      [
+        "Inversion convention",
+        591,
+        166,
+        186
+      ],
+      [
+        "Periodic application",
+        375,
+        596,
+        608
+      ],
+      [
+        "Gaussian evaluation",
+        592,
+        211,
+        236
+      ],
+      [
+        "A shifted input",
+        204,
+        289,
+        302
+      ]
+    ],
+    "708": [
+      [
+        "Both transformation laws",
+        601,
+        662,
+        679
+      ],
+      [
+        "Move through an integral",
+        602,
+        646,
+        672
+      ]
+    ],
+    "709": [
+      [
+        "Volume of free entries",
+        603,
+        592,
+        612
+      ],
+      [
+        "Exact slice requirements",
+        603,
+        861,
+        879
+      ],
+      [
+        "Construct the tube",
+        603,
+        896,
+        923
+      ]
+    ],
+    "710": [
+      [
+        "Append partners",
+        604,
+        293,
+        309
+      ],
+      [
+        "Restore the normalization",
+        604,
+        310,
+        323
+      ],
+      [
+        "One half per partner",
+        598,
+        410,
+        418
+      ]
+    ],
+    "711": [
+      [
+        "Normalize and estimate",
+        602,
+        552,
+        584
+      ],
+      [
+        "Compare the unitary action",
+        602,
+        646,
+        670
+      ],
+      [
+        "The special kernel",
+        597,
+        205,
+        224
+      ]
+    ],
+    "712": [
+      [
+        "Read the corner bound",
+        594,
+        119,
+        207
+      ],
+      [
+        "Count disjoint balls",
+        594,
+        41,
+        58
+      ],
+      [
+        "Sum distant values",
+        594,
+        88,
+        101
+      ],
+      [
+        "Use in a theta estimate",
+        174,
+        383,
+        394
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1
+  ]
+}

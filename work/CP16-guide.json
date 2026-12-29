@@ -1,0 +1,539 @@
+{
+  "overview": [
+    [
+      "What happens exactly at one?",
+      "The reflection in chapter 105 takes zero to one. A function can be nonzero all the way down to that endpoint and still have limit zero.",
+      "4m_1+m_2\\le 3",
+      "The two whole numbers measure orders of vanishing.",
+      "Is a continuous extension enough?",
+      "Continuity identifies a limit. The proof also needs an argument that forces its order of vanishing to be zero.",
+      [
+        154,
+        146,
+        147,
+        160
+      ],
+      [
+        143
+      ]
+    ],
+    [
+      "Why look at the square of a character?",
+      "The phase of an idele divided by its conjugate has twice the original angle. A nonzero weight remains visible after squaring.",
+      "z/\\bar z=e^{2i\\theta},\\qquad e^{2i\\mu\\theta}\\longmapsto e^{4i\\mu\\theta}",
+      "The finite part has to cancel this angle on principal points.",
+      "Is every nontrivial character good enough?",
+      "A sign character becomes trivial on squaring. The nonzero infinite type prevents that here.",
+      [
+        156,
+        158,
+        155,
+        157,
+        160,
+        154
+      ],
+      [
+        144
+      ]
+    ],
+    [
+      "What does it mean to omit an Euler factor?",
+      "The ramified set and its conjugate are both omitted. Setting the coefficient to zero replaces the whole local factor by one.",
+      "a_v=0\\ \\Longrightarrow\\ (1-a_v q_v^{-s})^{-1}=1",
+      "The other factors come from a convergent logarithmic sum above one.",
+      "Does defining the function everywhere give a limit?",
+      "The Lean definition extendFrom still needs evidence of a right-hand limit at one.",
+      [
+        154,
+        157,
+        159,
+        161,
+        160
+      ],
+      [
+        145
+      ]
+    ],
+    [
+      "How do the local factors reappear in the integral?",
+      "Group ideles by the ideal they determine. Translating a unit neighbourhood preserves its volume and multiplies its weight by the character and a power of the prime size.",
+      "\\int f\\psi|\\cdot|^s=\\kappa L_R(s),\\qquad s>1",
+      "The same volume κ occurs for every surviving ideal.",
+      "How can the integral prove integrability?",
+      "After the identity is proved by summable translates, its nonzero value excludes the default zero for nonintegrable inputs.",
+      [
+        160,
+        161,
+        146
+      ],
+      [
+        146
+      ]
+    ],
+    [
+      "Why sample two tents?",
+      "The narrow tent is measured at every lattice point. A wider one bounds how much the sample can change across a cell.",
+      "|\\Theta_{r/3}(a)-i_\\ell|\\le C\\ell^\\delta\\Theta_r(a)",
+      "One approximation works for every a of size ℓ.",
+      "Could we fit a separate approximation to each sample?",
+      "Then zero error would tell us nothing about two different samples. The common choice is what cancels.",
+      [
+        162,
+        160
+      ],
+      [
+        147
+      ]
+    ],
+    [
+      "How do we subtract without losing L?",
+      "Choose a translate that keeps the size and changes the phase. The shared main term disappears and a nonzero multiple of the product survives.",
+      "N(c)=1,\\qquad X(c)-1\\ne0",
+      "These conditions must hold at the same c.",
+      "Where does the extra convergence come from?",
+      "The errors contain a positive power δ. Choose σ below one with σ+δ above one.",
+      [
+        160,
+        162
+      ],
+      [
+        148,
+        149
+      ]
+    ],
+    [
+      "How does the improved bound reach one?",
+      "Use two endpoint estimates to control an entire strip. Divide by a locally nonzero factor and put the requested set of omitted primes back in place.",
+      "H=\\frac{F P_R}{G P_T}",
+      "The denominator is safe near one.",
+      "Why can the derivative go inside the integral?",
+      "On a smaller disk a Schwarz estimate controls difference quotients by an integrable function.",
+      [
+        163,
+        160,
+        161
+      ],
+      [
+        150
+      ]
+    ],
+    [
+      "What would an endpoint zero do to primes?",
+      "A zero of order m leaves a logarithmic term. Higher prime powers make only a bounded change, so degree-one primes must carry that growth.",
+      "\\sum_{q_v\\ {\\rm prime}}a_v q_v^{-s}=-m\\log(1/(s-1))+O(1)",
+      "The weighted prime mean is −m.",
+      "Could a logarithm wind around indefinitely?",
+      "After normalization its exponential tends to a nonzero constant. On a connected short interval continuity fixes the branch offset.",
+      [
+        161,
+        160
+      ],
+      [
+        151,
+        152
+      ]
+    ],
+    [
+      "Where does the contradiction come from?",
+      "Compare a phase and its square at every retained prime. Their weighted means must obey the same inequality. Even one order of vanishing would cost too much.",
+      "3+4\\Re z+\\Re(z^2)=2(1+\\Re z)^2\\ge0",
+      "This closes the endpoint needed by chapters 103 and 105.",
+      "What breaks if the second character is unrelated?",
+      "The two phases could both be −1. That pair violates the inequality. The square of −1 must be +1.",
+      [
+        160,
+        161,
+        154,
+        146,
+        147,
+        143
+      ],
+      [
+        153,
+        154
+      ]
+    ]
+  ],
+  "links": {
+    "106": [
+      [
+        "The branch needs one",
+        146,
+        63,
+        76
+      ],
+      [
+        "Reflection at zero",
+        147,
+        424,
+        440
+      ],
+      [
+        "Locate the endpoint input",
+        154,
+        117,
+        123
+      ],
+      [
+        "Preview the contradiction",
+        160,
+        923,
+        949
+      ]
+    ],
+    "107": [
+      [
+        "Define base change",
+        156,
+        91,
+        126
+      ],
+      [
+        "Read the weight",
+        156,
+        126,
+        135
+      ],
+      [
+        "Check surjectivity",
+        156,
+        254,
+        279
+      ],
+      [
+        "Descend a character",
+        158,
+        41,
+        58
+      ],
+      [
+        "Correct for the rank",
+        158,
+        92,
+        114
+      ],
+      [
+        "Double the exponent",
+        155,
+        306,
+        325
+      ],
+      [
+        "Check split tame data",
+        157,
+        211,
+        228
+      ],
+      [
+        "Rule out a trivial power",
+        160,
+        217,
+        246
+      ]
+    ],
+    "108": [
+      [
+        "See the omitted set",
+        154,
+        69,
+        72
+      ],
+      [
+        "Check unramified units",
+        154,
+        125,
+        138
+      ],
+      [
+        "Cancel the finite phase",
+        159,
+        392,
+        411
+      ],
+      [
+        "Shift at conjugate places",
+        159,
+        412,
+        429
+      ],
+      [
+        "Inspect extendFrom",
+        161,
+        61,
+        76
+      ],
+      [
+        "Prove unit magnitude",
+        160,
+        197,
+        216
+      ],
+      [
+        "Recover the product",
+        161,
+        224,
+        245
+      ],
+      [
+        "Exchange conjugate factors",
+        154,
+        161,
+        185
+      ]
+    ],
+    "109": [
+      [
+        "Identify the finite test",
+        146,
+        211,
+        226
+      ],
+      [
+        "Read the three hypotheses",
+        160,
+        369,
+        389
+      ],
+      [
+        "Translate the unit indicator",
+        160,
+        83,
+        101
+      ],
+      [
+        "Decompose by divisor",
+        160,
+        281,
+        320
+      ],
+      [
+        "Integrate the pieces",
+        160,
+        346,
+        367
+      ],
+      [
+        "Sum over ideals",
+        161,
+        399,
+        421
+      ]
+    ],
+    "110": [
+      [
+        "See the tent function",
+        162,
+        73,
+        90
+      ],
+      [
+        "Choose its radius",
+        160,
+        488,
+        520
+      ],
+      [
+        "Choose a finite level",
+        160,
+        558,
+        587
+      ],
+      [
+        "Use the product formula",
+        162,
+        133,
+        144
+      ],
+      [
+        "Compare all points in one cell",
+        162,
+        305,
+        326
+      ],
+      [
+        "Get a small representative",
+        162,
+        369,
+        394
+      ],
+      [
+        "Check the order of choices",
+        162,
+        423,
+        441
+      ]
+    ],
+    "111": [
+      [
+        "Preserve size and change phase",
+        160,
+        443,
+        478
+      ],
+      [
+        "Unfold a translate",
+        160,
+        617,
+        638
+      ],
+      [
+        "Cancel the common value",
+        160,
+        746,
+        758
+      ],
+      [
+        "Read off the phase factor",
+        160,
+        775,
+        787
+      ],
+      [
+        "Choose a left endpoint",
+        160,
+        788,
+        800
+      ]
+    ],
+    "112": [
+      [
+        "Control difference quotients",
+        163,
+        340,
+        352
+      ],
+      [
+        "Differentiate an integral",
+        163,
+        368,
+        400
+      ],
+      [
+        "Dominate the complex strip",
+        163,
+        401,
+        442
+      ],
+      [
+        "Apply both bounds",
+        160,
+        796,
+        809
+      ],
+      [
+        "Erase a finite set",
+        161,
+        271,
+        295
+      ],
+      [
+        "Swap omitted sets",
+        160,
+        815,
+        834
+      ],
+      [
+        "Identify the limit",
+        160,
+        841,
+        859
+      ]
+    ],
+    "113": [
+      [
+        "Factor the analytic function",
+        160,
+        869,
+        904
+      ],
+      [
+        "Define this prime mean",
+        161,
+        77,
+        87
+      ],
+      [
+        "Bound the local error",
+        161,
+        176,
+        204
+      ],
+      [
+        "Sum the majorants",
+        161,
+        90,
+        115
+      ],
+      [
+        "Fix the logarithm branch",
+        161,
+        305,
+        339
+      ],
+      [
+        "Read the coefficient",
+        161,
+        340,
+        361
+      ],
+      [
+        "Normalize the constant family",
+        161,
+        541,
+        565
+      ]
+    ],
+    "114": [
+      [
+        "Square without losing type",
+        154,
+        117,
+        123
+      ],
+      [
+        "Compare the two means",
+        161,
+        471,
+        502
+      ],
+      [
+        "Use the local square",
+        160,
+        923,
+        949
+      ],
+      [
+        "Return to the size factor",
+        146,
+        66,
+        76
+      ],
+      [
+        "Reflect the integers",
+        147,
+        429,
+        440
+      ],
+      [
+        "Cancel in the descent",
+        143,
+        126,
+        139
+      ]
+    ]
+  },
+  "labParagraphs": [
+    2,
+    4,
+    2,
+    3,
+    4,
+    2,
+    3,
+    4,
+    4,
+    5,
+    2,
+    4
+  ]
+}

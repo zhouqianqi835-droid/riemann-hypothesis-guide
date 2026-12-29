@@ -1,0 +1,146 @@
+## New/Congruences/GaloisRepresentations/SelmerHypotheses.lean | 1–739
+
+- 1–41. Imports label compatibility, divisible Selmer theory, local losses, tested forms and rows. The file specifies the conditions a representation must meet before using bounds.
+- 42–72. Use the given embedding through the cyclotomic field to view Ω as an E-algebra. AbsGal fixes E.
+- 73–105. Bad places divide ℓMN. Ideal multiplication and divisibility give the inclusion for ℓ and both level primes. Chosen places lie above M and that larger set is conjugation stable.
+- 106–128. The valuation criterion separates distinct Nth roots by at least ‖N‖. The continuous inverse cyclotomic character reads q at geometric Frobenius away from ℓ.
+- 129–151. invAvatar uses the inverse character with parameters zero. For general k,j compare avatar values at Frobenius and its conjugate assuming tame triviality at both places.
+- 152–164. In the paired Hecke coefficients the base changes cancel and the splitting characters multiply to one. Combining the square roots gives q^(k−2j).
+- 165–178. Apply avatar compatibility at both places, transporting inverse Frobenius through conjugation. Cyclotomic value q⁻¹ reverses the exponent.
+- 179–200. Remove finite tame ramification, conjugates and ℓ. Density of the resulting Frobenii extends equality of continuous functions to every g.
+- 201–232. For split w with trivial opposite tame part, local compatibility supplies a unit representing inertia. Its character value is the tame exponent evaluated on the character name. This yields the linear annihilator.
+- 233–267. Modulus places are excluded from chosen places. Unpack each chosen index of levelPlaces to get chosen status, trivial twist tame part and divisibility by M.
+- 268–301. IsConjSelfDual requires continuity, nondegeneracy of the trace pairing and a trace equation at conjugate and inverse elements. The natural exponent t−1 truncates at zero.
+- 302–318. twistError counts the ℓ-valuation of chosenGroupOrder with factor (4f+3)r plus 2^(−ℓ). Finite Selmer cocycles obey crystalline conditions, allow ℓ,M,Q and conjugates of Q and vanish at γ.
+- 319–347. A twisted lattice models R, ψ and ζ integrally. The twisted action at γ is scalar with scalar minus one invertible. Inertia away from ℓ forces trivial cyclotomic value there.
+- 348–375. Eventual existence over large rings can include a bound on normalized divisible length for those witnesses. Adjoining the single relation at γ encodes vanishing.
+- 376–398. Embed the finite cocycles in the module with the augmented relations by checking the new relation through evaluation. Use length monotonicity and the imported bound for nonzero ℓ^M.
+- 399–415. Retain witnesses when forgetting the length inequality or increasing its right side.
+- 416–428. Level S excuses only places in S outside ℓM. Else require finite type and prescribed jumps at every extension, plus good reduction away from M.
+- 429–446. Main summands impose empty level and main weights. Above M away from ℓ require a local unit exponent killing inertia and one element controlling both determinant valuations, prescribed at chosen places.
+- 447–462. Require eventual full matrix span and scalar action with cyclotomic value a level prime to the rank for every lattice. A separate inertia scalar avoids one after all specified ℓ-power multiples.
+- 463–486. Intersect eventual statements for the same lattice. Full span forces every stable subspace after mapping to any field to be zero or everything.
+- 487–509. Compare two integral models using Q⁻¹Q′. Full span for the first and integral conjugation imply this change is scalar times an integral invertible matrix. Multiply back by Q.
+- 510–544. The normalizer is the avatar of inverse charW with parameters −|r|,0. For inverse Frobenius of degree d away from ℓ seek the dth power of the inverse frobValue under ιℓ.
+- 545–559. Realize the element by local Artin with valuation exp(−d). Evaluate the unramified character on the uniformizer by expansion and raise to d.
+- 560–575. Twist the representation by that avatar. Scale label roots by the residue-field name of the inverse tame part.
+- 576–602. A lift setting matches level places and a common character exponent, bounds two odd ranks and prescribes degree. Each prime has a primitive full-rank witness or a rank-one X−1 witness. Every scaled label avoids one.
+- 603–615. The tuple idempotent acts on forms. HasLiftTrace specifies the trace at every g as twisted trace plus inverse cyclotomic powers from zero through t−1.
+- 616–629. IsMainSummand combines some valid jumps with a universal trace requirement for every compatible twisted descent pair, lifting eigenform and attached representation.
+- 630–641. IsRepOfType extends the level condition with annihilators from the given labels at tame level |r|!, allowing representation indices m separate from r.
+- 642–685. The rank bound follows from the lift inequalities and large m. Transport chosen membership via equality of level places. Subsequent projection facts dispense with the lift assumptions.
+- 686–699. Central projection and compatibility with the inner product give symmetry. Idempotence fixes each point in the image.
+- 700–724. At split places outside both level supports the lifted group elements are trivial locally. Their translations commute with the Hecke translations, hence every evaluated polynomial preserves the projected range.
+- 725–739. Infinitely many prime norm places split. Removing the level and conjugates leaves infinitely many usable places.
+
+## New/Congruences/GaloisRepresentations/AttachedRepresentations.lean | 1–704
+
+- 1–44. Two lift settings feed a common theory of typed representations. The argument starts with attachment as a hypothesis and uses dual Hecke operators for the trace symmetry.
+- 45–74. Evaluate a polynomial with roots rescaled by y⁻¹ at y⁻¹y. The original nonvanishing at y excludes one as a scaled root.
+- 75–99. Extract the good family separately above each prime. The descent pair supplies ranks and common j. Allowed polynomials are labels, and primitive witnesses suffice on both sides.
+- 100–114. The twist is tame-trivial at each chosen place. The character name then has order dividing q₂, so the allowed polynomial excludes it. Apply inverse scaling.
+- 115–138. In the main pair case ranks 1 and 2z−1 are odd and bounded. The main pair gives the character equation. X−1 is squarefree and provides both special witnesses.
+- 139–144. The main character is ramified at precisely the chosen places. The twist is trivial there, so scaling moves the single root away from one.
+- 145–167. On GL₁ the label of the trivial character evaluates identically to one by the determinant formula. Choose trivialLift itself as preimage.
+- 168–174. Expand the tuple idempotent as an average. The group fixes the form term by term, so the normalizing denominator cancels.
+- 175–205. For 1 ≤ d ≤ rt choose a place above the indicated level prime. The degree bound allows comparison of general linear group orders.
+- 206–221. Isolate the zeroth factor pᵢ^d−1 in the GL_d order. This divides the product over places, hence chosenGroupOrder. Cast divisibility for the valuation estimate.
+- 222–241. A conjugation bit and a chosen place cover all places over the two primes. The size of the indexing set gives 4f as upper bound.
+- 242–256. Injectivity gives a level prime different from ℓ. A chosen place above it cannot also lie above ℓ by uniqueness of residue characteristic. Its norm is that prime.
+- 257–280. Embed matrix entries then conjugate by the lattice basis change. Both operations are injective and preserve determinant and trace after scalar inclusion.
+- 281–302. The topology induced by entry inclusion passes continuity to u. Injectivity reflects trivial action, and the algebra homomorphism identifies traces.
+- 303–329. In rank k+1 take the eigenvalues s,u at a split conjugate pair. Hecke duality exchanges complementary indices after a uniformizer translation.
+- 330–341. Index zero computes the translation on f. Index one and f ≠ 0 give u₁s_{k+1}=s_k. Expand signs and q powers to obtain Q₀Q̄_k=q^k Q₁, where the bar indexes the conjugate place.
+- 342–361. Attachment supplies continuity and nondegeneracy. Rank zero has zero traces. In positive rank use the involutive homeomorphism conjGal as the map in an attachment statement.
+- 362–380. Transport the attachment estimates by conjugating Frobenius data. Intersect both eigenform conditions and avoid ℓ, then apply ιℓ to the coefficient identity.
+- 381–390. Along mostFrobeniiAt g the transported kth coefficient converges to the conjugate characteristic coefficient. Equality of limits transfers the product equation to g.
+- 391–411. The coefficients are signed determinant, negative conjugate trace and signed determinant times negative inverse trace. Cancel the nonzero signed determinant to obtain conjugate self-duality.
+- 412–442. Transpose takes the span of the dual image into the original span. Trace orthogonality tested at inverse arguments implies the transpose vanishes by nondegeneracy.
+- 443–453. Conjugation of embeddings reflects the multiset of jumps about pred(k)/2, checked by counts and the two choices of embedding above an infinite place.
+- 454–483. Construct the inverse cyclotomic twist of the contragredient. Trace equality and nondegeneracy on both sides give an invertible intertwiner with R composed with conjugation.
+- 484–494. Local retract compatibility transports finite type, jumps with conjugated indices and polynomial annihilation through the intertwiner.
+- 495–511. The dot product pairs the twisted dual with R into a cyclotomic power. Imported pairing results reflect jumps, preserve potential crystallinity and invert degree-zero Weil elements in annihilators.
+- 512–530. Away from ℓ the scalar is trivial on inertia. Transposition preserves polynomial evaluation. At ℓ inertia forces Weil degree zero. Jump reflection compensates for conjugating the embedding.
+- 531–550. Separate the zero polynomial. Otherwise scale the root multiset by a unit. Multiplicativity makes each old linear factor divide the corresponding new factor composed with the scalar substitution.
+- 551–575. Twisting assumes a character tame-trivial outside chosen places and an exponent equation with truncated predecessors. The lift-setting tuple d may differ from the actual labels c.
+- 576–595. Model the avatar as a scalar representation. Continuity and trace nondegeneracy pass to the twist. Its paired avatar formula changes the inverse cyclotomic exponent from pred(k) to pred(b).
+- 596–611. Local avatar compatibility shifts each jump by minus infinity type. Away from M both tame parts vanish in the sense of trivial characters, so the twist stays good there.
+- 612–631. At a split chosen place combine the linear avatar annihilator and the old product over roots. Divisibility under scalar substitution gives the rescaled label for the twist.
+- 632–656. For a nonempty rank, require a standard form, eigenform, attachment, spherical hypotheses and product labels with trivial completing characters. Target label is c times a power of X−1.
+- 657–675. Imported label compatibility gives finite type, jumps and annihilation at chosen places. Good reduction need not be checked there since they divide M.
+- 676–690. For conjugates use the finite-type and jump transport. Elsewhere in the required domain use spherical compatibility to get good reduction and jumps.
+- 691–704. Product-label block sizes sum to the rank difference. The trivial character has name one, giving exactly the stated power of X−1.
+
+## New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean | 1–762
+
+- 1–46. Separate control of inertia above the two level primes from a quadratic relation at auxiliary places. PolyKillsAt has distinct matrix and Weil interpretations.
+- 47–77. Split the finite order into ℓ-power and coprime parts. Distinctness after the ℓ-power gives a unit difference by root separation. Divisibility in the integers and the norm upper bound give equality before powering.
+- 78–95. Each eigenvalue occurs in the multiset defining the annihilator. Separate it from one using its bounded order, then apply divisibility by chosenGroupOrder to bound its difference valuation.
+- 96–103. Factor det(Z−1) over characteristic roots. Sum the valuation inequalities with multiplicity to obtain the rank factor.
+- 104–130. Choose 2 or 5 dividing q₀ and distinct from ℓ. Its tower power divides q₂ but exceeds the positive product jt. Coprimality removes every ℓ power from the proposed divisibility.
+- 131–152. IsInertiaSpectrum packages |r|+t possible values with a common factorial order bound and an individual smaller degree bound. The representation dimension is separately indexed.
+- 153–175. One polynomial annihilates every compatible typed representation at s and at the conjugate inverse over the opposite place. Involutivity interchanges those clauses.
+- 176–202. At a chosen place take a tame exponent a. Map the scaled label roots, with t extra copies of one, through T^a and ιℓ.
+- 203–226. Label degree and monicity count these images. Root power bounds pass by multiplicativity, with d=1 available for the extra root. The typed hypothesis gives annihilation.
+- 227–244. Finite type above M and duality transfer annihilation. At t=0 for the tame generator, faithfulness and coprimality force any preimage of one to equal one, excluded by the setting.
+- 245–273. For each place above a level prime select γ first, then a spectrum for each s. At unchosen places transport the generator by conjugate inversion. At chosen ones use equality of level places.
+- 274–302. For an empty-level representation with precisely the scaled labels take t=0 and N=p^(|r|!)−1. Work away from ℓ so polynomial killing gives a matrix identity.
+- 303–313. N reduces to −1 locally. Finite type lets X^N−1 annihilate the matrix from its vanishing on possible roots, even if the original list has repetitions.
+- 314–324. For γ every listed root avoids one. The same spectrum bounds determinants at γ and its conjugate inverse, since both places are away from ℓ.
+- 325–345. A common power y of all scaled roots must satisfy q₂ ∣ jx whenever y^x=1. Also require q^|r| fixation and distinct Frobenius conjugates surviving every ℓ power.
+- 346–375. For the primitive case q₂² and 9 divide q−1. The scaling unit has q₂ power one, so the imported primitive scaling lemma applies.
+- 376–389. Take y to be the product of scaled roots. Primitivity gives order q−1 and a common exponent. Irreducibility of the correct degree gives fixation.
+- 390–400. Rotate to a primitive root by Frobenius and use rank a power of three and 9 ∣ q−1 for separation. The product order forces the required divisibility.
+- 401–425. In rank one with label X−1 the unique scaled root is the embedded name of the inverse tame character.
+- 426–440. Use exponent one. The finite field fixes the root and the index set is a singleton. Undo the character-name equivalence to turn y^x=1 into the order condition on χ_M.
+- 441–459. Dispatch the two alternative witnesses of the setting to obtain the same common-power conclusion.
+- 460–487. At a chosen place away from ℓ use an inertia element with tame exponent one. Compose the faithful character with ιℓ for an injective multiplicative map τ.
+- 488–501. Finite type allows any polynomial vanishing on mapped roots. Odd rank is positive, so there is at least one characteristic root. It comes from a label root and has finite order.
+- 502–525. A local unit exponent trivializing inertia powers and finite type allow tame Frobenius conjugation to act by qth powering on the chosen matrix.
+- 526–533. Enlarge coefficient rings to contain the unit eigenvalue. The imported lattice theorem uses separated conjugates and q^|r| fixation to get full span and scalar action by the rank power of Frobenius.
+- 534–561. To prove IsMainSummandLike assume main weights separately. Select a level prime different from ℓ and a special label above it. The common tame exponent j of the setting gives the order constraint.
+- 562–582. Different residue characteristics ensure ℓ is a unit. Use X^(q^|r|)−X for fixation and separation after every ℓ power for unit differences. Apply the lattice result with the earlier inertia exponent.
+- 583–598. X^e−τy forces s^e to act by the common scalar. Nondivisibility by q₂ survives every further ℓ power, giving the unit norm bound for each permitted t.
+- 599–609. Assemble the inertia scalar, both eventual lattice properties and uniform local inertia control with empty level and main weights.
+- 610–637. For a split auxiliary place away from ℓ, the opposite tame character is trivial. Evaluate the linear avatar annihilator on a one-dimensional matrix to read the inverse name under T^a.
+- 638–655. Twist places split by separation from conjugates. The parahoric type uses an empty first block, trivial character on the complement and inverse tame determinant on the included coordinates.
+- 656–664. Auxiliary places avoid bad places. Stability of divisibility by ℓ under conjugation excludes their conjugates above ℓ too.
+- 665–697. Seek finite type and the quadratic annihilator above Q and its conjugates. Reduce to Q by duality, since conjugate inversion preserves the inverse avatar by the zero-exponent product formula.
+- 698–721. Identify the twist index. The level character is trivial there, so the pair has the twist tame part. The empty-block projector acts nontrivially on f. Obtain the product label and use attachment compatibility.
+- 722–734. All mapped roots are one or the inverse avatar value. Finite type gives the quadratic annihilator. The ℓ-adic embedding branch is impossible by valuation.
+- 735–762. Unpack an inertia element above the conjugate closure. Degree-zero Frobenius evaluation makes the normalizer trivial there. The same quadratic therefore holds for the normalized matrices.
+
+## New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean | 1–564
+
+- 1–48. Goal for each j is one main summand working across compatible twists, starting from a joint system occurring on W_m. Numerical weight conditions and the lifted trace formula are separate obligations.
+- 49–84. The CM sign changes under conjugation. For q+1<k the expression εu+w_j cancels the lift weight. The first branch of targetParameter and k≤t bound the remainder by t.
+- 85–108. In the second branch i=q+2−k lies between one and m since r+1=k+m. Comparing i and j separates their gap multiples by a full gap unless i≤j.
+- 109–116. Expand λ_q+w_j as a half-integer multiple of the gap. The half-gap dominates the t/2 correction. Both signs give Δ≤4|u| and |u|≤2mΔ.
+- 117–142. For 2mΔ≤B and B+t<w_j the low jumps are exactly q+1≥k. Induction counts N+1−k with truncated subtraction up to N, hence m for N=r.
+- 143–165. Apply the dichotomy with the same j at every embedding. The data bounds permit B=2 halfGap². Exactly m small jumps meet the required inequality mk≤rm.
+- 166–172. A conjugate pair of jumps for the same index sums to twice the integer half of t. At most one is negative, so summing gives at most r.
+- 173–192. For a main pair use m<z≤r and w_j+r−t≤c≤w_j. Both signs put z−1−εc in the high range.
+- 193–226. Rank one and string length 2z−1 meet their bounds. No jump is small since w_j exceeds the cutoff plus t. The paired sum 2(z−1) is nonnegative.
+- 227–249. For positive ranks compare evaluated Hecke polynomials with arguments scaled by α and β. The expected linear identity retains the constant z₀ of the smaller polynomial.
+- 250–255. Differentiate equality of functions at zero with a minus sign. Each factor 1−q^i αX contributes q^i α z₀, while the smaller polynomial contributes β z₁.
+- 256–282. Assume typed R of empty level and admissible shifted jumps, with r−t=2a in integers. At trivial twist the inverse tame part is supported at chosen places.
+- 283–294. Match the predecessor equation and compute the infinity-type shift. The avatar twist now has the scaled labels needed for the main summand criterion.
+- 295–315. At a split place away from both level supports compare the lifting polynomial and the Hecke polynomial of y. The nonzero eigenvector ensures monicity.
+- 316–327. Cancel y to get equality for every X. Monicity gives s₀=1, hence b(w,0)=1 at X=0. The negative next coefficient is s₁. Apply the derivative formula with ν and q^tν/ν′.
+- 328–350. The Frobenius identity concerns the normalized negative next coefficient. Its two character factors are the inverse twist avatar and the fixed inverse base character with shift a.
+- 351–361. Odd r and t make n even. Intersect the eigenform condition, exclusions for ℓ and both level supports and the two eventual avatar evaluations on one filter.
+- 362–371. The character relation, rank parity and 2a=r−t give q^t/ν′ as the product of the two Hecke coefficients. The separate normalizing denominator ν is nonzero.
+- 372–381. Divide the coefficient formula by ν to leave a bare geometric sum. Apply ιℓ and use geometric Frobenius values for the normalizer and inverse cyclotomic character.
+- 382–400. The general existence statement assumes convergence of ιℓ b(w,1) along mostFrobeniiAt g for each g, as well as the typed representation and the shifted weight conditions.
+- 401–410. Obtain integral a by oddness. Choose the fixed avatar twist T before introducing an arbitrary tame character, compatible pair, lift, eigenform, attachment and element g.
+- 411–426. Attachment yields coefficient convergence for the lift. Continuous character factors preserve the assumed trace limit for R. The finite sum of inverse cyclotomic powers is continuous.
+- 427–436. Uniqueness of limits for eventually equal expressions gives equality at g. Convert the negative next characteristic coefficient to trace in positive rank. This proves HasLiftTrace.
+- 437–459. Read the doubled Harish-Chandra parameter at the numbered row. Substitute the diagram sum into each jump and use odd r and t=5r to reconcile integer halves.
+- 460–472. A nonzero function with Hecke polynomials at every split place off level is an eigenform since prime norm implies splitting and the excluded set is finite.
+- 473–493. Fix j and a system p occurring in good forms on W_m. Extract z nonzero in the intersection. The gap hypothesis supplies a weight realizing paramW.
+- 494–508. The map L to algebraic forms intertwines translations. Since e₀ fixes z, some good tuple idempotent acts nontrivially on z. That tuple gives the untwisted lift setting for j.
+- 509–522. Transfer the level and eigenvalues through L. Imported sphericalCompat_std gives attachment from the standard form and eigenform properties. Its existence clause needs no extra spherical hypothesis at the selected place.
+- 523–534. At each chosen place the lifted residue action agrees on z with the integral action, giving the one-block parahoric type. Apply the general existence argument.
+- 535–546. If an individual label projector killed z then its tuple projector would too. Injectivity of restricted L and the empty completing family give product labels. Maximal level elsewhere yields the typed representation.
+- 547–555. Trace and p(w,1) are negatives of the corresponding rank-minus-one coefficients. Imported coefficient convergence therefore supplies the required trace limit.
+- 556–564. Substitute rank difference t and weight −w_j to use the numerical jump lemma. FitTwistsExist 343–354 transfers occurrence alone to W_m, then 485–494 chooses a representation for each (j,p) before selecting the twist. Lines 502–503 use its Selmer bound.

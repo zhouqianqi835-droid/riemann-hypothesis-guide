@@ -1,0 +1,23 @@
+# Checkpoint 52 · From quotient integrals to automorphic forms and block periods
+
+- Lib/Adelic/QuotientMeasure/Basic
+- Lib/Adelic/QuotientMeasure/MovingTheQuotient
+- Lib/Adelic/QuotientMeasure/UnfoldingInStages
+- Lib/Adelic/QuotientMeasure/IwasawaUnfolding
+- Lib/Adelic/Unitary/GramMatrix
+- Lib/Adelic/Unitary/WeakApproximation
+- Lib/Adelic/Unitary/RationalPoints
+- Lib/Adelic/Unitary/ComponentsAndBlockSums
+- Lib/Adelic/Unitary/CongruenceLevels
+- Lib/Adelic/Reduction/MinkowskiTheorems
+- Lib/Adelic/Reduction/FirstMinimumShortBases
+- Lib/Adelic/Reduction/FiniteVolume
+- Lib/Adelic/Reduction/DefiniteClassSums
+- Lib/Adelic/Hecke/Basic
+- Lib/Adelic/Hecke/ClassSums
+- Lib/Adelic/AutomorphicForms/Basic
+- Lib/Adelic/AutomorphicForms/RealConvolution
+- Lib/Adelic/AutomorphicForms/UnipotentRadical
+- Lib/Adelic/AutomorphicForms/Cuspidality
+- Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic
+- Lib/Adelic/AutomorphicForms/BlockPeriods

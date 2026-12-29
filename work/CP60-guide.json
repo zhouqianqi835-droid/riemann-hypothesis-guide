@@ -1,0 +1,780 @@
+{
+  "overview": [
+    [
+      "What lets us discard a whole family of terms?",
+      "Track a single block",
+      "z=\\gamma^{-1}y",
+      "A change in the rational label also moves the point of integration.",
+      "Do the two classes conjugate the same matrix?",
+      "The representatives on the left and right can differ. The block condition uses both.",
+      [
+        655,
+        662,
+        661
+      ],
+      [
+        885
+      ]
+    ],
+    [
+      "Why does reduction pick a coset?",
+      "Reduce the triangle",
+      "T(uy)=T(y)\\theta(u)^{-1}",
+      "The triangular coordinates determine a coset of translations.",
+      "Is the translating element unique?",
+      "Only its action on the frame is unique. Frame fixers remain free.",
+      [
+        659
+      ],
+      [
+        886
+      ]
+    ],
+    [
+      "How can infinitely many motions have bounded total weight?",
+      "Pack distinct frames",
+      "\\delta<(N\\rho)^{-1}",
+      "Small changes in integral data at every embedding must vanish.",
+      "Are all motions with the same frame identical?",
+      "They can differ by a frame fixer. The weights control the whole family.",
+      [
+        659,
+        660
+      ],
+      [
+        887
+      ]
+    ],
+    [
+      "Why does a sum of one integrate to ν?",
+      "Measure one cell",
+      "\\int_{U_\\infty}\\beta_c(uy)\\,du=\\nu",
+      "The continuous integral measures one lattice cell, independently of the class and point.",
+      "Why invert the coordinate box?",
+      "The box selects points by right multiplication. The cutoff sum uses left translations.",
+      [
+        661
+      ],
+      [
+        888
+      ]
+    ],
+    [
+      "Why can the sum and integral be rearranged?",
+      "Pay for distant terms",
+      "\\sum_p w_p L_p^{-i}\\le 2K^d",
+      "A power of decay beats growth in the number of available frames.",
+      "Does the proof use an arbitrary positive decay rate?",
+      "It asks for i greater than twice the growth exponent. More powers are reserved for the cut error.",
+      [
+        662
+      ],
+      [
+        889
+      ]
+    ],
+    [
+      "Which rearrangements leave the answer unchanged?",
+      "Replace the weights",
+      "\\sum_{u,v}\\phi(u\\gamma v^{-1},uy)=1",
+      "The total is fixed on each orbit while individual amplitudes can change.",
+      "Is one grand total enough?",
+      "Moving weight to a different orbit can change the integral, since the kernel can take a different value there.",
+      [
+        662
+      ],
+      [
+        890
+      ]
+    ],
+    [
+      "Can we put the whole calculation on the identity?",
+      "Recover the identity",
+      "A_{ij}=\\nu\\,\\mathbf1_{c=d}\\mathbf1_{i=j}",
+      "A weight concentrated at one label leaves a product of local inner products.",
+      "Why insist on the full function?",
+      "The last step invokes its exact orthonormality. Cutting can change an inner product.",
+      [
+        662,
+        658
+      ],
+      [
+        891
+      ]
+    ],
+    [
+      "When can one phase kill a whole block?",
+      "Test a reduction",
+      "A(s)=\\chi(u)^{-1}\\chi(v)A(s)",
+      "One mismatch at a fixed reduction kills the entire stable block.",
+      "Does agreement prove a nonzero answer?",
+      "It removes this particular obstruction. Other cancellation remains possible.",
+      [
+        662
+      ],
+      [
+        892
+      ]
+    ],
+    [
+      "How can each term have its own translation?",
+      "Choose an orbit label",
+      "H_x=\\{u\\in U_c:ux=x\\}",
+      "Choose one coset in each orbit, then normalize the translations that still fix it.",
+      "Why is selecting a representative insufficient?",
+      "Many left translations can land at that representative. The stabilizer cutoff handles precisely these repetitions.",
+      [
+        663
+      ],
+      [
+        893
+      ]
+    ],
+    [
+      "Why can the cancelling pair vary?",
+      "Let the witness vary",
+      "\\forall\\gamma\\ \\exists u,v",
+      "Each motion can have its own cancelling pair. The order of the quantifiers matters.",
+      "Can one shift always flip every summand?",
+      "No. On two bits, the signs of the first bit, second bit and their parity cannot all be reversed by one shift.",
+      [
+        663,
+        569,
+        655
+      ],
+      [
+        894
+      ]
+    ],
+    [
+      "What does agreement force on two frames?",
+      "Move up one column",
+      "\\mu f_{j+1}-\\mu'g_{j+1}\\in L_j",
+      "Test the difference against all linear forms vanishing on earlier columns.",
+      "Is it the original common vector at every step?",
+      "The leading coefficients recur. The earlier coordinates and the shared vector may change.",
+      [
+        663
+      ],
+      [
+        895
+      ]
+    ],
+    [
+      "Why does a norm-one ratio appear?",
+      "Compare leading norms",
+      "\\mu\\bar\\mu=\\mu'\\bar\\mu'",
+      "The final column has nonzero norm, while the earlier columns are mutually orthogonal and isotropic.",
+      "Does equal norm mean equal coefficients?",
+      "No. After normalization the first coefficient can be any allowed scalar of norm one.",
+      [
+        663
+      ],
+      [
+        896
+      ]
+    ],
+    [
+      "What does meeting at a prime actually buy?",
+      "Turn meeting into divisibility",
+      "\\mathrm{meetNorm}(s)\\le\\mathrm{genIndex}(\\det)",
+      "The two last columns satisfy a nontrivial relation after earlier columns are killed.",
+      "Can we divide by either last coefficient here?",
+      "The proof only needs a pair that is not both zero. A nontrivial relation suffices.",
+      [
+        663
+      ],
+      [
+        897
+      ]
+    ],
+    [
+      "How does the first shared pair certify a minor?",
+      "Locate the first index",
+      "\\Delta_j\\ne0",
+      "A singular leading block would create a common vector ending too early.",
+      "Why does a least index exist at all?",
+      "Starting beyond the last column is vacuous. A genuine common vector then rules out that fallback.",
+      [
+        663,
+        664
+      ],
+      [
+        898
+      ]
+    ],
+    [
+      "How many directions do the two flags share?",
+      "Count common directions",
+      "j+\\dim I_\\gamma=\\varrho",
+      "The first j columns supply exactly the directions missing from the intersection.",
+      "Is the shared space of two links just where both are defined?",
+      "Their outputs must also agree on the same input. Two maps can share an entire domain and have different outputs.",
+      [
+        664
+      ],
+      [
+        899
+      ]
+    ],
+    [
+      "Which terms actually reach the estimate?",
+      "Return to the block sum",
+      "D\\ne0\\ \\lor\\ (C\\land D=0\\land A\\ne\\gamma A)",
+      "The surviving set is defined before the block and its scalar exclusions are chosen.",
+      "Does every term outside the set have a pair from zero?",
+      "That inference requires agreement. In the other case we can discard a stable sum by cancellation.",
+      [
+        664,
+        655
+      ],
+      [
+        900
+      ]
+    ]
+  ],
+  "links": {
+    "805": [
+      [
+        "Find the cancellation used earlier",
+        655,
+        519,
+        547
+      ],
+      [
+        "Read the indexing rule",
+        662,
+        7,
+        13
+      ],
+      [
+        "Identify the two groups",
+        662,
+        31,
+        45
+      ],
+      [
+        "Check the kernel norm",
+        661,
+        60,
+        95
+      ]
+    ],
+    "806": [
+      [
+        "Build a form-preserving move",
+        659,
+        134,
+        162
+      ],
+      [
+        "Realize an elementary entry",
+        659,
+        308,
+        337
+      ],
+      [
+        "Check the converse divisibility",
+        659,
+        355,
+        383
+      ],
+      [
+        "Order by distance from the diagonal",
+        659,
+        470,
+        507
+      ],
+      [
+        "Read the action and kernel",
+        659,
+        557,
+        587
+      ],
+      [
+        "Identify the coset",
+        659,
+        617,
+        631
+      ]
+    ],
+    "807": [
+      [
+        "Turn the coset into a weight",
+        659,
+        637,
+        663
+      ],
+      [
+        "Recover the class cutoff",
+        660,
+        115,
+        145
+      ],
+      [
+        "Freeze integral entries",
+        660,
+        286,
+        324
+      ],
+      [
+        "Bound the other rows",
+        660,
+        325,
+        343
+      ],
+      [
+        "Separate distinct images",
+        660,
+        359,
+        395
+      ],
+      [
+        "Sum within one frame",
+        660,
+        462,
+        505
+      ]
+    ],
+    "808": [
+      [
+        "Record independent coordinates",
+        661,
+        282,
+        320
+      ],
+      [
+        "Invert the fundamental domain",
+        661,
+        324,
+        351
+      ],
+      [
+        "Read the scale product",
+        661,
+        393,
+        423
+      ],
+      [
+        "Build the row box",
+        661,
+        646,
+        677
+      ],
+      [
+        "Check attainability",
+        661,
+        695,
+        717
+      ],
+      [
+        "Rule out infinite volume",
+        661,
+        728,
+        745
+      ]
+    ],
+    "809": [
+      [
+        "Separate the covolume",
+        662,
+        155,
+        173
+      ],
+      [
+        "Sum by length",
+        662,
+        178,
+        204
+      ],
+      [
+        "Apply packing",
+        662,
+        227,
+        266
+      ],
+      [
+        "Locate the extra powers",
+        662,
+        380,
+        412
+      ],
+      [
+        "Prove finite total majorant",
+        662,
+        578,
+        598
+      ],
+      [
+        "Recover summability and the cut error",
+        662,
+        606,
+        635
+      ]
+    ],
+    "810": [
+      [
+        "Require a stable set",
+        662,
+        685,
+        708
+      ],
+      [
+        "Read all three conclusions",
+        662,
+        709,
+        732
+      ],
+      [
+        "Track both variables",
+        662,
+        733,
+        768
+      ],
+      [
+        "Check integrability and HasSum",
+        662,
+        769,
+        799
+      ]
+    ],
+    "811": [
+      [
+        "Remove unequal classes",
+        662,
+        883,
+        904
+      ],
+      [
+        "Check the new weight",
+        662,
+        905,
+        917
+      ],
+      [
+        "Cancel the phases",
+        662,
+        918,
+        936
+      ],
+      [
+        "Integrate the one term",
+        662,
+        937,
+        950
+      ],
+      [
+        "See the normalized operator",
+        658,
+        197,
+        206
+      ]
+    ],
+    "812": [
+      [
+        "Move by a general pair",
+        662,
+        801,
+        838
+      ],
+      [
+        "Lift the finite motions",
+        662,
+        841,
+        863
+      ],
+      [
+        "Check the implication",
+        662,
+        865,
+        876
+      ]
+    ],
+    "813": [
+      [
+        "Reindex the stabilizer",
+        663,
+        522,
+        536
+      ],
+      [
+        "Choose its cutoff",
+        663,
+        588,
+        604
+      ],
+      [
+        "Read the three factors",
+        663,
+        605,
+        614
+      ],
+      [
+        "Verify the orbit total",
+        663,
+        615,
+        623
+      ]
+    ],
+    "814": [
+      [
+        "Identify the stabilizer invariance",
+        663,
+        549,
+        568
+      ],
+      [
+        "Compute the twist",
+        663,
+        569,
+        575
+      ],
+      [
+        "Check the measure issue",
+        569,
+        362,
+        395
+      ],
+      [
+        "Pass from each zero to the block",
+        663,
+        621,
+        628
+      ],
+      [
+        "Return to the complement",
+        655,
+        532,
+        547
+      ]
+    ],
+    "815": [
+      [
+        "Define occurrence",
+        663,
+        647,
+        663
+      ],
+      [
+        "Use the annihilator test",
+        663,
+        688,
+        703
+      ],
+      [
+        "Shift the coordinates",
+        663,
+        704,
+        727
+      ],
+      [
+        "Build the two shears",
+        663,
+        737,
+        763
+      ],
+      [
+        "Check every character multiple",
+        663,
+        764,
+        778
+      ]
+    ],
+    "816": [
+      [
+        "Climb to the last entry",
+        663,
+        775,
+        797
+      ],
+      [
+        "Prove the common norm is nonzero",
+        663,
+        802,
+        820
+      ],
+      [
+        "Keep the top coefficients",
+        663,
+        840,
+        852
+      ],
+      [
+        "Divide only after nonvanishing",
+        663,
+        1206,
+        1223
+      ]
+    ],
+    "817": [
+      [
+        "Distinguish the two labels",
+        663,
+        131,
+        152
+      ],
+      [
+        "Read meeting and its product",
+        663,
+        209,
+        228
+      ],
+      [
+        "Isolate one residue",
+        663,
+        950,
+        982
+      ],
+      [
+        "Compare the finite shears",
+        663,
+        990,
+        1014
+      ],
+      [
+        "Reach a nontrivial pair",
+        663,
+        1024,
+        1056
+      ],
+      [
+        "Test the determinant",
+        663,
+        1102,
+        1138
+      ],
+      [
+        "Pass to the index",
+        663,
+        1145,
+        1174
+      ]
+    ],
+    "818": [
+      [
+        "Normalize a common vector",
+        663,
+        1206,
+        1223
+      ],
+      [
+        "Extend a kernel vector",
+        663,
+        1231,
+        1255
+      ],
+      [
+        "Force the contradiction",
+        663,
+        1256,
+        1262
+      ],
+      [
+        "Obtain a cell rank",
+        663,
+        1264,
+        1282
+      ],
+      [
+        "Check the reverse direction",
+        664,
+        611,
+        630
+      ]
+    ],
+    "819": [
+      [
+        "Project the perpendicular space",
+        664,
+        216,
+        261
+      ],
+      [
+        "Compare two links",
+        664,
+        311,
+        342
+      ],
+      [
+        "Read natural subtraction",
+        664,
+        466,
+        486
+      ],
+      [
+        "Eliminate the later columns",
+        664,
+        546,
+        593
+      ],
+      [
+        "Exclude an early intersection",
+        664,
+        639,
+        667
+      ],
+      [
+        "Recover the rank both ways",
+        664,
+        673,
+        730
+      ]
+    ],
+    "820": [
+      [
+        "Move the intersection",
+        664,
+        750,
+        768
+      ],
+      [
+        "Transport agreement",
+        664,
+        787,
+        816
+      ],
+      [
+        "Define the stable set",
+        664,
+        830,
+        849
+      ],
+      [
+        "Check each direction",
+        664,
+        864,
+        891
+      ],
+      [
+        "Apply the scalar exclusion",
+        655,
+        327,
+        344
+      ],
+      [
+        "Return to the two sums",
+        655,
+        519,
+        547
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+  ]
+}

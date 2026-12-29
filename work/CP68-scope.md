@@ -1,0 +1,26 @@
+# Checkpoint 68
+
+- Lib/SiegelWeil/OneVector/FinitePlaceDensity
+- Lib/SiegelWeil/OneVector/ResidueClasses
+- Lib/SiegelWeil/OneVector/ClassGaussSums
+- Lib/SiegelWeil/OneVector/SemilocalDensityBounds
+- Lib/SiegelWeil/OneVector/StandardQuadrics
+- Lib/SiegelWeil/OneVector/SiegelClassSum
+- Lib/SiegelWeil/SingularForms/CentreCoefficients
+- Lib/Adelic/Adeles/SemilocalProducts
+- Lib/Adelic/TraceFormula/Stretch
+- Lib/General/LinearAlgebra/PartnerAlgebra
+- Lib/General/Topology
+- Lib/LocalGL/SphericalChainLemma
+- New/Reduction/Lattices/Colength
+- Lib/General/Algebra/ResidueSums
+- Lib/General/LinearAlgebra/MatricesNearIdentity
+- New/Appendix/DiscreteSeries/SteepParameters
+- New/Appendix/DiscreteSeries/MinorSecondOrder
+- New/Appendix/DiscreteSeries/OneMinor
+- New/Appendix/DiscreteSeries/GaussianShape
+- New/Appendix/DiscreteSeries/Localization
+- New/Appendix/DiscreteSeries/Periods
+- New/Appendix/DiscreteSeries/Positions
+- New/Appendix/DiscreteSeries/StationaryPosition
+- New/Appendix/DiscreteSeries/PositionGroup

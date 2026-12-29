@@ -1,0 +1,537 @@
+{
+  "overview": [
+    [
+      "When do complex samples detect an equation?",
+      "Detect equality",
+      "h^N=0\\Rightarrow h=0",
+      "Reducedness turns pointwise zero into exact zero.",
+      "Must the rings used to test equality also be reduced?",
+      "Once the sections agree on the reduced source, their evaluations agree on every test ring.",
+      [
+        483,
+        485
+      ],
+      [
+        616
+      ]
+    ],
+    [
+      "Why does Lean put zero outside a chart?",
+      "Ignore unused entries",
+      "s_i=g_{ij}s_j",
+      "Zero padding gives a unique stored value outside each chart.",
+      "Does the section vanish at a point outside chart i?",
+      "Only the unused entry for i is zero. Another chart can record a nonzero value there.",
+      [
+        486
+      ],
+      [
+        617
+      ]
+    ],
+    [
+      "When is a nonzero coordinate unusable?",
+      "Choose a valid denominator",
+      "v_i\\in R^\\times",
+      "Over rings, a chart for the whole point needs a unit entry.",
+      "Why can neither 2 nor 3 work modulo six?",
+      "Both are zero divisors. Together they generate the unit ideal, so different local charts can still cover the point.",
+      [
+        488
+      ],
+      [
+        618
+      ]
+    ],
+    [
+      "How do sample coordinates produce a map?",
+      "Factor through the image",
+      "f=j\\circ d",
+      "Test the target equations on the samples, then pull them back to the entire source.",
+      "Which part provides existence of a map before the tests?",
+      "The linear system already maps X into projective space. The tests force its image inside G.",
+      [
+        488,
+        483
+      ],
+      [
+        619
+      ]
+    ],
+    [
+      "Why does killing a kernel make a map descend?",
+      "Remove the representative",
+      "w-w'\\sim0",
+      "Subtract two possible lifts and test their difference.",
+      "Can we check just the representatives over fields?",
+      "The overlap condition concerns all test spaces, including rings with nilpotents.",
+      [
+        487,
+        469,
+        486,
+        467
+      ],
+      [
+        620
+      ]
+    ],
+    [
+      "How can finitely many complex points be dense?",
+      "Reach a special fibre",
+      "\\mathrm{Spec}\\,V\\longrightarrow S",
+      "The two ends of a valuation spectrum connect a sample to a specialization.",
+      "Does the arc prove the theta functions extend?",
+      "It supplies a valuation and a centre. The extension still needs arithmetic conditions.",
+      [
+        483,
+        455
+      ],
+      [
+        621
+      ]
+    ],
+    [
+      "Why are high powers easier to span?",
+      "Clear denominators",
+      "f x_j^N\\in T_{m+N}",
+      "A uniform large-degree threshold lets us remove the extra powers.",
+      "Does one denominator test suffice?",
+      "The argument needs one test for each coordinate, with possibly different exponents.",
+      [
+        489
+      ],
+      [
+        622
+      ]
+    ],
+    [
+      "How do we come back to degree one?",
+      "Trace back to degree one",
+      "[c]^*C=c^2C",
+      "A large square comes from pulling back the original bundle.",
+      "Why impose a residue condition on c?",
+      "If the trace multiplier were zero in the residue field, the sum could erase the section we wanted to recover.",
+      [
+        467,
+        453
+      ],
+      [
+        623
+      ]
+    ],
+    [
+      "How do we count all first-order directions at once?",
+      "Count directions",
+      "\\dim_k(k\\otimes_B\\Omega_{B/R})\\le d",
+      "The universal first-order test sees all differentials together.",
+      "Does this already prove dimension d?",
+      "An upper bound on directions still allows extra equations cutting down the image.",
+      [
+        490,
+        455
+      ],
+      [
+        624
+      ]
+    ],
+    [
+      "What rules out a hidden equation?",
+      "Exclude a relation",
+      "Q|_{\\mathrm{open}}=0\\Rightarrow Q=0",
+      "Full derivative rank converts vanishing on the parameter family into a polynomial identity.",
+      "Does one point force a polynomial to vanish?",
+      "The generic point here specializes to nearby parameter values. The proof needs that whole neighbourhood.",
+      [
+        490,
+        455
+      ],
+      [
+        625
+      ]
+    ],
+    [
+      "When do equal coordinates miss a second sheet?",
+      "Check the sheet",
+      "p(s)E=q(s)E",
+      "The extra unit test makes cancellation valid.",
+      "Does unique infinitesimal lifting imply global injectivity?",
+      "The starting point is fixed when lifting. Another sheet can have the same coordinate.",
+      [
+        484
+      ],
+      [
+        626
+      ]
+    ],
+    [
+      "Why shift each coordinate by either zero or one?",
+      "Cover by unit coordinates",
+      "\\delta_i\\in\\{0,1\\}",
+      "One set of shifts works at a given field point. The whole family covers all such points.",
+      "Can we choose the same shift everywhere?",
+      "Shifting zero to one also shifts minus one to zero. We keep all choices.",
+      [
+        487,
+        484,
+        465
+      ],
+      [
+        627
+      ]
+    ],
+    [
+      "How can Frobenius fix the points and change the multiplier?",
+      "Track the multiplier",
+      "F^*[L]=q[L]",
+      "Underlying points stay put while transition functions acquire a power.",
+      "Are all functions fixed because the topological space is fixed?",
+      "Even the polynomial t changes to tᵖ. The prime ideals see only membership.",
+      [
+        489,
+        457,
+        487,
+        464
+      ],
+      [
+        628
+      ]
+    ]
+  ],
+  "links": {
+    "536": [
+      [
+        "Define the reduced closure",
+        483,
+        56,
+        77
+      ],
+      [
+        "Upgrade pointwise equality",
+        483,
+        115,
+        143
+      ],
+      [
+        "Localize the samples",
+        485,
+        356,
+        379
+      ]
+    ],
+    "537": [
+      [
+        "Read the transition rules",
+        486,
+        96,
+        118
+      ],
+      [
+        "Compare IsSection and H⁰",
+        486,
+        168,
+        205
+      ],
+      [
+        "Trivialize over a local ring",
+        486,
+        982,
+        995
+      ]
+    ],
+    "538": [
+      [
+        "Check both directions",
+        488,
+        166,
+        181
+      ],
+      [
+        "See the off-chart convention",
+        488,
+        189,
+        205
+      ],
+      [
+        "Compare points in a chart",
+        488,
+        360,
+        384
+      ]
+    ],
+    "539": [
+      [
+        "Construct the projective map",
+        488,
+        584,
+        605
+      ],
+      [
+        "Prove the image is closed",
+        488,
+        675,
+        692
+      ],
+      [
+        "Factor using the sample",
+        483,
+        150,
+        186
+      ]
+    ],
+    "540": [
+      [
+        "Descend an additive rule",
+        487,
+        493,
+        530
+      ],
+      [
+        "Use the graph relation",
+        469,
+        113,
+        124
+      ],
+      [
+        "Descend a frame",
+        486,
+        724,
+        741
+      ],
+      [
+        "Apply this to the pairing",
+        467,
+        330,
+        351
+      ]
+    ],
+    "541": [
+      [
+        "Prepare a principal ideal",
+        483,
+        291,
+        307
+      ],
+      [
+        "Find a real valuation",
+        483,
+        338,
+        358
+      ],
+      [
+        "Construct the arc",
+        483,
+        391,
+        430
+      ],
+      [
+        "Choose the centre",
+        455,
+        285,
+        301
+      ]
+    ],
+    "542": [
+      [
+        "Stabilize the ideals",
+        489,
+        145,
+        182
+      ],
+      [
+        "Lower the exponents",
+        489,
+        190,
+        215
+      ],
+      [
+        "Clear chart denominators",
+        489,
+        225,
+        263
+      ],
+      [
+        "Evaluate at the generic point",
+        489,
+        281,
+        319
+      ]
+    ],
+    "543": [
+      [
+        "Explain the square",
+        467,
+        209,
+        223
+      ],
+      [
+        "Choose c above the bound",
+        453,
+        487,
+        526
+      ],
+      [
+        "Form the translation sum",
+        453,
+        432,
+        458
+      ],
+      [
+        "Cancel two factors",
+        453,
+        459,
+        477
+      ]
+    ],
+    "544": [
+      [
+        "Use the universal deformation",
+        490,
+        157,
+        196
+      ],
+      [
+        "Select coordinate functions",
+        490,
+        65,
+        103
+      ],
+      [
+        "Obtain an unramified map",
+        490,
+        412,
+        433
+      ],
+      [
+        "Locate the deformation input",
+        455,
+        481,
+        493
+      ]
+    ],
+    "545": [
+      [
+        "Detect a derivative",
+        490,
+        211,
+        244
+      ],
+      [
+        "Rule out a polynomial",
+        490,
+        324,
+        350
+      ],
+      [
+        "Remove the extra factor",
+        490,
+        33,
+        63
+      ],
+      [
+        "Keep the arc inside the chart",
+        490,
+        439,
+        462
+      ],
+      [
+        "Cover the base",
+        455,
+        512,
+        533
+      ]
+    ],
+    "546": [
+      [
+        "Separate chart and coordinate map",
+        484,
+        152,
+        169
+      ],
+      [
+        "Lift infinitesimal changes",
+        484,
+        511,
+        537
+      ],
+      [
+        "Read the equality criterion",
+        484,
+        835,
+        882
+      ]
+    ],
+    "547": [
+      [
+        "Extract a finite atlas",
+        487,
+        417,
+        450
+      ],
+      [
+        "Shift coordinates and join opens",
+        484,
+        933,
+        967
+      ],
+      [
+        "Cover the field points",
+        484,
+        974,
+        1016
+      ],
+      [
+        "State the comparison property",
+        484,
+        1034,
+        1057
+      ],
+      [
+        "Use the atlas",
+        465,
+        442,
+        461
+      ]
+    ],
+    "548": [
+      [
+        "Pull back by Frobenius",
+        489,
+        89,
+        127
+      ],
+      [
+        "Calculate the twisted multiplier",
+        457,
+        577,
+        590
+      ],
+      [
+        "Extract properness tests",
+        487,
+        201,
+        235
+      ],
+      [
+        "See the cohomology step",
+        464,
+        159,
+        183
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1
+  ]
+}

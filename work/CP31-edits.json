@@ -1,0 +1,82 @@
+{
+  "A": [
+    [
+      "Finite coefficient rings come with a length rescaling.",
+      "Rings of integers in finite Galois extensions of ℚℓ come with a length rescaling."
+    ],
+    [
+      "shaOdd adds vanishing on this set and oddness under conjugation only when e≠0 to the twisted Selmer equations modulo ℓ^ν.",
+      "shaOdd imposes vanishing on this set for every e. Oddness is required only for e≠0. At e=0 the cocycles are everywhere-unramified homomorphisms modulo ℓ^ν."
+    ],
+    [
+      "the positive cyclotomic power",
+      "the cyclotomic power with exponent e≥0"
+    ],
+    [
+      "any group killed by nonzero m",
+      "any abelian group killed by nonzero m"
+    ],
+    [
+      "Its restriction to the slope line has constant valuation bounded by the released length estimate.",
+      "The released length estimate bounds the valuation of the constant coefficient of its restriction to the slope line."
+    ]
+  ],
+  "B": [
+    [
+      "This definition retains coboundaries.",
+      "No quotient by coboundaries is taken. A coboundary must still satisfy the imposed relations."
+    ],
+    [
+      "Multiplication of algebraic units is written as addition.",
+      "Multiplication in Ωˣ, the group of all nonzero algebraic numbers, is written as addition."
+    ],
+    [
+      "With β+1 < M ≤ Nρ and s₀ρ < 1 derive",
+      "With s₀ ≥ 1, β+1 < M ≤ Nρ and s₀ρ < 1 derive"
+    ],
+    [
+      "Outside S₀ the original reduction is trivial by containment of the datum places.",
+      "Inertia outside S₀ acts trivially on the original reduction by containment of the datum places. Frobenius triviality for nonzero slopes needs the extra V condition."
+    ],
+    [
+      "separate m-killed groups",
+      "separate m-killed abelian groups"
+    ],
+    [
+      "For an arbitrary m-killed target",
+      "For an arbitrary m-killed abelian target"
+    ],
+    [
+      "The cocycle identity extends vanishing to right-coset invariance.",
+      "Vanishing on H gives z(gh)=z(g) for h in H by the cocycle identity, hence constancy on each left coset gH."
+    ],
+    [
+      "Normalized determinant valuation",
+      "Normalized valuation of this evaluation"
+    ],
+    [
+      "increases with radius",
+      "is nondecreasing in the radius"
+    ],
+    [
+      "A primitive ℓ-power root",
+      "A root of exact order ℓʰ with h positive"
+    ],
+    [
+      "Removing the ℓ-part of j scales that valuation by ℓᵗ when the powered order remains nontrivial.",
+      "For positive j with t = vℓ(j) < h, raising the root to j multiplies that valuation by ℓᵗ."
+    ],
+    [
+      "Its rank-degree coefficient is det A.",
+      "Its coefficient in degree equal to the matrix size is det A."
+    ],
+    [
+      "Restrict to one nonzero coordinate.",
+      "Allow only one coordinate to vary."
+    ],
+    [
+      "every obedient function factors through the kernel quotient",
+      "evaluation against each obedient function factors through the kernel quotient"
+    ]
+  ]
+}

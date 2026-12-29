@@ -1,0 +1,66 @@
+{
+  "A": [
+    [
+      "then span the pairing kernel by small classes",
+      "then show each Schwartz–Bruhat test belongs to the pairing kernel using small classes"
+    ],
+    [
+      "all real polynomials",
+      "all complex polynomials in the archimedean variables"
+    ],
+    [
+      "Quantify the intertwining and projected witnesses separately for each coordinate, uniformly over real and finite evaluation points.",
+      "Use one fixed intertwiner C. Choose c, g, b and projected φ separately per coordinate, uniformly over real and finite evaluation points."
+    ]
+  ],
+  "B": [
+    [
+      "Use υ to negative count on W and rank twist of μ on V.",
+      "Set charW to υ raised to the number of negative signs and charV to the rank twist of μ. They evaluate on determinants of V and W respectively."
+    ],
+    [
+      "Exactly one matches if all are invertible and a singular determinant kills the character otherwise.",
+      "With chosen inclusion fixed, exactly one family matches if every twist block is invertible. A singular block gives zero character and no match."
+    ],
+    [
+      "prescribed upper triangular reductions at chosen places and lower triangular reductions at twists",
+      "prescribed block upper triangular reductions at chosen places and block lower triangular reductions at twists"
+    ],
+    [
+      "Normalize nonzero top parameters inside the disc to norm one, using a floor Weyl element otherwise.",
+      "At the top use a boost for every nonzero parameter, scaling those inside the disc to norm one. Use a floor Weyl element at zero and on other floors."
+    ],
+    [
+      "by treating norm at least one via compact GL₁ and the rest directly.",
+      "by restricting to a compact subset of GL₁ for norms at least one and bounding the rest by one."
+    ],
+    [
+      "Use integrated tests spanning the projection off A and its conjugates. A finite translate there is the box action times a semicharacter.",
+      "Use the imported density criterion with integrated polynomial tests and finite shifts supported on A and its conjugates. Such a finite translate is the box action times a semicharacter."
+    ],
+    [
+      "Lower floors use norm powers, top uses sphere density on the positive part of |c|²−1.",
+      "Lower floors use norm powers. At and above the top use sphere density on the positive part of |c|²−1. For k=1 this remains positive on the closed disc."
+    ],
+    [
+      "define its zero functional by mixed value at zero.",
+      "define its zero term by evaluating at frame zero and applying empty-space theta."
+    ],
+    [
+      "The associated zero functional factors",
+      "The associated zero term factors"
+    ],
+    [
+      "is integrable on the finite quotient.",
+      "is integrable on the quotient of finite volume."
+    ],
+    [
+      "excluding cancellation under the stated bound.",
+      "so the stated bound makes the prefactor nonzero."
+    ],
+    [
+      "A moved vacuum has unchanged nonzero norm and is detected at some real vector.",
+      "The translated vacuum keeps its nonzero inner product with itself under dataInner, hence is detected at some real vector."
+    ]
+  ]
+}

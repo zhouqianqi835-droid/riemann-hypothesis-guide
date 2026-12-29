@@ -1,0 +1,38 @@
+{
+  "A": [
+    [
+      "Apply head control for star p twice at 10n to bound the section point at 20n.",
+      "One application to star p bounds star(p_a) and the e*_a column of (nν)⁻¹ at 10n each, giving 20n."
+    ],
+    [
+      "Every active y must admit some deep a≥j, potentially depending on y.",
+      "Activity requires a nonzero pairing and nearness of w_p⁻¹y and w_q⁻¹(yx). HasDeepVector further requires a deep a≥j for each active y."
+    ],
+    [
+      "and a supported s-finite measure ζ.",
+      "and an s-finite ζ carried by R^(b+1)∩G^(b). Almost everywhere Ψ must equal t times real density κ_bρ(c), the diagonal test at v(c) and the successor product integral with stack (ζ∗θ_b)∗𝗆_b. RealBandLimits 201 uses this with H."
+    ],
+    [
+      "The character theorem instead assumes Haar, p adapted, j≤ϱ and agreement of η with a unit ξ on size 200n².",
+      "The character theorem assumes Haar, cut W, x in positions, j≤ϱ and only p adapted. For unit ξ require ψ(ηz)=ψ(ξz) for every z of size 200n². Gains 955 requires the exact frequency identity."
+    ]
+  ],
+  "B": [
+    [
+      "squared p-moduli product",
+      "squared product of floorModulus at p_a⁻¹, giving |p_a|^(−2r_a−1) per floor"
+    ],
+    [
+      "Frequency modulus becomes one",
+      "The product modulus |M⁻¹M| becomes one"
+    ],
+    [
+      "producing shifted frequency −ξ star(u).",
+      "so add u⁻¹tz₁ to u⁻¹v₁ in embedded coordinates. The frequency is −ξ star(u) with modulus |ξu|."
+    ],
+    [
+      "See Shells 164 and RealShells 566.",
+      "Shells 164 and RealShells 566 apply this directly at σ=τ² and σ=ofReal(t⁻¹)² respectively."
+    ]
+  ]
+}

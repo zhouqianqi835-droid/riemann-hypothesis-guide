@@ -1,0 +1,718 @@
+{
+  "overview": [
+    [
+      "What has to be small for spanning to work?",
+      "Why measure overlap?",
+      "L^*\\pi(s)L",
+      "Lengths count energy even when directions coincide.",
+      "Where does the second moment enter?",
+      "It limits how often translated images can repeat the same directions.",
+      [
+        17,
+        611
+      ],
+      [
+        793
+      ]
+    ],
+    [
+      "What counts as far away?",
+      "Measure a whole orbit",
+      "\\ell(sy)=\\ell(y)",
+      "An infimum gives a cheap representative with slack.",
+      "Why keep the added one?",
+      "It lets the proof select a representative without a minimizer.",
+      [
+        611
+      ],
+      [
+        794
+      ]
+    ],
+    [
+      "Why put an inverse inside the average?",
+      "Build the symmetry",
+      "W_x(g_0y)=\\chi(g_0)\\rho(h_0)W_x(y)",
+      "An inverse weight inside produces the forward action outside.",
+      "Is the compact factor scalar?",
+      "It can rotate the vector. Only the shear law is scalar here.",
+      [
+        610,
+        618
+      ],
+      [
+        795
+      ]
+    ],
+    [
+      "How do we know the average survives?",
+      "Exclude cancellation",
+      "0<\\operatorname{vol}(B_x)\\le P\\delta E",
+      "A positive ball forces positive energy.",
+      "Does reproduction alone exclude zero?",
+      "No. The lower bound comes from the period at the selected centre.",
+      [
+        618,
+        621
+      ],
+      [
+        796
+      ]
+    ],
+    [
+      "Why keep two versions of the same function?",
+      "Keep both versions",
+      "\\|W\\|_2^2=d",
+      "Normalization fixes a common scale before cutting.",
+      "Where is equality guaranteed?",
+      "The cut and full functions coincide through half the radius.",
+      [
+        619,
+        611
+      ],
+      [
+        797
+      ]
+    ],
+    [
+      "How do we pay for the discarded tail?",
+      "Pay for the tail",
+      "400r^2\\le4r^3f",
+      "One bounded copy and one integrable copy control a square.",
+      "Why does the rank threshold matter?",
+      "It lets four powers of m pay for the volume loss.",
+      [
+        611,
+        619
+      ],
+      [
+        798
+      ]
+    ],
+    [
+      "Why do the coordinates get equal shares?",
+      "Share the energy",
+      "Q=(\\operatorname{tr}Q/d)I",
+      "Symmetry first forces a scalar. The trace fixes its value.",
+      "Are cut coordinates orthonormal?",
+      "Their common squared length can be less than one.",
+      [
+        617,
+        611
+      ],
+      [
+        799
+      ]
+    ],
+    [
+      "Which subgroup makes the estimate legal?",
+      "Use the shear law",
+      "W(uy)=\\chi(u)W(y)",
+      "The quotient selects the subgroup with scalar action.",
+      "Why retain the derivative family?",
+      "Point evaluation in chapter 725 will use every order through 2n².",
+      [
+        620,
+        611,
+        602
+      ],
+      [
+        800
+      ]
+    ],
+    [
+      "Which determinant detects a usable position?",
+      "Test the position",
+      "G>0\\iff\\det Z\\ne0,\\ |\\xi|<1",
+      "A positive difference licenses the inverse and controls its corner.",
+      "Why exclude equality?",
+      "The next construction divides by a square root that vanishes there.",
+      [
+        611,
+        612,
+        605
+      ],
+      [
+        801
+      ]
+    ],
+    [
+      "How do we turn the table back into a motion?",
+      "Choose a representative",
+      "\\nu^2=1-|\\xi|^2",
+      "A globally defined function can have a reconstruction law with restricted scope.",
+      "What happens outside the cell?",
+      "The identity is a fallback value with no general reconstruction promise.",
+      [
+        612
+      ],
+      [
+        802
+      ]
+    ],
+    [
+      "Why are there two frame fixers?",
+      "Transport both halves",
+      "h=\\sigma^{-1}g\\gamma",
+      "One simultaneous motion gives a fixer on each side.",
+      "What if only the first half is transported?",
+      "The right factor could move F.",
+      [
+        611,
+        612,
+        588
+      ],
+      [
+        803
+      ]
+    ],
+    [
+      "Where do all the halves go?",
+      "Weight a position",
+      "G=|\\det Z|^2\\nu^2",
+      "The sphere and the coordinate change supply matching powers.",
+      "Why is this only an inequality?",
+      "The frame comparison is one-sided and only the open cell is integrated.",
+      [
+        613,
+        604,
+        611
+      ],
+      [
+        804
+      ]
+    ],
+    [
+      "How do we freeze one table?",
+      "Freeze the table",
+      "\\dim_{\\mathbb R}M_n(\\mathbb C)=2n^2",
+      "The derivative count matches the dimension of the table.",
+      "What remains averaged?",
+      "The compact factor and the bounded unipotent part of the right fixer.",
+      [
+        614,
+        594
+      ],
+      [
+        805
+      ]
+    ],
+    [
+      "Why randomize a shift that fixes the frame?",
+      "Average the pair",
+      "M=R^{9n}/G(Z)",
+      "A probability average will let us select a good shift.",
+      "Does the estimate apply on the boundary?",
+      "It requires positive discriminant and pays inverse powers of it.",
+      [
+        615,
+        611
+      ],
+      [
+        806
+      ]
+    ],
+    [
+      "How does an average give one usable overlap?",
+      "Select one tuple",
+      "\\exists t:\\ N(t)\\le\\mathbb E N",
+      "A shift is selected after fixing the test.",
+      "Is one tuple guaranteed for all tests?",
+      "No. The order of the quantifiers matters.",
+      [
+        616,
+        593
+      ],
+      [
+        807
+      ]
+    ],
+    [
+      "Which parts meet in the spanning argument?",
+      "Return to spanning",
+      "\\delta_t=\\prod_v\\delta_v",
+      "Construct the systems first. Their pairing bound is a later use.",
+      "Where does the local bound for the cut enter?",
+      "FillingData invokes the separate theorem in RealBandLimits with the coefficient and volume bounds.",
+      [
+        621,
+        17
+      ],
+      [
+        808
+      ]
+    ]
+  ],
+  "links": {
+    "713": [
+      [
+        "The global overlap sum",
+        17,
+        269,
+        302
+      ],
+      [
+        "The local tensor",
+        611,
+        884,
+        897
+      ],
+      [
+        "What a system supplies",
+        611,
+        1018,
+        1051
+      ]
+    ],
+    "714": [
+      [
+        "Orbit length",
+        611,
+        65,
+        74
+      ],
+      [
+        "Select the shear",
+        611,
+        130,
+        145
+      ],
+      [
+        "Control both scales",
+        611,
+        481,
+        498
+      ],
+      [
+        "A dual certificate",
+        611,
+        550,
+        571
+      ]
+    ],
+    "715": [
+      [
+        "Which pairs belong",
+        610,
+        42,
+        56
+      ],
+      [
+        "Right invariant measure",
+        610,
+        74,
+        103
+      ],
+      [
+        "Inverse weights",
+        610,
+        148,
+        157
+      ],
+      [
+        "Change variables",
+        618,
+        554,
+        589
+      ]
+    ],
+    "716": [
+      [
+        "Choose the centre",
+        618,
+        388,
+        407
+      ],
+      [
+        "Positive ball volume",
+        618,
+        478,
+        497
+      ],
+      [
+        "Recover a value",
+        618,
+        685,
+        714
+      ],
+      [
+        "Identify the period",
+        618,
+        736,
+        771
+      ],
+      [
+        "Call both results",
+        621,
+        363,
+        381
+      ]
+    ],
+    "717": [
+      [
+        "Normalize the average",
+        619,
+        411,
+        448
+      ],
+      [
+        "Define the taper",
+        619,
+        214,
+        250
+      ],
+      [
+        "Where the cut matters",
+        619,
+        254,
+        275
+      ],
+      [
+        "Compare the two versions",
+        611,
+        987,
+        1007
+      ]
+    ],
+    "718": [
+      [
+        "Scaled length",
+        611,
+        856,
+        870
+      ],
+      [
+        "Cost of the majorant",
+        611,
+        966,
+        981
+      ],
+      [
+        "Compare the exponents",
+        619,
+        289,
+        327
+      ],
+      [
+        "Construct the majorant",
+        619,
+        348,
+        379
+      ]
+    ],
+    "719": [
+      [
+        "Move a rotation",
+        617,
+        44,
+        87
+      ],
+      [
+        "Full coordinates",
+        617,
+        119,
+        129
+      ],
+      [
+        "Cut coordinates and tests",
+        617,
+        159,
+        192
+      ],
+      [
+        "Irreducibility in code",
+        611,
+        1031,
+        1044
+      ]
+    ],
+    "720": [
+      [
+        "Exact correlation",
+        620,
+        237,
+        259
+      ],
+      [
+        "Derivative kernels",
+        620,
+        160,
+        186
+      ],
+      [
+        "Pass the scalar law",
+        620,
+        290,
+        323
+      ],
+      [
+        "Short word requirement",
+        611,
+        894,
+        919
+      ],
+      [
+        "Earlier Schur bound",
+        602,
+        561,
+        580
+      ]
+    ],
+    "721": [
+      [
+        "Gram matrix of both frames",
+        611,
+        758,
+        797
+      ],
+      [
+        "Read the cell condition",
+        612,
+        54,
+        75
+      ],
+      [
+        "Split off singular matrices",
+        612,
+        121,
+        139
+      ],
+      [
+        "Compare pivot conditions",
+        605,
+        289,
+        295
+      ]
+    ],
+    "722": [
+      [
+        "Construct the matrix",
+        612,
+        93,
+        110
+      ],
+      [
+        "Control the root branch",
+        612,
+        166,
+        200
+      ],
+      [
+        "Preserve the form",
+        612,
+        533,
+        549
+      ],
+      [
+        "Fallback and recovery",
+        612,
+        582,
+        628
+      ]
+    ],
+    "723": [
+      [
+        "Guarantee independence",
+        611,
+        784,
+        801
+      ],
+      [
+        "Extract both fixers",
+        612,
+        656,
+        690
+      ],
+      [
+        "Apply Witt extension",
+        588,
+        277,
+        286
+      ]
+    ],
+    "724": [
+      [
+        "Combine sphere and determinant",
+        613,
+        482,
+        493
+      ],
+      [
+        "Verify the fibre bound",
+        613,
+        521,
+        542
+      ],
+      [
+        "Use the completed frame",
+        613,
+        588,
+        618
+      ],
+      [
+        "Earlier completion",
+        604,
+        293,
+        322
+      ],
+      [
+        "Identify the constant",
+        611,
+        837,
+        847
+      ]
+    ],
+    "725": [
+      [
+        "Remaining measure",
+        614,
+        137,
+        153
+      ],
+      [
+        "Pass to the quotient",
+        614,
+        239,
+        264
+      ],
+      [
+        "Place the cube",
+        614,
+        395,
+        416
+      ],
+      [
+        "Bound a convolution",
+        614,
+        592,
+        610
+      ],
+      [
+        "Corner estimate",
+        594,
+        181,
+        202
+      ]
+    ],
+    "726": [
+      [
+        "Sum over columns",
+        615,
+        383,
+        402
+      ],
+      [
+        "What the bound promises",
+        615,
+        547,
+        570
+      ],
+      [
+        "Normalize a tube",
+        615,
+        631,
+        668
+      ],
+      [
+        "Check the shared witness",
+        615,
+        695,
+        725
+      ],
+      [
+        "See the full cost",
+        611,
+        876,
+        885
+      ]
+    ],
+    "727": [
+      [
+        "Select a simultaneous shift",
+        616,
+        95,
+        139
+      ],
+      [
+        "Compare on compact support",
+        616,
+        167,
+        201
+      ],
+      [
+        "Order the coordinates",
+        616,
+        214,
+        227
+      ],
+      [
+        "Conjugate the test",
+        616,
+        240,
+        274
+      ],
+      [
+        "Contraction on products",
+        593,
+        294,
+        318
+      ]
+    ],
+    "728": [
+      [
+        "Choose the local data",
+        621,
+        339,
+        362
+      ],
+      [
+        "Separate the two branches",
+        621,
+        382,
+        416
+      ],
+      [
+        "Assemble the choices",
+        621,
+        461,
+        480
+      ],
+      [
+        "Identify type and level",
+        621,
+        525,
+        550
+      ],
+      [
+        "Degree in dimension",
+        17,
+        94,
+        107
+      ],
+      [
+        "Cancel the common factor",
+        17,
+        284,
+        304
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    2
+  ]
+}

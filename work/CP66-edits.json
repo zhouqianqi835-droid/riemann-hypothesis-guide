@@ -1,0 +1,66 @@
+{
+  "A": [
+    [
+      "Norm minus one scaling permutes and conjugates the Gauss terms. Odd residue cardinality makes t−2 a unit for the complementary idempotent t.",
+      "Assume w.q = r² and r ≡ 3 mod 4. Norm minus one scaling conjugates the sum by permutation. Odd residue size makes t−2 a unit for the complementary idempotent t."
+    ],
+    [
+      "Deduce absence of two torsion. Multiplication by i preserves terms and squares to negation, so the four point sign lemma applies to −r.",
+      "Deduce absence of two-torsion. Multiplication by i preserves terms and squares to negation. The four-point sign argument uses −r ≡ 1 mod 4."
+    ],
+    [
+      "Transport by a semilinear intertwiner carrying rational vectors into rational vectors. Preservation of quotient means and unit inner square of the moved vacuum normalize the result.",
+      "Assume RingHomIsometric σ and RingHomInvPair σ σ. The additive homeomorphism φ sends rational vectors into rational vectors and T intertwines along φ. Quotient means and unit inner square of T applied to the vacuum normalize σ ∘ θ ∘ T."
+    ],
+    [
+      "Introduce compression of a supported finite Weil operator to the image as an inverse multiplier scalar.",
+      "For g supported on S ∪ S̄ and Pf = f, the compressed action Pω(g)f equals Δ_f(g⁻¹)⁻¹ times f."
+    ],
+    [
+      "The real vacuum has unit norm, identifying the finite factor with the projected pairing.",
+      "The real vacuum has fockInner self-pairing one, identifying the finite factor with the projected pairing."
+    ],
+    [
+      "combine both halves into exp(−‖y‖²) in the theta integral.",
+      "combine both halves into exp(−∑ₚ|yₚ|²) in the theta integral."
+    ],
+    [
+      "Obtain a primitive residue additive character from the conductor and continuity of the cutoff factor.",
+      "The reduction and conductor give additive primitivity, while tameness gives multiplicative primitivity. Cutoff continuity later justifies integrability."
+    ]
+  ],
+  "B": [
+    [
+      "The zero sum forces local integrality, making the negative conjugate projection an integral preimage unaffected by scaling.",
+      "The zero sum forces integrality on the conjugates of P. The negative conjugate projection is globally integral, unaffected by κ and maps to the desired translation."
+    ],
+    [
+      "For actual twists seek admissible chain data with one common nonzero scalar. Normalize the product of the two constants divided by the denominator using normUnit, allowing a zero product.",
+      "Fix t and g. Choose the unit c = u⁻¹ before the twist, then a chain datum for each twist valid for every ramified source form. Here u = normUnit(c₀ C / d) equals one when the product vanishes."
+    ],
+    [
+      "Extend by a primitive root hypothesis, imaginary j positive in the CM type and an idele α compensating for the different.",
+      "Require a primitive 5040th root, imaginary j positive in the CM type and the local valuation condition on jαᾱ compensating for the different."
+    ],
+    [
+      "The Weil overlap is the reciprocal conjugate multiplier and the L¹ operator norm carries its absolute value.",
+      "The Weil overlap is the reciprocal conjugate multiplier. The L¹ operator norm is at most the vacuum norm times the multiplier modulus."
+    ],
+    [
+      "A vanishing scalar would kill the zero term on all moved vacuum translates and therefore everywhere.",
+      "A vanishing scalar would kill the zero term on all moved vacuum translates and therefore everywhere, contradicting nonvanishing from the rational theta sum."
+    ],
+    [
+      "Transport theta by an isometric involutive scalar homomorphism and a semilinear intertwiner. Rational preservation gives invariance.",
+      "Transport theta by an isometric involutive scalar homomorphism and a semilinear intertwiner T. The underlying additive homeomorphism φ sends rational vectors into rational vectors, giving invariance."
+    ],
+    [
+      "Verify the chosen branch by Weil intertwining and preservation of vacuum norm, and the fallback by choice.",
+      "Verify the chosen branch by Weil intertwining and preservation of the vacuum inner square, and the fallback by choice."
+    ],
+    [
+      "Apply this test to the difference between compressed supported Weil action and the reciprocal inverse multiplier scalar.",
+      "Apply this test to the difference Pω(g)f − Δ_f(g⁻¹)⁻¹f for supported g and Pf = f."
+    ]
+  ]
+}

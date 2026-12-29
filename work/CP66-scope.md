@@ -1,0 +1,27 @@
+# Checkpoint 66
+
+- New/UpperBound/Seesaw/NeighbourLattice
+- New/UpperBound/Seesaw/NeighbourVacuum
+- New/UpperBound/Seesaw/AdmissibleEvaluation
+- New/UpperBound/Seesaw/GoodDatum
+- New/UpperBound/Seesaw/UnfoldingStages
+- New/UpperBound/Seesaw/Cut
+- New/UpperBound/Seesaw/SeesawIdentity
+- Lib/Weil/Construction/HeisenbergModel
+- Lib/Weil/Construction/WeilData
+- Lib/Weil/Construction/WeilOperators
+- Lib/Weil/Construction/FiniteMultiplier
+- Lib/Weil/Construction/FiniteCocycle
+- Lib/Weil/Construction/AdelicRepresentation
+- Lib/Weil/MixedModel/SchwartzBruhat
+- Lib/Weil/Construction/VacuumProjections
+- Lib/Weil/Construction/ProductsAndTransport
+- Lib/Weil/MixedModel/NamedData
+- Lib/Weil/MixedModel/IsotropicSplitting
+- Lib/Weil/MixedModel/RealTheta
+- Lib/Weil/MixedModel/FockSections
+- Lib/Weil/TameGaussSum
+- Lib/Weil/MixedModel/Slices
+- Lib/Weil/MixedModel/ZeroTerm
+- Lib/Weil/MixedModel/TargetZeroTerm
+- Lib/Weil/MixedModel/ThetaInvariance

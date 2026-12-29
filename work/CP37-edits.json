@@ -1,0 +1,54 @@
+{
+  "A": [
+    [
+      "The local index formula gives n times this size times the root count, at most n again.",
+      "For K_vˣ the power index is n times this size times the local nth-root-of-unity count. Only this last factor is bounded by n."
+    ],
+    [
+      "SemilocalField asks for a normalized compact open subring and a topologically nilpotent ambient unit.",
+      "SemilocalField requires the valuation pair, a compact open subring of volume one and a topologically nilpotent integral element invertible in the ambient ring."
+    ],
+    [
+      "Restriction of infinite places is bijective, forcing relative degree two.",
+      "L extends totally complex E. Restriction is bijective and multiplicities are two upstairs versus one in the maximal real subfield, forcing relative degree two."
+    ],
+    [
+      "matched places with trivial local μ and free action above each",
+      "matched places with trivial local μ, unchanged residue cardinalities and free action above each"
+    ],
+    [
+      "Choose g generating the absolute different.",
+      "Choose a finite idele g matching the orders of the absolute different. Then gy is integral exactly when cy is integral for every c in that ideal."
+    ],
+    [
+      "satisfying nth-power conditions precisely at S",
+      "required to be nth powers at every place in S with no extra condition elsewhere"
+    ],
+    [
+      "Algebraic Hecke pairs use negative infinity exponents on every principal element.",
+      "Algebraic Hecke pairs require the finite idele character to have open kernel and use negative infinity exponents on every principal element."
+    ]
+  ],
+  "B": [
+    [
+      "open finite kernel",
+      "an open kernel on the finite ideles"
+    ],
+    [
+      "A uniform nonzero multiple of every vector in the image forces full rank.",
+      "One fixed nonzero c puts c z in the image for every z in ℤ^S, forcing full rank."
+    ],
+    [
+      "Nonzero base permits expanding a sum of signed powers multiplicatively.",
+      "For s ≠ 0 expand s^(∑ fᵢ) as ∏ s^fᵢ. The induction step needs nonvanishing for addition of integer exponents."
+    ],
+    [
+      "Add the character pulled back by conjugation and exponentiate the associated idele character. The Artin formula evaluates the result as a product at a and its conjugate.",
+      "Exponentiating χ on Artin symbols gives the idele character. Separately, χ plus its conjugate pullback defines the field through its kernel. On Artin symbols the sum reads multiplicatively as the product at a and its conjugate."
+    ],
+    [
+      "Local unit index formula gives n times the local quotient size times the root count.",
+      "For K_vˣ modulo nth powers the valuation contributes n, multiplying the size of O_v/n by n and by the root count."
+    ]
+  ]
+}

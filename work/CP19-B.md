@@ -1,0 +1,352 @@
+## Lib/Weil/Periods/DescentVanishing.lean | 1–979
+
+- 1–27. Aim to read a block period from the unit Gram coefficient of a split descent. Test with characters of the visible frame, then its weighted squared period.
+- 28–49. Review projected Schwartz data, determinant twists and centre averages. Cite the stabilizer interpretation.
+- 50–69. DescentsVanish quantifies over every datum fixed at S. The swapped theta lift has trivial twist on the output group.
+- 70–88. Right translation by h₀ moves its inverse to the datum. Integrality at S preserves the projection.
+- 89–104. For definite V reduce to polynomial integrals of vacuum vectors acted on by finite Schrödinger operators over conjugate-disjoint A.
+- 105–120. Each output evaluation is a bounded linear functional. Use integrated tests spanning the projection off A and its conjugates. A finite translate there is the box action times a semicharacter.
+- 121–146. Set up rational frame actions columnwise, with unitary action given by matrix multiplication.
+- 147–167. Embed the frame stabilizer among adelic points. Its members lift to rational fixers and form a discrete subgroup.
+- 168–181. Unit Gram determinant gives the independence needed for Witt extension. Conversely every orbit member has that Gram matrix.
+- 182–198. Parametrize the centre with −2jz and expand the theta kernel over rational frames of the splitting.
+- 199–219. Pull off the central action, cancel the half and cycle the trace. The zero Heisenberg shift leaves only the character at −j Gram(x).
+- 220–235. Simultaneously translate frame and argument by a rational unitary. Left invariance of y makes each weighted term invariant under its stabilizer.
+- 236–257. Integrate the central expansion termwise using absolute integrability since phases have modulus one.
+- 258–273. State the coefficient as a sum over Gram β. Absolute convergence yields summable integrals.
+- 274–284. Duality averages out all frequencies except −j Gram(x) + jβ = 0. Cancel nonzero j.
+- 285–305. For invertible Gram the single orbit unfolds over its discrete stabilizer. The orbit integral theorem also gives integrability.
+- 306–327. Allow an explicitly identified subgroup by extensional equality, returning invariance as well.
+- 328–347. In definite blocks aim to recover the conjugate period on vacuum support.
+- 348–364. Factor a fibre-constant map through the compact image via the quotient map and extend by Tietze.
+- 365–388. Fix inclusion columns o₁, the moved frame h⁻¹o₁, the second block subgroup and period at fixed first block.
+- 389–402. Mask T and conjugates from the inverse-different character pairing. Weight the frame by squared vacuum norm after scaling.
+- 403–417. Block matrices act on o₁ through their first block. The embedded second group fixes it.
+- 418–439. Conversely reindex, read off identity first columns and use unitarity to recover the remaining block.
+- 440–463. The moved frame ignores left second-block shifts. Record rational preimage, factorization and commutation with the inverse first block.
+- 464–486. Check continuity of frames, character family and weights. Nonzero weight means finite entries integral.
+- 487–506. On this support both original and moved finite frames are integral orthonormal. Integral Witt extension gives a standard-level transporter.
+- 507–516. Keep the infinite part of the inverse point and replace its finite part by this transporter to realize the same frame.
+- 517–536. Test one entry at a time with arbitrary adelic scalar. Character nondegeneracy and cancellation of the idele give equality off the mask.
+- 537–555. Use coset measure for the closed second block. Cocompact boundedness gives dominated continuity of the period.
+- 556–574. Equal frames force the quotient of the two points into the second block. The inner integrand descends to rational classes.
+- 575–584. Absorb that quotient by right translation in the inner integral.
+- 585–603. Pull rationality back to the second block and use injectivity into adeles to identify its rational image with the frame stabilizer.
+- 604–619. The inverse first-block shift produces g⁻¹o₁h₁. Prepare absolute convergence for the split expansion.
+- 620–634. Multiply the polynomial bound for summed norms by matching rapid decay. The definite quotient has finite measure.
+- 635–651. Choose a masked Heisenberg translate in adapted coordinates. Seek character times vacuum weight up to a fixed nonzero scalar.
+- 652–664. Check the adapted base and apply the vacuum slice identity, leaving the empty-space vacuum.
+- 665–676. Simplify the half factor and doubled pairing. Translation supplies exactly the character and empty theta evaluates to one.
+- 677–694. With split twist υ raised to first-block size target zero integral modulo rational second block, for every test frequency.
+- 695–709. Masking keeps the datum vacuum at T so the entire descent is zero.
+- 710–727. Use Levi point from scaled h₁ and the unit Gram rational inclusion. Rapid decay permits unfolding the zero coefficient.
+- 728–744. Track the nonzero Levi and slice constants. Recover the scaled frame and remove the trivial empty-space action.
+- 745–751. Substitute the term and cancel the constants for both integrability and vanishing.
+- 752–770. Reformulate using the period shifted by the inverse first block on the full second-block quotient.
+- 771–785. Second-block shifts preserve the frame. Integrating the original factor Y over that block produces the shifted period.
+- 786–800. Check continuity and rational invariance, then integrate in stages using the previous absolute convergence.
+- 801–817. For integral a,b with equal characters, take the T-closure part of a⁻¹b. This fixes Y by the level hypothesis.
+- 818–827. Multiplying a by this correction matches b on the mask. Off it the frames already agree, giving equal periods.
+- 828–846. Seek one continuous function of all circle coordinates representing the conjugate period wherever weight survives.
+- 847–862. On the compact set of integral finite points the conjugate period is continuous and constant along character fibres.
+- 863–873. Factor and extend it, then use integral representatives of every nonzero-weight frame to recover the formula there.
+- 874–891. The zero frequency gives integrability of w. Any continuous function on the compact circle product is bounded.
+- 892–904. Integrating evaluations against w defines a continuous functional. Functions agreeing on frames with single frequencies multiply by adding frequencies.
+- 905–915. Negation realizes conjugation and coordinate evaluations separate points. Stone–Weierstrass density forces the functional to vanish.
+- 916–933. State block vanishing given continuity, rational invariance, integral level supported at T and split descent vanishing there.
+- 934–951. Shift by the first block and test weighted periods with the continuous function just constructed, using every character integral.
+- 952–964. Split according to zero weight. The test yields weight times squared norm everywhere, invariant under the second block.
+- 965–979. Its integral is zero, hence by continuity and nonnegativity it vanishes pointwise on the quotient. At the chosen first block the frame is integral so the period itself vanishes.
+
+## New/UpperBound/Objects/AuxiliaryPair.lean | 1–1141
+
+- 1–23. Introduce descent between smaller W and definite V. Separate chosen places M from twist places Q and finite datum from real weight.
+- 24–48. Preview the chosen-group action, translates, harmonic edge and integral normalization.
+- 49–79. Recall level spaces and spherical Hecke polynomial conditions. Label embedded coordinates block zero.
+- 80–109. Extend each chosen GL matrix by identity on the complement and use identity at twists.
+- 110–131. Residue level fixes inclusion columns at M and preserves complementary span at Q. Unpack subgroup membership.
+- 132–160. Conjugating by the extended action leaves twists untouched. At M the changed columns are combinations of the same fixed columns.
+- 161–181. DescentPair adds signs, source space, index inclusion and numbering to the level data.
+- 182–205. Store column counts by sign, weighted character with tame support and strict rank inequality.
+- 206–222. Pull back the residue level. The block function requires inclusion at M then takes the product of tame determinants on selected rows at Q.
+- 223–244. Combine positive and reflected negative columns with a negative determinant shift. Opposite parabolic multiplication gives the inverse corner character.
+- 245–268. The residue character sees only Q, so it survives chosen conjugation and pulls back to the finite level.
+- 269–293. Package algebraic forms. Twist the induced action of chosen matrices by the M determinant characters and specialize to forms.
+- 294–320. Read tensor basis elements as products of signed letter polynomials. Expand both inputs to verify the pure tensor rule.
+- 321–343. Compose with the mixed Cartan matrix to define Fock polynomials. Use υ to negative count on W and rank twist of μ on V.
+- 344–358. At finite places apply the residue test modulo M²Q and vacuum elsewhere. Integrate with the real polynomial vector.
+- 359–378. Conjugate vector and theta value so the kernel is linear. Sum over level classes and verify linearity via finite sums.
+- 379–391. Restrict Hecke evaluation at split w off both level and conjugate. Sphericity keeps each operator inside the level space.
+- 392–407. Inclusion intertwines evaluation so a right regular polynomial eigenvalue transfers to forms.
+- 408–430. Define the special root as inverse Frobenius factor times inverse q power of exponent rank difference minus one. The full polynomial condition specifies all evaluations at every eligible w.
+- 431–454. Relabel source and target n,n′. Use the finite product of twist general linear groups.
+- 455–490. Lift the family with identity at M and inverses at Q into standard level, checking both reductions.
+- 491–512. Test identity on selected twist rows and inclusion at chosen places. Expand charV on integral determinants by tame support.
+- 513–539. Write the block test as a sum over invertible twist blocks. Exactly one matches if all are invertible and a singular determinant kills the character otherwise.
+- 540–562. Compare the M²Q datum and translates of the MQ test via common residue functions and finite Weil action.
+- 563–572. Inverse lifts convert identity tests into prescribed blocks and the inverse character supplies their tame weights.
+- 573–599. For matched integral reductions up to a level element j compare transformed residue functions. The inclusion support is unchanged.
+- 600–615. At Q the corner of j⁻¹ acts on selected rows. Taking determinants extracts the level character and twist factors from k.
+- 616–636. State the joint Weil eigenlaw with inverse M factor and residue level character. Separate reductions by family.
+- 637–657. Commute reduction with matrix operations and cancel Q factors against inverse charV. Integral charW contributes one.
+- 658–669. Transfer the residue equality back through the finite datum map.
+- 670–699. Resume r,n notation. Number the doubled Harish-Chandra parameter of the definite weight using equivFin.
+- 700–719. FitsParams requires correspondence with the shifted character weights, decreasing signed ordering within signs and column heights bounded by each sign count.
+- 720–742. Compact action uses transpose on positive variables and inverse on negative. Negative count as first weight cancels the scalar.
+- 743–764. Verify the substitution on signed letters by comparing generators and exchanging row and letter sums.
+- 765–795. Transfer to real Weil vectors. Expand tensor basis to see the Kronecker product of Schur actions on y and inverse transpose.
+- 796–816. Conjugating the conjugate Weyl action recovers ordinary Weyl action. Cartan intertwining gives equivariance of Fock polynomials.
+- 817–844. Form staircase minors by signs. Strict decrease gives equivFin positions and the reversed positions for the opposite order.
+- 845–864. Evaluate letter polynomials on permutation arrays. The top Cartan tensor gives the placewise product of the minors.
+- 865–885. Invoke joint highest criterion with injective parameters, prescribed ordering and sign-specific height bounds.
+- 886–909. Opposite minors fit by strict rank. Split reflected negative counts at the reversed position to verify the row lowest K-type.
+- 910–934. Matching supplies a joint harmonic Q. Row weight uniqueness identifies the staircase as its scalar multiple.
+- 935–954. Compare column torus eigenvalues on the nonzero staircase and cancel. The resulting column weight makes this product joint harmonic.
+- 955–976. Collect these local harmonics, factorization and column weights.
+- 977–994. Under positive source rank the joint harmonics theorem gives a two-sided edge of real kernels.
+- 995–1014. Combine real equivariance with the finite eigenlaw for trivial source element to move the starred datum.
+- 1015–1041. Move rational infinite component and inverse level onto the datum. Finite order identifies inverse with conjugate and rational invariance restores the kernel.
+- 1042–1061. Normalized descent equals Weyl dimension times standard-level index times the conjugate swapped lift of the conjugate scalar form. Move conjugation through the integral.
+- 1062–1073. A finite stabilizer gives automorphy of the kernel. Its real translates evaluate the conjugate Weyl orbit of the highest vector.
+- 1074–1087. Equivariance cancels levels in the product. Apply real integration then the finite class sum formula to account for both factors.
+- 1088–1114. Matrix Chinese remainder identifies reduction kernel modulo MQ with simultaneous local kernels.
+- 1115–1141. Absolute norm counts residues modulo MᵉQ. For MQ pull back the trivial subgroup to identify GL order with level index.
+
+## New/OneLift/FalseLifts/BottomOfTower.lean | 1–1491
+
+- 1–21. Enlarge block descent tests to arbitrary data vacuum outside the level and its conjugates. Separate centres by local ratios and use either an orbit mean or a fixing shear.
+- 22–50. Set notation for selected rows, chosen and twist restrictions, finite cosets, conjugated coefficients and Weil operators.
+- 51–79. Inclusion columns give identity on selected rows and zero elsewhere. Multiplication extends a vector by zero.
+- 80–102. Such a row extracts selected rows. Complete any columns with remaining identity columns. Swapping factors inside det(1+AB) yields the selected determinant.
+- 103–122. Completion has zero upper right corner and commutes with ring maps. Right multiplication by inclusion restricts a row.
+- 123–138. The rank-one update by an extended column fixes matrices killed by its row and acts on inclusion through its first block.
+- 139–155. When the row vanishes off selected indices the transpose also intertwines inclusion.
+- 156–182. Compute the shear determinant via its first block. Reduction preserves shears and the transpose condition forces the prescribed corner and vanishing off it.
+- 183–207. Invertible updates 1+vλ form a subgroup. For products update v by adding the old matrix applied to the next column, with corresponding inverse formula.
+- 208–225. For λ nonzero realize any unit determinant by adjusting one entry. Nontrivial inverse determinant character sums to zero over the finite group.
+- 226–241. Read the group algebra coefficients. A zero row gives the identity element.
+- 242–256. Restrict representation expansion to the subgroup to obtain the weighted sum.
+- 257–275. Good ratio requires invertible selected block over the local field and integral remaining rows times its inverse, reducing to zero at chosen places.
+- 276–287. A useful killing row must have nonzero selected reduction and, at twists, zero remaining reduction.
+- 288–306. Divide a killing row by a maximal selected entry. Integrality follows and strict dominance off the selection gives vanishing reduction there.
+- 307–329. For singular selected block extend a nonzero left null vector by zero and normalize by its maximum.
+- 330–350. Otherwise take a violating ratio row extended by zero minus the corresponding coordinate row. Multiplication by x cancels.
+- 351–361. The selected maximum dominates the remaining entries, strictly at twists. Normalize as before.
+- 362–382. Exhaust failure cases by singularity, an integral ratio with a chosen unit entry, or nonintegrality.
+- 383–400. To span locally constant tests by nested coset indicators induct on a finite cover, removing a coset of minimal index.
+- 401–414. Its indicator is constant on remaining classes. Subtract the value times that indicator and cover the remaining support.
+- 415–434. Average over a finite orbit of vectors. Translation permutes it and every linear functional constant there retains that value.
+- 435–457. Use factorial ideles for simultaneous congruences. Define additive boxes by pulling back the integral box.
+- 458–480. Equivalently the masked vector is factorial times a lattice vector. Boxes are open and yield coset indicators.
+- 481–503. Nearby centres determine the same class. Factorial divisibility makes the boxes decrease.
+- 504–520. Local constancy at the masked centre gives a neighbourhood containing an integer multiple of the compact lattice.
+- 521–530. For large i this integer divides i!, so the function is constant on the class.
+- 531–550. Choose a sufficiently fine class per centre ensuring indicator membership and constancy. Cover projected compact support by finitely many.
+- 551–560. Masked and original points share the class. Nested coset induction now gives subspace membership.
+- 561–587. Evaluate adelic matrices locally, commuting with right multiplication and inclusion.
+- 588–607. Package finite left multiplication as a representation and identify its local actions.
+- 608–631. Standard level preserves the integral box in both directions. Pulling a coset indicator back by inverse k moves its centre by k.
+- 632–644. Fixing the masked centre therefore fixes every such indicator.
+- 645–669. Realize arbitrary matrices at the specified split places by combining single-place points. Conjugate disjointness prevents interference.
+- 670–680. Integral choices give standard level by support and local integrality.
+- 681–694. Test level membership by fixed chosen columns and zero upper right twist corners.
+- 695–714. Right-translate the residue block function. The associated invertible transformation of entries preserves Schwartz–Bruhat data.
+- 715–741. Left multiplication by a residue level element preserves chosen support and multiplies twist determinants by corner determinants, giving conjugate level character.
+- 742–764. Evaluate residue data on locally integral lifts by entrywise reduction.
+- 765–791. Matched components give matched masks. Integral boxes supply local lifts and outside them the residue function vanishes.
+- 792–810. Associativity moves the left action past the right translate. If the translated matrix fails integrality both evaluations vanish.
+- 811–828. Otherwise choose integral lifts, reduce the products and apply the residue transformation rule.
+- 829–847. A nonzero translated value forces integral components of xA. Seek to realize x locally as a level translate of inclusion times A⁻¹.
+- 848–860. Chosen inclusion and nonzero twist factors make every completed determinant a local unit.
+- 861–882. Lift completions, check level reductions and cancel A to recover the desired components.
+- 883–894. Level translation acts by inverse pullback times conjugate level character.
+- 895–917. The indicator orbit is finite by compactness of standard level, local constancy in the centre and finite character image.
+- 918–942. Compare a fixed test supported inside the translated block support with that block. Each has the same character law relative to the common orbit base.
+- 943–949. At a point where the block equals one determine the proportionality scalar. Off support both vanish.
+- 950–970. Under good ratios normalize z on the right by the selected inverses, giving integral matrices with identity upper block.
+- 971–989. Chosen lower blocks reduce to zero and twist determinants are one. The translated block thus equals one at z.
+- 990–1009. Compute the action of standard-level elements with prescribed upper triangular reductions at chosen places and lower triangular reductions at twists.
+- 1010–1029. Remove the extended chosen blocks to leave a residue level element.
+- 1030–1050. The latter contributes inverse twist characters. Cancel chosen weights against chosenGLRep to recover the original action.
+- 1051–1074. Conjugate algebraic coefficients are automorphic and rapid. Build a pairing linear in finite test and conjugate linear in form.
+- 1075–1094. Identify it as evaluation of a swapped lift with trivial output twist. Define block vanishing and check conjugate disjointness.
+- 1095–1119. Translate the form at standard level. Its coefficient translates on the right while the finite vacuum stays fixed.
+- 1120–1143. Move inverse pullback through the Schrödinger operator by equivariance. Conjugate linearity makes the twisted level action on tests preserve the pairing.
+- 1144–1164. Express the block datum by the finite Schrödinger operator. Seek the action of a supported source point A.
+- 1165–1173. The supported Weil law yields the right translate with nonzero character and idele norm scalar.
+- 1174–1196. Use automorphic rapid decay to realize lift evaluation as a continuous linear functional of data.
+- 1197–1215. Move A onto the integrated datum and use block vanishing at the translated group point. Cancel the scalar. Level test translates depend only on masked coordinates.
+- 1216–1235. For good ratios everywhere aim at eventual vanishing on factorial classes using block descent alone.
+- 1236–1251. Lift all selected inverses at once. On sufficiently small classes the translated block equals one. Average indicator translates preserving its pairing and mask dependence.
+- 1252–1264. Level stability keeps this average supported inside the block. Apply proportionality and translated block vanishing.
+- 1265–1285. Define block action with inverse factors at both families. Assume tensor hyperplane sums annihilate the form for any family with some nonzero row.
+- 1286–1312. Set other rows to zero so their group algebra factors are one. Deduce the single chosen-place relation.
+- 1313–1339. A single active block contributes just its inverse determinant weight and at a chosen place its corresponding form action.
+- 1340–1350. A twist block restricts to identity on chosen indices and acts by scalar alone.
+- 1351–1368. Thus the block sum vanishes by chosen annihilation or by nontrivial twist character summation.
+- 1369–1393. Given an annihilating row lift a residue update column. The local shear has unit determinant because its reduction has the prescribed invertible block.
+- 1394–1410. Extend this shear by identity at other specified places. The killing row fixes the centre locally.
+- 1411–1425. Check upper triangularity at chosen places and use zero exterior reduction for lower triangularity at twists. This implements block action by translation.
+- 1426–1445. A failed ratio supplies a killing row for the coset pairing with arbitrary modulus.
+- 1446–1456. Each summand pairs exactly as the original by the fixing shear. Their sum vanishes so cancel the nonzero subgroup order.
+- 1457–1471. State the bottom result for a fixed linear functional, nontrivial twist characters, chosen annihilation and block tests for every polynomial.
+- 1472–1491. Reduce to Schrödinger tests then factorial classes in the pairing kernel. Good ratios give eventual vanishing while one bad ratio gives vanishing for every index.
+
+## Lib/DiscreteSeries/Bruhat/ComplexPlace.lean | 1–443
+
+- 1–21. Set up the complex local place and the group fixing lower floors. Preview charts, polar measures and rank-one decomposition.
+- 22–49. Identify middle Gram, inverse orbit point and frame Gram conventions.
+- 50–67. Build the complex place from trace half, skew i/2, squared norm modulus and exponential character, with Gaussian bound π².
+- 68–84. Supply scaling, almost everywhere invertibility and Haar transport along the imaginary axis with inverse imaginary part.
+- 85–99. Splitting gives ordinary real coordinates. Inverse norm is locally integrable in dimension two. Gaussian Fourier mass gives π².
+- 100–117. Form a hyperbolic pair from one definite direction and z with factor (1+i)/2. Check Gram, cardinality and determinant modulus.
+- 118–132. For polar integration first average over Haar probability of the volume-preserving unitary group and swap integrals.
+- 133–146. Rotate every vector to a fixed coordinate of equal norm. Right invariance and the squared radius law give half the sphere density.
+- 147–160. Build the boost with diagonal conjugate a and −a and opposite off-diagonals of magnitude √(|a|²−1). Verify the split Gram.
+- 161–181. Check continuity. Normalize nonzero top parameters inside the disc to norm one, using a floor Weyl element otherwise.
+- 182–196. Lower floors use norm powers, top uses sphere density on the positive part of |c|²−1. Push forward by inverse chart.
+- 197–220. Outside the open disc the chart equals the boost. Verify floor membership of charts and embedded compact directions.
+- 221–241. Establish measurability and read the top frame Gram entry c when |c|>1.
+- 242–265. For a top-floor isometry with this entry the z-column has final coordinate −c and definite part of squared norm |c|²−1.
+- 266–281. Rotate the boost to match that column. The residual isometry fixes z and lies in the compact subgroup, yielding Cartan decomposition.
+- 282–304. Parametrize level Γ by z-coordinate c and a rotated direction with squared radius Γ+|c|². Write the pushforward integral.
+- 305–319. For nonnegative radicand the unit column norm gives precisely the requested quadratic level.
+- 320–341. On a fixed-c slice identify rotated vectors with hyperboloid points at level r−|c|².
+- 342–360. Use polar measure. For k>1 zero density at nonpositive r permits extension to the line. Changing r to 2t+|c|² cancels the half.
+- 361–380. Prove disintegration for skew parameter β with level 2 Im β. Project compact supports to the z-coordinate for continuous finite integrals.
+- 381–396. Split volume into c and definite coordinates. Exchange integrals and use the slice formula with β=ti.
+- 397–412. At level −1 uniqueness identifies the floor quadric measure with this polar measure.
+- 413–432. Expand convolution and pushforward. Negate c and invert h under their invariant measures. For |c|>1 the resulting orbit point is exactly the parametrization.
+- 433–443. Both densities vanish on the closed disc for k>1. Record probability of the pushed compact Haar measure.
+
+## Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean | 1–963
+
+- 1–15. Define zero terms via complete splittings. Estimate their torus growth and preview vanishing for dominated invariant functionals.
+- 16–35. Distinguish the uniform theta bound, parabolic scaling, comparison between splittings and maximum principle.
+- 36–70. Recall mixed slices, projection and dual isotropic frames with a complementary isometry.
+- 71–95. Complete means empty complement. Split Weil twists by υ to half rank. A Lagrangian equals its orthogonal complement. Slice at zero gives zero term.
+- 96–122. Express column orthogonality by adjoint multiplication. The full frame spans by invertible Gram and cardinality. Pairing with k removes the l component.
+- 123–142. Empty complement yields scalar mixed evaluation and a Lagrangian from k. Inclusion between Lagrangians implies equality.
+- 143–155. Choose a basis of a given Lagrangian, check isotropy and extend to a splitting.
+- 156–168. Any positive-dimensional complement would lie inside the Lagrangian with zero Gram, contradicting nonsingularity.
+- 169–194. Fix one complete splitting per Lagrangian and define its zero functional by mixed value at zero.
+- 195–211. Two frames spanning that space pair to zero. Congruence of induced zero terms proves independence of choice.
+- 212–229. With no planes a rational isometry makes the mean over a point into the inverse rational Weil operator.
+- 230–248. Compose to transport Lagrangian zero terms. Extending an isotropic frame bounds its size by half rank.
+- 249–258. Witt extension transports a selected subframe to it, making the entire transported frame orthogonal to it.
+- 259–275. Pull back a containing Lagrangian to the complement. Decomposition as k a + i w reduces orthogonality to the complementary form.
+- 276–300. Map complementary Lagrangians up by composing splittings, with span k plus the embedded smaller space.
+- 301–312. Verify both inverse identities by inclusion. The associated zero functional factors by taking zero terms in stages.
+- 313–329. Levi action sends evaluation to h⁻¹xa with inverse character and square-root determinant raised to target rank. The residual action is trivial.
+- 330–343. In particular target action is substitution alone. Sum over rational matrices for theta.
+- 344–364. Normalize dyadic Levi motion by inverse growth. At zero exponents it is identity and evaluation norms see only dilation.
+- 365–388. Under target rank greater than twice plane count, seek a uniform integrable bound. Slice sums cost the count inside a fixed compact set.
+- 389–404. Enlarge by the compact unit box for inverse dilations. Check count measurability and invoke reduction theory with the rank gap.
+- 405–419. Scaled points in the slice compact set contribute only to this larger count. Convert rational coordinates into slice arguments.
+- 420–432. Bound theta by summed norms, the empty-space theta operator norm and the compact count.
+- 433–457. Turn to zero terms under a frame-preserving parabolic factor.
+- 458–468. Empty complement kills the residual block. Taking norms drops the unitary character and keeps the determinant factor.
+- 469–489. Decompose general motion into radical, Levi and adapted factors. The adapted vacuum slice is a nonzero constant times squared vacuum norm.
+- 490–510. Symmetrize the central parameter and discard empty blocks. The radical contributes a quadratic phase and Levi substitutes the transformed coordinate.
+- 511–530. At zero both phase and vacuum factor equal one. Empty-space vacuum also evaluates to one, giving strict positivity.
+- 531–543. Bound idele norms over a compact adelic set by treating norm at least one via compact GL₁ and the rest directly.
+- 544–564. Compare zero terms for another splitting when projected frame dilations x and u agree. Seek growth controlled by the signed difference of exponent sums.
+- 565–579. Bound block determinant norms on compact parameters and operator norms on maximal compact. Apply Iwasawa relative to the second splitting.
+- 580–593. Read off the frame action via its left inverse. The projected equality makes it a Schur complement, bounding its determinant divided by the u dilation determinant.
+- 594–610. Remove the x normalization. Combine parabolic scaling and compact operator bounds to obtain the signed exponent estimate.
+- 611–628. Plan to transfer Hecke evaluation at −1 to dominate invariant coefficients by a supersolution.
+- 629–642. For positive p,k and x>1 compare outer factors pairwise. The difference factors into positive powers and two positive increments.
+- 643–654. Hold the middle k factors fixed. The p pairs form a nonempty product giving strict inequality.
+- 655–675. Define complex transfer weights and inverse local coset translations indexed by residue subspaces.
+- 676–699. At a split vacuum place with ranks 2p and 2p+k transfer the matrix coefficient. Target action is trivial by functional invariance.
+- 700–711. Evaluate Frobenius factors and expand the source Hecke polynomial at −1, taking the norm of the whole sum.
+- 712–737. Negative arguments give positive Pochhammer products. Removing phases leaves the weight ratio √q raised to k and the dimension factors.
+- 738–760. The subspace q-binomial formula sums the absolute weights. The strict product comparison puts them below the scalar norm.
+- 761–779. For a complete splitting and nonnegative finite tests factor through an adapted operator and one vector independent of the test.
+- 780–793. At zero the scalar slice datum on the empty space is a nonnegative integral. Thus all outputs lie on one ray.
+- 794–819. Apply this to a complete splitting realizing L and the singleton split place to align translated vacuum phases.
+- 820–838. Write the transferred point on Hom as a supported finite operator. Move the vacuum box to a nonnegative test up to a character.
+- 839–855. Its determinant valuation gives the precise uniformizer power cancelling the phase. The remaining positive norm factor preserves the common ray.
+- 856–879. Factor each complex weight into a common scalar, a nonnegative amplitude and that uniformizer power.
+- 880–893. Every weighted zero term is now a nonnegative multiple of one complex number. This gives the reverse triangle bound needed here.
+- 894–910. Assume even positive source rank below target rank, target invariance, summable zero terms and bounded excess over the translated vacuum sum for every input.
+- 911–932. Test integrated polynomial and finite translates. Choose a split place where all entries and conjugate components are integral, giving a vacuum test.
+- 933–946. Zero terms are target invariant by substitution at zero. Sum their common-phase transfer bounds to obtain a supersolution.
+- 947–963. Triangle inequality gives a subsolution for the functional norm. Subtract and use strict mass and bounded excess in the maximum principle. Rescale the test at identity to rule out a nonzero value.
+
+## New/OneLift/FalseLifts/HyperbolicPlaneStep.lean | 1–479
+
+- 1–30. Imports include complex Bruhat and zero terms. Plan a separate small-root argument from a direct bound after removing one zero term.
+- 31–59. Recall projection, adapted splitting, finite Hecke action and hom slices.
+- 60–74. For bounded spherical F expand a vanishing Hecke evaluation into weighted translates over subspaces using transposed representatives.
+- 75–88. Bound the geometric sum by qᵐ. With q≥2 the size condition puts its product with |X| at most one half. The q-binomial mass is at most exp(1/2)<2.
+- 89–96. Shift by the inverse bottom representative before isolating its unit term. Add its norm back for a bound on twice the norm, then apply the maximum principle.
+- 97–116. Expose swapped lift as integral. The adapted slice at zero preserves projected vacuum by the mixed law.
+- 117–134. For an arbitrary plane count factor the argument using Iwasawa into radical, Levi and inverse compact pieces.
+- 135–153. Compact motion preserves the projection. The radical drops out at zero and Levi gives a scalar times the smaller descent, which vanishes.
+- 154–170. For one plane write theta minus zero term as a quotient mean of translation differences. Periodicity gives integrability and the mean respects the bound.
+- 171–188. Rational rank-one translations preserve theta and land in the frame directions fixing the zero term.
+- 189–213. At height above two find a short isotropic vector. Witt transports it to the specified k and rational motion transports lattice and length.
+- 214–234. Show the rank-one maps from any target basis span the same subspace as the induced isotropic frame.
+- 235–246. Convert linear combinations to adelic matrix products and obtain rational invariance using the previous translation law.
+- 247–260. Isotropy and periodic integrability allow computing the mean. The translated theta average cancels the constant zero term.
+- 261–279. For polynomial and finite Schwartz tests seek a uniform remainder bound with a rational shift depending on g alone.
+- 280–298. Combine moderate growth, a short target basis and the rational shift. Bound differences with twice the growth constant using isometric translations.
+- 299–318. Supply isotropy, rational invariance and zero mean for the short-pair decay estimate. Finite Fock moment and definite height one give the bound.
+- 319–339. Apply this to a projected test with twist multiplied by υ. Aim for a bounded one-plane descent.
+- 340–353. Bounded Y times the shifted remainder is integrable on the finite quotient. The zero term integrates to zero by smaller descent.
+- 354–363. Shift the lift by rational invariance and compare integrals. Bound the remainder by the constant times quotient volume.
+- 364–379. Frobenius norm is (√q)ᵐ. A zero factor at i<k would force qᵏ|X|>1, excluding cancellation under the stated bound.
+- 380–398. Transfer a spherical equation to a bounded lift. Need vacuum and unramified base change at conjugate w and two size bounds for rank difference k.
+- 399–417. With b=√q the Pochhammer argument has norm bᵐ|X| and the new root norm bᵏ|X|. Exponents m+2k and 2(m+1)+k separately permit cancellation and small-root vanishing.
+- 418–428. Empty frame makes the zero term the whole kernel. Use smaller descent directly here.
+- 429–448. Induct on plane count p with original root and strict 2r+2p+3<n. Each plane adds one υ factor.
+- 449–461. At a successor reduce to polynomial and finite tests. Remove one adapted plane and invoke induction below to obtain boundedness above.
+- 462–479. Unramifiedness and vacuum persist at conjugate w. With m=r+2p and n=m+k both required exponents fit r+2(n−r−1) for p positive. Transfer now kills the lift.
+
+## New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean | 1–768
+
+- 1–19. Introduce the three annihilations on definite forms and the strict rank budget for adding N planes.
+- 20–38. Preview passage from one harmonic test through all projected data to block integrals, class sums and specialized forms.
+- 39–64. Recall twists, coefficient convention and tower step. Contextualize the period implication.
+- 65–90. Assume positive source rank, fitting parameters and zero normalized descent. Target arbitrary polynomial vectors with the finite block datum and highest coefficient.
+- 91–111. Cancel dimension and index to kill the harmonic lift. The swapped edge writes every polynomial lift as real convolution with it. Remove the output determinant character pointwise.
+- 112–135. Add nontrivial twist characters, chosen hyperplane annihilation, one off-level split Hecke equation and 2r+2N+3<n. Seek projected vanishing for every coefficient.
+- 136–150. At the highest vector combine polynomial and bottom results. Conjugate-disjoint places and inherited sphericity prepare the tower step.
+- 151–164. The conjugate-linear coefficient map intertwines Hecke evaluation with conjugated root. Compute its modulus and apply plane induction.
+- 165–184. Lift evaluation is linear in ζ. Real translates span from the highest vector and give translates of the coefficient, preserving the projected vanishing.
+- 185–202. A moved vacuum has unchanged nonzero norm and is detected at some real vector.
+- 203–210. Pull the real displacement back through the two group arguments. Zero finite component preserves every projection, giving a nonvanishing kernel at that point.
+- 211–234. Target the second-block integral with arbitrary tested character b, projected datum, coefficient vector, first argument and level-supported finite shift.
+- 235–249. Work after conjugation. Translate the coefficient by the finite shift, integral off level, to retain the full tower conclusion.
+- 250–259. Complete the datum with a first-block kernel of twist b⁻¹ nonzero at the fixed arguments. Multiply the full theta function by the translated coefficient.
+- 260–275. The product is rational invariant and fixed by integral points supported off level. Such points fix the datum and form and commute with the shift.
+- 276–294. Source box products turn a split descent of that product into a vanishing enlarged descent. Projections and twist exponents match.
+- 295–309. Apply block vanishing, then factor on the target side with opposite twists. Cancel the nonzero first kernel and conjugate back.
+- 310–323. Pass to a finite pairing via a conjugate-linear equivariant map and real translates of kernel coordinates.
+- 324–344. Require for each coordinate fixed c,g,b,φ representing every real and finite argument, with projected φ. Conclude rational invariance and vanishing at any stabilizing level.
+- 345–365. Pair each kernel with the coefficient at C of its basis vector. Rational invariance and continuity on the definite quotient give integrability.
+- 366–379. Move the real action through C and Gram invariance. The two conjugate-linear operations cancel, yielding a weighted coordinate sum depending only on finite points.
+- 380–389. Its integral is inverse level index times class sum. Each coordinate integral vanishes by the block theorem.
+- 390–411. Specialize the coordinate criterion to a modular kernel vector, preserving parameter, rank and equivariance assumptions.
+- 412–427. Assume modulus inside the level, K fixing the residue test and conjugated K fixing Ξ. Use negative-letter basis polynomials, vacuum off level.
+- 428–438. Move infinite action onto these polynomials. The letter substitution and Schur matrix formulas give the required conjugated theta coordinates.
+- 439–450. Apply the general theorem with scalar one. Modular right translation and the conjugate stabilizer assumption fix the pairing.
+- 451–468. In rank one X−1 labels the trivial character. Its idempotent has all coefficients inverse group order.
+- 469–485. For a nonzero row and nontrivial character the hyperplane sum has coefficient sum zero. Its product with the mean vanishes.
+- 486–507. Lift this to the product of chosen groups. One annihilating factor kills the tensor acting on the tuple idempotent image.
+- 508–529. For lifts from a line require nontrivial characters in both families, chosen mean image, Hecke kernel and normalized descent kernel, with 2N+5<n.
+- 530–548. Retain the coordinate and map conditions. Unpack membership, supply chosen annihilation from the image and specialize the general period theorem.
+- 549–572. To handle point forms allow chosen-supported x and an integral A with prescribed columns Y at chosen places and first-block rows at twists.
+- 573–588. For c obtained by conjugating the second block by xA, fixation of Y gives chosen inclusion fixation. At twists x is trivial.
+- 589–599. The designated first-block rows are fixed. Cancel A to recover selected rows, then apply the triangular action law with identity blocks.
+- 600–619. Point forms evaluate at the block shifted by x and the point lift. Their period uses inverse automorphism weights.
+- 620–641. Require independent Y columns, selected rows in the first block, K fixing the residue function and conjugated K integral and fixing Y.
+- 642–655. Evaluate via inner_pointForm. The combined shift is supported at the level and residue invariance comes from the given K condition.
+- 656–665. The conjugation lemma supplies the remaining stabilizer condition for modular kernel vanishing.
+- 666–683. For a divided lattice, a second-block element trivial modulo the chosen square stays so after block inclusion.
+- 684–703. Lattice conjugation preserves integrality and gives identity modulo chosen places. Inclusion lies in the first block so use the stabilizer lemma with A=1.
+- 704–729. State product-form period vanishing at principal level generated by the chosen square, for arbitrary first weight vector, modular test and character.
+- 730–746. Define C as Cartan product with fixed first factor and starred input. Unitarity identifies inverse with adjoint, leaving first columns fixed and second transformed by u.
+- 747–758. Use the Cartan action formula and Schur multiplication to verify conjugate Weyl equivariance.
+- 759–768. Evaluate the class form, invoke modular kernel vanishing, and check both stabilizers by principal reduction and divided lattice conjugation.

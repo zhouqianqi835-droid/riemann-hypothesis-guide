@@ -1,0 +1,439 @@
+{
+  "overview": [
+    [
+      "Why can a height budget be negative?",
+      "One multiplier pays for an entire family. Its ordinary size can be tiny if the values at the right primes help clear its denominator.",
+      "\\alpha+\\sum_{\\ell\\in T}h_\\ell\\log\\ell\\le c",
+      "The multiplier must work for every embedding and every finite set of primes.",
+      "Which number are we trying to control?",
+      "Chapter 7 needs the original squared volume divided by the twisted one. Follow one lift j through chapters 57–63.",
+      [
+        14,
+        111
+      ],
+      [
+        75
+      ]
+    ],
+    [
+      "How can you measure an L-value with a ruler?",
+      "Sum kernel forms into a vector. Divide its squared length by the change of level, then compare with the untwisted vector.",
+      "R_\\vartheta=\\frac{\\|\\phi_\\vartheta\\|^2}{N(Q)^{2z-1}\\|\\phi_1\\|^2}",
+      "This uses the rank 2z formula with z at least two.",
+      "Why is the lift called trivial?",
+      "Its input is the constant 1. The twist is carried by the kernel. It changes the output even with the same input.",
+      [
+        106,
+        107,
+        109
+      ],
+      [
+        76
+      ]
+    ],
+    [
+      "Do integer values guarantee a shared formula?",
+      "At a fixed modulus one list of integral coefficients must give all the evaluations. Even two values can fail this test.",
+      "I_\\vartheta=\\sum_a b_a\\vartheta(u_a)",
+      "At primes away from the modulus every coefficient must be integral.",
+      "Where does the common list come from?",
+      "Expand a squared norm into pairs of points. Their quotients carry the character, leaving the coefficients fixed. A separate period calculation deals with inserting a split place.",
+      [
+        103,
+        108
+      ],
+      [
+        77,
+        78
+      ]
+    ],
+    [
+      "How do we remove an unknown constant?",
+      "Use an empty row at the same rank as a reference. In a log quotient the shared normalization disappears.",
+      "H=I_{q,1}/\\|\\phi_{p,1}\\|^2",
+      "The integral numerator clears every finite place.",
+      "Why does the order matter?",
+      "Only the flat reference gets the upper error estimate. The main lift has the lower estimate needed for the denominator.",
+      [
+        104
+      ],
+      [
+        79
+      ]
+    ],
+    [
+      "How does a derivative survive averaging?",
+      "Choose a character by Fourier inversion. Split it between two blocks without losing a uniform lower estimate.",
+      "|\\langle\\Xi,\\phi\\rangle|_\\iota\\ge|c_0\\rho|_\\iota\\,\\ell^{-S_\\ell}",
+      "The test can change with the prime. The nonzero c₀ must stay fixed.",
+      "How does this use chapter 52?",
+      "The witness t there is one of three factors of c₀. The other two come from flat pairs and a product over all auxiliary characters.",
+      [
+        94,
+        104,
+        110
+      ],
+      [
+        80
+      ]
+    ],
+    [
+      "Why take two measurements of the same twist?",
+      "One test is chosen at the embedding and one at its conjugate. Project both onto the same line to recover a reciprocal length.",
+      "G=P/\\|\\phi\\|^2",
+      "P multiplies the two pairings. G measures the projected tests.",
+      "What protects the division by P?",
+      "Both lower estimates have nonzero right sides. Realness of the auxiliary ratio joins them into one inequality. The projection still needs its own bound.",
+      [
+        105,
+        110
+      ],
+      [
+        81,
+        82
+      ]
+    ],
+    [
+      "What survives after paying for projections?",
+      "The derivative contribution reduces the price. The prime sum returns part of that saving. Regrouping the Hecke values tells us how many times to count each one.",
+      "4B+2x_1-D\\le 6B-D",
+      "D is the difference of two sums from chapter 47.",
+      "Why a coefficient of k in the final price?",
+      "The k/2 main terms appear inside a square. The 5m ramified terms double too.",
+      [
+        109,
+        110
+      ],
+      [
+        83
+      ]
+    ],
+    [
+      "Which way does the volume ratio go?",
+      "Project the comparison operator back onto the lift image. Its determinant and the inverse Hecke ratio give precisely the change of squared volume in chapter 7.",
+      "\\frac{Z_1}{Z_\\vartheta}=\\frac{\\Delta_\\vartheta}{\\Delta_1}\\mathcal R^{-d}",
+      "A scalar in dimension d enters the determinant d times.",
+      "Is this the entire lower bound?",
+      "This controls one lift assuming a regular family and the comparison inputs. Chapter 7 also needs the cost of assembling a chain of lifts.",
+      [
+        11,
+        111
+      ],
+      [
+        84
+      ]
+    ]
+  ],
+  "links": {
+    "56": [
+      [
+        "What HeightLe means",
+        14,
+        38,
+        48
+      ],
+      [
+        "Definition only · regular family",
+        "New/Determinant/Twist/FitTwists",
+        218,
+        231
+      ],
+      [
+        "Where the ratio ends up",
+        111,
+        729,
+        743
+      ]
+    ],
+    "57": [
+      [
+        "Sum the kernel",
+        106,
+        243,
+        248
+      ],
+      [
+        "Read off descent",
+        106,
+        433,
+        447
+      ],
+      [
+        "Compute the local factor",
+        107,
+        383,
+        419
+      ],
+      [
+        "What needs unramifiedness?",
+        107,
+        517,
+        535
+      ],
+      [
+        "The six factors",
+        107,
+        555,
+        581
+      ],
+      [
+        "Why the inverse character works",
+        109,
+        119,
+        126
+      ],
+      [
+        "Cancel the level power",
+        109,
+        168,
+        190
+      ],
+      [
+        "Nonvanishing and conjugation",
+        109,
+        258,
+        275
+      ]
+    ],
+    "58": [
+      [
+        "Read the order of quantifiers",
+        103,
+        54,
+        80
+      ],
+      [
+        "Clear the kernel denominators",
+        103,
+        180,
+        219
+      ],
+      [
+        "Construct the shared list",
+        103,
+        365,
+        385
+      ],
+      [
+        "Translate the datum",
+        108,
+        216,
+        225
+      ],
+      [
+        "Insert a split place",
+        108,
+        264,
+        283
+      ],
+      [
+        "Call site only · determinant period",
+        "New/Congruences/Selmer/ClassSums",
+        136,
+        148
+      ]
+    ],
+    "59": [
+      [
+        "Definition only · main weights",
+        "New/Determinant/Twist/FitTwists",
+        118,
+        136
+      ],
+      [
+        "One-sided errors",
+        104,
+        338,
+        345
+      ],
+      [
+        "Build a flat pair",
+        104,
+        408,
+        436
+      ],
+      [
+        "Check the row interval",
+        104,
+        447,
+        462
+      ],
+      [
+        "Choose the reference",
+        104,
+        469,
+        500
+      ],
+      [
+        "Finish the certificate",
+        104,
+        501,
+        525
+      ]
+    ],
+    "60": [
+      [
+        "See the four blocks",
+        110,
+        700,
+        714
+      ],
+      [
+        "Permute the characters",
+        110,
+        161,
+        172
+      ],
+      [
+        "Fix the common factor",
+        110,
+        737,
+        753
+      ],
+      [
+        "Choose a local test",
+        110,
+        758,
+        784
+      ],
+      [
+        "Recover its scale",
+        110,
+        815,
+        846
+      ]
+    ],
+    "61": [
+      [
+        "Definition only · eligible tests",
+        "New/OneLift/TestedForms",
+        373,
+        395
+      ],
+      [
+        "Sum the central action",
+        105,
+        197,
+        215
+      ],
+      [
+        "Where the class count enters",
+        105,
+        272,
+        285
+      ],
+      [
+        "Price of dividing it out",
+        105,
+        324,
+        342
+      ],
+      [
+        "Compare both embeddings",
+        110,
+        885,
+        906
+      ],
+      [
+        "Cancel the measurements",
+        110,
+        937,
+        959
+      ]
+    ],
+    "62": [
+      [
+        "Expand the value product",
+        109,
+        421,
+        438
+      ],
+      [
+        "Check ramification",
+        110,
+        870,
+        884
+      ],
+      [
+        "Charge the four factors",
+        110,
+        907,
+        936
+      ],
+      [
+        "Count the two groups",
+        110,
+        1025,
+        1055
+      ],
+      [
+        "Inverse product bound",
+        110,
+        1057,
+        1087
+      ]
+    ],
+    "63": [
+      [
+        "Comparison requirements",
+        111,
+        172,
+        194
+      ],
+      [
+        "Orthogonality of the whole output",
+        111,
+        249,
+        266
+      ],
+      [
+        "Integrality of the frame sum",
+        111,
+        390,
+        434
+      ],
+      [
+        "Compress and take determinants",
+        111,
+        625,
+        642
+      ],
+      [
+        "Clear the projection",
+        111,
+        652,
+        675
+      ],
+      [
+        "Bound the ordinary size",
+        111,
+        689,
+        715
+      ],
+      [
+        "Cancel the constant",
+        111,
+        754,
+        779
+      ],
+      [
+        "Back to chapter 7",
+        11,
+        147,
+        157
+      ]
+    ]
+  },
+  "labParagraphs": [
+    4,
+    4,
+    1,
+    5,
+    2,
+    1,
+    2,
+    5,
+    2,
+    3
+  ]
+}

@@ -1,0 +1,24 @@
+# Checkpoint 67
+
+- Lib/Weil/Construction/ThetaJets
+- Lib/Weil/Construction/ThetaDictionary
+- Lib/Weil/Construction/FourierInversion
+- Lib/Weil/Construction/CanonicalTheta
+- Lib/Adelic/Adeles/Basic
+- Lib/Adelic/Adeles/AdditiveCharacter
+- Lib/General/NumberTheory/EmbeddingsAndDifferent
+- Lib/General/NumberTheory/LatticeCovolumes
+- Lib/General/Analysis/FiniteFourier
+- Lib/General/Groups/BesselGroups
+- Lib/General/LinearAlgebra/IntegralLattices
+- Lib/General/LinearAlgebra/GramDeterminant
+- Lib/Adelic/Witt/IwasawaDecomposition
+- Lib/SiegelWeil/Formula/StrongApproximation
+- Lib/SiegelWeil/Formula/WeilRange
+- Lib/SiegelWeil/Mass
+- Lib/SiegelWeil/NeighbourLattices
+- Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients
+- Lib/SiegelWeil/UnramifiedSeries/RallisSeries
+- Lib/SiegelWeil/RallisInner/Doubling
+- Lib/SiegelWeil/RallisInner/SharpData
+- Lib/SiegelWeil/Reproduction

@@ -1,0 +1,38 @@
+{
+  "A": [
+    [
+      "Intertwining turns translations along this vector into shifts killed by the zero term.",
+      "Intertwining turns translations along this vector into shifts that leave the zero term unchanged."
+    ],
+    [
+      "with weights n/2−μ.",
+      "with weights ⌊n/2⌋−μ, even when n is odd."
+    ],
+    [
+      "Equality near two follows from the direct cone formula and continues across this connected interval.",
+      "One fixed v′ gives the same analytic Tate integral throughout. Equality near two follows from the direct cone formula and continues across this interval, even where the cone formula itself is unavailable."
+    ],
+    [
+      "For a nonnegative direction in a nonsingular index",
+      "For a nonsingular Hermitian index with a strictly positive direction"
+    ]
+  ],
+  "B": [
+    [
+      "even complementary ranks",
+      "complementary partner ranks with even total"
+    ],
+    [
+      "integral determinants",
+      "integral unit determinants"
+    ],
+    [
+      "Hermitian periods force skew symmetry.",
+      "Hermitian periods force Tᴴ = −T."
+    ],
+    [
+      "The normalized skew index is hermitian.",
+      "Multiplying the skew-hermitian index by the inverse of the skew invDifferentIdele gives a hermitian matrix."
+    ]
+  ]
+}

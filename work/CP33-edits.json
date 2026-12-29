@@ -1,0 +1,66 @@
+{
+  "A": [
+    [
+      "equivariant quotient map",
+      "an equivariant linear map to the quotient target"
+    ],
+    [
+      "The finite precision estimate targets normalized Ribet cocycles vanishing at γ and both tame copies modulo their intersection with the crystalline relations.",
+      "The finite precision estimate bounds the full length of the Ribet cocycles vanishing at γ and both tame copies. Split this length at their intersection with the solutions of the crystalline relations."
+    ],
+    [
+      "Away from the allowed ramification γ lies in inertia, giving the required zero at g₀.",
+      "For cocycles unramified off ℓ, inertia gives z(γ)=0, so the character condition gives (χ(g₀)−1)z(g₀)=0."
+    ],
+    [
+      "Choose the bottom subgroup above M and top elsewhere.",
+      "Use the bottom filter above M and the top filter elsewhere."
+    ],
+    [
+      "twisted lattices, tie ideal and a finite Selmer allowance at π.",
+      "twisted lattices, the IsTraceIdeal condition on polynomial families and a finite Selmer allowance at π."
+    ],
+    [
+      "A lift with twisted lattice requires trace splitting and the Selmer bound only at the distinguished system.",
+      "Every selected system needs trace splitting and a twisted lattice. Only x=x₀ needs the Selmer bound."
+    ],
+    [
+      "Scaling gives a character killed by m, trivial at complex conjugations and above ℓ and unramified elsewhere.",
+      "Over ℚ(μ_Nm), evaluating the scaled cocycle gives a character killed by m, trivial at complex conjugations and above ℓ and unramified elsewhere."
+    ],
+    [
+      "Divisibility and the other unit force ℓᵐ∣X, making ℓ a unit contrary to the surviving ℓ-torsion witness.",
+      "Divisibility and the other unit force ℓᵐ∣X in O, making ℓ a unit contrary to the surviving ℓ-torsion witness."
+    ]
+  ],
+  "B": [
+    [
+      "The Frobenius congruence is closed since integers are open and the ultrametric open ball is closed.",
+      "In the ℓ-adic algebraic closure the integers are open and the open unit ball at zero is closed. Pulling that ball back along the continuous map x ↦ gx−x^q makes the Frobenius implication closed."
+    ],
+    [
+      "The far window starts at b or offWeight plus iΔ+h−2D.t.",
+      "Choose b or offWeight according to the place, then add iΔ+h−2D.t to obtain the far window start."
+    ],
+    [
+      "Two kills archimedean contributions and aᵉ−1 kills those over ℓ. Off ℓ inertia vanishes.",
+      "Over ℚ(μ_Nm) the character λ(2(aᵉ−1)x) kills complex conjugations by the factor two and decomposition over ℓ by aᵉ−1. Away from ℓ, x vanishes on inertia of this subgroup."
+    ],
+    [
+      "The system’s value relation and unit at γ give zero floor sum. Then ℓᵐ divides X, which would make ℓ a unit killing nonzero torsion.",
+      "The system’s value relation and unit at γ kill the floor difference sum modulo ℓᵐ. The other unit gives ℓᵐ ∣ X in O, forcing ℓ to be a unit of O killing nonzero torsion."
+    ],
+    [
+      "Character forms annihilating the projected tied rows vanish on any coordinates with the same reading off δ.",
+      "If a tied row reads as the coordinate vector m off δ under the character, applying A puts Φm in K. Each testing functional therefore kills m."
+    ],
+    [
+      "A defect pays for failure to lift to crystalline cocycles.",
+      "Crystalline colength measures failure to obey the crystalline relations. The dual defect bounds this cost through comparison with actual reductions."
+    ],
+    [
+      "Its order ℓ−1 forces the required differences to be units.",
+      "The reduced cyclotomic character value has order ℓ−1, forcing the required differences to be units."
+    ]
+  ]
+}

@@ -1,0 +1,351 @@
+## New/UpperBound/ElementaryDivisors/AveragingMap.lean | 1–622
+
+- 1–39. Use one functional per matrix copy. Replace scaled evaluation by the average one copy at a time. Defect bounds protect pairings against all-edges forms and remove high terms in every Levi translate.
+- 40–70. The Schur average needs bounded degree and ideal membership on all conjugates for the evaluation congruence. Its invariance and bad-term vanishing are exact.
+- 71–92. Expand a linear functional on support. Divisibility follows whenever it kills every monomial whose coefficient lacks the required divisor.
+- 93–111. Evaluate variables in their respective tensor factors then apply the tensor of duals. Products of separately renamed polynomials become pure tensors.
+- 112–135. Factor a monomial by curried exponents and extend by summation. Scaled identity evaluation in every block multiplies scales to the power of the block count.
+- 136–155. Leave one block j unevaluated by summing its monomials with the other functional values as factors. A final functional gives the full tensor with slot j updated.
+- 156–178. Contraposition extracts a surviving source term for any contracted coefficient lacking divisibility. Its j part matches the requested exponent and no other block functional kills its part.
+- 179–204. Partial contraction preserves a degree bound in the remaining copy by support expansion. Full contraction applies the tensor functional to each substitution matrix entry.
+- 205–222. Evaluating all copies at identity gives identity at each powered factor, hence the full contraction with scaled evaluation is z^N times identity.
+- 223–255. Move conjugation from each functional into a simultaneous polynomial substitution, checking monomials copy by copy. This prepares covariance under a block diagonal frame change.
+- 256–278. Identify conjugated factors and apply the substitution conjugation law. Pull constant matrices through the linear functional and cancel ρ(g⁻¹) on the left.
+- 279–303. In frame g contract every copy except j after applying the operator to the translated input. For invariant other slots, a final functional acts via its conjugated version in slot j.
+- 304–326. Check the updated family by splitting indices at j and assemble the matrix product. At identity the update needs no invariance.
+- 327–354. Test the remaining polynomial with every coefficient functional. Undo the translated coefficient vector by ρ(g⁻¹) to give the one-copy conjugation identity.
+- 355–380. At identity bound remaining degree by Nnk(ℓ+2)P^ℓ. The forthcoming weight comparison assumes adjacency, p nonunit, characteristic zero, ℓ ≤ N and Nnk(ℓ+2) ≤ P^ℓ.
+- 381–414. Extract a surviving matrix entry and monomial. Invariance forces balanced row and column weights on contracted slots. Only the remaining signed row weight divided by P^ℓ contributes, within c* of the output defect.
+- 415–450. Convert the integer cutoff through positive P^ℓ. For surviving coefficients, defect > 3c* implies bad row weight > 2c*P^ℓ, which in turn implies defect > c*. These cutoffs are distinct.
+- 451–467. Average exactly the slots in J and use p^c₀ times evaluation elsewhere. The empty set acts as p^(Nc₀) times identity.
+- 468–500. For a violating letter i leave copy j = i−ℓ until last. Invariance realizes the translated output by applying I_j. Every term surviving modulo w^c is bad, so the functional kills it.
+- 501–523. For insertion j outside J compare the two outputs only through their weighted pairing with an all-edges vector. Here the degree ceiling for each functional matters.
+- 524–544. Pair the remaining polynomial vector at identity with h′ to form ψ. Both choices of functional are invariant. Their difference on ψ measures insertion, and ψ meets the degree bound.
+- 545–565. Expand each conjugated bad coefficient into products. If the scalar coefficient lacks w^c divisibility, defect exceeds c* and the all-edges pairing against the inverse Levi translate supplies it.
+- 566–589. The final existence theorem assumes N = 2ℓ and N k(ℓ+2)n+n+k < P^ℓ plus a pairing. Its congruence concerns pairings against all-edges vectors, with scale p^(Nc₀).
+- 590–622. The size inequality gives D+k < P^N, enough for Schur spanning and complementary weights. Choose all slot averages, apply the full defect estimate and telescope the insertion differences by finite-set induction.
+
+## New/UpperBound/ElementaryDivisors/DefectCount.lean | 1–987
+
+- 1–37. Plan to amplify by q-powers and count a least-height coefficient over flag representatives. The cross-block defect is imposed separately from inequalities inside blocks.
+- 38–75. Here coefficients above threshold actually vanish in a field. The transpose convention selects the lower Iwahori. The cited methods motivate a volume count.
+- 76–105. Finite residue field gives finite parahoric index via the reduction kernel. Inject choices of diagonal units and lower entries into the finite-field Borel, using triangular determinant.
+- 106–121. Combine the row count with GL cardinality and divide by the positive product to bound the full flag index. An injection suffices.
+- 122–149. The distinguished adjacent root alone has allowance h. Nonnegativity belongs to the slab. Linear inequalities and degree intervals give convexity of the intersection.
+- 150–175. Going j times around the cycle fixes embedded elements under q^j in characteristic p. Additivity of this power and fixed matrix entries make expansion commute with translation.
+- 176–198. Use indicator weights for one letter. Every translated variable is homogeneous for that weight, hence each surviving exponent has the original degree in each letter.
+- 199–231. Add multiples of m in row a to represent each residue class. Division with remainder puts letter degree at mk plus a remainder below m.
+- 232–251. Pack independent forms linearly by expanding variables to m-th powers and multiplying by class representatives. Expansion scales exponents only.
+- 252–271. Reduce a matching exponent modulo m to recover u. Cancel positive m to recover the individual monomial, extracting the exact input coefficient.
+- 272–296. For m = q^j commute the action past expansion. The class monomial must also be translated, so disjointness of residue classes need not persist.
+- 297–325. From any nonzero packed translate coefficient extract one contributing pair and a remainder ε by monomial multiplication. Its letter degrees survive translation.
+- 326–345. Add mn to the remainder bounds to place total letter degrees between m(n+k) and m(n+k+1).
+- 346–367. For a two-block Levi translate, the selected input term has defect ≤ h. The absolute remainder bound adds at most 2m(k+1), giving m(h+2(k+1)).
+- 368–402. Heights are signed row numbers. A lower Iwahori entry on the wrong side vanishes since p = 0. Surviving off-diagonal terms raise height by at least one on either parity.
+- 403–428. Model the diagonal part by pure scaling. Monomial induction computes its coefficient as the diagonal product raised to the exponent times the original coefficient.
+- 429–449. Compare with the actual action using the weaker 1/20 gain. At a least-height term this gives positive order, hence zero difference since w vanishes.
+- 450–473. The union of supports over Levi translates is finite by total degree and nonempty by identity. A minimum gives a common Gauss lower level.
+- 474–490. Factor the chosen translate as lower Iwahori times representative. Nonvanishing descends to that representative. Same-block simple roots have height rise one and rootSL inside Levi, yielding simultaneous nonpositive defects.
+- 491–525. Evaluate defect on the untwisted step image. Cyclic reindexing cancels consecutive weighted differences, leaving the marked step minus the adjacent gap exactly at wraparound.
+- 526–552. Build μ from descending powers of P² through row a then zero. Its adjacent recurrence has a unit error only at a. Reflect the sum to get a geometric series.
+- 553–576. Set ν alternately μ and Pμ. Steps are integral, nonnegative and zero on odd letters. The recurrence forces defect ≤ −1 at the cut and ≤ 0 elsewhere. Degree costs at most P^(2(a+1))−1.
+- 577–598. Adding h times this shift for h ≥ 0 removes the allowed defect by linearity and moves the slab caps by the corresponding degrees without widening the slab.
+- 599–619. The counting argument assumes consecutive indices and an input threshold 3t. Only the internal inequalities are supplied by least-height selection.
+- 620–649. Normalize by positive m. At the cut absorb the 2(k+1) surcharge into t, obtaining 4t. Other adjacent roots lie inside blocks. The normalized degree intervals have width one.
+- 650–673. Count m^(kN) copies of the bounded-defect space using Levi flags times points on the mesh 1/m in the shifted zero-defect slab.
+- 674–699. Choose a finite right transversal and use boundedness for finiteness of lattice intersections. Integrality of σ and natural t matter for this discrete estimate.
+- 700–719. Map a family to coefficients indexed by representatives and mesh points, flooring the inverse shift at zero. A nonzero family gives a nonzero packed polynomial and a witness satisfying the normalized constraints.
+- 720–732. Shift that witness by 4tσ. An explicit integer numerator puts it on the mesh and the inverse floor is exact there. Thus the coefficient map has trivial kernel.
+- 733–758. State the limiting bound with one degree cap per letter. The relative index counts flags within the Levi, leaving the external parahoric index for later.
+- 759–789. Fix caps independent of m using the geometric shift bound. Convexity gives null boundary. Apply normalized lattice-count convergence on the bounded measurable set along arbitrarily large powers q^j.
+- 790–824. Bound a single slab inductively. One coordinate gives length at most one. A nonempty first-coordinate slice forces 0 ≤ x ≤ D and lowers both caps by x.
+- 825–855. Integrate the slice bound to get the factorial denominator. Regroup coordinates by letter with measure-preserving maps and multiply the uniform bounds.
+- 856–882. Compare the factorial estimate to the monomial count by a binomial lower bound. Both Levi and full Iwahori lie inside the two-block parahoric.
+- 883–897. Enlarge the Levi in the relative index and use index multiplication. Reduction bounds the Iwahori index by the finite Borel index without requiring surjectivity.
+- 898–920. With threshold zero the distinguished root drops out. The telescoping defect identity gives exactly the cone pullback required for the inverse flag volume.
+- 921–943. Require n positive, t ≥ 2(k+1), θ ≤ 1 and 8NktP^(2a′) ≤ θn for the estimate on parahoric index times bounded-defect dimension.
+- 944–966. Put E = 4tP^(2a′). Replace n+E by n exp(E/n). The accumulated exponent x = N(k−1)E/n has 2x ≤ θ, so exp x ≤ 1+θ.
+- 967–987. Multiply the dimension estimate by parahoric index. Flag factors cancel against the cone fraction. Slab volume and the binomial bound leave at most (1+θ) times the full monomial count.
+
+## New/UpperBound/ElementaryDivisors/Depth.lean | 1–799
+
+- 1–41. Aim to control a sum of dimensions through high-order vanishing of deep forms at many points. Matrix entries label the residues used to produce those points.
+- 42–73. Adding one switches depth for each fixed index. Reindex the sum by this shift to get exactly N/2 deep letters.
+- 74–101. Choose one displacement from each consecutive pair to reach an even letter. Equal field images imply equal residues since units stay units. Assign orders 1, P or P^(2r) by depth and row.
+- 102–130. For k = 2r+m, sum exponents of P over the two row ranges to bound the order product by q^(r(m+1)). Single-block Levi means shallow coefficients vanish for all translates.
+- 131–156. Expand the original through an inverse translate. Each surviving monomial contributes an ideal power equal to its depth if the inverse-translated deep variables map into the ideal.
+- 157–185. Specialize only shallow variables using a polynomial embedding. Evaluating remaining variables recovers the embedding, hence this partial specialization preserves a nonzero form.
+- 186–210. Collect terms by deep part after specialization. A nonzero resulting coefficient witnesses at least one original monomial with that deep part, even with possible cancellations.
+- 211–240. For a matrix of variable powers the variable determines the column. Distinct positive row exponents isolate the identity permutation monomial with coefficient one, proving determinant nonvanishing.
+- 241–270. Use positions (a,a+r) and (a,k−l) for positive l. Inverse action gives shallow variable coefficients with opposite signs according to parity.
+- 271–305. Span coefficient vectors raised to powers P^j below each order and shifted to the chosen letter. For l ≠ 0 choose r distinct powers at even letters. The determinant test makes the embedded system invertible.
+- 306–327. These rows are supported exactly within the specified column group and qualify since J < 2r. Solve by vector-matrix multiplication and extend by zeros to isolate each coordinate.
+- 328–357. For l = 0 use j = 0 and a deep root variable. The chosen pivot is nonzero and other zero-group entries vanish. Subtract the already isolated positive groups and divide by the pivot.
+- 358–396. Singletons now span. Define points by pairing entry coefficients with embedded residue lifts. In characteristic p the P^j power distributes across sums and advances the embedding by j.
+- 397–429. Form g = 1+A from the lifts. Disjoint row and column ranges give A² = 0, so 1−A is the inverse.
+- 430–458. Inverse action gives 1−A or 1+Aᵀ according to parity. Specialization converts every correction coefficient to a constant and leaves each deep variable translated by minus its point coordinate.
+- 459–492. Span induction turns generators represented by powers e below order o into polynomials with all costs e/o < 1. Sums and scalar multiples introduce no new support.
+- 493–517. Combine full span and the characteristic-p power formula. Every linear form on lifted entries for a fixed letter has one low-cost representative valid simultaneously at all residue choices.
+- 518–547. The order power itself becomes a linear form at a shifted letter. Represent it using smaller-cost monomials, producing a relation for each coordinate.
+- 548–572. Recover a single embedded entry by selecting its coordinate linear form at letter zero. Injectivity of the polynomial embedding and equality of residues make the points distinct.
+- 573–607. For each residue choice the constructed inverse translate sends deep variables into the point ideal after specialization. All-translate depth therefore yields membership in its τ-th power.
+- 608–637. With 2r ≤ k pass to the rational function field to keep shallow values independent. Choose the order relations with cost strictly below one and verify order positivity.
+- 638–664. The point count dominates the product of orders. Apply the imported vanishing-ideal lemma to the nonzero specialization and lift a costly exponent back to the original, now assigning shallow variables cost zero.
+- 665–686. Define the cost bound Nn(P^(−2r)+r²/(kP)). Only P from the cycle enters, so coefficient change preserves it.
+- 687–711. Row swaps permute the monomial families. Equal exponent sums in each row and total degree n per letter give the mean n/k after positive-rank division.
+- 712–725. If every nonzero vector has some nonzero coordinate on a finite set, coordinate restriction is injective. Its target dimension bounds that of the subspace.
+- 726–751. Split costs at 2r and count N/2 deep letters per index. Relax the large-index count to k and r to r² to obtain the stated coarse bound.
+- 752–778. For positive r and 2r ≤ k, restrict level d+1 to coordinates with floor cost greater than d. Each monomial contributes to at most its cost many such levels.
+- 779–799. Exchange the two finite counts and sum costs using the mean exponent. The divisor constant times the entire exponent count bounds the dimension sum uniformly in cutoff M.
+
+## New/UpperBound/ElementaryDivisors/Edges.lean | 1–813
+
+- 1–32. Interpret the halfway lattice using normalized monomials w^(−depth)z^β. The aim is a split image containing integral origin restrictions and coefficient divisibility inside the larger lattice.
+- 33–67. Distinguish the edge-stabilizing parahoric and block diagonal Levi. Left cosets parametrize edge choices under the transposed convention.
+- 68–87. With an embedding of columns into rows, Hermite reduction over a valuation domain gives a square part. Smith reduction there yields JP⁻¹ = Q diag(t) with RQ = 1.
+- 88–111. For selected columns with dual rows, reduce a putative relation and pair with each row to isolate its coefficient. Block membership in S bounds their count by |X| dim S.
+- 112–137. If every factor divides w^x, count smaller powers it fails to divide and sum over layers to bound the product. Cancelling powers separately needs w nonzero in a domain.
+- 138–160. Use the multinomial identity per letter and positive factorial product to identify n!^N/β! with an exact natural product.
+- 161–183. Define ordinary and divided-power spans over O in polynomials over an algebra. Natural multiples place each divided-power generator inside the ordinary span.
+- 184–205. Multiply through by both factorial products to turn substitution adjointness into the multinomial-weight identity. Characteristic zero and a domain justify cancellation.
+- 206–232. Residue commutes with the representation and matrix-vector product. Maximal-ideal membership on selected Levi coefficients becomes exact vanishing after reduction.
+- 233–264. Express a single monomial via a singleton coefficient vector. Its translate has an integral matrix column, proving stability of the ordinary span by linearity.
+- 265–294. Multiply the one-letter transpose identities over letters. Divided-power generators translate with coefficients from the transposed-letter construction, establishing stability without dividing in O.
+- 295–318. On normalized coordinates the matrix Δ multiplies by positive powers w^depth. Factor this diagonal into letterwise symmetric powers to check equivariance.
+- 319–348. For a parahoric element, shallow-row deep-column entries are divisible by p = w². Choose integral quotients letterwise, then take symmetric powers and tensor products to get Δρ(u)=AΔ.
+- 349–381. Levi matrices have exact off-block zeros even after inverse transpose. Depth is constant within a block, so the normalized diagonal commutes with the representation.
+- 382–411. All-edges membership is witnessed by w^m v = Δh with every normalized translate divisible by w^m. Add witnesses by clearing both denominators. Ordinary integral forms use m = 0.
+- 412–444. Set c₀ = k² log_p q. An edge pairing assumes transpose adjointness and complementary weights with product p^(Nc₀). Rewrite the entry condition as weighted dot-product adjointness.
+- 445–467. Multiplication by the complementary weight represents an arbitrary linear functional after scaling by p^(Nc₀). Construct weights from the one-letter lemma over a characteristic-zero valuation domain with p nonunit and n < q.
+- 468–488. Transposing the group element transposes every letter matrix. Take products of one-letter adjunctions, padding each exponent to c₀. The degree bound is needed for the complementary product.
+- 489–520. Restriction places Δρ(g_e) only in the origin block. Origin functions allow a common w-power denominator. Clearing denominators proves submodule closure.
+- 521–542. Forward evaluation uses just the source value. Transpose evaluation sums transposed blocks over all edges with the specified origin.
+- 543–569. Surjectivity onto (origin, inverse basis coset) gives γ = u g_e with u parahoric. The integral intertwiner transfers any common restriction divisor to all normalized translates.
+- 570–596. Apply this transfer at γg_e to get all-edges membership for each origin-function value. Pairing an invertible column with its inverse row also recovers any common scalar divisor.
+- 597–624. Seek J = Qd with a split Q landing in origin functions and det d dividing w to |X| times a sum of reduced deep dimensions. Require full edge coverage and a depth cap x.
+- 625–645. Surjectivity supplies enough rows. From the elementary divisors transfer t_i divisibility to every normalized translate of column i of P⁻¹. Identity and depth ≤ x force t_i to divide w^x.
+- 646–669. Complement each t_i to w^x to put Q in origin functions. Failure at w^δ forces every translated coefficient at depth ≤ δ into the maximal ideal. Reduced dual rows bound the layer size, and det P is a unit.
+- 670–693. QR fixes origin functions after clearing their denominator since RQ = 1 and Qd = J. Cancel the power of w using characteristic zero and the domain assumption.
+- 694–720. For a < r, depth rises by exactly one across the root in both parities. Target an extra j powers of w when defect reaches 3j.
+- 721–740. Translate the normalized divisibility hypothesis into a common depth Gauss bound by cancellation. Lower depth by one third defect and use the ceiling inequality to restore the normalized power m+j.
+- 741–768. For an all-edges witness commute the Levi translate past Δ. The previous gain and cancellation of w^m give divisibility of the actual coefficient by w^j.
+- 769–781. The weaker cutoff 3c* for c* = 3kc suffices for defect conditions modulo w^c since c* ≥ 3c.
+- 782–813. For pairing against a translated coordinate vector, transpose the Levi element and read its coefficient times b_β. The smaller cutoff c* already gives w^c divisibility.
+
+## New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean | 1–1250
+
+- 1–28. The target is capped colength in a valuation domain, with a later length version for discrete valuation. The factorization concerns inputs multiplied by pairing weights and uses a larger origin lattice at both ends.
+- 29–57. Use an averaged near inverse, count extra generators by residue dimensions and add two endpoint costs. The modulus turns exceptional generators into bounded colength charges.
+- 58–82. Project A off the split image of Q with 1−QR. Right multiplication by R gives a square matrix with the same image since RQ = 1. Apply Smith form over the valuation domain.
+- 83–111. Nonzero factors give columns of U killed by R after cancellation. Express A and the scaled columns through one another modulo Q to identify the spans. Define blockwise membership.
+- 112–140. Combine Q with selected U columns. Rows R and U⁻¹(1−QR) give duals on these columns, so the combined count is bounded by |X| dim S after reduction.
+- 141–155. If aw divides u with w in the maximal ideal, then u times the ambient module lies in the maximal ideal times the a-scaled module. Nakayama removes this error from the covering inclusion.
+- 156–182. Apply relative Smith reduction to the near inverse B. Select indices with nonzero t_j dividing u. Total divisibility ensures u divides all remaining factors, including zeros.
+- 183–199. Both uQ columns and selected uU columns satisfy C by the span equality. Reduction into S bounds their independent count. Taking images under A may reduce the number of distinct additional generators.
+- 200–227. Map the span under A. Selected columns land in the added span, the rest in u times the ambient module. Write AB−aI as u times a matrix, then remove this error by Nakayama.
+- 228–250. Charge the middle covering by a^rank. Mapping the right determinant estimate costs det d. Replace extra generators by z times the ambient lattice at cost z^|s|, then map through d′ and charge its determinant. Only containment of the mapped modulus is needed.
+- 251–280. Regroup basis coordinates using J, with explicit preimages for surjectivity. The edgewise operator is block diagonal on edge indices tensored with a common matrix and respects multiplication.
+- 281–306. The H transition mixes values within each edge. Pair through the transpose of Q′ and define the reverse map through R′ transposed, inverse transitions, complementary weights and averaging.
+- 307–336. Compute each entry of the composite. Transition matrices cancel edgewise, leaving a sum of pairings of Q′ column blocks with averaged weighted R′ row blocks.
+- 337–375. EdgeCoordinates requires the inverse terminus basis to represent the coset and equal origin plus matching inverse transposed origin coset to force equal edges. The motivating free group action is encoded only through these coordinates.
+- 376–400. Require 0 < 2r ≤ k, 0 < θ ≤ 1, n⁴ ≤ q and (Nk log q/θ)^5 P^(3r) ≤ n. Alternation identifies even letters with the complement by shifting.
+- 401–419. Positive even N gives N ≥ 2. Set precision c = 5Nc₀. For k ≥ 2 positivity of the Frobenius exponent implies Nc₀ ≥ 2.
+- 420–441. Rewrite log q using log p ≥ log 2. This yields c₀ ≤ (3/2)k² log q and c ≤ (15/2)k²N log q.
+- 442–461. Positive cut gives k ≥ 2 and Nk ≥ 4. Division by θ cannot shrink the nonnegative logarithmic factor.
+- 462–489. From q ≥ 5 derive log q ≥ 1 and then n ≥ (Nk)^5. Feed back n⁴ ≤ q to obtain q ≥ 2^40, hence log q ≥ 27.
+- 490–514. For N = 2ℓ, P^ℓ ≥ n² by the upper degree constraint. Use ℓ+2 ≤ Nk, (Nk)²+2 ≤ n and k < n for the strict averaging size bound.
+- 515–533. Infer 1 < n < q for the pairing. Clearing the lower degree inequality costs θ^5, bounded by θ since θ ≤ 1.
+- 534–555. Comparing c₀ with (Nk log q)² and increasing exponents gives c₀P^(2r) ≤ θn ≤ n.
+- 556–571. Divide by positive P^(2r) and multiply by N. The first summand of c_div alone absorbs Nc₀.
+- 572–594. Put u = Nk log q. The precision bound gives c ≤ (15/2)ku, while log q ≥ 27 ensures 180Nk³ ≤ u^4.
+- 595–610. Expand c* = 3kc and dominate 8Nkc*P^(2r) by u^5P^(3r) ≤ θn, exactly the size input for the flag count.
+- 611–641. Edge conditions combine a submodule C, average Av and reduced space S. S must contain reductions after the w^(c−1) test, a stronger requirement than testing unscaled vectors alone.
+- 642–671. Cancel the common w^(c−1) in translates for positive c. A nonunit p implies w lies in the maximal ideal and the residue field has characteristic p.
+- 672–693. Assemble the local data under the large-degree assumptions and a given pairing. Require index times reduced dimension ≤ (1+θ) times monomial count.
+- 694–718. Choose a = r−1 and matching defect thresholds for C modulo w^c and S over the residue field. Average with ℓ equal to the even letter count. Apply the flag estimate at t = c* ≥ 2(k+1).
+- 719–739. All-edges inclusion and linearity handle C. Cancellation followed by reduction verifies the S condition. Introduce the p^depth diagonal for the Hecke operator.
+- 740–766. Sum over incoming cosets. Each edge uses the transposed product of origin representation, depth power and terminus representation tensored with its H transition. The coefficient convention reverses the exponent indices.
+- 767–793. Combine two depth scalings around diagonal b to get p^depth times b. Adjointness moves the transposed origin change across the pairing.
+- 794–817. On inputs multiplied by b the regrouped Hecke action factors as origin restriction followed by pairing with dual restrictions. The claim does not require b invertible.
+- 818–841. Introduce normalized edge values ψ and their transition-weighted versions φ. For each incoming edge apply the preceding transpose identity to the terminus block.
+- 842–866. Reindex the input by J and sum over H and exponent coordinates. The filtered transpose sum at a dual origin is exactly the sum over incoming cosets.
+- 867–897. Use nonnegativity of c_div and full edge coverage to seek a split basis for the saturated origin functions, with a floored determinant exponent per origin.
+- 898–915. Finiteness gives a depth cap. Apply the edge factorization, bound its reduced dimension sum using the depth estimate and recover equality of the Q image by the QR projection.
+- 916–943. Without averaging, the complementary product b b′ = p^(Nc₀) and R′Q′ = 1 give an exact scalar right inverse identity for the pairing map.
+- 944–970. With averaging require the values of the dual basis columns to lie in all-edges forms, since the available pairing congruence is restricted to these tests.
+- 971–989. Write the target scalar p^(2Nc₀) as one more p^(Nc₀) times the unaveraged composite. Sum the pairing errors over H and edges to get entrywise divisibility by w^c.
+- 990–1010. The middle matrix pairs two split bases. Its recovery argument needs both images valued in all-edges forms and the exact edge count relative to the parahoric index.
+- 1011–1035. Target a covering of the p^(2Nc₀)-scaled module by the middle image plus at most θ times rank extra vectors. Set the comparison modulus to w^(c−1).
+- 1036–1052. Since Nc₀ ≥ 2, c−1 ≥ 4Nc₀+1 supplies the strict maximal-ideal margin for Nakayama. Weaken the congruence by one power and verify C for Q and the averaged reverse map.
+- 1053–1065. Apply the extra-generator lemma and substitute the edge count. Subtracting the initial rank from the (1+θ) bound leaves θ times rank.
+- 1066–1094. For the two-sided pairing composite assume surjectivity at both origins, exact cardinality and invertible transitions. Bound its image enlarged by p^m for arbitrary natural m.
+- 1095–1119. Factor both restrictions. The two determinant estimates in w combine into one p power since w² = p. The middle scalar exponent c₂ = 2Nc₀ costs at most 2c_div per coordinate.
+- 1120–1142. Choose l = |V|D + c₂ rank + m|s| with D the floored per-origin bound. Substitute the generator count for the budget and factor as d′ᵀ times the middle matrix times d to get actual colength divisibility.
+- 1143–1157. Equality of origin and inverse transposed coset implies equality of edges by the coordinate axiom. Injectivity of a finite self-map supplies surjectivity.
+- 1158–1178. For any intertwiner f into an O-module, bound colength inside L = range f using source size |X||I|. The large-degree bound n < q supplies the pairing.
+- 1179–1199. Lift origin coverage by H. Terminus coverage follows directly from the inverse representative condition. Apply the two-sided estimate with matching cardinalities.
+- 1200–1215. Map by f after surjective regrouping. Intertwining gives stability and the weighted factorization puts the factored image inside YL. The modulus maps onto p^mL. Inclusion suffices even if f has kernel or b is a nonunit.
+- 1216–1250. For a discrete valuation ring use finite generation of range f to deduce the relative length bound l times length(O/p). The multiplier matters when p is ramified.
+
+## New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean | 1–821
+
+- 1–37. Replace compatible embeddings modulo p by generic matrix copies with powered entries. Estimate term weights by telescoping row and column differences, reserving filtration slack for conjugation errors.
+- 38–66. The cut determines deep rows by parity. The marked defect includes an extra positive unit at its own letter. A frame change h is a matrix.
+- 67–92. Form reverse products of length ℓ+1 on deep rows and ℓ elsewhere. Use the transposed adjugate on odd letters before symmetric powers, keeping entries polynomial.
+- 93–121. Conjugate through the letter embedding. At copy i count the signed root row weight. Other copies contribute discounted row minus column weight, all divided by P^ℓ.
+- 122–148. Define variable weights by cyclic displacement. Adjugates reverse products and determinant factors cancel for inverse conjugators, without assuming the middle matrix invertible.
+- 149–175. Check the letter conjugation identity directly for even letters and by transposed adjugate for odd ones. Ring maps commute with either choice.
+- 176–205. Different depths force distinct Levi blocks and hence zero entries. This permits a change of frame even though the row product lengths differ.
+- 206–229. For fixed length conjugation distributes across the ordered product. In each output row discard contributions from other depths, leaving precisely that fixed length.
+- 230–258. Symmetric powers and Kronecker multiplication give the operator conjugation law. Given factors, only parity survives coefficient change. Identity factors yield identity.
+- 259–288. Replace one row by a coordinate vector to estimate a cofactor determinant. Zero sum of row weights reverses the omitted row weight, losing at most k times the input error.
+- 289–306. Assign variables the negative row levels. Every substituted variable reaches level zero, and extracting a symmetric-power coefficient yields its output exponent weight.
+- 307–327. Induct on the reversed product. The intermediate potential cancels in every matrix multiplication summand. An initial bound u produces total loss (m+1)u.
+- 328–342. Combine direct and cofactor cases into one signed estimate. Relax the even loss to kv using k ≥ 1 supplied by a row index.
+- 343–375. With zero-sum potentials and factor errors u, each product length ≤ ℓ+1 costs at most (ℓ+2)u before parity. Row b retains the signed potential at its own final length.
+- 376–390. Symmetric powers multiply the uniform row loss by n. Sum the weights over letters to get the total loss Nnk(ℓ+2)u.
+- 391–421. Index weight has magnitude at most P^(−ℓ). For adjacent a,a′ cancel the scaling power and rewrite the cyclic displacement at the output letter i+ℓ.
+- 422–438. Check both root rows and both parities. Only the deep root row gains the extra factor, giving signed final potential exactly (1−1/q) times defect weight.
+- 439–461. Gauss membership means divisibility by the ceiling power. With base element zero, any nonzero term must meet the stated weight. Variables themselves meet their assigned level.
+- 462–484. Pass to O/(p) where P^d powering followed by reduction is additive and transports embedding s−d to s by the iterated cycle congruence.
+- 485–515. In the quotient the two frame changes are inverse and cancel around the powered matrix. Define the corresponding generic factors, reducing to ordinary powers at identity.
+- 516–533. Conjugation by constant matrices preserves a common Gauss level by expanding entries as sums of products with level-zero constants.
+- 534–557. If variable weights are bounded by P^(−d) in magnitude, conjugation and powering preserve a support lower bound −1 via the zero-base filtration.
+- 558–572. The desired level is at most one, so the required ceiling never exceeds two on support. Modulo p cancellation pays this w² error while the main power satisfies its level directly.
+- 573–598. Gather entry weights by copy. At i only rows remain, elsewhere both rows and columns appear. This identifies exponent weight with copyWeight.
+- 599–616. For displacement at most N the scaling P^m/q is ≤ 1. The triangle inequality bounds entry weights by 2/P^ℓ.
+- 617–643. Away from the marked copy the powered weight equals the potential difference exactly. At wraparound only a column term remains, bounded by P^(−ℓ) because d ≤ N.
+- 644–673. Scale weights by ε with |ε| ≤ 1/2. For d ≤ ℓ the variable bound now meets P^(−d), so conjugation errors are affordable.
+- 674–703. The scaled potentials have zero row sum and initial magnitude ≤ 1/(2P^ℓ). Apply the step estimate with d ≤ ℓ ≤ N and the final potential identity to bound the entire operator row.
+- 704–716. The residual defect correction equals Δ/q. Per-letter degree n gives |Δ| ≤ 2n, so 2n ≤ q keeps this correction within one.
+- 717–742. For adjacent indices compare the defect of the output row at i+ℓ with the monomial weight at copy i. Only coefficients surviving modulo w^c need comparison.
+- 743–760. The condition Nnk(ℓ+2) ≤ P^ℓ gives total scaled loss ≤ 1/2 and, with ℓ ≤ N, implies 2n ≤ q.
+- 761–782. Nondivisibility bounds ε times the signed discrepancy. Test both half signs and add the residual one. Absorb 2c+2 into 3kc using c ≥ 1 and adjacency forcing k ≥ 2.
+- 783–800. To control degree in a single copy, give its variables weight −1 and the others zero. Use the unmodified generic factors.
+- 801–821. Zero potentials and error P^ℓ per step fit every powered variable. The zero-base filtration now bounds each surviving copy degree by Nnk(ℓ+2)P^ℓ.
+
+## New/UpperBound/ElementaryDivisors/InvariantAverage.lean | 1–971
+
+- 1–33. Seek a conjugation-invariant functional killing excessive row weights. Use whole tensor trace minus a generated submodule trace. Transposed generic coordinates turn row weight into input tensor weight.
+- 34–60. The spanning requirement d+k ≤ residue cardinal includes the determinant degree. Fock pairing provides factorial adjointness.
+- 61–90. Since p is a nonunit, the coprime part of each binomial coefficient is a unit. Bound the p exponent by the logarithm and multiply binomial bounds inductively for multinomials.
+- 91–119. Define adjointness on monomial coefficients. The Fock identity gives factorial weights, while homogeneous linear substitution prevents mixing degrees.
+- 120–151. Choose complementary weights giving p^(|σ|f) below p^f and product zero otherwise. For equal degrees multiply by the common degree factorial and cancel it using the characteristic-zero domain.
+- 152–181. Encode conjugation by the Kronecker linear substitution for a⁻¹Xa. A diagonal element scales each variable by the column unit divided by the row unit. Define scaled evaluation at identity.
+- 182–201. Verify invariance of this evaluation on generators by multiplying inverse matrices. Integer powers of a common unit combine by summing exponents.
+- 202–222. Diagonal entries u^ρ give monomial scaling by the embedded unit raised to column weight minus row weight, including negative integer exponents.
+- 223–254. The unit 1+p in W maps to an element of infinite order by characteristic zero. Invariance under its diagonal powers and domain cancellation kill unequal-weight monomials.
+- 255–276. Specify exact invariance and exact vanishing above threshold. Agreement with scaled evaluation modulo J requires bounded degree and bad coefficients in J for every Levi conjugate.
+- 277–295. Entrywise linear forms commute with multiplication by constant matrices. For finite modules over a local ring, test fullness by the residue dual of the quotient via base change and Nakayama.
+- 296–323. Pull the candidate span back to W so fullness supplies coordinate vectors over O. Encode a residue functional on the quotient by its homogeneous polynomial F.
+- 324–340. Lift residue points. Where g evaluates to a unit, F vanishes by the span hypothesis. Else g reduces to zero. Homogeneity and n+e ≤ residue cardinal force the product zero, and one unit value lets g cancel.
+- 341–367. Build the transposed generic block matrix and its d-th tensor power. Schur coordinates extract its degree d coefficients. Levi points give monomial values in the matching vectorization convention.
+- 368–394. Scale polynomial coefficients by η before applying the Schur map. Generate U₊ by full Schur images of basis tensors above threshold, potentially enlarging their ordinary span.
+- 395–421. This submodule is finite as a finite sum of finite images. Each tensor entry is a product monomial with a block mask that can vanish.
+- 422–457. A nonzero tensor coefficient fixes both total degree and index weight. Expand a homogeneous entry to see that Schur coordinates from a functional apply it entrywise.
+- 458–484. Evaluating generic entries and then mapping to O gives the corresponding tensor power. At a Levi point the block mask leaves the matrix unchanged.
+- 485–505. A monomial dual operator is scaled coefficient extraction. Mismatch between its row weight and the input tensor weight kills the entire column.
+- 506–531. Tensor trace is the d-th power of the sum of diagonal variables. The multinomial theorem makes the dual trace scaled identity evaluation only in degree d.
+- 532–558. Since both a and a⁻¹ are block diagonal, swap block tests inside each nonzero summand. Transposed substitution on the generic matrix consequently gives aGa⁻¹.
+- 559–589. Reduce dual equivariance to monomials by linearity. Lift the generic conjugation formula to tensors via Kronecker multiplicativity.
+- 590–616. Adjointness moves the substitution to tensor entries and constant matrices pull out of coefficient extraction. Levi tensor images respect multiplication and inverses.
+- 617–650. The block determinant is homogeneous of degree k and a unit at identity. Every unit-determinant specialization supplies an invertible Levi point with the same Schur image. Apply density with d+k ≤ residue cardinal.
+- 651–668. Pull each proposed submodule back through the tensor orbit map. Density reduces spanning U₊ to Levi translates of high-weight basis tensors.
+- 669–692. Matrices preserving U₊ form a linear condition on Schur coordinates. Apply density twice to reduce stability to multiplying two Levi points.
+- 693–712. Restrict the Schur operators to U₊ using stability. The resulting linear action agrees with ordinary matrix multiplication after inclusion.
+- 713–742. If a finite free endomorphism lands in J times its module, all diagonal entries lie in J. Define the restricted trace using the scaled coefficients.
+- 743–765. The degree d contribution subtracts the U₊ trace from the whole dual trace. Conjugation invariance must hold for both terms.
+- 766–785. Restrict mutually inverse Levi actions and check conjugation after inclusion. Cycle each trace to cancel the inverse factors.
+- 786–800. A high-row-weight monomial sends all basis tensors into U₊. Low columns vanish by weight mismatch and high columns land there by construction.
+- 801–823. Expand the polynomial. On high basis tensors low monomials vanish, and the stipulated high coefficients put the remaining contributions in JU₊.
+- 824–858. Use Levi spanning to test all of U₊. Move a Levi action past the dual operator by inverse conjugation and use stability of JU₊. This requires control of every conjugate.
+- 859–895. U₊ is finite torsion-free over a valuation domain, hence flat and free. For a bad monomial factor the operator through U₊ and exchange the trace factors. Whole and restricted traces coincide.
+- 896–918. Under congruences on all conjugates the restricted image lies in JU₊. Freeness lets the trace criterion give membership in J.
+- 919–937. Each monomial of degree ≤ D contributes to exactly its own degree trace. Sum by linearity to obtain scaled identity evaluation.
+- 938–955. Assume a characteristic-zero valuation domain with p nonunit, D < p^f and D+k ≤ residue cardinal. Choose complementary adjoint weights for k² variables.
+- 956–971. Sum degree contributions up to D. The common scale is p^(k²f). Invariance and bad-term vanishing hold termwise, and the evaluation difference is a negative sum of traces in J.
+
+## New/UpperBound/ElementaryDivisors/PieriCone.lean | 1–531
+
+- 1–34. Target the slab volume fraction for any set pulling back to the Pieri inequalities. Only P > 1 and cyclic indexing enter the final geometric statement.
+- 35–68. Form signed next-letter gaps with permutation of the current block. The unit-width slab enforces nonnegative steps separately from the adjacent inequalities in the cone.
+- 69–93. Rearrange inputs before testing strict positivity. For two decreasing lists a strict crossing past the first row makes two rows all ones, so the indicator determinant and interlacing test both vanish.
+- 94–124. Otherwise expand down column zero and induct on the tails, preserving weak second inequalities. Every slab entry lies between zero and its block cap, so slab intersections have finite volume.
+- 125–159. Pass through matrices for det(1−AB) = det(1−BA). A kernel vector of the step map would satisfy P‖ν‖ ≤ ‖ν‖ by rearrangement, forcing zero.
+- 160–187. Separate a signed shift and a triangular difference independent of twists. Prefix products rearrange each block and leave the whole permutation product at the wrap.
+- 188–206. Insert a last-block readout A and geometric extension B. Triangular differencing cancels interior corrections. Cancel the rearrangement determinant and switch BA to AB to isolate the factor det(1−σ̄/q).
+- 207–229. Compose the step map with input permutation. Each degree sum survives both permutations by bijectivity, and absolute determinant ignores the input permutation.
+- 230–249. Strict positivity removes only coordinate hyperplanes in the target. Haar preimage scaling gives the inverse absolute determinant, with no extra boundary factor.
+- 250–283. Express the signed count of positive steps as a product of indicator determinants. Sorting adjacent blocks changes each permutation sign twice over a full cycle, cancelling them.
+- 284–306. For P ≥ 0 the scaled next block stays decreasing. Transpose the positive-sign comparison matrix and keep the negative-sign orientation to apply interlacing in each case.
+- 307–337. Under the prescribed cone pullback, positive steps force strict decrease in any contributing arrangement. Sorting negatives therefore gives the unique possible contributor even when ties could otherwise cause multiplicity.
+- 338–360. The degree constraint either kills both counts or permits the pointwise signed identity. Fix all but the first permutation and solve for it to get (k!)^m families per product.
+- 361–388. Define the common determinant constant and check nonvanishing at identity. Bounded slabs and linear change of variables justify finite real volumes.
+- 389–417. Pullback inequalities supply measurability. Integrate the indicators, collect permutation products and cancel the common factors to leave a signed volume multiplier depending only on k and q.
+- 418–450. Calibrate that multiplier with the one-letter positive simplex, whose volume is positive by an inscribed box. Geometric sums d_i start at one and satisfy d_(i+1)−1 = q d_i.
+- 451–471. Scale the differences β_i−qβ_(i+1) by d_i using zero beyond the last entry. Upper triangularity gives determinant ∏d_i, and the recurrence telescopes to preserve total degree.
+- 472–494. Descend from the last coordinate to show that nonnegative transformed coordinates imply nonnegative originals as well as interlacing. Haar scaling gives the inverse product fraction.
+- 495–514. Use N ≠ 0 to identify cyclic indices with Fin (m+1). For any slab the signed multiplier equals the one obtained with a single letter of scale P^N.
+- 515–531. A positive homothety preserves the one-letter cone. Cancel only the positive reference volume, then multiply by the positive product, so the conclusion covers even empty target slabs.
+
+## New/UpperBound/ElementaryDivisors/RootLemma.lean | 1–1069
+
+- 1–29. Aim to turn a term minimal for order plus weight over root translates into a defect inequality by comparing degree with zeros at residue points.
+- 30–56. X and Y exchange physical indices with parity. Track signs separately when moving infinity to finite coordinates. The literature discussion identifies related methods.
+- 57–80. For nonzero Φ over a general ring, lift residue representatives with unit differences. Coprime powered linear factors divide jointly. Monicity controls degree despite zero divisors. Infinite residue cardinal makes this Nat.card statement vacuous.
+- 81–113. Decreasing multiplicative real filtrations include divisibility by w to the nonnegative ceiling power, using subadditivity of ceilings under products.
+- 114–152. Require coefficients at α in level t minus weighted degree. Monomials and constants lift directly, and convolution adds weights termwise to prove multiplicativity.
+- 153–176. Compare algebra substitutions equal to within a gain 1/20 on variables, assuming compatible constants. Split off a monomial only outside the remaining support to prevent hidden cancellation.
+- 177–205. Multiplication by X shifts the required level by its weight. Expand the substitution difference with one improved factor per summand. Define rootSL by support and determinant one.
+- 206–240. Same-block roots lie in the Levi. A marked root has distinct indices and distinguished letter i. Swap exchanges root variables everywhere, while merge identifies only Y_i with X_i.
+- 241–271. Set P_s by cyclic displacement. Pole order assigns qP_s to X_s. Zero order assigns P_s to Y_s except q at i. Cross signs vanish there.
+- 272–300. Verify separation and swapping of X,Y by the distinct indices and parity. Split variables exhaustively into distinguished pair, other pairs and fixed variables.
+- 301–331. Evaluate merge, orders and signs on both families. The sign at Y_i is −1, while the cross term there has zero coefficient.
+- 332–362. Off-root variables survive both maps unchanged. Exclusion of both indices kills every sign and both order contributions.
+- 363–390. Combine the fixed-variable identities. Resolve the wrapped power at i to rewrite defect as (zero order − pole order/q)/(q−1).
+- 391–425. Build a root move from a swap, transvection with parity-adjusted parameter and diagonal sign. Check support separately and multiply determinants −1, 1, −1.
+- 426–464. The diagonal contributes the same sign under inverse transpose. Reading the remaining column in all parity cases gives a signed swap plus an embedded multiple of Y_s only on Y inputs.
+- 465–494. For increments in [1/2,1], define positive slope ρ by the distinguished increment divided by q. Then 5P_s ≤ q implies P_sρ ≤ 1/5.
+- 495–523. Away from i, P_s ≥ 5 gives qP_sρ ≥ 2. The auxiliary substitution subtracts signed swapped terms from a merge with t powers recording pole order.
+- 524–549. Filter twice, first by t weight then by adjusted variable weights. Scalars pass through both constant maps, and a single t-power times a variable is controlled by its combined weight.
+- 550–574. At infinity assign t weight −ρ and add ρ times pole order to variable weights. Main terms preserve the original level, including Y_i because qρ compensates the merge.
+- 575–590. A cross term either vanishes or gains at least 1 or 1/2−1/5. The substitution comparison thus preserves level and places the difference 1/20 higher.
+- 591–616. Combine the prime-power binomial congruence with iterated embedding congruence. The Frobenius error is divisible by w² coefficientwise, giving a two-level gain for nonnegative t weight.
+- 617–645. Transport Taylor shift through the univariate equivalence. Acting, substituting and shifting differs from substituting after signed swap by two errors at displacements N+d and d.
+- 646–664. Expand separately at the marked pair, at both possible off-letter signs and outside the root. The periodic embedding index removes the extra N in the constant terms.
+- 665–691. At a finite point t weighs +ρ and variables lose ρ times zero order. The swapped substitution meets each input weight by the two bounds on P_sρ and qP_sρ.
+- 692–713. Both the original and swapped variables retain at least the required level plus 1/20 after adding two. Check the marked pair with the exact slope identity.
+- 714–744. Set up the finite-point comparison on the inverse translate. The reference map is the substitution after signed swap and meets the variable bound by additive subgroup closure.
+- 745–762. Each error buys the needed margin from p = w². Apply substitution comparison and cancel the action against its inverse to control the shifted auxiliary polynomial.
+- 763–785. Extract the coefficient at the merged exponent as an ordinary polynomial in t. This extraction respects sums, differences and Taylor shift.
+- 786–811. Equal adjusted weights of X_i and Y_i preserve weighted degree after merging. A strict gap above l then rounds up to divisibility by w^(l+1).
+- 812–837. Merge changes pole weight by q times the forgotten Y_i exponent. Compare the two weights and cancel positive q to recover this exponent, then recover the entire vector.
+- 838–861. On a monomial the main substitution records precisely the merged exponent and pole order. Their joint injectivity prevents contamination of the selected coefficient. Extend by addition.
+- 862–888. Assume the same lower level on all root translates and failure of next-power divisibility at α. Reduce the merged auxiliary coefficient modulo w^(l+1).
+- 889–908. Apply the infinity estimate at identity. The higher cross level preserves the nonzero selected coefficient in the quotient. Positive slope kills every larger t degree.
+- 909–928. At each residue lift, the inverse move belongs to rootSL. The finite-point estimate kills all Taylor coefficients below the zero weight. Stepanov gives q times zero weight ≤ pole weight.
+- 929–959. Sum the order expression for defect and divide by positive q and q−1. The result needs a minimum across translates, not merely within the original support.
+- 960–983. Linear substitution preserves homogeneity of each term, bounding total degree uniformly. Weighting by depth minus one third defect distributes over exponent sums.
+- 984–1014. For depth rising by one on a root, subtract one third defect. The defect increment bound [0,3/2] leaves increments in [1/2,1], permitting the root lemma.
+- 1015–1030. Collect low pairs of exponents and integer orders witnessed by any translate. If a proposed lower level fails, its positive ceiling minus one produces a violating pair.
+- 1031–1050. Degree bounds and finite order intervals give a minimum despite possibly infinite translates. Root subgroup multiplication passes minimality to its witness. Nonpositive defect then contradicts the original depth level.
+- 1051–1069. Over a characteristic-p field the square root of p vanishes. A nonzero coefficient has the required nondivisibility for l = 0, yielding the least-height version.
+
+## New/UpperBound/ElementaryDivisors/TwistingData.lean | 1–445
+
+- 1–49. Identify the coefficient action with substitution by the transpose. Parahoric entries vanish above blocks only after reduction, while the Levi has actual off-block zeros.
+- 50–71. Index monomials by a degree n choice per letter. Cut before r and measure precision in units 3kc, which dominate 3c for positive k.
+- 72–104. Require a local source W, prime power P ≥ 5, residue size P^N, alternating parity, square root of p and successive P-power congruences modulo p. Ring maps need no injectivity here.
+- 105–145. Base change preserves divisibility. Inverse and transpose each reverse multiplication, giving an honest action on odd letters too. Combine substitutions by block diagonal and symmetric powers by Kronecker product.
+- 146–169. Depth counts high indices on even letters and low ones on odd letters. Signed defect divides cyclic powers by q−1 with the positive exponent wrapping to N at i, adding one extra unit there.
+- 170–193. Package ideal membership as a submodule using linearity. Defect uses a strict upper violation at any letter and all two-block Levi translates. Depth forbids small exponents under every GL translate.
+- 194–224. Iterate Frobenius by factoring differences of powers. Positive N ensures q > 1. Characteristic zero makes the chosen square root nonzero. Positive residue cardinal gives finiteness.
+- 225–250. Go around the cycle to get y−y^q divisible after embedding. For y in the maximal ideal the second factor 1−y^(q−1) is a unit, hence the even forbidden entries are p-divisible.
+- 251–278. On odd letters apply the same argument to the inverse parahoric matrix with indices reversed. Expanding the action on a variable leaves one letter and one column.
+- 279–309. Diagonal substitution scales each single-letter monomial by t to its weighted degree. Comparing on and off the diagonal and multiplying over letters gives t to the total depth.
+- 310–337. Expand each homogeneous substitution in the monomial basis and rename variables by letter. Distribute the product of sums over all exponent families to recover matrix-vector multiplication.
+- 338–364. Coefficient extraction commutes with ring maps. Track the modular predecessor at zero separately. The residue representative below N and P ≥ 5 give 5P^s ≤ q.
+- 365–387. For distinct indices the opposite root variables differ. Their weight gap adds two nonnegative powers bounded by q and q/5. Division by q−1 yields at most 3/2 since q ≥ 5.
+- 388–406. Reindex the geometric sum by subtracting one. Its shifted version is both P times the original and larger by q−1, hence at most 2(q−1).
+- 407–428. Bound each absolute signed weight using the larger of the two possible powers, even if root indices coincide. A per-letter degree cap d is automatically nonnegative.
+- 429–445. Apply the triangle inequality, group by letter and spend d once per geometric weight. The resulting bound 2d has no extra factor N.

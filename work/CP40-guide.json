@@ -1,0 +1,659 @@
+{
+  "overview": [
+    [
+      "What must the label tell us about inertia?",
+      "The promised equation",
+      "Q_a(R(\\sigma))=0",
+      "Away from ℓ the label limits the possible eigenvalues.",
+      "Must each allowed root occur?",
+      "The identity is killed by X²−1 even though −1 never occurs.",
+      [
+        264,
+        421,
+        308
+      ],
+      [
+        515
+      ]
+    ],
+    [
+      "What counts as detecting a label?",
+      "The finite test",
+      "b_\\Xi f\\ne0",
+      "A weighted sum detects the desired part of the form.",
+      "Does nonzero action force a nonzero trace for every function?",
+      "A difference can cancel in the trace. The transfer uses a genuine character.",
+      [
+        420,
+        414
+      ],
+      [
+        516
+      ]
+    ],
+    [
+      "Why does multiplying labels involve subspaces?",
+      "The Hall product",
+      "W\\subseteq V\\longmapsto (W,V/W)",
+      "Only stable subspaces give two induced actions.",
+      "Is the product pointwise multiplication?",
+      "A scalar on a plane can give q+1 contributions even when both factors vanish on the plane itself.",
+      [
+        400,
+        416
+      ],
+      [
+        517
+      ]
+    ],
+    [
+      "How can we remove one factor from a product?",
+      "Removing one factor",
+      "D(F*H)=D(F)*H+F*D(H)",
+      "The interior terms vanish after averaging.",
+      "Why insist on positive rank?",
+      "With zero dimensions to allocate, the two endpoint allocations coincide.",
+      [
+        416,
+        251
+      ],
+      [
+        518
+      ]
+    ],
+    [
+      "How can an eigenvalue sum acquire that cancellation?",
+      "Cancellation by inversion",
+      "C_\\eta=(\\beta\\cdot\\mu)*U",
+      "One product weights a term. The other sums over subspaces.",
+      "Which 1 appears in μ*U = 1?",
+      "The rank-zero unit, which vanishes on every positive rank.",
+      [
+        416,
+        417
+      ],
+      [
+        519
+      ]
+    ],
+    [
+      "Where could a cuspidal function still be nonzero?",
+      "One irreducible at a time",
+      "C(g)\\ne0\\ \\Longrightarrow\\ \\chi_g=P^j",
+      "If every extension is conjugate, cancellation forces the common value to vanish.",
+      "Can two genuinely different irreducible factors survive?",
+      "They give a proper nonempty stable part whose block average repeats the original value.",
+      [
+        415,
+        417
+      ],
+      [
+        520
+      ]
+    ],
+    [
+      "How can a polynomial name a character?",
+      "The name of a character",
+      "\\langle\\tau_P,\\tau_S\\rangle=\\mathbf1_{P=S}",
+      "Changing the chosen root permutes the same eigenvalue sum.",
+      "Why does an arbitrary choice of exponent work?",
+      "The root condition proves a witness exists. Exponents agreeing modulo Q−1 agree on the finite unit group.",
+      [
+        418,
+        417,
+        251
+      ],
+      [
+        521
+      ]
+    ],
+    [
+      "Who supplies the norm witness?",
+      "Existence of roots",
+      "\\mathrm{im}\\,N=H^\\sigma",
+      "Counting turns norm one into a surjectivity result.",
+      "Why does counting suffice?",
+      "The image already lies among the fixed units. Hilbert 90 computes the size of its kernel.",
+      [
+        412,
+        419,
+        415,
+        411
+      ],
+      [
+        522
+      ]
+    ],
+    [
+      "How does a finite field identity reach a local operator?",
+      "From powers to norms",
+      "(b,\\varphi)^p=(\\overline{N_p(a)},1)",
+      "Reduction converts a twisted product into an ordinary power of a pair.",
+      "Why retain the Frobenius coordinate?",
+      "It changes the next factor before multiplication.",
+      [
+        420
+      ],
+      [
+        523
+      ]
+    ],
+    [
+      "Why does a transferred form retain the new label?",
+      "Preserve detection",
+      "a=cba,\\quad ay\\ne0\\Rightarrow bay\\ne0",
+      "A factorisation forces the new test to detect every nonzero output.",
+      "Does b have to leave x unchanged?",
+      "No. A second operator c restores x from bx on that image.",
+      [
+        414,
+        420
+      ],
+      [
+        524
+      ]
+    ],
+    [
+      "When can the label be read without changing fields?",
+      "The split case",
+      "\\chi(\\bar u)=T(x_\\chi)^a",
+      "Each character value becomes the required power of its name.",
+      "Can the final polynomial have a repeated root?",
+      "Yes. Distinct names are tested once each before the block multiplicities are restored.",
+      [
+        400,
+        421,
+        410
+      ],
+      [
+        525
+      ]
+    ],
+    [
+      "How far must the residue field grow?",
+      "Shrink the level",
+      "(q^p)^g=q^{pg}",
+      "The residue field grows as the level shrinks.",
+      "Is the factorial the least possible level?",
+      "It is a uniform multiple. For degrees two and three, six works even when d! is 120.",
+      [
+        421
+      ],
+      [
+        526
+      ]
+    ],
+    [
+      "Why does the answer upstairs apply downstairs?",
+      "Bring the equation back",
+      "D'=j(D)\\ \\Longrightarrow\\ Q'_a=Q_a",
+      "The root lists match and the same inertia element qualifies for descent.",
+      "Does equality of polynomials transfer an equation between representations?",
+      "The step kernel and the descent theorem are also required.",
+      [
+        421
+      ],
+      [
+        527
+      ]
+    ],
+    [
+      "Why must one actual inertia element be exhibited?",
+      "Discharge the conditional",
+      "(\\exists\\sigma,a,\\ E(\\sigma,a))\\ \\Longrightarrow\\ (F\\land J)",
+      "Once conditional compatibility is proved, a witness releases the two fixed conclusions.",
+      "Why not just drop the premise for the fixed conclusions?",
+      "Without a qualifying pair the conditional places no constraint on either one.",
+      [
+        421,
+        264,
+        265
+      ],
+      [
+        528
+      ]
+    ]
+  ],
+  "links": {
+    "435": [
+      [
+        "Find the original use",
+        264,
+        657,
+        665
+      ],
+      [
+        "Read the tame test",
+        421,
+        75,
+        101
+      ],
+      [
+        "Separate the two local clauses",
+        308,
+        105,
+        112
+      ],
+      [
+        "Read the promise",
+        421,
+        492,
+        505
+      ]
+    ],
+    "436": [
+      [
+        "Locate both label conditions",
+        420,
+        11,
+        22
+      ],
+      [
+        "Read the character definitions",
+        414,
+        61,
+        88
+      ],
+      [
+        "Check the natural coefficients",
+        414,
+        192,
+        217
+      ],
+      [
+        "See the norm argument",
+        414,
+        616,
+        636
+      ],
+      [
+        "Connect orthogonality and zero action",
+        414,
+        710,
+        729
+      ]
+    ],
+    "437": [
+      [
+        "See the block product",
+        400,
+        235,
+        248
+      ],
+      [
+        "Separate ranks",
+        416,
+        126,
+        142
+      ],
+      [
+        "Read the sum",
+        416,
+        221,
+        228
+      ],
+      [
+        "Unpack the invariant subspaces",
+        416,
+        351,
+        362
+      ],
+      [
+        "Invert the constant function",
+        416,
+        455,
+        492
+      ]
+    ],
+    "438": [
+      [
+        "Define the two averages",
+        416,
+        521,
+        542
+      ],
+      [
+        "Sort the subspaces",
+        416,
+        619,
+        642
+      ],
+      [
+        "See the adjunction",
+        416,
+        802,
+        821
+      ],
+      [
+        "Check both endpoints",
+        416,
+        941,
+        1000
+      ],
+      [
+        "Watch a label lose one factor",
+        251,
+        258,
+        272
+      ]
+    ],
+    "439": [
+      [
+        "Compare the two products",
+        416,
+        524,
+        554
+      ],
+      [
+        "Read the cancelling sum",
+        417,
+        97,
+        106
+      ],
+      [
+        "Average the weight",
+        417,
+        144,
+        166
+      ],
+      [
+        "Cancel both sides",
+        417,
+        240,
+        253
+      ]
+    ],
+    "440": [
+      [
+        "Check the invertibility criterion",
+        415,
+        163,
+        193
+      ],
+      [
+        "Find a nonempty kernel",
+        417,
+        296,
+        321
+      ],
+      [
+        "Remove the off-diagonal entry",
+        417,
+        322,
+        367
+      ]
+    ],
+    "441": [
+      [
+        "Locate the choice and its proof",
+        418,
+        97,
+        114
+      ],
+      [
+        "Invert the naming map",
+        418,
+        290,
+        326
+      ],
+      [
+        "Assemble the product",
+        418,
+        133,
+        153
+      ],
+      [
+        "Change the chosen root",
+        418,
+        437,
+        456
+      ],
+      [
+        "Move to extension units",
+        417,
+        669,
+        688
+      ],
+      [
+        "Test the factors",
+        418,
+        506,
+        535
+      ],
+      [
+        "Return to the product norm",
+        251,
+        248,
+        272
+      ]
+    ],
+    "442": [
+      [
+        "Locate the actual norm request",
+        412,
+        190,
+        216
+      ],
+      [
+        "Find fixed columns",
+        419,
+        502,
+        526
+      ],
+      [
+        "Read the matrix theorem",
+        419,
+        562,
+        579
+      ],
+      [
+        "Pass to units",
+        419,
+        612,
+        630
+      ],
+      [
+        "Count the finite kernel",
+        419,
+        637,
+        698
+      ],
+      [
+        "Descend fixed matrices",
+        415,
+        197,
+        212
+      ],
+      [
+        "See the fixed-matrix application",
+        411,
+        196,
+        209
+      ]
+    ],
+    "443": [
+      [
+        "Inflate a finite function",
+        420,
+        49,
+        73
+      ],
+      [
+        "Multiply the pairs",
+        420,
+        169,
+        192
+      ],
+      [
+        "Pick Frobenius",
+        420,
+        244,
+        266
+      ],
+      [
+        "Check conjugation and support",
+        420,
+        294,
+        337
+      ]
+    ],
+    "444": [
+      [
+        "Recover a group algebra element",
+        414,
+        650,
+        686
+      ],
+      [
+        "Test the absent blocks",
+        414,
+        687,
+        730
+      ],
+      [
+        "Force nonzero trace",
+        420,
+        342,
+        378
+      ],
+      [
+        "Read the contradiction",
+        420,
+        379,
+        398
+      ]
+    ],
+    "445": [
+      [
+        "Compare the separability test",
+        400,
+        239,
+        248
+      ],
+      [
+        "Match the Artin value",
+        421,
+        111,
+        145
+      ],
+      [
+        "Split the polynomial",
+        421,
+        289,
+        316
+      ],
+      [
+        "Recover the sorted characters",
+        410,
+        843,
+        862
+      ],
+      [
+        "Count the factors",
+        421,
+        317,
+        349
+      ]
+    ],
+    "446": [
+      [
+        "Bound a root degree",
+        421,
+        148,
+        177
+      ],
+      [
+        "Build an inert step",
+        421,
+        358,
+        390
+      ],
+      [
+        "Transport the exponent",
+        421,
+        233,
+        274
+      ]
+    ],
+    "447": [
+      [
+        "Multiply the lifts",
+        421,
+        392,
+        402
+      ],
+      [
+        "Transport the form",
+        421,
+        423,
+        450
+      ],
+      [
+        "Compare the labels",
+        421,
+        451,
+        466
+      ],
+      [
+        "Check both kernel conditions",
+        421,
+        467,
+        476
+      ]
+    ],
+    "448": [
+      [
+        "Inspect the premise",
+        421,
+        80,
+        101
+      ],
+      [
+        "Read the empty case",
+        421,
+        423,
+        429
+      ],
+      [
+        "Find exponent one",
+        421,
+        189,
+        226
+      ],
+      [
+        "Extract the conclusions",
+        421,
+        492,
+        513
+      ],
+      [
+        "Return to the chosen place",
+        264,
+        657,
+        675
+      ],
+      [
+        "Follow the quadratic application",
+        265,
+        721,
+        733
+      ]
+    ]
+  },
+  "labParagraphs": [
+    3,
+    1,
+    2,
+    3,
+    3,
+    1,
+    1,
+    2,
+    2,
+    3,
+    1,
+    3,
+    2,
+    1
+  ]
+}

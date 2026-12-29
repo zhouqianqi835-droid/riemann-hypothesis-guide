@@ -1,0 +1,62 @@
+{
+  "A": [
+    [
+      "If all tests are constant keep β. Otherwise one distinguishing test stays finite and nonzero everywhere and its ratio computes the common factor.",
+      "If every measurable f has J f constant, keep β. Otherwise some J f stays finite and positive everywhere, giving weight β(x)·J f(x₀)/J f(x)."
+    ],
+    [
+      "Complementary support equals trivialOn.",
+      "Support on the complement of S∪star(S) is equivalent to triviality on S."
+    ],
+    [
+      "Thus the transposed perturbation is unitriangular.",
+      "Thus u(i,j)=0 for xᵢ≤xⱼ, making Z=I+uᵀ unitriangular of determinant one."
+    ],
+    [
+      "Besides isotropy and nonzero X, the identity Ye+bXᴴJ=1 forces Y to span the orthogonal complement.",
+      "For nonzero isotropic X, XᴴJY=0 puts the range of Y in ker(XᴴJ). Applying Ye+bXᴴJ=1 to that kernel gives the reverse inclusion."
+    ],
+    [
+      "and leaves the reciprocal of d times the level index.",
+      "and dividing by nonzero d leaves 1/(d·[std:K])."
+    ],
+    [
+      "the finite translation subrepresentation.",
+      "the subrepresentation under right translation by G_f."
+    ],
+    [
+      "Integrable convolutions smooth bounded data with an open finite level. Minimal idempotents project to forms.",
+      "Integrable convolution makes bounded measurable inputs with open finite level continuous. For rationally left-invariant inputs minimal idempotents give forms."
+    ],
+    [
+      "Bounded functions on the quotient are integrable,",
+      "Bounded measurable functions on this finite-measure quotient are integrable,"
+    ]
+  ],
+  "B": [
+    [
+      "either all tests are constant or choose one distinguishing a point from the base.",
+      "either J f is constant for every measurable test f or choose f with J f nonconstant."
+    ],
+    [
+      "The distinguishing test is finite positive everywhere, making its ratio a measurable scale.",
+      "Then J f is finite positive everywhere, so use weight β(x)·(J f(x₀)/J f(x))."
+    ],
+    [
+      "a finite right subrepresentation",
+      "a subrepresentation under right translation by G_f"
+    ],
+    [
+      "Integrable real convolution smooths bounded measurable functions with level.",
+      "For bounded measurable inputs with open right level, integrable real convolution gives continuity. Rational left invariance also gives automorphy."
+    ],
+    [
+      "Conversely a cuspidal function at principal level uses the short frame and oscillation bound directly.",
+      "Then any cuspidal function at principal level satisfies ‖F g‖ ≤ C under the strict minimum and oscillation hypotheses."
+    ],
+    [
+      "canceling dimension gives the reciprocal d times index normalization.",
+      "clearing nonzero d gives the factor 1/(d·[std:K])."
+    ]
+  ]
+}

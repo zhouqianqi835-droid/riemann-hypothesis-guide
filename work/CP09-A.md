@@ -1,0 +1,327 @@
+## New/Derivatives/Sharpness/BoundAttained.lean | 1–447
+
+- 1–42. Cases supplies the twelve-copy valuation input. The two transfers require Fourier inversion for fixed translations and a single small multiplier valid at all primes. The cited one-curve slope concerns infinitely many degrees, which alone does not ensure each degree in the specified window.
+- 43–68. Embed X × Unit into block b, summing the pushed exponents. Evaluation at (x,b,()) kills every other term by disjoint ranges, recovering α b and hence injectivity of the combined exponent.
+- 69–92. In the product antidiagonal the canonical decomposition gives the product of coefficients. Any nonvanishing term forces every component into its own embedding range. Pull back and evaluate blockwise to force equality with that decomposition. This works over any commutative ring.
+- 93–116. Map the block-supported linear series by ιₚ and sum first over the copy indices to obtain a renamed single form. Zero constant terms permit formal substitution and reassociation, so the operation commutes with Taylor coefficient transport.
+- 117–133. For nonzero natural factors multiplicativity gives norm p raised to minus the sum of valuations. Fix the all-positive Hom space with twelve rows and one column, keeping the singleton column index.
+- 134–153. The jet scale uses the conjugate of π̄_M times periodFactor times areaScale divided by cmPeriod. A residue indicator keeps the Gaussian at infinity and the vacuum away from the modulus.
+- 154–179. For a tight frame impose 3e≤c separately on every row and form. Seek one vector realizing the mapped product, with integral values on finVec and signed periods on the conjugate-scaled ideal lattice.
+- 180–191. The monomial degrees (c−3e,0,e) give exactly c by the inequality. The area identity uses M≠0. The resolution theorem gives integrality and periods, and cancellation of the period, area and π factors leaves periodFactor.
+- 192–214. Take the zero translate, expand the monomial germ as y^e θ^c, then apply zero-constant substitution to products and powers. Reindex J × Fin 12 × Unit and rename each block to recover the desired mapped series.
+- 215–232. For any complex linear functional and fixed vacuum evaluation, bound the norm of M^(12f)L(F) times that value by one indicator functional norm. Zero vacuum values give only a trivial inequality here.
+- 233–245. Verify integral π̄_M and its norm equation through an injective place. Fourier inversion introduces M^(12f). Averaging controls cᵢ times the vacuum value, leaving individual cᵢ unconstrained by that estimate alone.
+- 246–263. The lattice condition on π̄_M uᵢ gives the finite integrality needed to expand each translated vacuum in residue indicators. Apply L and distribute the evaluation factor to get a double sum with character and cᵢv multipliers.
+- 264–271. Choose a maximal indicator norm over the finite residue space. Unit character norms and the averaging estimate bound each summand, so ultrametricity incurs no cardinality loss.
+- 272–297. Reduction takes a twelve-copy LeastValLE witness and multiplicities at least three times total degree. The output exponent preserves each place sum. Valuation ≤ r corresponds to norm ≥ p^(−r), with an extra integral vacuum and M factor on the lower side.
+- 298–309. Extract monomials with |e_b|≤|l| so each entry meets the section constraint. Apply inversion to the scaled coefficient functional at the combined exponent. Block factorization transfers the product estimate exactly.
+- 310–322. Rank twelve makes the scalar from intVacuum exactly vacuumScale^12. Move it into the coefficient functional by multiplication and apply the indicator estimate without cancelling the vacuum value.
+- 323–348. To bound conjugates only the upper degree inequality is needed. Rank twelve costs exp(12 constantBound q₁²). With n=⌈6b/k⌉ each rising factorial is at most (2b+n)^n by l≤2b and truncated subtraction.
+- 349–368. Collect the integer factors into exp(12f log M + 2fn log(2b+n)), using positivity and the f places. The data log bound absorbs this exponent plus the vacuum cost into fmb/k. Automorphisms fix the integer factors.
+- 369–390. Seal the finite universe for elaboration. Quantifiers place nonzero t before modulus, prime and embedding, while both exponent and residue class may vary with those choices. Factorials are taken per place after summing row degrees.
+- 391–404. Choose a nonzero integral vacuum evaluation c₀ and a tight frame. Nonvanishing of M and every lossProduct gives t=M^(12f)c₀∏B_τ²≠0, and the preceding bound controls all conjugates. Only afterwards choose a unit form for p.
+- 405–418. Summing the upper bounds gives |ν|≤2fb, so 3|ν|≤cᵢ. Both sides of the degree window and the unit form give the curve valuation S_p+2∑v(B_τ)−∑v(l_τ!). Transfer that estimate to an indicator.
+- 419–447. Factor t as scaledVac times (∏B_τ)². Its first factor has positive norm. Multiply the lower estimate by the norm of ∏l_τ! divided by that of t, cancelling both losses and the factorial correction to leave p^(−S_p).
+
+## New/Derivatives/Sharpness/Cases.lean | 1–690
+
+- 1–46. Couplings, near pairs and vacuum scale enter the twelve-copy estimate for degrees in [κ,κ+x^42]. The target adds twice the valuations of consecutive-integer products B to S_p. Distinguish allowed exponents from their positive subset in the local sum.
+- 47–64. For v above p the natural N has valuation one in multiplicative notation when p∤N, by the ideal membership test. Thus integrality of Ny descends locally to y.
+- 65–84. Uniform linear form scaling equals rescaling every variable in the theta product, by substitution at constant coefficient zero. Define the actual coefficients using periodFactor times conjugated place values through ιₚ.
+- 85–104. Define u=w/π̄_M and 𝔰=ιₚ(periodFactor·π_M). Map the norm identity to ℂ to get π̄_Mπ_M=M, so M≠0 rules out a zero denominator.
+- 105–121. Multiplicativity of the complex norm gives squared jet scale M/Ω. Every chosen place agrees on K so sends u to the corresponding image of w divided by the same π̄_M.
+- 122–140. Divide the weighted frame Gram sum by M. Off-diagonal zero and diagonal M give the coordinate resolution identity with the singleton column index retained.
+- 141–152. Conjugating the denominator in the dagger gives π_M. It cancels against the factor in 𝔰, identifying the original forms with scaled dagger forms.
+- 153–163. Every prime divisor of q₁ splits, and either prime factor of M splits by its congruence. Primality therefore excludes nonsplit p from q₁M.
+- 164–182. To show u integral above nonsplit p, first multiply the frame lattice membership by q₁α. Cancellation with α⁻¹ in finiteImage gives integrality of q₁w at all finite places.
+- 183–191. Verify (q₁M)u=(q₁w)π_M through an injective complex embedding. Algebraic integrality of both right factors allows the local descent with N=q₁M.
+- 192–216. Away from q₁M both π factors have norm ≤1 and product of norm one. Thus the conjugate is a unit. The periodFactor is a unit away from q₁, giving the unit scale in particular at nonsplit p.
+- 217–236. At inert p use integral cᵢΦₓ(uᵢ) as coefficients. The resolution recovers 𝔰 times each coordinate, meeting the unit span criterion for valuation ≤0 in every degree on six copies.
+- 237–251. The requested inert normal form has integral remainder and an exponential of partner couplings, parameter valuation 1/(p²−1), and unit λ(e,0) for odd e.
+- 252–266. Apply the normal-form theorem to the integral resolution at scalar one. Rescaling by 𝔰 multiplies λ(e,j) by 𝔰^((p^e+1)p^j), preserving the specified units and the parameter norm.
+- 267–279. The original forms satisfy norm ≤1 at every prime by periodFactor and lattice membership. This separate estimate requires no nonsplitting.
+- 280–311. Split, large inert and small nonsplit exhaust the primes since d≤k. Define nearness coordinatewise with real casts. The upper side implies l_t≤2b.
+- 312–324. For p>k and n=⌈6b/k⌉, cast the truncated quotient i=⌊(l_t−n)₊/p⌋ to bound it by l_t/p≤2b/k≤n.
+- 325–340. Inert p differs from d, so the valuation prefactor is one. The e=1 term (κ_t/p−κ_partner)₊ is bounded above by the whole summable nonnegative series.
+- 341–360. Since i≤n, i! divides n! and its valuation is bounded by v(B_t). Removing the final block and applying the factorial recurrence to (l_t−n)₊ gives v(l_t!)≤i+2v(B_t).
+- 361–371. As x^42≤n, the truncated numerator is at most κ_t. Hence i−min(i,l_partner)=(i−l_partner)₊≤(κ_t/p−κ_partner)₊, absorbed by the local sum.
+- 372–390. For l=ν′+ν″+η, p≥3 and l_t≤2b, the multinomial valuation error is at most 3(log b+2) per place. Summation gives the allowance 3f(log b+2).
+- 391–408. The small-prime comparison needs every near pair at τ to use its designated e(τ) and floor j(τ). Unused j values enter with negative sign. The rate is zero, p/(p²−1), or 1/(2p−2) according to splitting.
+- 409–420. Since l≥κ and γ≤1 the excess in γ|l| costs at most x^42 per coordinate. The deficit γ∑κ−S_p equals the partner-minimum sum times a valuation ≤1, allowing the prefactor to be dropped.
+- 421–436. A near contribution is bounded by κ/p^e≤l/p^e<j+1. Add the sparse and tail bounds l₀a/x₁ and 2b/(kp). For p≤k one v(B_t) covers the rounding, these terms, the weight excess and multinomial error. Sum and cancel.
+- 437–455. A competing odd exponent no larger than the selected one with the same endpoint also satisfies the near conditions. Its source lies among the selected starts. Endpoint uniqueness therefore gives the coupling-family exclusion.
+- 456–475. At a selected start t no incoming endpoint is possible, leaving p^e⌊l_t/p^e⌋≤l_t. This uses the disjointness theorem in addition to exponent uniqueness.
+- 476–494. Else the power term vanishes. The incoming fiber is empty or a singleton by endpoint uniqueness. In the latter case p^e≥2 yields j≤2b/2≤κ_t≤l_t because the endpoint is a b-place.
+- 495–521. A fixed exponent gives a bijection by group translation. For p>k every t has exactly one predecessor τ at exponent one. The outgoing p j_t≤(l_t−n)₊ and incoming j_τ≤min(n,l_t) fit even when t=τ.
+- 522–539. For split p the exponent set is empty and γ=0. A single form with unit coefficients gives the six-copy bound −∑v(l_t!), extended by six degree-zero copies. This branch needs neither frame tightness nor degree proximity.
+- 540–557. For inert p>k obtain p≥13 and use the capped floor j at every place. Odd e′≤1 forces e′=1, then partner injectivity proves the coupling condition.
+- 558–572. Subtract the two allocated degrees to obtain η. Normal form and integral forms yield valuation ≤−∑j in six copies. Integral spanning fills η in six further copies at cost ≤0.
+- 573–584. Sum the factorial-minus-min estimates and apply monotonicity to get the two-loss bound. The character trichotomy separately gives inertness for nonsplit p≠d.
+- 585–604. For small nonsplit p>2 the near family targets the sharper six-copy estimate γ|ν′+ν″|−∑j−v(ν′!)−v(ν″!), for arbitrary multiplicities j.
+- 605–613. If the selected set is empty both degrees vanish, covering ramification. Otherwise even one near pair forces inertness, allowing normal form and the second coupling estimate.
+- 614–629. For nonsplit p≤k target a single loss per coordinate. The parameter condition gives p≥13, meeting both the coupling and multinomial restrictions.
+- 630–645. Select every near start and choose its exponent. Uniqueness identifies this choice for every near pair. Set j to the corresponding floor there and zero elsewhere. Degree feasibility gives an exact remainder η.
+- 646–659. Extend the j sum by zero. Add the unit-form six-copy estimate γ|η|−v(η!) to the coupling estimate and use additivity of total degree.
+- 660–668. Combine the three-factor multinomial bound with the small-prime comparison to absorb the factorial discrepancy into S_p+∑v(B_t), giving the claimed monotone weakening.
+- 669–690. Weaken zero and single losses to double using nonnegativity. For nonsplit p>k the log-bound consequence d≤k gives p≠d and hence inertness. Equality p=k belongs to the small branch.
+
+## New/Derivatives/Sharpness/Couplings.lean | 1–623
+
+- 1–40. Separate powered and linear variables to isolate derivatives carrying κ of negative valuation. The goal is an exact norm for one substituted coefficient and two upper bounds for the least valuation over six independent copies.
+- 41–59. IsCouplingFamily requires odd selected exponents. For each target, every odd competitor from any selected source with exponent ≤ the selected one must coincide in both source and exponent. This tests even unchosen exponents.
+- 60–80. Define ν′ as weighted source singles and ν″ as endpoint singles. At a coordinate the former is p^e j on selected sources and zero outside. The latter sums j over the whole incoming fiber.
+- 81–103. Additivity of degree gives |ν′|=∑p^e j and |ν″|=∑j without assuming injective endpoints. Switch to integral power series over the valuation ring.
+- 104–122. For W a unit choose integral B with ∂W=WB. The zero constant term of Ξ permits the formal exponential chain rule. Leibniz yields ∂F=(κ∂Ξ+B)F even before imposing a norm condition on κ.
+- 123–143. When ‖κ‖>1, κ⁻¹ is integral with zero residue. Write ∂(gG)=κg′G with g′=gA+κ⁻¹(∂g+gB), so only gA survives reduction. The scalar cancellation uses κ≠0.
+- 144–166. Induct over derivative labels, starting with g=1. Applying the step to one further jet variable multiplies the residue by Aᵢ and contributes one κ. Different labels may represent the same derivative coordinate.
+- 167–188. Pair the two exponents by pushing them into disjoint Fin 2 slots. Forgetting slots adds them. Computation on and off each embedding range gives factorial product ν′!ν″! before forgetting.
+- 189–212. Differentiate the odd coupling sum at a selected endpoint, reduce, then zero all unselected sources. At the claimed source monomial the residue formula gives λ(e,0) reduced, since zero is excluded from the odd set.
+- 213–224. Every competing nonzero residue must be a single power p^a with the same endpoint. Total degree forces a≤e, and survival of zeroing forces a selected source. Family uniqueness contradicts any different monomial.
+- 225–234. Total degree zero forces the zero exponent. Thus a series with constant term one has lowest term one for the all-ones weight.
+- 235–250. Seek a unit coefficient at ν′ for gU when g reduces to the product of derivative powers and U is integral of constant term one. Only λ(a,0) for odd a need be units.
+- 251–263. Restrict the residue series to selected sources. Products and powers of the lowest terms give ν′ with coefficient ∏res(λ(e,0))^j, nonzero by the unit hypotheses.
+- 264–271. Multiplication by restricted U preserves that lowest term. Nonzero restricted residue implies the original residue is nonzero through the coefficient rescaling formula. This is equivalent to integral coefficient norm one.
+- 272–283. Use row (δ_c,1_{c=0}) in a two-variable substitution. Both entries have norm ≤1 if the δ do.
+- 284–303. With δ₀=1 the first factor sees z′+z″. Every successor factor has zero z″ derivative, so Leibniz gives the full product times the first logarithmic factor at z′+z″.
+- 304–312. Move uniform rescaling through linear substitutions and the product. Coefficient γ acquires ϖ^|γ| by summing the variable powers.
+- 313–323. Index repeated endpoint variables by the dependent sum of ranges of j. Grouping these products into powers adds the pushed endpoint exponent to the source monomial, yielding pairExponent.
+- 324–347. Substitute the first logarithmic derivative into the product equation and iterate the jet identity. Setting z″=0 after differentiation removes the copy substitution in the residue of g, leaving the product of derivatives of Ξ.
+- 348–369. The exact coefficient identity assumes W integral invertible, negative valuation κ, δ₀=1 and integral diagonal product U of constant term one. Only the diagonal product needs this integrality condition on the F factors.
+- 370–386. Apply the jet identity to the repeated endpoint labels. Their count is ∑j. The paired jet becomes κ^∑j times the jet in the first copy alone on gG.
+- 387–399. At z″=0, G becomes U and g reduces to the powers of the endpoint derivatives. The first-copy coefficient is preserved by restriction and hence has norm one by the lowest-term argument.
+- 400–410. Expand monomial jets as factorials times coefficients. Cancel ν′! in characteristic zero, retaining ν″! on the paired coefficient side. Taking norms gives exactly ‖κ‖^∑j.
+- 411–424. Under the prime-discriminant hypothesis and inertness, factor p²−1 to obtain ρ(p+1)=1/(p−1). The prime bound p>1 justifies cancellation.
+- 425–449. For v(ϖ)=ρ, dividing ϖ^(p+1) by p gives norm p^(1−1/(p−1)). Strict growth above one uses p>2, essential to discard the error after reduction.
+- 450–464. For any CM lattice, taking coefficient zero of the factorization gives W(0)=1 since Θ(0)=1 and Ξ(0)=0. The formal series unit criterion now applies.
+- 465–477. For integral forms and v(ϖ)≥ρ seek six integral dilations with first entry one and integral rescaled product of constant term one. The allowed radius varies with splitting.
+- 478–490. Obtain p-adic integer dilations from the scaled theta product theorem. Ring membership alone gives integrality upon rescaling. Extract the constant coefficient and commute the two uniform rescalings.
+- 491–516. For inert p>2, integral μ, exact radius and unit leading coefficients, target |j|/(p−1)−|j|−ρ|ν|−v(ν″!) on six copies. The endpoint factorial appears before any estimate on the source factorial.
+- 517–540. Replace partner exponents by odd indices, extract W and verify its unit condition. The six dilations supply U. Apply the exact paired coefficient formula to Θ(ϖz) using the strict κ norm.
+- 541–555. Forgetting slots preserves total degree. Convert the endpoint factorial norm to p^(−v(ν″!)) and account for ϖ^|ν|. The unscaled coefficient norm times p^(−v(ν″!)−ρ|ν|) equals p^((1−1/(p−1))|j|).
+- 556–565. Divide by the positive real power. The substitution is integral and the extra H factors are one, so a substituted coefficient gives a witness bound for the original six copies at collapsed degree ν′+ν″.
+- 566–593. Seal finite operations and state both consequences for arbitrary j. The factorial-adjusted estimate uses distinct factorial products for the two degrees, retaining the split between source and endpoint.
+- 594–603. Apply monotonicity twice to the same witness bound, using |ν|=|ν′|+|j| from additivity.
+- 604–613. Oddness implies p^e≥p, so ρ|ν|≥ρ(p+1)|j|=|j|/(p−1). Dropping the remaining nonpositive factorial term yields −|j|.
+- 614–623. Sum Legendre upper bounds v(ν′!)≤|ν′|/(p−1). Combining this with the endpoint count gives γ|ν|−|j| after adding both factorial valuations, since γ=1/(p−1)−ρ.
+
+## New/Derivatives/Sharpness/LeastValuation.lean | 1–613
+
+- 1–46. OneCurve supplies the generator y and rate γ=1/(p−1)−ρ. Distinguish integral series in y(μᵢz) from coefficientwise integral z-series. The two estimates will use a single unit-coefficient form or integral spanning up to a unit.
+- 47–61. IsLowestTerm compares every coefficient through the specified weight, including all ties, to one monomial. It permits c=0 and weights with zero entries.
+- 62–84. Compare both products over x+y=e. If both weights are within bounds apply both hypotheses. If one is heavier than allowed the other must be strictly lighter, forcing a zero factor on each side.
+- 85–102. Finset induction multiplies coefficients and sums exponents including the empty product. Taking a constant family over range k yields the power rule.
+- 103–121. Define copySubst as the algebra map replacing each variable by its linear combination of copies with common row a. Every replacement has zero constant term, validating substitution.
+- 122–138. The derivative of the row for y at (x,k) vanishes unless y=x, giving chain factor a_k. Mapping coefficients transports both the row entries and the original series.
+- 139–153. Restrict to slot k using killCompl. Only the k summand survives in every row. Compare coefficient substitution sums monomial by monomial to identify the restriction with scaling by a_k.
+- 154–169. Uniform scaling commutes with copy substitution because both compositions send each variable to the sum of r a_k times the corresponding copies.
+- 170–183. Projecting exponents to the first coordinate sums each fiber. The factorial of the resulting exponent is the original factorial product times one multinomial per variable.
+- 184–201. Apply the linear chain rule with matrix entry a_k for matching first coordinates and zero otherwise. On the monomial differential operator this collapses exponents to δ and contributes ∏a_k^γ.
+- 202–207. Translating jets back gives γ! times the substituted coefficient equal to the row power product times δ! and the original coefficient, valid over a commutative ring before cancellation.
+- 208–222. In a characteristic-zero domain all factorials are nonzero. Insert the multinomial decomposition and cancel γ! to obtain the ordinary coefficient identity.
+- 223–235. Integral substitution entries have powers of norm ≤1 and the multinomial product is a natural number. Thus the substituted coefficient cannot exceed the collapsed original coefficient in p-adic norm.
+- 236–250. The continuous four-square map from the compact fourth power of ℤ_p has closed range. Lagrange puts all naturals in that range, and density supplies every p-adic integer.
+- 251–264. LeastValLE is existential. Choose H in the integral generator ring and exponents summing to ν with product norm ≥p^(−r). No separate infimum or attainment principle is assumed.
+- 265–277. Normalization gives Θ(0)=1. In total degree ≤0 only the zero exponent occurs, so one is the lowest term.
+- 278–293. Increasing r lowers the norm threshold since p≥1. Taking all H=1 and all exponents zero witnesses the zero bound for any copy count.
+- 294–307. Concatenate H and α by Fin.append. The sums of degrees add, the products split, and p^(−r−r′) factors by positivity, proving subadditivity across independent copies.
+- 308–324. Given a coefficient after an integral copy matrix substitution, seek witnesses over the original n independent copies at the projected exponent. Expand its norm via the antidiagonal of the product.
+- 325–337. Positivity of the threshold excludes the empty antidiagonal. Ultrametricity supplies a summand at least as large. Project its component exponents, commuting projection with summation, and bound each factor by the unsubstituted coefficient.
+- 338–356. Integral single-variable rescalings are the singleton-copy case. Push ν into the unique slot, recover it by projection, then use the killCompl identity on the product.
+- 357–370. Monomial extraction retains the α decomposition and seeks y powers in each copy of total degree ≤|ν|, with product norm meeting the same threshold.
+- 371–385. Choose a maximizing y-monomial for each β uniformly over all integral input series. Its degree is ≤|β|. Apply at each α_c≤ν using the ring membership representation of H_c and multiply the inequalities.
+- 386–402. For square sum zero over ℤ_p, write θ=exp(−g), g(0)=0. The scalar embedding η of ℤ_p makes x↦(ηx,(ηx)²) continuous.
+- 403–419. Natural pairs lie in normPairClosure and density extends this to all x. Insert the zero sum ∑(ηδ_c)²g into the combined exponent. Each resulting exponential of a difference belongs to the integral generator ring by the closure theorem.
+- 420–436. Define scaledThetaProd as the product over p-adic integer dilations. All constant terms remain one under rescaling.
+- 437–447. Commute rescaling with linear substitution and exchange the two products. The result evaluates a single univariate scaled theta product u on each form and raises it to its multiplicity.
+- 448–465. For prime d≡7 mod 8 and zero square sum, u is integral in y. Substitution and closure under products and powers give multivariate ring membership without imposing norms on the forms.
+- 466–484. Since u(0)=1 the generator theorem supplies an inverse v inside the same univariate ring. Substitution preserves uv=1. Multiply the v powers to get an inverse in the multivariate ring.
+- 485–502. Use the six dilations (1,a₀,a₁,a₂,a₃,0) with four squares summing to −1. They have zero square sum and give a unit of constant term one whose first dilation preserves an arbitrary factor.
+- 503–517. For one form with all coefficient norms one, choose the univariate Katz witness in degree |ν|. Substitute that form to obtain G and take an inverse V of the scaled theta product.
+- 518–530. Use H₀=GV and all remaining H=1. Since δ₀=1 the rescaled product reduces exactly to G. Every dilation is integral, allowing the rescaling transfer.
+- 531–542. The mixed coefficient of G is a product of unit powers times |ν|! times the univariate coefficient divided by ∏ν_x!. Thus its norm gains p^v(ν!) over the derivative lower bound, giving γ|ν|−v(ν!).
+- 543–555. The span condition is an integral left combination matrix whose product with the forms is sI with ‖s‖=1. The generator y has constant term zero and linear term one.
+- 556–573. Use these integral combinations of y(μᵢz) to form G_x in the ring. At degree zero all coefficients vanish. At a singleton exponent the matrix identity gives s exactly in coordinate x and zero elsewhere.
+- 574–581. The lowest term of ∏G_x^ν_x times Θ is z^ν with coefficient s^|ν|. This yields a one-copy witness of norm one. Pad with five zero-degree copies.
+- 582–599. Given integral form entries and v(ϖ)≥ρ, lift the scaled univariate generator to an integral series y₀. Substitute the integral lifts of the forms to obtain Y_i whose images are the desired scaled generators.
+- 600–613. Check zero constant terms after inclusion by injectivity. Substitute Y into the integral input g. Coefficient mapping and associativity identify its image with the rescaling of H, proving ordinary coefficientwise integrality at the stated radius.
+
+## New/Derivatives/Sharpness/NearPairs.lean | 1–472
+
+- 1–45. Near pairs pick short positive partner exponents between two b-places. The argument separates the partner-minimum deficit from S_p and charges residual terms against valuations of consecutive integers. The sparsity input concerns powers of −p below l₀.
+- 46–73. Equal classes modulo q₀ of σ and −p^eσ exclude p=d. Indeed d coprime to q₀ lets the equality simplify by cancellation to −d^e≡1, contradicting the parameter restriction.
+- 74–88. For arbitrary real y the positive part of y/p^e minus a nonnegative weight is bounded by |y/p^e|. Restrict the geometric comparison to the same allowed exponents to obtain summability.
+- 89–108. For nonsplit prime p≤k, p cannot divide q₁ at level zero. Write ratios of the two translates to σ as (−1)^i p^i and (−1)^j p^j modulo the prime-to-p part. The data sparsity bound applies since k≤kt, even if some places coincide.
+- 109–123. Record all four near conditions, including strict 2e<l₀, positive partner membership and both b-place memberships. No size restriction on p enters this definition.
+- 124–145. The common class of all b-places excludes ramification, leaving only the inert odd alternative in exponent membership. Hence e>0.
+- 146–155. Odd e identifies −p^e with (−p)^e. The place power identity transports endpoint membership into the exact orbit form required for sparsity.
+- 156–167. For two near exponents at the same start, order unequal exponents e<e′ by symmetry. Positions 0,e,e′ lie below l₀ and all give b-places, forbidden for nonsplit p≤k.
+- 168–186. Equal endpoints with e<e′ force τ=(−p)^(e′−e)τ′ by cancellation. Apply sparsity at 0,e′−e,e′. Equal exponents then force equal starts by group cancellation.
+- 187–201. If an end is also a start the three b-places occur at 0,e,e+e′. Both strict half bounds ensure the sum stays below l₀. This also rules out a near pair looping back to itself.
+- 202–223. For a∣b with b nonzero, p^v(a)∣b proves valuation monotonicity. Legendre recursion v(n!)=⌊n/p⌋+v(⌊n/p⌋!) gives the real lower bound n/p−1 by dropping the recursive contribution.
+- 224–244. Define n♯=⌈6b/k⌉ and the nonzero rising product B of length n♯ starting at (l−n♯)₊+1. Since n♯! divides any such product, v(B)≥v(n♯!).
+- 245–259. With l⁻=(l−n♯)₊ one has l!∣(l⁻+n♯)!=l⁻!B. The inequality covers l<n♯, where B=n♯!. The data log bound gives x^42≤n♯.
+- 260–277. For n≤2b and p≥3 use 2<exp(1)<3 and b=exp(logB) to get n<p^(⌈logB⌉+1). The digit bound puts v(n!) between n/(p−1)−(logB+2) and n/(p−1).
+- 278–295. Use the upper factorial bound for a sum of three degrees ≤2b and the lower bound on each part. Main terms cancel, leaving at most 3(logB+2) for the multinomial valuation.
+- 296–301. Combining the first Legendre term with n♯!∣B gives n♯/p−1≤v(B) uniformly in l.
+- 302–329. Define R_τ as the sum of min(κ_τ/p^e,κ_partner) for allowed positive exponents, with other terms zero. Each summand lies between zero and κ_τ/p^e, giving nonnegativity of the sum.
+- 330–350. Subtract the summable positive-part series from the restricted geometric series placewise. The identity y−(y−z)₊=min(y,z) gives exactly γ∑κ−S_p=v(π_p)∑R_τ. Positivity permits division by the valuation prefactor.
+- 351–362. Resolve the weight cases. Off the selected places the weight is a/x₁. On them it is a/x=b by x≠0.
+- 363–380. Since p≥2 and κ≤b, the term at n+e is at most b/(p^n 2^e). Taking n=0 proves summability by geometric comparison.
+- 381–399. For 2n≥l₀ one has n>towerExp, so k≤2^towerExp≤p^(n−1). Sum the shifted geometric majorant to bound the entire tail by 2b/p^n≤2b/(kp).
+- 400–416. Below the cutoff a non-near term is zero for excluded exponents. Otherwise at least one endpoint is outside the b-places, and taking the minimum bounds the term by a/x₁ since p^e≥1.
+- 417–434. Cut at n=⌈l₀/2⌉. Assuming every near pair at τ uses e₀ and κ_τ/p^e≤c+1 there, bound each earlier term by a/x₁ plus the exceptional indicator times c+1.
+- 435–445. Sum the indicator at most once, even if e₀ is outside the prefix. As n≤l₀ the prefix and tail give R_τ≤c+1+l₀a/x₁+2b/(kp).
+- 446–462. For p≤k the log conditions bound the combined factorial, window and rounding errors by a/x₁. Use l₀≤81·towerExp to obtain 1≤(l₀+1)a/x₁≤b/k²≤b/(kp).
+- 463–472. Including the tail costs at most 3b/(kp). The ceiling gives n♯/p≥6b/(kp) and b/(kp)≥1 absorbs the subtraction of one, so the whole error is covered by v(B).
+
+## New/Derivatives/Sharpness/OneCurve.lean | 1–354
+
+- 1–40. Set q to the prime norm and ρ=1/(e(q−1)). The goal is a derivative valuation ≤γn with γ=1/(p−1)−ρ, first along q powers then in every degree. Superadditivity of valuations translates to submultiplicativity of maximum norms.
+- 41–55. For a fixed multiplier s, maximize the coefficient norm of f^m s over |m|≤|α|. Finitely many variables give a finite nonempty candidate set containing zero. The maximizing choice precedes the arbitrary integral series G.
+- 56–75. Truncate through degree |α|. Zero constant coefficients allow truncating G before substitution. Expanding gives a finite sum with integral scalar coefficients of norm ≤1, so the ultrametric inequality bounds the whole sum by the chosen maximum.
+- 76–92. For a normalized submultiplicative sequence c in [0,1] and 0<b≤1, handle n=0 directly. Induction yields c(nk)≤c(n)^k using nonnegativity.
+- 93–101. At each good q write q=nk+r with k=⌊q/n⌋. Since q<n(k+1), b^(n(k+1))≤b^q≤c(q)≤c(n)^k c(r)≤c(n)^k.
+- 102–113. If c(n)/b^n<1 a sufficiently high power falls below b^n. Choose good q large enough that ⌊q/n⌋ meets that threshold. Division by the positive power of b contradicts the previous bound.
+- 114–130. The strict integer Legendre inequality at n+1 gives (p−1)v((n+1)!)≤n. Reverse the sign and use p>1 to get the factorial norm lower bound.
+- 131–137. Substitution of z₀+z₁ gives the binomial factor. Multiplying the mixed coefficient by m!n! recovers the derivative of order m+n.
+- 138–154. For separate inputs z₀ and z₁ only the exponent split (m,0),(0,n) contributes. Every other antidiagonal term forces a positive power of a zero coefficient.
+- 155–178. Define the derivative supremum over the integral y-ring. Apply monomial maximization with one variable and multiplier one, then multiply norms by ‖n!‖. A power of y lies in the ring and attains the supremum.
+- 179–196. Greatest-element membership gives a witness, boundedness gives the upper estimate for each g, and applying it to zero proves nonnegativity. The prime-discriminant assumption enters the following steps.
+- 197–221. Stability under differentiation reduces order n+1 to n on the derivative. The order-zero bound follows from integrality of constants. Thus each maximum is ≤1 and the constant series one realizes equality at zero.
+- 222–235. For arbitrary forms and finite variables apply monomial maximization at fixed α to every multivariate ring element via its integral representation. This step omits the discriminant restriction.
+- 236–255. The integral addition law puts y(z₀+z₁)^j in the ring on the separate coordinate forms. The preceding maximum and separated coefficient formula give domination by the product of coefficients of y^a and y^b.
+- 256–275. Choose y^j attaining the order m+n maximum. Convert to the mixed coefficient, apply domination, and redistribute m!n!. The two resulting derivative norms are bounded by their own maxima, proving submultiplicativity.
+- 276–289. If x−1 is divisible in the valuation ring by π_p, the difference has norm <1 since the quotient is integral. Unequal summand norms make ‖x‖=1 exactly.
+- 290–309. At n+1=q^j the scaled formal parameter coefficient is congruent to one modulo π_p. From ϖ^(n+1)[z^(n+1)]formalParam=ϖ[z^(n+1)]Y cancel the positive norm of ϖ, obtaining coefficient norm p^(ρn).
+- 310–324. Multiply by the successor factorial norm bound. Since formalParam belongs to the integral generator ring, the maximum at n+1 dominates p^(−γn), with the exponent n one below the derivative order.
+- 325–339. For the all-degree theorem take b=p^(−γ), positive and ≤1 by nonnegativity of γ. It suffices to find arbitrarily large good degrees for the submultiplicative principle.
+- 340–354. Take q^M=m+1>M. The previous estimate even gives b^m, which dominates b^(m+1). Transfer to every degree and use attainment to choose f for that degree. No simultaneous choice of f for all orders follows.
+
+## New/UpperBound/Kernels/DefiniteKernelSize.lean | 1–374
+
+- 1–44. Set up finite evaluations of definite theta kernels with two automorphic twists, a residue function Ψ and Fock polynomial Q. Rational translation will alter Q and give determinant powers, while normalization must serve both local integrality and conjugate size.
+- 45–62. Left-translate g by γ and h by γ′ via finite embeddings. The target substitution at τ is Φ(γ′⁻¹)ᵀ x Φ(γ)ᵀ, with scalar ∏Φ(det γ′)^(−e)Φ(det γ)^e′. The character exponents act across the two spaces.
+- 63–75. Multiply by the full rational inverse points. Their finite components cancel the translations, while the infinite components become x,y. Rational invariance of pairThetaKer identifies these evaluations for any vector.
+- 76–90. All signs are positive, making the block conditions automatic and principal minors determinants or one. The inverse of x represents γ. Apply the real Weil action to the polynomial vector and commute the remaining finite action through integration.
+- 91–100. At each place above p, integral invertibility checks both a matrix and its inverse. Both checks split into the two blocks for a block sum, independently of Weil data.
+- 101–115. Entrywise block computation shows finite rational embedding respects block sums. Multiplicativity then combines integrality hypotheses on each translated product, without requiring the individual rational factors to be integral.
+- 116–130. With h=|N×L| and f the infinite-place count, fix the nonzero scale (M²)^(2fh) vacuumScale^h (M²·P.d·jetScale)^d. Here d is polynomial degree and P.d is the discriminant prime.
+- 131–145. For Q homogeneous of degree d pair Q with the jet at scale t of the finite Weil translate of s times vacuumDatum. Linearity and homogeneity predict s t^d times the given kernel.
+- 146–153. Finite adelic action commutes with integration against the Fock vector. Identify the kernel as θ of that integrated translate and apply the homogeneous jet formula.
+- 154–170. For local integrality require both character weights, qM² in the ideal, Ψ integral away from q, p coprime to q, points integral above p and Q lifted from embValRing. No rank or degree bound enters.
+- 171–188. Set δ=M². Multiply the vacuum datum by δ^(2fh) vacuumScale^h to obtain standard data at p. The finite action preserves this property. At scale star(δ)·P.d·jetScale the jet is the normalized kernel, hence has norm ≤1 by the integral polynomial lift.
+- 189–206. To enlarge the conjugated polydisc by t>0 scale z by σ⁻¹(t⁻¹). This ensures the conjugated variables divide by t even for arbitrary field automorphisms. Homogeneity then multiplies the bound by t^d.
+- 207–219. For d≤M the automorphism fixes M²P.d. Positivity of Ω and the log bound give T(2d+2)≤M^8 with T=‖σ(M²P.d)‖²/Ω.
+- 220–231. Convert a B bound on the σ-polydisc of radius M⁴ into HasConjugateGrowth at T, degree d, free exponent zero.
+- 232–245. Each squared coordinate is at most the squared sum bound RT(2d+2). Use R≤exp(R)² and the T estimate, take square roots and rescale by exp R to get B exp(dR).
+- 246–259. Under |L|,|N|≤gap, d≤M and M² in the ideal, three factors must fit in exp x₁. They are the denominator power, the residue matrix count and the exponential from jetSizeBound.
+- 260–275. The residue ring bound raised to h gives a matrix count ≤(M²)^(2fh), duplicating the denominator cost. Write each as an exponential, bound the jet exponent using |constantBound| and size restrictions, then apply the log bound.
+- 276–293. The archimedean estimate requires A bounding every conjugate of every Ψ value and B only for the chosen σ on the specified polydisc. Finite points g,h are unrestricted in this estimate.
+- 294–307. Isolate the denominator power outside the jet J of the vacuumScale-normalized datum. The jet identity supplies the other scale factors. Evaluating the assumed bound at zero gives B≥0.
+- 308–320. The vacuum combination has total coefficient bound at most the residue matrix count times A. Apply the jet bound with free exponent zero, use the polynomial growth result, and absorb all three size costs to leave exp(x₁)AB.
+- 321–341. The first field of IsModKernelScale universally quantifies twists, modulus, input and place. Integrality is conditional on the local hypotheses including qM² membership and a polynomial lifted from the chosen valuation ring.
+- 342–356. Its second field imposes the rank and degree cutoffs, M² membership and the two conjugate bounds. The scalar is shared across both fields.
+- 357–374. Exhibit modKernelScale and its independent nonvanishing proof. Package both estimates for a scalar depending only on L,N,D,d. Nonvanishing is asserted separately since the inequalities alone would also admit zero.
+
+## New/UpperBound/Kernels/JetConjugatesAndBounds.lean | 1–896
+
+- 1–53. Import character, Weil, short-vector and admissible-combination results. The semilinear action is first over the quadratic field K, with laws on the span of finite translates. Bounds later concern arbitrary complex automorphisms and combinations of the integral vacuum.
+- 54–69. Jet conjugacy compares the mapped source series with the target series renamed by the inverse place permutation. Finite translations use finVec with finite coordinates multiplied by the Weil idele.
+- 70–89. IsJetConjugation requires ‖t‖²=Ω⁻¹, a translation law including the character twist b star(b), and jet conjugacy from jetScale to t on finitePart. The map is defined on the entire space.
+- 90–104. The rank-one character lemma starts with all translates having conjugate jets, a nonzero source vector and nonzero source scale. The target scale has no separate nonvanishing hypothesis here.
+- 105–119. Local constancy on both translation orbits and compactness of the two test points give N≠0 fixing F at N and F′ at Nb. Since N is a unit in the finite adeles write z=Nx. Compare translations by 2x after these stabilizers.
+- 120–136. A zero jet for the translate by 2x+N would imply zero vector by finite-part determination and then F=0 by isometry. Use the Heisenberg composition law, cancel the nonzero common series, and simplify the half factors to obtain σ(χ(z))=χ(b star(b) z).
+- 137–152. For standard V seek t,b and a semilinear L realizing all three laws. Standardness fixes the signs and point, enabling the determining jet theorem.
+- 153–168. Take the common adele assignment B and a generator F spanning by its translates. Compose the σ-mapped source jet with a linear left inverse of the renamed target jet on finitePart. The resulting map lands in finitePart by construction.
+- 169–179. Positive Ω forces t≠0. Invertible renaming and determining jets give trivial kernel. Conjugacy on generator translates now places their mapped jets in the exact image where the left inverse recovers the translated F′.
+- 180–186. Apply the same B theorem in rank one, using nonzero theta value to exclude a zero generator. This gives the character law for the same Bσ even in a different rank.
+- 187–207. Extend scaled translation and jet identities by separate span inductions. The character law handles the phase on double translates, and semilinearity handles scalar multiples. Include the finite subspace in the full space for the final L.
+- 208–216. The square of multiplierRatio is a quotient of norm-one character values. Nonnegativity of norms lets the square determine modulus one.
+- 217–230. If L annihilates a finite-part vector of a standard space, conjugacy kills every mapped coefficient. Injectivity of σ and jet determination at nonzero jetScale give f=0.
+- 231–250. Translate f first and use the scaled translation relation. Taking constant terms of the conjugate series gives σ(f(finVec x))=Lf(finVec(bx)), since renaming leaves degree zero unchanged.
+- 251–267. For a set R disjoint from its conjugate seek the same nonzero c and unitary finite scalar u for the vacuum and all Schwartz–Bruhat data over R. On those inputs the function Ψ changes to σ∘Ψ.
+- 268–282. Translation scaling supplies c,u and both formulas. If c vanished finite-part injectivity would kill the vacuum, contradicting its unit inner product. Next estimates require bounds uniform in the lattice.
+- 283–297. The chosen imaginary component of j equals 1/√d at every place. Summing the coordinates gives Gaussian exponent −π‖archCoords γ‖²/√d, and the remaining supported phase has modulus ≤1.
+- 298–312. For a definite space and rational γ with integral finite coordinates after dividing by α, let h be its hermitian value. The goal is an ordinary integer squared archimedean norm via the trace to K.
+- 313–328. Express the finite part of h as ∑star(xᵢ)xᵢ. Multiplying by the relative different generator factors each term into α star(α) times that generator and the norm product of the divided coordinates. Both factors are integral.
+- 329–338. The inverse different condition supplies an integral trace in K. Each embedding of h is the sum of squared coordinate moduli, so the trace equals the real squared norm. A real quadratic integer in this imaginary field lies in ℤ.
+- 339–360. Subtract two such vectors, preserving finite integrality. Distinctness forces positive archimedean norm since vanishing at even one infinite place would force the vector to vanish. Its positive integral square gives distance ≥1.
+- 361–368. Complete the square with (π−1/4)t²+(t/2−aD)² and divide by positive a. Exponentiating dominates the Gaussian by exp(aD²)exp(t)^(−D).
+- 369–380. For natural δ≤2M use √d≤d and nonnegative terms after expansion to dominate √d(δ+1)²+3δ by 2(2d+6)(M+1)².
+- 381–395. Move the space by g. Restrict rational vectors to integral finite support and set D equal to real Euclidean dimension plus one. The target estimate is uniform in g and evaluation point y.
+- 396–404. The support is one-separated. The packing lemma applied to exp of the distance, with exponent D strictly exceeding dimension, gives summability and sum ≤3^dim exp(dim).
+- 405–418. Take f=ϱ(y)ω(g)vac. Translation changes a matrix coefficient by a unit phase. Its norm is the moved vacuum function, bounded by the completed-square majorant on the support and zero elsewhere.
+- 419–425. The matrix coefficient sum equals θ(f) times its conjugate. Extend the majorant by zero, apply the sum norm bound and use 3≤exp(2), giving squared norm ≤exp(√dD²+3dim).
+- 426–435. Complex dimension is place count times rank, and totient bounds give real dimension ≤2q₁·rank. Identify θ(f) with the required value and use the squared exponent comparison to take the square root.
+- 436–453. For standard V seek exp(constantBound·(q₁·rank+1)²) for every value after conjugating a finite translation of a finite Weil move of the integral vacuum.
+- 454–466. Use empty R in the Schrödinger law. Semilinearity expresses L(intVacuum) as a=σ(vacuumScale^rank)c times a unit vacuum moved by a scalar finite point.
+- 467–474. Multiplication by b is surjective, so conjugated vacuum evaluation bounds apply at every finite vector. The inner-product bound and unitary vacuum norm turn the value bound into ‖a‖≤exp(Cq₁²)^rank.
+- 475–490. Bound rank·q₁² by (q₁·rank+1)². Commute L past translations and Weil action. Unit multiplier and Heisenberg phases leave ‖a‖ times a moved vacuum value at a shifted point. Add both exponent costs inside constantBound.
+- 491–506. Change from pointwise estimates to jets, pairing Q(∂) at zero with the theta Taylor series in Fock coordinates.
+- 507–526. Exchange row and column sums for diagramWeight. A height k below the larger cutoff contributes k times its multiplicity whenever k≤the first rank. Otherwise FitsRanks forces multiplicity zero. Thus the sum counts boxes.
+- 527–538. HasConjugateGrowth bounds ‖σ(Q(z))‖ by A exp(w+LR) under a quadratic constraint on conjugated coordinates. Its homogeneous interpretation via σz=√T y requires positive T and the specified homogeneity.
+- 539–559. Normalize Lebesgue measure by π per complex coordinate. The Gaussian of exponent −|y|²/a integrates to a^dimension for positive a. The positive integral ensures integrability and yields the corresponding norm bound by domination.
+- 560–565. The star dot product is the sum of squared coordinate norms, giving realVac modulus exp(−|y|²/2).
+- 566–578. Absorb a scale factor c into Q by substituting cX. Monomial expansion verifies the composition of polynomial substitutions, then the theta expression for jets gives the equality at scale a.
+- 579–593. Under conjugacy of jets, express the conjugated pairing by an integral involving F′ at realVec y, realVac and the mapped polynomial with forward-permuted places at t star(y).
+- 594–608. The inverse rename on series cancels the forward rename on the polynomial in the jet pairing. Apply map_jet before converting the resulting jet to an integral. Expansion uses all-positive signs to identify the holomorphic coordinates.
+- 609–622. For one translated finite move of intVacuum, assume polynomial growth and ‖σc‖²/Ω≤T. The desired bound keeps a factor (2L+2)^dimension in addition to the vacuum and growth constants.
+- 623–636. Verify finite-part membership and obtain the semilinear conjugation Λ. Absorb c into the polynomial and conjugate and rename it. Write M for the vacuum exponent.
+- 637–647. Use z=c·σ⁻¹((t star(y))∘e), where e permutes places. The transformed evaluation equals σ(Q(z)). The conjugated squared sum is ‖σc‖²|y|²/Ω by the scale norm and permutation, giving the growth hypothesis at R=|y|²/(2L+2).
+- 648–662. Multiply the growth, Gaussian and conjugated vacuum bounds. The exponent LR−|y|²/2 equals −R. The earlier integral formula and Gaussian estimate give A exp(M+w)(2L+2)^dimension.
+- 663–671. A vacuum combination has a single finitely supported expansion in finHeisenbergOp translates and coefficient norm sum ≤B for every complex automorphism. The operator includes a semicharacter phase.
+- 672–691. Retain the expansion and conjugate bound from admissibility with its size flag True, dropping support and denominator conditions. A singleton coefficient one gives B=1 for a single translate.
+- 692–710. Define jetSizeBound by multiplying B by the exponential of the vacuum cost, dimension times log(2L+2), and w. Since 2L+2>0 its equivalent product form recovers the Gaussian factor.
+- 711–721. Character weight laws give norm one for K-conjugates of the paired determinant character at finite points, including the inverse factor.
+- 722–743. For standard Hom and an arbitrary vacuum combination, seek a conjugate jet bound jetSizeBound·A for every complex automorphism, fixed finite pair g,h, and Q satisfying the growth condition.
+- 744–754. Replace σ in norm estimates by σ′ fixing K with the same norms on all complex numbers. This carries both the scale condition and HasConjugateGrowth. Expand f and fix the single-translate constant C.
+- 755–769. Move the dual-pair operator past the finite Heisenberg operator. The resulting translate is by kx for the induced finite matrix k. Its scalar is the paired character times a finite-order root, both of σ′-norm one. Apply the single-translate bound.
+- 770–778. Use linearity and σ on the finite expansion, sum the ordinary triangle bounds and apply the coefficient sum bound at σ. The product BC is exactly jetSizeBound.
+- 779–796. For L>0 put S=∑ρ and shift u to v=u+1/L. Since exp(1/L)≥1+1/L, the constraint S≤exp(u)(2L+2)R implies S/exp(v)≤2LR.
+- 797–807. Bound each ρ^l by exp(log(l!)+lv+ρ/exp(v)). Combine exponents, apply the S estimate and take the square root, giving half the sum of l/L+log(l!)+lu plus LR.
+- 808–819. Define schurGrowthExponent by this half sum over all places and the first |n| rows, using lengths counting columns strictly above the row index and below |n′|.
+- 820–838. For a lift weight and a conjugated dual covector bounded by the Weyl norm, target growth of schurCoeffPoly with T=exp u and A the conjugated input norm. Extract FitsRanks and arrange z into matrices.
+- 839–846. The Schur operator estimate supplies nonnegative row quantities ρ with total bounded by the input squared sum. The squared output norm is bounded by ∏ρ^l times the squared input norm.
+- 847–855. Schur matrices commute with coefficient mapping under FitsRanks. Apply the dual covector estimate to the evaluation, then the operator estimate and square-root product bound using positive L.
+- 856–876. For the moved vacuum combination, the desired matrix estimate uses the conjugated Weyl norms and w evaluated at log(‖σc‖²/Ω). The lift-weight hypotheses include the rank gap restriction and determinant exponent relation.
+- 877–896. Duality reduces the output norm to pairings with bounded covectors. The dot product is the jet of schurCoeffPoly. Use le_exp_log for the scale condition, so even a zero scale needs no log cancellation, and apply the scalar jet and Schur growth estimates.
+
+## New/UpperBound/Kernels/ThetaLiftGauge.lean | 1–562
+
+- 1–46. Import kernel laws, vacuum divisibility and jet estimates. The local gauge of a vector is the supremum norm after applying the inverse point to its p-adic image. Standard data use translations whose coordinates become integral after multiplication by δ.
+- 47–68. Set up a kernel on an arbitrary complex module. Additivity of ιₚ and of matrix action allows the ultrametric norm inequality to pass to the gauge at a fixed point.
+- 69–81. Define raises d d′ c by testing all g,h,ξ at shifted points gd,hd′. Replacing c by max(c,0) in the inequality includes zero even for negative c. The maximum bound proves closure under addition.
+- 82–101. Linearity in the datum scales the output gauge by ‖ιₚz‖. Distribute this nonnegative factor into max(B,0). Thus ‖ιₚz‖B≤B′ suffices for the scaled datum at bound B′.
+- 102–116. Translating the datum by (g₀,h₀) and the base points by left multiplication is equivalent to the original raises condition. Reindex tests by right multiplication and its inverse using the representation law.
+- 117–138. Define a diagonal row weight as a product over places of determinant norms to integer exponents and norms indexed by all boxes of the filling. It is nonnegative and equals one at the identity.
+- 139–157. For standard data on the definite Hom space, assume both character weight laws and finite points integral invertible above p. Seek invariance under the twisted finite pair action at the same δ.
+- 158–171. Determinant characters are local units so their product acts through embValRing. The finite onHom matrix is integral above p by the level conditions. Use standard-data stability under its Weil action and close under scalar multiplication.
+- 172–185. For the translated datum with target point xdy require integral outer points and diagonal d after each extended weight embedding. A weighted entry bound is intended to control the gauge for all test points.
+- 186–203. The hypothesis quantifies over every standard datum f and every pair of Weyl indices. The weight uses the target row and exponent ea. The conclusion places the translate of the specified Ψ in raises 1 1 B for the lift kernel at level K.
+- 204–218. Weak approximation chooses γ,ε with g₀=γg and g₁=εg′xd integral and dg₁d⁻¹ also integral. Thus Ψ′=ω(g₀,g₁y)Ψ remains standard. Transform the source vector to η by γ.
+- 219–229. Form A from the mapped jet matrix by multiplying each row by its box products and the common determinant factor. Entry norms are exactly the diagonal weights times mapped entry norms, bounded by max(B,0).
+- 230–244. Rational equivariance changes the target gauge point to εg′. Right multiplication by the integral quotient x/(dg₁d⁻¹) gives d⁻¹. Inverting this point in the gauge gives the matrix A. The supremum bound has no dimension loss. Undo γ via integral g₀ at the source.
+- 245–259. An alternative test uses jets against products of minors. A column selects its filled rows and the first h columns after multiplication by an integral auxiliary matrix. The target row weight stays fixed.
+- 260–277. Keep the same translation and diagonal hypotheses. Require the minor estimate after mapping the series to ℂ_p, uniformly over standard f, target fillings and all valuation-ring auxiliary entries.
+- 278–287. For each matrix entry FitsRanks supplies some w whose minor jet dominates it. Mapping Schur jets commutes with coefficient transport. Multiply the inequality by the nonnegative diagonal weight and invoke the previous entrywise criterion.
+- 288–306. For nonzero δ and scale c·jetScale the proposed gauge factor is (‖ιₚc‖/‖ιₚ(star δ·P.d)‖)^L with L counting boxes below the target rank. The scalar c need not be integral here.
+- 307–326. Use x=d=y=1 and weight one. Construct each Schur entry over embValRing, identify its image over ℂ and descend homogeneity of degree L by injectivity. The standard jet divisibility estimate gives the required power.
+- 327–345. For nonsplit p, integral c and δ=1 take the sharper factor p raised to minus predictedDivisibility plus fN³(1+log_p(max(L,1))), where N is target rank. The maximum handles zero boxes.
+- 346–355. Specialize the minor criterion to identity points. Its weighted bound becomes the imported nonsplit minor-product estimate for all standard f and w.
+- 356–370. If d·f is standard at natural level N≠0 and c is integral, require d(N·P.d)^L∣M to show that M·f has gauge factor at most one. No nonsplitting assumption is used.
+- 371–383. Factor M=d(N·P.d)^Lq and apply scalar closure to d·f. The power clears the denominator from the standard estimate, leaving the bounds on ‖ιₚc‖ and the natural quotient norm ≤1.
+- 384–400. For a CM field the integer-ring rank equals twice the infinite-place count f. Thus the norm of the ideal generated by the natural k is k^(2f).
+- 401–411. If positive k belongs to the modulus ideal then the ideal divides (k). Its norm, the residue cardinality, divides k^(2f) and hence is at most that positive number.
+- 412–429. For arbitrary space and residue function integral away from q, assume Nq lies in the modulus and l∤q. Target standard data at l for the lifted Schrödinger action on intVacuum after clearing N^(2f|n|).
+- 430–439. Fourier inversion gives an admissible expansion on translations made integral away from q by the conjugated natural N. Its denominator is the principal ideal norm to power |n|. The size flag is False, so no archimedean bound is needed.
+- 440–447. Every place above l excludes q by coprimality. Each supported translate is therefore in the standard span. Rewrite the integer multiplier by the ideal norm identity and apply admissible denominator clearing.
+- 448–458. Identify the vacuumScale^|n′×n| multiple of vacuumDatum with the Schrödinger operator for the lifted residue function composed with vecToMatrix, acting on intVacuum.
+- 459–474. Apply the preceding standard-data result to the matrix index type. Commuting qN and converting l coprime to q into l∤q give the denominator N^(2f|n′×n|).
+- 475–490. Given a uniform bound B on sums of conjugate absolute values over residue vectors, target an admissible expansion with unrestricted support, zero arithmetic parameters and size flag True. Only the vacuum normalization appears.
+- 491–506. Set q=0 so integralAway is vacuous since no prime is coprime to zero. The projection fixes intVacuum. Apply the Schrödinger Fourier expansion with the sum bound and zero ideal generator.
+- 507–509. Enlarge support to all translations by replacing each term with a singleton combination of size one. The old denominator divides zero, justifying the chosen new parameter.
+- 510–527. A uniform pointwise bound M for every conjugated value gives a sum bound equal to M times the residue matrix count by summing constants. Apply the size-only admissibility result.
+- 528–540. Forget the extra admissibility conditions to obtain IsVacuumCombination with that same total coefficient bound, suitable for the archimedean jet theorem.
+- 541–553. For the indicator at one matrix y₀ target admissibility of size one, independent of the residue cardinality. Use the sum hypothesis directly.
+- 554–562. Only matrixToVec y₀ survives since vecToMatrix has a two-sided inverse. The sole surviving term is the norm of σ(1), giving exactly one.
+

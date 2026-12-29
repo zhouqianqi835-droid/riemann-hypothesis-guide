@@ -1,0 +1,1029 @@
+{
+  "overview": [
+    [
+      "Can a linear map count points?",
+      "Count repeated classes",
+      "\\phi(2A+B)=3",
+      "A repeated class still occurs twice in the sum.",
+      "Does independence require every point to have its own vector?",
+      "No. The theorem indexes by distinct original classes. A repeated term adds another copy of its coefficient.",
+      [
+        504,
+        520,
+        519
+      ],
+      [
+        653
+      ]
+    ],
+    [
+      "How can a map isolate one class?",
+      "Isolate a class",
+      "Y\\xleftarrow{\\,j\\,}O\\xrightarrow{\\pi}\\mathbb P^d",
+      "The two maps have different jobs. One removes competitors and one detects survival.",
+      "Would it suffice to keep the chosen point in O?",
+      "No. The needed statement concerns the pullback of its class. A class can vanish upon restriction.",
+      [
+        520
+      ],
+      [
+        654
+      ]
+    ],
+    [
+      "Which points are allowed to stand in for z₀?",
+      "Follow the same equations",
+      "F(cv)=c^{\\deg F}F(v)",
+      "Homogeneous equations survive a common rescaling.",
+      "Can one equation certify membership on any cone?",
+      "Only if it suffices to imply all the required equations. Lean quantifies over every homogeneous relation at g.",
+      [
+        517,
+        520
+      ],
+      [
+        655
+      ]
+    ],
+    [
+      "How do fewer coordinates keep a finite amount of ambiguity?",
+      "Keep a finite projection",
+      "[X:Y:Z]\\longmapsto[X:Z]",
+      "A monic equation controls the missing coordinate.",
+      "Why insist the forms have no common nonzero zero on the cone?",
+      "Otherwise some projective point would be sent to an all-zero list, which represents no point.",
+      [
+        517
+      ],
+      [
+        656
+      ]
+    ],
+    [
+      "Why choose the target after choosing a chart?",
+      "Choose one good fibre",
+      "d\\pi(v)=0\\Rightarrow v=0",
+      "All branches over the chosen target must pass the test.",
+      "Must the projection be étale everywhere?",
+      "The test uses a chart containing the relevant fibre over one chosen Q.",
+      [
+        520
+      ],
+      [
+        657
+      ]
+    ],
+    [
+      "Why sum over all choices of a lift?",
+      "Sum over lifts",
+      "\\nu^*\\alpha^*=|G|\\,l^*",
+      "The sum loses the ordering and retains a nonzero multiple.",
+      "Where could this fail with other coefficients?",
+      "If the coefficient characteristic divides the multiplier, the composite could be zero even for a nonzero input.",
+      [
+        517,
+        512,
+        518
+      ],
+      [
+        658
+      ]
+    ],
+    [
+      "What does dense mean in this calculation?",
+      "Test every base change",
+      "H^q(Y,F)\\simeq H^q(U,F)",
+      "The definition asks for a comparison after pulling back to each represented test.",
+      "Is a large collection of ordinary points enough?",
+      "The condition uses every test object, the coefficient functor and all degrees.",
+      [
+        505,
+        506
+      ],
+      [
+        659
+      ]
+    ],
+    [
+      "When can a class be seen at one stage?",
+      "Find a common stage",
+      "i,j\\le k",
+      "Representatives can be compared after moving both to a later test.",
+      "Is a single finite stage claimed to work for every class?",
+      "The stage may depend on the class or on the equality being tested.",
+      [
+        507
+      ],
+      [
+        660
+      ]
+    ],
+    [
+      "What is being quotiented out?",
+      "Forget the list order",
+      "\\sum_i[f_i(w)]=\\sum_i[f_i(w')]",
+      "The quotient keeps the multiset, including repeated lifts.",
+      "Why keep multiplicities?",
+      "Each list entry projects to one copy of the base point. Removing duplicates can change that count.",
+      [
+        512,
+        518
+      ],
+      [
+        661
+      ]
+    ],
+    [
+      "How does a test remember a derivative?",
+      "Retain first order",
+      "(a+\\varepsilon u)^2=a^2+2a\\varepsilon u",
+      "Multiplication discards products of two directions.",
+      "Why use a different basis vector for each coordinate?",
+      "Independent vectors allow an arbitrary assignment of first-order corrections by a linear map.",
+      [
+        509
+      ],
+      [
+        662
+      ]
+    ],
+    [
+      "What forces every lower degree to vanish?",
+      "Eliminate lower degrees",
+      "q<d\\Rightarrow H^q_{\\Delta}=0",
+      "Support kills each class by some power of an injective operator.",
+      "Why is the bound strict?",
+      "The induction on the shortened sequence needs a lower-degree vanishing result. It gives no corresponding conclusion at degree d.",
+      [
+        510,
+        512
+      ],
+      [
+        663
+      ]
+    ],
+    [
+      "How do two classes multiply?",
+      "Combine the equations",
+      "H^a\\times H^b\\longrightarrow H^{b+a}",
+      "The two chains are spliced before the coefficients are paired.",
+      "Is changing the order always harmless?",
+      "The degree sum is unchanged. Interchanging graded factors can introduce signs, so the proof keeps its chosen order.",
+      [
+        508,
+        519
+      ],
+      [
+        664
+      ]
+    ],
+    [
+      "What would a basis on the projective line buy us?",
+      "Ask for uniqueness",
+      "(a,b)\\longmapsto a+b\\eta",
+      "The second column cannot kill an input if the whole map is injective.",
+      "Does this already prove that the line class works?",
+      "This is a test for a proposed family. It does not establish the required bijection by itself.",
+      [
+        511,
+        514
+      ],
+      [
+        665
+      ]
+    ],
+    [
+      "How can one degree-two class work for torsion coefficients?",
+      "Choose exact representatives",
+      "\\ell M=0",
+      "A special representative avoids an invalid use of flatness.",
+      "Does invertibility of ℓ in the test ring preclude ℓ-torsion here?",
+      "The test ring and the coefficient abelian group play different roles. The conditions are imposed on different objects.",
+      [
+        513
+      ],
+      [
+        666
+      ]
+    ],
+    [
+      "Why do units and roots produce degree two?",
+      "Compose two extensions",
+      "1+1=2",
+      "Representative changes give one extension and the roots give another.",
+      "Can the roots be picked independently?",
+      "No. A single homomorphism enforces all power compatibilities at once.",
+      [
+        514
+      ],
+      [
+        667
+      ]
+    ],
+    [
+      "Why is one extra point needed when two discs overlap?",
+      "Recover a missing constant",
+      "w=T^{-1}+c+2T",
+      "The extra point fixes the common constant that the difference loses.",
+      "Which side gets the constant term of the difference?",
+      "It goes to the second disc with a minus sign. The shared normalization is then added to both.",
+      [
+        515
+      ],
+      [
+        668
+      ]
+    ],
+    [
+      "What does Toda cancellation actually cancel?",
+      "Read the cancellation rule",
+      "j^*(\\eta m)=0\\Rightarrow\\epsilon^*m=0",
+      "Choosing zero as an auxiliary input isolates one pullback.",
+      "Is ε always the identity?",
+      "No. Each application must show what pulling back along ε does to its chosen m.",
+      [
+        515,
+        516
+      ],
+      [
+        669
+      ]
+    ],
+    [
+      "How does the tilted line split into two parts?",
+      "Recover two coordinates",
+      "x=a+b\\eta,\\quad a=e^*x",
+      "Evaluation recovers a. Injectivity and exactness recover b.",
+      "Why does proving injectivity alone fall short of the formula?",
+      "One must also show that every class vanishing at the base point lies in the image.",
+      [
+        516,
+        514
+      ],
+      [
+        670
+      ]
+    ],
+    [
+      "Where does the symbol dT/T go?",
+      "Lift the units",
+      "(1-\\mu s)^{-1}=1+\\mu s",
+      "Two first-order corrections multiply by adding their errors.",
+      "Why can the correction be read additively?",
+      "The cross term has a factor μ² and vanishes.",
+      [
+        519
+      ],
+      [
+        671
+      ]
+    ],
+    [
+      "Why can the point on the line detect a nonzero input?",
+      "Reverse the twist",
+      "(1-\\mu)(1+\\mu)=1",
+      "The selected value is now the unit for multiplication.",
+      "Would an arbitrary nonzero η suffice?",
+      "A nonzero class could still kill a nonzero input. This calculation supplies the stronger product test.",
+      [
+        519
+      ],
+      [
+        672
+      ]
+    ],
+    [
+      "What weight can a point have?",
+      "Discard other weights",
+      "h\\ne d\\Rightarrow\\lambda_h([z])=0",
+      "The same scaled class must obey both power laws.",
+      "Does the equality h=d prove the image survives?",
+      "No. In that case the scalar multiplier is zero and the equation gives no information.",
+      [
+        519,
+        503
+      ],
+      [
+        673
+      ]
+    ],
+    [
+      "Can a fibre be designed to split into coordinate points?",
+      "Design a reduced fibre",
+      "(b-ia)v_i=0",
+      "One unit entry fixes the slope and eliminates every other entry.",
+      "Why use a local ring in the calculation?",
+      "Some entry of a unimodular vector is a unit there. Over an arbitrary ring different entries may generate the unit ideal together.",
+      [
+        518,
+        519
+      ],
+      [
+        674
+      ]
+    ],
+    [
+      "Why does survival pass to the next dimension?",
+      "Pass up one dimension",
+      "\\binom{d+1}{d}=d+1",
+      "The surviving summand has two nonzero integer factors.",
+      "Does every pullback reflect vanishing?",
+      "Only the forward implication from zero to zero is automatic. The base case uses a section to go the other way.",
+      [
+        519
+      ],
+      [
+        675
+      ]
+    ],
+    [
+      "How does the chosen class survive restriction?",
+      "Keep the target alive",
+      "\\lambda(j^*[z_0])\\ne0",
+      "The nonzero reference class rules out vanishing of every summand.",
+      "What if the fibre were empty?",
+      "Then the same sum would be zero, contradicting injectivity and the reference nonvanishing.",
+      [
+        520
+      ],
+      [
+        676
+      ]
+    ],
+    [
+      "Which quantifier makes separation enough?",
+      "Test one finite relation",
+      "\\lambda(C_0)\\notin\\operatorname{span}(\\lambda(T))",
+      "Choose the separating map after the relation is proposed.",
+      "Why combine repeated classes before choosing a target?",
+      "A competitor equal to the target could never be killed by a map that preserves the target. Combine its coefficient first.",
+      [
+        520
+      ],
+      [
+        677
+      ]
+    ],
+    [
+      "Why is every point worth one in Woods Hole?",
+      "Evaluate the point sum",
+      "\\phi(3A-A+bB)=2+b",
+      "Even when two terms share a class, their coefficients both contribute.",
+      "Does extending the functional require choosing its other values canonically?",
+      "No. On the point span every extension agrees. The global vanishing argument allows any such linear functional.",
+      [
+        520,
+        504
+      ],
+      [
+        678
+      ]
+    ]
+  ],
+  "links": {
+    "573": [
+      [
+        "Find the functional in Woods Hole",
+        504,
+        236,
+        248
+      ],
+      [
+        "Read the range of the point class map",
+        520,
+        625,
+        646
+      ],
+      [
+        "Check what happens on projective space",
+        519,
+        742,
+        777
+      ]
+    ],
+    "574": [
+      [
+        "Compare an empty fibre with a detecting fibre",
+        520,
+        479,
+        513
+      ],
+      [
+        "Specify the separating map",
+        520,
+        528,
+        560
+      ],
+      [
+        "See how a relation is tested",
+        520,
+        633,
+        646
+      ]
+    ],
+    "575": [
+      [
+        "Read the homogeneous test",
+        517,
+        66,
+        103
+      ],
+      [
+        "Put the chosen point on the cone",
+        520,
+        57,
+        87
+      ],
+      [
+        "Find the common function value",
+        517,
+        750,
+        787
+      ],
+      [
+        "Pass to equality of classes",
+        520,
+        333,
+        355
+      ]
+    ],
+    "576": [
+      [
+        "Separate independence from integrality",
+        517,
+        146,
+        155
+      ],
+      [
+        "Check elimination and integrality",
+        517,
+        208,
+        244
+      ],
+      [
+        "Shorten the list of forms",
+        517,
+        291,
+        327
+      ]
+    ],
+    "577": [
+      [
+        "Place a fibre inside an open set",
+        520,
+        182,
+        206
+      ],
+      [
+        "Read the chart requirements",
+        520,
+        237,
+        279
+      ],
+      [
+        "Compare bases of differentials",
+        520,
+        303,
+        324
+      ],
+      [
+        "Trim the graph",
+        520,
+        546,
+        570
+      ],
+      [
+        "Rule out moving points",
+        520,
+        580,
+        598
+      ]
+    ],
+    "578": [
+      [
+        "Inspect the Galois data",
+        517,
+        428,
+        456
+      ],
+      [
+        "Build a transfer from permuted lists",
+        512,
+        225,
+        266
+      ],
+      [
+        "Cancel a positive integer",
+        518,
+        525,
+        547
+      ],
+      [
+        "Apply this to the projection",
+        518,
+        563,
+        626
+      ]
+    ],
+    "579": [
+      [
+        "Read the fibre criterion",
+        505,
+        761,
+        783
+      ],
+      [
+        "Pass from density to equivalence",
+        506,
+        94,
+        105
+      ],
+      [
+        "Inspect an idempotent partition",
+        506,
+        396,
+        414
+      ]
+    ],
+    "580": [
+      [
+        "Define the comparison",
+        507,
+        78,
+        113
+      ],
+      [
+        "Check test rings",
+        507,
+        400,
+        424
+      ],
+      [
+        "Construct compatible tests",
+        507,
+        552,
+        575
+      ],
+      [
+        "Read the conditions on the base",
+        507,
+        838,
+        865
+      ]
+    ],
+    "581": [
+      [
+        "Form relative chains",
+        512,
+        55,
+        78
+      ],
+      [
+        "Read local vanishing",
+        512,
+        143,
+        172
+      ],
+      [
+        "Inspect both density hypotheses",
+        512,
+        225,
+        274
+      ],
+      [
+        "See where transfer is used",
+        518,
+        592,
+        626
+      ]
+    ],
+    "582": [
+      [
+        "Read the algebra and coefficients",
+        509,
+        119,
+        158
+      ],
+      [
+        "Scale the directions",
+        509,
+        241,
+        268
+      ],
+      [
+        "Construct a universal point",
+        509,
+        329,
+        365
+      ]
+    ],
+    "583": [
+      [
+        "Follow the induction",
+        510,
+        67,
+        86
+      ],
+      [
+        "Apply it to support conditions",
+        510,
+        158,
+        183
+      ],
+      [
+        "Change the variables",
+        510,
+        295,
+        322
+      ],
+      [
+        "Glue matching classes",
+        512,
+        459,
+        474
+      ]
+    ],
+    "584": [
+      [
+        "Read total degree and composition",
+        508,
+        114,
+        147
+      ],
+      [
+        "Follow the two tensor operations",
+        508,
+        420,
+        449
+      ],
+      [
+        "Compare products across tests",
+        508,
+        533,
+        555
+      ],
+      [
+        "See the product of point classes",
+        519,
+        855,
+        864
+      ]
+    ],
+    "585": [
+      [
+        "Define the basis property",
+        511,
+        51,
+        68
+      ],
+      [
+        "Truncate by total degree",
+        511,
+        123,
+        157
+      ],
+      [
+        "Reduce to represented tests",
+        511,
+        299,
+        319
+      ],
+      [
+        "Read the two proposed degrees",
+        514,
+        1044,
+        1065
+      ]
+    ],
+    "586": [
+      [
+        "Read the compatibility requirements",
+        513,
+        113,
+        151
+      ],
+      [
+        "Move to tests with a point",
+        513,
+        447,
+        464
+      ],
+      [
+        "Separate tests and coefficients",
+        513,
+        479,
+        522
+      ],
+      [
+        "Inspect the stronger assumptions",
+        513,
+        541,
+        554
+      ]
+    ],
+    "587": [
+      [
+        "Find the kernel of evaluation",
+        514,
+        75,
+        108
+      ],
+      [
+        "Check the generator comparison",
+        514,
+        211,
+        235
+      ],
+      [
+        "Track the unit of a row",
+        514,
+        614,
+        648
+      ],
+      [
+        "Read the cocycle",
+        514,
+        699,
+        709
+      ],
+      [
+        "Compose the two classes",
+        514,
+        750,
+        766
+      ]
+    ],
+    "588": [
+      [
+        "See the two discs and gluing",
+        515,
+        65,
+        112
+      ],
+      [
+        "Invert the difference map",
+        515,
+        263,
+        305
+      ],
+      [
+        "Read the cohomological conclusions",
+        515,
+        408,
+        462
+      ]
+    ],
+    "589": [
+      [
+        "Commute the twists with gluing",
+        515,
+        156,
+        181
+      ],
+      [
+        "Read the exact implication",
+        516,
+        441,
+        458
+      ],
+      [
+        "Construct the auxiliary class",
+        516,
+        504,
+        536
+      ]
+    ],
+    "590": [
+      [
+        "Separate the field-test criterion",
+        516,
+        117,
+        147
+      ],
+      [
+        "Locate proper base change",
+        516,
+        362,
+        380
+      ],
+      [
+        "Identify the chosen base point",
+        514,
+        692,
+        696
+      ],
+      [
+        "Find the split sequence",
+        516,
+        674,
+        711
+      ],
+      [
+        "Recover the original class",
+        516,
+        770,
+        806
+      ],
+      [
+        "Read the tilted conclusion",
+        516,
+        1041,
+        1053
+      ]
+    ],
+    "591": [
+      [
+        "Read the extension of units",
+        519,
+        83,
+        117
+      ],
+      [
+        "Follow the relative boundary",
+        519,
+        204,
+        229
+      ],
+      [
+        "Identify the supported class",
+        519,
+        316,
+        352
+      ]
+    ],
+    "592": [
+      [
+        "Find the multiplicative coordinate",
+        519,
+        411,
+        426
+      ],
+      [
+        "Use the unit to recover x",
+        519,
+        593,
+        626
+      ],
+      [
+        "See the two conclusions",
+        519,
+        648,
+        668
+      ],
+      [
+        "Check the twist and the unit",
+        519,
+        694,
+        726
+      ]
+    ],
+    "593": [
+      [
+        "Compare with a constant map",
+        519,
+        789,
+        811
+      ],
+      [
+        "Use one and two",
+        519,
+        812,
+        824
+      ],
+      [
+        "Check the local formula without tangent polynomials",
+        503,
+        690,
+        705
+      ]
+    ],
+    "594": [
+      [
+        "Use a unit coordinate",
+        518,
+        147,
+        202
+      ],
+      [
+        "Build the projective map",
+        518,
+        252,
+        289
+      ],
+      [
+        "Prove all point classes agree",
+        519,
+        742,
+        785
+      ],
+      [
+        "Sum the fibre",
+        519,
+        831,
+        865
+      ]
+    ],
+    "595": [
+      [
+        "Identify the surviving coefficient",
+        519,
+        871,
+        897
+      ],
+      [
+        "Return to tests and cancel η",
+        519,
+        898,
+        919
+      ],
+      [
+        "Read the induction and base case",
+        519,
+        920,
+        952
+      ]
+    ],
+    "596": [
+      [
+        "Pull back along the injective map",
+        520,
+        450,
+        490
+      ],
+      [
+        "Derive the contradiction on tests",
+        520,
+        491,
+        513
+      ],
+      [
+        "Keep the target and kill competitors",
+        520,
+        593,
+        624
+      ]
+    ],
+    "597": [
+      [
+        "Check the quantifier order",
+        520,
+        528,
+        540
+      ],
+      [
+        "Translate exclusion from a span into a contradiction",
+        520,
+        629,
+        646
+      ]
+    ],
+    "598": [
+      [
+        "Read the independence conclusion",
+        520,
+        625,
+        646
+      ],
+      [
+        "Distinguish the two functionals",
+        504,
+        239,
+        251
+      ],
+      [
+        "Apply them to the local sum",
+        504,
+        280,
+        294
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ]
+}

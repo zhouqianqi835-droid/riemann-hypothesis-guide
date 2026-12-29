@@ -1,0 +1,50 @@
+{
+  "A": [
+    [
+      "Nonzero mixed determinant and invertible adelic changes justify the index hypothesis and its square for x≥0.",
+      "Nonzero mixed determinant and invertible adelic changes give the unit premise of the assumed index bound. Apply it and square using x≥0."
+    ],
+    [
+      "These columns are the actual moved products when Z is the frame Gram.",
+      "For the actual frame Gram Z, the selected columns of Z give the moved products before normalization."
+    ],
+    [
+      "the square of the affine first-column expression, a measurable function.",
+      "the Gram of the affine matrix L₁ᴴA+c from the first i columns, giving a measurable function."
+    ],
+    [
+      "The possible pulled-back frame differences form an image of tuples of isotropic combinations.",
+      "The possible pulled-back frame differences lie in the image V of tuples of isotropic combinations."
+    ]
+  ],
+  "B": [
+    [
+      "HasIntegralLifts requires integral combinations in class coordinates, allowing rational auxiliary columns.",
+      "HasIntegralLifts allows arbitrary adelic w on rational columns t orthogonal to the isotropic pair. It requires classCoord c·t_f·w integral and (linkMatrix γ·t)_f·w equal to the prescribed matrix."
+    ],
+    [
+      "schurWeight includes the destination box at γ⁻¹y",
+      "schurWeight includes the source class cutoff restricted to the box at γ⁻¹y"
+    ],
+    [
+      "Schur weights use the destination boxed cutoff",
+      "Schur weights use the right class c′ boxed cutoff"
+    ],
+    [
+      "Nonzero weights force the destination boxed",
+      "Nonzero weights force the source point p⁻¹y into the box"
+    ],
+    [
+      "Common residue and the destination cut bound",
+      "Common residue and the cut bound at p⁻¹y"
+    ],
+    [
+      "The k rows of QD lie in the larger M-scaled row lattice.",
+      "The k conjugated rows (QD)ᴴ.col i lie in the larger M-scaled lattice of conjugated rows."
+    ],
+    [
+      "For termsOver the leading minor is an algebraic integer and nonzero, hence the product P of its local moduli is ≥ 1. Its normalized square root is P/N^((j−ϱ)f).",
+      "termsOver gives integrality of the leading minor and rank gives nonvanishing. The product P of its local moduli is ≥ 1. At top √minorNorm = P/N^f, so that lower bound applies only before normalization."
+    ]
+  ]
+}

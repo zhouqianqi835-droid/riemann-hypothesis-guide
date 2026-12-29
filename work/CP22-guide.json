@@ -1,0 +1,682 @@
+{
+  "overview": [
+    [
+      "How can one polynomial stand in for so many?",
+      "The local problem",
+      "z=pv_\\Phi,\\quad pv_P=\\pi'(\\alpha_P^\\vee)z",
+      "Recover the filtered part of every polynomial from one recording.",
+      "Why check that z survives separately?",
+      "All the recovery equations could hold vacuously if the filter sent everything to zero.",
+      [
+        203,
+        212
+      ],
+      [
+        227
+      ]
+    ],
+    [
+      "A polynomial you can integrate",
+      "Gaussian vectors",
+      "\\langle X^a,X^b\\rangle=\\delta_{ab}a!",
+      "Multiplication across the pairing becomes differentiation.",
+      "Where does the factorial come from?",
+      "Moving a copies of X to the right differentiates a times. Only a matching exponent leaves a constant.",
+      [
+        204,
+        207,
+        205
+      ],
+      [
+        228
+      ]
+    ],
+    [
+      "Why a minus sign can create a constant",
+      "Cell operators",
+      "BA-AB=1",
+      "Each reversal on the same cell contributes one copy of the input.",
+      "Why store an extra integer?",
+      "Reversing the column operators costs one correction per row. The stored shift compensates for their sum.",
+      [
+        204,
+        206,
+        207,
+        208,
+        200
+      ],
+      [
+        229
+      ]
+    ],
+    [
+      "Which equal numbers actually match?",
+      "The signed match",
+      "u_r=v_c,\\qquad t_rs_c u_r>|m-n|",
+      "Compare shifted labels, then read the signs.",
+      "Can equal lists still fail?",
+      "Yes. A positive shared entry requires equal signs. A negative one needs opposite signs. The unused entries also have to fill the prescribed block.",
+      [
+        209,
+        206,
+        203
+      ],
+      [
+        230,
+        231
+      ]
+    ],
+    [
+      "Stack the matches into determinants",
+      "Determinant layers",
+      "\\Phi=\\prod_L\\det X_{R_L,C_L}",
+      "Read the same heights from the rows and the columns.",
+      "Why use whole minors?",
+      "A raising motion produces a duplicate row or column in a determinant. That makes the unwanted contribution vanish.",
+      [
+        206,
+        210,
+        212,
+        203
+      ],
+      [
+        232
+      ]
+    ],
+    [
+      "Why prove uniqueness for a weaker test?",
+      "Weaker uniqueness",
+      "P(M)Q=Q(M)P",
+      "The matching matrix detects every admissible nonzero candidate.",
+      "Why allow cancellation?",
+      "The later argument produces zero sums of derivatives. It needs uniqueness already under that weaker test.",
+      [
+        206,
+        210,
+        203
+      ],
+      [
+        233,
+        234
+      ]
+    ],
+    [
+      "Could the filter kill our polynomial?",
+      "Survival",
+      "\\operatorname{Re}\\langle v_\\Phi,pv_\\Phi\\rangle>0",
+      "An overlap with positive real part certifies a surviving vector.",
+      "Is the integral positive term by term?",
+      "The matrix calculation covers a special class of group elements. A separate theorem handles the kernel integral.",
+      [
+        208,
+        212,
+        203
+      ],
+      [
+        235
+      ]
+    ],
+    [
+      "Two ways to compute the same correction",
+      "The Casimir correction",
+      "C_C-C_R=mn(m-n)/4",
+      "The operator difference equals the shift predicted by the labels.",
+      "Which facts see the sign of the rank difference?",
+      "Both the order of the two constants and which side owns the extra block. Swapping sides reverses the correction.",
+      [
+        211
+      ],
+      [
+        236
+      ]
+    ],
+    [
+      "Why the other filter gives the same vector",
+      "The partner test",
+      "f*e'=e'\\ \\Longrightarrow\\ \\pi'(f)z=z",
+      "Rigidity turns reproduction of a kernel into fixation of the filtered vector.",
+      "Does the numerical test suffice?",
+      "The highest weight, growth bound, gap and integrability hypotheses are also used.",
+      [
+        212,
+        203
+      ],
+      [
+        237
+      ]
+    ],
+    [
+      "What would the first missing polynomial look like?",
+      "First missing degree",
+      "Q\\in G,\\qquad Q\\perp Q",
+      "A missing direction would have to be a multiple of the seed.",
+      "Where is finite dimensionality used?",
+      "Bound the degree first. The missing polynomial gives room in a finite dimensional orthogonal complement to choose a highest vector.",
+      [
+        206,
+        212,
+        210
+      ],
+      [
+        238
+      ]
+    ],
+    [
+      "Turn the missing direction argument into an integral",
+      "The inverse image",
+      "G=q^{-1}(\\operatorname{range} S)",
+      "Each polynomial gets its own smooth weight.",
+      "Does q need an inverse?",
+      "No. The notation denotes all inputs whose images land in the specified range. Every input killed by q already qualifies.",
+      [
+        212
+      ],
+      [
+        239
+      ]
+    ],
+    [
+      "Put the places back together",
+      "Return to the lift",
+      "k_P=\\sum_a b_a\\prod_w\\alpha_{a,w}^\\vee",
+      "Multiply across places, then add across monomials.",
+      "What remains fixed when the other data vary?",
+      "Once P is fixed the real convolution weight works for the admissible lift data. Swapping the two actions then gives the forward half edge.",
+      [
+        204,
+        203
+      ],
+      [
+        240,
+        241
+      ]
+    ]
+  ],
+  "links": {
+    "170": [
+      [
+        "Choose at one place",
+        203,
+        289,
+        315
+      ],
+      [
+        "Ask for a half edge",
+        203,
+        624,
+        640
+      ],
+      [
+        "Read the local target",
+        212,
+        723,
+        740
+      ]
+    ],
+    "171": [
+      [
+        "Polynomial coordinates",
+        204,
+        86,
+        100
+      ],
+      [
+        "Keep all coefficients",
+        204,
+        755,
+        781
+      ],
+      [
+        "Move a factor",
+        207,
+        156,
+        190
+      ],
+      [
+        "Control the tails",
+        205,
+        63,
+        88
+      ],
+      [
+        "One approximating sequence",
+        205,
+        341,
+        352
+      ],
+      [
+        "Use it for density",
+        207,
+        201,
+        219
+      ],
+      [
+        "Small translations",
+        205,
+        581,
+        596
+      ]
+    ],
+    "172": [
+      [
+        "Read the operators",
+        204,
+        102,
+        119
+      ],
+      [
+        "Commute in one cell",
+        206,
+        85,
+        101
+      ],
+      [
+        "Account for every row",
+        206,
+        120,
+        144
+      ],
+      [
+        "Differentiate the action",
+        207,
+        378,
+        393
+      ],
+      [
+        "Twist it",
+        208,
+        352,
+        362
+      ],
+      [
+        "Build both actions",
+        208,
+        476,
+        498
+      ],
+      [
+        "Realise the pair",
+        208,
+        592,
+        601
+      ],
+      [
+        "Special holomorphic use",
+        200,
+        123,
+        152
+      ]
+    ],
+    "173": [
+      [
+        "Original block rule",
+        209,
+        40,
+        76
+      ],
+      [
+        "Opposite convention",
+        206,
+        330,
+        336
+      ],
+      [
+        "Both directions",
+        206,
+        418,
+        429
+      ],
+      [
+        "Substitute the shifts",
+        209,
+        199,
+        226
+      ],
+      [
+        "Count the leftovers",
+        209,
+        275,
+        311
+      ],
+      [
+        "Call from Lift",
+        203,
+        289,
+        293
+      ]
+    ],
+    "174": [
+      [
+        "Vacuum correction",
+        206,
+        164,
+        173
+      ],
+      [
+        "Opposite weights",
+        210,
+        145,
+        174
+      ],
+      [
+        "Layer requirements",
+        212,
+        131,
+        145
+      ],
+      [
+        "Why a minor works",
+        212,
+        190,
+        238
+      ],
+      [
+        "Nonzero weight",
+        212,
+        268,
+        291
+      ],
+      [
+        "Make the layers",
+        212,
+        319,
+        355
+      ],
+      [
+        "Use them twice",
+        212,
+        423,
+        442
+      ],
+      [
+        "Earlier staircase",
+        203,
+        148,
+        162
+      ],
+      [
+        "Apply the layer lemma",
+        203,
+        219,
+        228
+      ]
+    ],
+    "175": [
+      [
+        "Compare the tests",
+        206,
+        334,
+        371
+      ],
+      [
+        "Pass to weaker tests",
+        210,
+        375,
+        414
+      ],
+      [
+        "Choose the point",
+        210,
+        417,
+        436
+      ],
+      [
+        "Lowest Taylor degree",
+        210,
+        460,
+        488
+      ],
+      [
+        "Exclude vanishing",
+        210,
+        572,
+        616
+      ],
+      [
+        "Cancel two values",
+        210,
+        618,
+        638
+      ],
+      [
+        "Multiply scalars",
+        203,
+        326,
+        335
+      ]
+    ],
+    "176": [
+      [
+        "Harmonic coefficient",
+        208,
+        260,
+        277
+      ],
+      [
+        "Positive matrices",
+        208,
+        431,
+        464
+      ],
+      [
+        "Integrate via positivity",
+        212,
+        659,
+        668
+      ],
+      [
+        "Use only nonvanishing",
+        203,
+        611,
+        618
+      ]
+    ],
+    "177": [
+      [
+        "Shift the eigenvalue",
+        211,
+        119,
+        134
+      ],
+      [
+        "Count extra squares",
+        211,
+        196,
+        205
+      ],
+      [
+        "Centre the operator",
+        211,
+        252,
+        265
+      ],
+      [
+        "Row calculation",
+        211,
+        377,
+        388
+      ],
+      [
+        "Column calculation",
+        211,
+        393,
+        416
+      ],
+      [
+        "Compare values",
+        211,
+        436,
+        448
+      ]
+    ],
+    "178": [
+      [
+        "Commute through p",
+        212,
+        636,
+        657
+      ],
+      [
+        "Transfer the equation",
+        212,
+        675,
+        696
+      ],
+      [
+        "Restore the centre",
+        212,
+        697,
+        704
+      ],
+      [
+        "Fix the lift",
+        203,
+        644,
+        658
+      ],
+      [
+        "Fix the seed",
+        212,
+        781,
+        787
+      ]
+    ],
+    "179": [
+      [
+        "Degree and complement",
+        206,
+        560,
+        603
+      ],
+      [
+        "Fischer step",
+        206,
+        608,
+        625
+      ],
+      [
+        "Reduce to highest",
+        206,
+        658,
+        671
+      ],
+      [
+        "Five conditions",
+        212,
+        536,
+        545
+      ],
+      [
+        "Find the witness",
+        212,
+        546,
+        569
+      ],
+      [
+        "Split by cone",
+        212,
+        570,
+        593
+      ],
+      [
+        "Use uniqueness",
+        210,
+        618,
+        627
+      ]
+    ],
+    "180": [
+      [
+        "Kill an orbit",
+        212,
+        708,
+        721
+      ],
+      [
+        "Use the inverse",
+        212,
+        734,
+        743
+      ],
+      [
+        "Move the derivative",
+        212,
+        744,
+        754
+      ],
+      [
+        "Take the inverse image",
+        212,
+        755,
+        763
+      ],
+      [
+        "Differentiate the mix",
+        212,
+        764,
+        780
+      ],
+      [
+        "Fill the five conditions",
+        212,
+        781,
+        802
+      ]
+    ],
+    "181": [
+      [
+        "Tensor the polynomials",
+        204,
+        855,
+        867
+      ],
+      [
+        "Separate the integral",
+        203,
+        546,
+        577
+      ],
+      [
+        "Normalise the product",
+        203,
+        597,
+        618
+      ],
+      [
+        "Identify a form",
+        203,
+        640,
+        658
+      ],
+      [
+        "Choose per monomial",
+        203,
+        659,
+        686
+      ],
+      [
+        "Reverse with conjugates",
+        203,
+        698,
+        740
+      ]
+    ]
+  },
+  "labParagraphs": [
+    2,
+    2,
+    1,
+    1,
+    3,
+    1,
+    0,
+    4,
+    0,
+    3,
+    2,
+    4,
+    3,
+    0,
+    2
+  ]
+}

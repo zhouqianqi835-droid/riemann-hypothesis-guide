@@ -1,0 +1,701 @@
+{
+  "overview": [
+    [
+      "How much does one copy weigh?",
+      "Find the missing number",
+      "d^{-1}=\\int_G|C(g)|^2\\,dg",
+      "The kernel is normalised. We still need a value for the integral.",
+      "What connects this to chapter 6?",
+      "The dimension bound uses a product of these degrees. The calculation will replace each integral by a product of differences.",
+      [
+        213,
+        220,
+        239,
+        17
+      ],
+      [
+        277
+      ]
+    ],
+    [
+      "Why an average remembers the dimension",
+      "Average a projection",
+      "B=(\\operatorname{tr}M/r)I",
+      "An invariant average distributes the trace evenly in an irreducible action.",
+      "Where does mass one matter?",
+      "Invariance gives commutation. Total mass fixes the trace of the average.",
+      [
+        233,
+        234
+      ],
+      [
+        278
+      ]
+    ],
+    [
+      "Turn a single measurement into a trace",
+      "Measure it twice",
+      "\\chi_\\nu(k)=\\operatorname{tr}R(k)",
+      "Two measurements of the same average turn a matrix coefficient into a character.",
+      "Why divide by a squared norm?",
+      "The same positive scalar appears as that norm and as the multiplier of the trace.",
+      [
+        236,
+        234
+      ],
+      [
+        279
+      ]
+    ],
+    [
+      "Evaluate the character where the quotient breaks",
+      "Approach the identity",
+      "V(x)\\chi_\\Lambda(x)=\\det(x_i^{\\kappa_j})",
+      "The character records the dimension at the point where the Vandermonde vanishes.",
+      "Can we substitute the identity directly?",
+      "For n greater than one both sides vanish. Use slopes of the differences along a path.",
+      [
+        236,
+        235
+      ],
+      [
+        280
+      ]
+    ],
+    [
+      "Count copies without guessing the degree",
+      "Count compact types",
+      "M_\\nu=d\\int_G R_\\nu(g)\\,dg",
+      "Each basis vector contributes exactly one to the scaled integral.",
+      "Is the dimension formula used here?",
+      "Only the definition of d as a reciprocal norm enters this count. Its numerical value is still unknown.",
+      [
+        237,
+        221,
+        218
+      ],
+      [
+        281
+      ]
+    ],
+    [
+      "What makes the integral converge uniformly?",
+      "Control collisions",
+      "2(4n^2+1)>8n^2",
+      "Multiplying by differences pays for enough decay to integrate uniformly.",
+      "What if a difference vanishes?",
+      "The weighted integral remains meaningful. Recovering the original by cancellation requires a nonzero multiplier.",
+      [
+        237,
+        220,
+        227,
+        239
+      ],
+      [
+        282
+      ]
+    ],
+    [
+      "Why only finitely many coefficients survive",
+      "Force a finite sum",
+      "\\sum |a_i|^2<\\infty,\\quad a_i\\in\\mathbb Z",
+      "Whole numbers cannot keep getting smaller while remaining nonzero.",
+      "Could some part be invisible to all characters?",
+      "Uniform approximation and orthogonality show the remainder has zero squared norm.",
+      [
+        236,
+        237
+      ],
+      [
+        283,
+        284
+      ]
+    ],
+    [
+      "Compare the same integral on two groups",
+      "Keep the error",
+      "\\sigma I=T_\\Lambda\\chi_\\Lambda-E",
+      "A change of variables reaches only an open part of the compact calculation.",
+      "Can we just drop the missing region?",
+      "We keep its integral and bound which coefficients it can affect.",
+      [
+        238,
+        216
+      ],
+      [
+        285
+      ]
+    ],
+    [
+      "Separate terms that decay at the same rate",
+      "Separate tied terms",
+      "x^\\gamma=\\varepsilon^\\gamma 2^{-e\\cdot\\gamma}t^{o\\cdot\\gamma}",
+      "A single path can hide two different terms that cancel.",
+      "How does the proof expose them?",
+      "Vary each integer offset. Distinct exponents give linearly independent functions of the offsets.",
+      [
+        238
+      ],
+      [
+        286
+      ]
+    ],
+    [
+      "How far can the wrong permutations reach?",
+      "Limit each swap",
+      "L=o\\cdot(\\kappa+N\\delta)",
+      "A swap across signs costs more in level than the root factors can absorb.",
+      "Why a strict bound?",
+      "At equality the lowest swapped term can reach the last level we need.",
+      [
+        239,
+        236
+      ],
+      [
+        287
+      ]
+    ],
+    [
+      "Why checking low levels is enough",
+      "Move into range",
+      "o\\cdot(\\gamma\\circ w)\\le L",
+      "Every relevant exponent has a representative within the comparison range.",
+      "Why check both polynomials?",
+      "A discrepancy could start with a nonzero coefficient on either side. Antisymmetry transports it to low level.",
+      [
+        237,
+        239
+      ],
+      [
+        288
+      ]
+    ],
+    [
+      "One coefficient fixes the unknown constant",
+      "Fix the scale",
+      "P_b=cQ_b,\\qquad 1=c\\cdot 1",
+      "The two calculations agree up to one scalar. One coefficient determines it.",
+      "What becomes of the phases?",
+      "Taking absolute values gives d times the compact squared norm equal to one.",
+      [
+        239,
+        17
+      ],
+      [
+        289,
+        290
+      ]
+    ],
+    [
+      "Why the second answer is a sum",
+      "Sum over orderings",
+      "s\\sum_\\tau I_e(x\\circ\\tau)=|W|\\overline{\\chi_\\Lambda(x)}",
+      "At distinct phases the other half of the formula compares a sum of orbital integrals.",
+      "Why can the sign disappear later?",
+      "The trace comparison multiplies the same sign over an even number of places.",
+      [
+        239
+      ],
+      [
+        291,
+        292
+      ]
+    ]
+  ],
+  "links": {
+    "209": [
+      [
+        "Define the degree",
+        213,
+        193,
+        201
+      ],
+      [
+        "See the earlier use",
+        220,
+        563,
+        575
+      ],
+      [
+        "Read the two conclusions",
+        239,
+        583,
+        590
+      ],
+      [
+        "Find the dimension bound",
+        17,
+        91,
+        107
+      ]
+    ],
+    "210": [
+      [
+        "Compare pairings",
+        233,
+        101,
+        116
+      ],
+      [
+        "Check the unit vector",
+        233,
+        428,
+        442
+      ],
+      [
+        "Read the frame result",
+        233,
+        444,
+        455
+      ],
+      [
+        "Multiply polynomials",
+        233,
+        581,
+        609
+      ],
+      [
+        "Average by translation",
+        234,
+        207,
+        225
+      ],
+      [
+        "Compute the trace",
+        234,
+        281,
+        318
+      ]
+    ],
+    "211": [
+      [
+        "Assemble the blocks",
+        236,
+        461,
+        480
+      ],
+      [
+        "Find the partition",
+        236,
+        487,
+        511
+      ],
+      [
+        "Read the coefficient",
+        234,
+        258,
+        276
+      ],
+      [
+        "Define the character",
+        236,
+        452,
+        459
+      ],
+      [
+        "Average the rank one map",
+        236,
+        562,
+        599
+      ],
+      [
+        "Use both measurements",
+        236,
+        600,
+        631
+      ]
+    ],
+    "212": [
+      [
+        "Read the character identity",
+        236,
+        722,
+        763
+      ],
+      [
+        "Diagonalise compact blocks",
+        236,
+        774,
+        797
+      ],
+      [
+        "Transpose and take slopes",
+        236,
+        868,
+        906
+      ],
+      [
+        "Compute the factorials",
+        236,
+        907,
+        924
+      ],
+      [
+        "Check the separate root lemma",
+        235,
+        746,
+        761
+      ],
+      [
+        "See its precise use",
+        236,
+        960,
+        977
+      ]
+    ],
+    "213": [
+      [
+        "Differentiate the average",
+        237,
+        97,
+        112
+      ],
+      [
+        "Stabilise the vector",
+        237,
+        142,
+        177
+      ],
+      [
+        "Extend to a translate",
+        237,
+        218,
+        244
+      ],
+      [
+        "Return to the compact test",
+        221,
+        99,
+        114
+      ],
+      [
+        "Count the copies",
+        237,
+        254,
+        288
+      ],
+      [
+        "Check both endpoints",
+        237,
+        289,
+        300
+      ],
+      [
+        "Recover the lowest type",
+        218,
+        476,
+        492
+      ]
+    ],
+    "214": [
+      [
+        "Control the conjugating matrix",
+        237,
+        338,
+        377
+      ],
+      [
+        "Get uniform decay",
+        237,
+        379,
+        415
+      ],
+      [
+        "Revisit the norm bound",
+        220,
+        295,
+        303
+      ],
+      [
+        "Check the threshold",
+        227,
+        427,
+        438
+      ],
+      [
+        "Remove the factor",
+        239,
+        487,
+        509
+      ]
+    ],
+    "215": [
+      [
+        "Sort or remove a tie",
+        236,
+        418,
+        447
+      ],
+      [
+        "Prove orthogonality",
+        237,
+        686,
+        713
+      ],
+      [
+        "Shift the indices",
+        237,
+        747,
+        777
+      ],
+      [
+        "Use integer coefficients",
+        237,
+        420,
+        428
+      ],
+      [
+        "Exclude an invisible remainder",
+        237,
+        600,
+        628
+      ],
+      [
+        "Build the polynomial",
+        237,
+        843,
+        901
+      ]
+    ],
+    "216": [
+      [
+        "Define the complement",
+        238,
+        207,
+        211
+      ],
+      [
+        "Absorb the average",
+        238,
+        228,
+        252
+      ],
+      [
+        "Compute the compact integral",
+        238,
+        300,
+        319
+      ],
+      [
+        "Transform the ratio",
+        238,
+        387,
+        414
+      ],
+      [
+        "Subtract the complement",
+        238,
+        415,
+        426
+      ],
+      [
+        "Use the full flag identity",
+        216,
+        524,
+        537
+      ]
+    ],
+    "217": [
+      [
+        "Continue along a ray",
+        238,
+        447,
+        485
+      ],
+      [
+        "Find a crossing entry",
+        238,
+        494,
+        520
+      ],
+      [
+        "Gain at each threshold",
+        238,
+        97,
+        108
+      ],
+      [
+        "Multiply the gains",
+        238,
+        154,
+        169
+      ],
+      [
+        "Estimate the error",
+        238,
+        523,
+        559
+      ],
+      [
+        "Rescale the least terms",
+        238,
+        574,
+        615
+      ],
+      [
+        "Separate ties",
+        238,
+        616,
+        628
+      ]
+    ],
+    "218": [
+      [
+        "Identify the exponent",
+        239,
+        299,
+        310
+      ],
+      [
+        "Read the leading term",
+        236,
+        144,
+        181
+      ],
+      [
+        "Perturb the ordering",
+        239,
+        53,
+        62
+      ],
+      [
+        "Bound the levels",
+        239,
+        90,
+        119
+      ],
+      [
+        "Exclude opposite swaps",
+        239,
+        342,
+        361
+      ]
+    ],
+    "219": [
+      [
+        "Read the cone condition",
+        237,
+        329,
+        333
+      ],
+      [
+        "Split the counts",
+        239,
+        209,
+        219
+      ],
+      [
+        "Keep strict order",
+        239,
+        224,
+        243
+      ],
+      [
+        "Move into range",
+        239,
+        127,
+        158
+      ],
+      [
+        "Isolate the coefficient",
+        239,
+        159,
+        179
+      ],
+      [
+        "Compare both supports",
+        239,
+        276,
+        287
+      ]
+    ],
+    "220": [
+      [
+        "Reverse the roots",
+        239,
+        183,
+        202
+      ],
+      [
+        "Name the scalar",
+        239,
+        397,
+        435
+      ],
+      [
+        "Compare the two polynomials",
+        239,
+        436,
+        467
+      ],
+      [
+        "Read off the degree",
+        239,
+        468,
+        479
+      ],
+      [
+        "Return to the dimension bound",
+        17,
+        91,
+        107
+      ],
+      [
+        "Preview FillingData",
+        "New/Spanning/Bessel/FillingData",
+        346,
+        355
+      ]
+    ],
+    "221": [
+      [
+        "Cancel only at regular points",
+        239,
+        521,
+        555
+      ],
+      [
+        "Count repeated permutations",
+        239,
+        66,
+        81
+      ],
+      [
+        "Conjugate the kernel",
+        239,
+        556,
+        568
+      ],
+      [
+        "Read both outputs",
+        239,
+        583,
+        590
+      ],
+      [
+        "Preview TraceComparison",
+        "Lib/Adelic/TraceFormula/TraceComparison",
+        581,
+        602
+      ]
+    ]
+  },
+  "labParagraphs": [
+    4,
+    0,
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    4,
+    4,
+    4,
+    2,
+    3,
+    1,
+    3
+  ]
+}

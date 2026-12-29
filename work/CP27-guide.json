@@ -1,0 +1,822 @@
+{
+  "overview": [
+    [
+      "Can a trace count one kind of form?",
+      "Count joint readings",
+      "\\operatorname{tr}(P)=\\dim\\operatorname{im}P",
+      "A projection counts the directions it keeps.",
+      "Why go beyond the trace of each individual operator?",
+      "Two lists of readings can agree separately while pairing the entries in different ways.",
+      [
+        248,
+        260,
+        262
+      ],
+      [
+        309
+      ]
+    ],
+    [
+      "Change the level without losing the old space",
+      "Keep the old space",
+      "\\operatorname{tr}_{B}(Ae)=\\operatorname{tr}_{B_0}T",
+      "Relax one symmetry. Averaging recovers exactly the original vectors.",
+      "Why remove a local component?",
+      "It acts trivially on the old vectors. Removing it makes the remaining action commute with the new local operators.",
+      [
+        250,
+        260,
+        254,
+        259
+      ],
+      [
+        310
+      ]
+    ],
+    [
+      "Manufacture a simple zero",
+      "Force a simple zero",
+      "M_{jk}=\\operatorname{tr}(A^jR^k)",
+      "Positive powers satisfy the two test conditions simultaneously.",
+      "Why require both powers to be positive?",
+      "One factor supplies the shear cancellation. The other forces the reduced characteristic polynomial to have one zero root.",
+      [
+        257,
+        255,
+        258,
+        259,
+        260
+      ],
+      [
+        311
+      ]
+    ],
+    [
+      "Count lines and hyperplanes",
+      "Count incidences",
+      "\\xi(u)=1,\\qquad\\xi(z)=1",
+      "Count how often each vector occurs in a pair of translations.",
+      "Why is the chosen line exceptional?",
+      "The two equations coincide at u, conflict at its other multiples and are independent off the line.",
+      [
+        257,
+        255
+      ],
+      [
+        312,
+        313
+      ]
+    ],
+    [
+      "Read a dimension from a determinant",
+      "Measure the rank",
+      "|\\det R|^2=d^b(1+c)^r",
+      "A product with the adjoint recovers the old projector.",
+      "Where is positivity used?",
+      "It makes R invertible and the rank uniquely recoverable from the determinant and dimension.",
+      [
+        257,
+        259,
+        256
+      ],
+      [
+        314
+      ]
+    ],
+    [
+      "Recover what positive powers can see",
+      "Read power traces",
+      "M_{jk}=\\sum_\\alpha\\alpha^j b_{\\alpha,k}",
+      "Separate the blocks of A, then recover the spectrum of R on each visible block.",
+      "Can a zero eigenvalue be missed?",
+      "Yes. Only positive powers are available. Invertibility excludes this problem in the second step.",
+      [
+        256
+      ],
+      [
+        315,
+        316
+      ]
+    ],
+    [
+      "Return to the original trace",
+      "Undo the change",
+      "\\operatorname{tr}(Ae)=\\sum_{\\alpha\\ne0}\\alpha r_\\alpha",
+      "A missing block carries weight zero in the desired trace.",
+      "Which condition is still needed?",
+      "The original test must still have the zero sums along shears at one split place.",
+      [
+        256,
+        259,
+        260
+      ],
+      [
+        317
+      ]
+    ],
+    [
+      "What does the shear test actually ask?",
+      "State the shear test",
+      "U_ZU_W=U_{Z+W}",
+      "An upper rectangle of entries parametrises a family of shears.",
+      "Why sum over redundant entries?",
+      "With consistent lifts, equal repetition multiplies the sum by a positive integer. The actual condition also covers varying lifts.",
+      [
+        249,
+        252
+      ],
+      [
+        318
+      ]
+    ],
+    [
+      "Turn a polynomial label into a projector",
+      "Build a projector",
+      "e_ce_b=\\mathbf1_{c=b}e_c",
+      "A polynomial labels the part of a finite representation we want.",
+      "Does an irreducible character require an irreducible label?",
+      "A squarefree label can factor. Irreducibility of the polynomial supplies a further vanishing condition.",
+      [
+        251
+      ],
+      [
+        319
+      ]
+    ],
+    [
+      "Why one place can select good forms",
+      "Select good forms",
+      "\\operatorname{tr}_{\\mathrm{good}}T=\\sum_c\\operatorname{tr}(TE_c)",
+      "One primitive label in each tuple is enough to give shear cancellation.",
+      "Why can the place vary?",
+      "The comparison applies to each summand before the traces are added.",
+      [
+        251,
+        262,
+        253,
+        261
+      ],
+      [
+        320,
+        321
+      ]
+    ],
+    [
+      "How many joint readings must we separate?",
+      "Find all rivals",
+      "B_p=\\bigcap_x\\ker(T_x-p(x)I)",
+      "Joint eigenvectors span the principal space.",
+      "How can the list be finite with infinitely many operators?",
+      "Independent nonzero joint eigenspaces cannot outnumber the dimension.",
+      [
+        261,
+        250
+      ],
+      [
+        322
+      ]
+    ],
+    [
+      "Build the same selector on both spaces",
+      "Pick one eigensystem",
+      "L_d=\\frac{T_x-d(x)I}{p(x)-d(x)}",
+      "An operator for each rival kills it while keeping the desired part.",
+      "Why use both lists at once?",
+      "The same product must be a selector on both spaces. Leaving out a rival could increase the trace on one side.",
+      [
+        261,
+        262
+      ],
+      [
+        323,
+        324
+      ]
+    ],
+    [
+      "Can an infinite series be one Hecke operator?",
+      "Sum in pairs",
+      "p\\longmapsto(p(V),p(V'))",
+      "Realise the series on both spaces using one algebra element.",
+      "Where does the infinite sum converge?",
+      "Use matrix coefficients of a finite-dimensional image. Closedness keeps the two limits in that same image.",
+      [
+        262
+      ],
+      [
+        325
+      ]
+    ],
+    [
+      "Return to the dimension and the chain volume",
+      "Return to the lift",
+      "\\det(u_j^*u_j)=(A_jc_j)^D\\det R_j",
+      "Move the dimension and the Rallis determinant to the target space.",
+      "Does this prove nonvanishing?",
+      "An equality also holds when both determinants vanish. Nonvanishing requires separate input.",
+      [
+        262,
+        17,
+        114
+      ],
+      [
+        326
+      ]
+    ]
+  ],
+  "links": {
+    "235": [
+      [
+        "Recall both test conditions",
+        248,
+        657,
+        681
+      ],
+      [
+        "Remove one condition",
+        260,
+        60,
+        84
+      ],
+      [
+        "Read the multiplicity statement",
+        262,
+        369,
+        383
+      ]
+    ],
+    "236": [
+      [
+        "Why most places work",
+        250,
+        396,
+        443
+      ],
+      [
+        "Choose v for this a",
+        260,
+        30,
+        56
+      ],
+      [
+        "Preserve every fixed space",
+        254,
+        83,
+        101
+      ],
+      [
+        "Remove the local action",
+        259,
+        73,
+        111
+      ],
+      [
+        "Split the fixed condition",
+        259,
+        121,
+        146
+      ],
+      [
+        "Apply the mean",
+        259,
+        236,
+        268
+      ],
+      [
+        "Exchange the trace",
+        259,
+        269,
+        290
+      ],
+      [
+        "Identify the old action",
+        259,
+        367,
+        375
+      ]
+    ],
+    "237": [
+      [
+        "See the line subgroup",
+        257,
+        149,
+        161
+      ],
+      [
+        "Multiply the blocks",
+        255,
+        257,
+        289
+      ],
+      [
+        "Read off the simple root",
+        255,
+        308,
+        324
+      ],
+      [
+        "Check all positive powers",
+        257,
+        803,
+        847
+      ],
+      [
+        "Compare the indicators",
+        258,
+        69,
+        78
+      ],
+      [
+        "Keep the shear sums",
+        258,
+        99,
+        116
+      ],
+      [
+        "Read off the support",
+        258,
+        124,
+        145
+      ],
+      [
+        "Identify the mixed traces",
+        259,
+        343,
+        362
+      ],
+      [
+        "Apply chapter 234",
+        260,
+        85,
+        110
+      ]
+    ],
+    "238": [
+      [
+        "Switch stabilisers",
+        257,
+        273,
+        306
+      ],
+      [
+        "Choose two representatives",
+        257,
+        323,
+        331
+      ],
+      [
+        "Translate along a line",
+        257,
+        469,
+        495
+      ],
+      [
+        "Sum the two coset families",
+        257,
+        574,
+        633
+      ],
+      [
+        "Obtain the incidence condition",
+        257,
+        634,
+        665
+      ],
+      [
+        "Count two constraints",
+        255,
+        132,
+        156
+      ],
+      [
+        "Separate the line",
+        255,
+        202,
+        246
+      ],
+      [
+        "Match the adjoint",
+        257,
+        723,
+        745
+      ]
+    ],
+    "239": [
+      [
+        "Average the translates",
+        257,
+        666,
+        691
+      ],
+      [
+        "Prove the product formula",
+        257,
+        693,
+        716
+      ],
+      [
+        "Assemble the hypotheses",
+        259,
+        311,
+        337
+      ],
+      [
+        "Find the idempotent",
+        256,
+        206,
+        241
+      ],
+      [
+        "Restrict all four maps",
+        256,
+        251,
+        277
+      ],
+      [
+        "Compute the determinant",
+        256,
+        185,
+        198
+      ],
+      [
+        "Recover the rank",
+        256,
+        280,
+        316
+      ]
+    ],
+    "240": [
+      [
+        "Remove nilpotent terms",
+        256,
+        43,
+        65
+      ],
+      [
+        "Split the trace",
+        256,
+        67,
+        90
+      ],
+      [
+        "Use independence of powers",
+        256,
+        93,
+        101
+      ],
+      [
+        "Cancel only away from zero",
+        256,
+        129,
+        140
+      ],
+      [
+        "Recover the polynomial",
+        256,
+        150,
+        184
+      ],
+      [
+        "Restrict to one block",
+        256,
+        318,
+        339
+      ]
+    ],
+    "241": [
+      [
+        "Check the missing block",
+        256,
+        341,
+        361
+      ],
+      [
+        "Return from the cut",
+        259,
+        367,
+        380
+      ],
+      [
+        "Read the new theorem",
+        260,
+        60,
+        84
+      ]
+    ],
+    "242": [
+      [
+        "Multiply two rectangles",
+        249,
+        31,
+        47
+      ],
+      [
+        "Add the shears",
+        249,
+        66,
+        93
+      ],
+      [
+        "Subtract the polynomials",
+        249,
+        103,
+        121
+      ],
+      [
+        "Derive the conjugation",
+        249,
+        133,
+        147
+      ],
+      [
+        "Conjugate a translated matrix",
+        249,
+        172,
+        184
+      ],
+      [
+        "Quantify every lift",
+        252,
+        129,
+        140
+      ],
+      [
+        "Choose actual shears",
+        252,
+        146,
+        194
+      ],
+      [
+        "Allow left convolution",
+        252,
+        195,
+        209
+      ]
+    ],
+    "243": [
+      [
+        "Remove an irreducible factor",
+        251,
+        183,
+        203
+      ],
+      [
+        "Check orthogonality",
+        251,
+        236,
+        272
+      ],
+      [
+        "Rule out a virtual difference",
+        251,
+        280,
+        301
+      ],
+      [
+        "Multiply projectors",
+        251,
+        354,
+        385
+      ],
+      [
+        "Check the twist identity",
+        251,
+        602,
+        612
+      ]
+    ],
+    "244": [
+      [
+        "Take tuple products",
+        251,
+        488,
+        521
+      ],
+      [
+        "Pick a primitive label",
+        262,
+        52,
+        64
+      ],
+      [
+        "Count all upper blocks",
+        253,
+        44,
+        64
+      ],
+      [
+        "Compute the character mean",
+        253,
+        96,
+        111
+      ],
+      [
+        "Justify translated sums",
+        253,
+        120,
+        156
+      ],
+      [
+        "Read the lifted coefficients",
+        253,
+        171,
+        213
+      ],
+      [
+        "Verify the test",
+        253,
+        240,
+        269
+      ],
+      [
+        "Commute with the finite group",
+        261,
+        389,
+        417
+      ],
+      [
+        "Take a trace on the image",
+        262,
+        211,
+        225
+      ],
+      [
+        "Apply the comparison",
+        262,
+        245,
+        275
+      ]
+    ],
+    "245": [
+      [
+        "Require a common element",
+        261,
+        162,
+        203
+      ],
+      [
+        "Construct each Hecke sum",
+        261,
+        231,
+        270
+      ],
+      [
+        "Allow zero coordinates",
+        261,
+        271,
+        292
+      ],
+      [
+        "Count possible readings",
+        261,
+        431,
+        442
+      ],
+      [
+        "Prove joint spanning",
+        261,
+        459,
+        487
+      ],
+      [
+        "Evaluate on representatives",
+        250,
+        76,
+        104
+      ],
+      [
+        "Check freeness",
+        250,
+        222,
+        253
+      ],
+      [
+        "Compare dimensions",
+        250,
+        302,
+        317
+      ]
+    ],
+    "246": [
+      [
+        "Separate one rival",
+        261,
+        306,
+        336
+      ],
+      [
+        "Trace a projection",
+        262,
+        347,
+        367
+      ],
+      [
+        "Use the union of both spectra",
+        262,
+        369,
+        394
+      ],
+      [
+        "Transfer absence",
+        262,
+        396,
+        402
+      ],
+      [
+        "Preview the use for twists",
+        "New/Congruences/FitTwistsExist",
+        339,
+        354
+      ]
+    ],
+    "247": [
+      [
+        "Average the translate",
+        262,
+        66,
+        109
+      ],
+      [
+        "Identify a summand",
+        262,
+        121,
+        142
+      ],
+      [
+        "Take the paired image",
+        262,
+        168,
+        184
+      ],
+      [
+        "Pass to the limit",
+        262,
+        185,
+        204
+      ],
+      [
+        "Restore the scalar",
+        262,
+        300,
+        314
+      ],
+      [
+        "Restrict to good forms",
+        262,
+        319,
+        329
+      ]
+    ],
+    "248": [
+      [
+        "Compare all powers",
+        262,
+        270,
+        292
+      ],
+      [
+        "Compare the Rallis determinants",
+        262,
+        331,
+        344
+      ],
+      [
+        "Take the identity",
+        262,
+        404,
+        408
+      ],
+      [
+        "Return to the dimension bound",
+        17,
+        97,
+        107
+      ],
+      [
+        "Return to the volume",
+        114,
+        122,
+        137
+      ]
+    ]
+  },
+  "labParagraphs": [
+    0,
+    3,
+    2,
+    3,
+    4,
+    1,
+    1,
+    3,
+    1,
+    0,
+    2,
+    2,
+    4,
+    4,
+    2,
+    3,
+    3,
+    3
+  ]
+}

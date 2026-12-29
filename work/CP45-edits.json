@@ -1,0 +1,94 @@
+{
+  "A": [
+    [
+      "Common finite coordinates identify the composites into projective space over S. Lift the system through the closed embedding by density, cancel the embedding and compose bundle pulls.",
+      "Over matching base points the common finite coordinates identify both images in projective space over S. Reducedness of X and density give the closed lift. Cancel the embedding and compose bundle pulls."
+    ],
+    [
+      "A separate comparison argument uses closure under short exact sequences.",
+      "The comparison class contains zero. In a short exact sequence whose first term belongs, the middle term belongs exactly when the last does."
+    ],
+    [
+      "Charting combines local fullness with a closed class test on free abelian functors for unit coordinate charts.",
+      "Charting combines Zariski local fullness with a closed class test on free abelian functors for all charts of any dimension with unit coordinates."
+    ],
+    [
+      "Fibre density is posed for smooth maps.",
+      "The smooth density lemma assumes every complex point above each selected base point occurs in the family."
+    ],
+    [
+      "Multiplication by the kernel index preserves the component through zero by translation. Surjectivity and a rational point in the preimage of any complement force irreducibility.",
+      "For kernel index n, translation by n times any rational point fixes each component. Surjectivity of multiplication by n would give a rational point mapping outside the component through zero if its complement were nonempty."
+    ],
+    [
+      "Product separation assumes flatness on both sides, a finite dense base family, separation on B and fibre density on A.",
+      "Product separation uses reduced locally Noetherian S with a finite dense family, reduced A, separation on B and density in the selected A fibres. Both maps are flat and locally of finite type."
+    ],
+    [
+      "The relation descent problem assumes pullback and subtraction stability, annihilation over zero and related lifts on an fpqc cover.",
+      "For additive f the relation must survive pullback and subtraction, f must kill representatives of zero and related lifts must exist on an fpqc cover."
+    ],
+    [
+      "Separation glues those points.",
+      "Chartwise separation proves compatibility after scaling, then the cover gluing lemma assembles the morphism."
+    ],
+    [
+      "The tangent test bounds module rank for base-constant deformations over dual square-zero extensions with no nonzero constant direction.",
+      "For any module M the tangent hypothesis bounds finrank k M for deformations over k ⊕ M* that are constant on the base and have no nonzero constant direction."
+    ]
+  ],
+  "B": [
+    [
+      "Density gives factorization through the closed embedding.",
+      "On reduced X the dense preimage kills the pulled ideal, giving factorization through the closed embedding."
+    ],
+    [
+      "applies the finite subalgebra and rank argument",
+      "applies the finitely generated subalgebra and rank argument"
+    ],
+    [
+      "Refines a finite atlas using every subset of coordinate shifts",
+      "Over a Noetherian base, refines a finite atlas using every subset of coordinate shifts"
+    ],
+    [
+      "The union has both charting properties.",
+      "The union covers Zariski locally and passes the closed class test."
+    ],
+    [
+      "Openness of smooth maps and the lift in each neighbourhood give density above dense base points.",
+      "For a smooth map, openness and neighbourhood lifts give density when the family includes every complex point above the selected dense base points."
+    ],
+    [
+      "Multiples by the kernel index fix the origin component.",
+      "Translation by n • x fixes the origin component for every x, with n the action kernel index."
+    ],
+    [
+      "The product test assumes a finite dense base family, separating points of B and dense points of corresponding A fibres with both maps flat locally of finite type.",
+      "The product test uses a reduced locally Noetherian base with a finite dense family. Both maps are flat locally of finite type, A is reduced, points separate B and corresponding A fibres have dense samples."
+    ],
+    [
+      "A compatible refinement preserves the class via the restricted self-isomorphism frame.",
+      "Here refinement requires matching transitions for all b on the first patch a alone. Restricting the self-isomorphism frame preserves the class."
+    ],
+    [
+      "a kernel condition for f and totality",
+      "a kernel condition for the additive map f and totality"
+    ],
+    [
+      "Defines embedding by properness plus separation of chart points over the base.",
+      "An embedding requires a linear system, properness and separation of ring-valued chart points over the base."
+    ],
+    [
+      "Equality of pulled bundles and agreement over the base",
+      "Literal equality of pulled charts and transitions and agreement over the base"
+    ],
+    [
+      "Saturation applies since each original generic coordinate is zero or becomes a unit, allowing the overlap estimate.",
+      "For saturation a zero generic coordinate allows exponent one. A nonzero field coordinate maps to a unit, permitting the overlap estimate."
+    ],
+    [
+      "Over an integrally closed domain the minimal polynomial divides the defining polynomial.",
+      "For an integrally closed domain A embedded in a domain V through the quotient, the minimal polynomial divides the defining polynomial."
+    ]
+  ]
+}

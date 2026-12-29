@@ -1,0 +1,34 @@
+{
+  "A": [
+    [
+      "The positive index k gives",
+      "The nonnegative index k gives"
+    ],
+    [
+      "each scaled edge contracts the gauge.",
+      "each scaled edge does not increase the gauge."
+    ],
+    [
+      "Cancel that index and combine proportionality factors without requiring them nonzero.",
+      "Multiplying the integral by the index clears the matching denominator on the right. Combine the proportionality factors without requiring them nonzero."
+    ],
+    [
+      "Complementary blocks transfer left inverses from old vertical rows to opposite new columns. A zero block extends the inverse past the extra row.",
+      "A left inverse for y₁ implies one exists for x₂, and likewise from y₂ to x₁. The vertical edge condition picks the needed implication. Extend an inverse of x₂ by a zero column for the extra row."
+    ]
+  ],
+  "B": [
+    [
+      "the smaller A′",
+      "A′ of no larger rank"
+    ],
+    [
+      "For an adapted plane extension of rank 2d choose v′ by the imported cone construction.",
+      "For an adapted extension from rank 2d to rank 2(d+1) choose v′ by the imported cone construction."
+    ],
+    [
+      "Complementary block linear algebra sends each such row-block inverse to the opposite column block and the vertical disjunction identifies the needed edge.",
+      "Left invertibility of y₁ implies that of x₂, and likewise y₂ gives x₁. The vertical disjunction identifies the required implication."
+    ]
+  ]
+}

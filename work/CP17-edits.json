@@ -1,0 +1,58 @@
+{
+  "A": [
+    [
+      "Membership in the closed line of evaluations extends by continuity from dense polynomial vectors.",
+      "Membership in the closed set of scalar multiples of standard evaluation extends by continuity from dense polynomial vectors. Zero is allowed."
+    ],
+    [
+      "The fixed polynomial combines negative powers |DetIndex|+|FirstFactorIndex|+m with positive minors counted by short columns.",
+      "The fixed polynomial raises the negative-block minor to the natural power |DetIndex|+|FirstFactorIndex|+m and multiplies by positive minors counted by short columns."
+    ],
+    [
+      "Nonzero χ forces top-block invertibility, giving rapid decay and integrability.",
+      "Where the datum is nonzero, χ of the top determinant is nonzero. This gives an invertible top block, rapid decay and integrability."
+    ],
+    [
+      "Bound the two ranks to obtain divisibility of every relevant stabilizer order by chosenGroupOrder.",
+      "Bound the two ranks to show that every relevant stabilizer order divides chosenGroupOrder."
+    ],
+    [
+      "Nonzero χ forces invertibility for rapid decay.",
+      "On the support a nonzero value of χ on the determinant forces invertibility for rapid decay."
+    ],
+    [
+      "The minor product gives a nonzero vector with constant coefficient.",
+      "The minor product gives a nonzero vector whose Fock matrix coefficient on the compact group equals its self-pairing everywhere."
+    ],
+    [
+      "twice the padded negative exponent",
+      "twice the exponent on the padded negative-block minor"
+    ],
+    [
+      "The matched polynomial has negative exponent 2m.",
+      "The negative-block determinant in the matched polynomial has exponent 2m."
+    ],
+    [
+      "Arithmetic matches the negative exponent.",
+      "Arithmetic matches the exponent on the negative-block minor."
+    ]
+  ],
+  "B": [
+    [
+      "Bound the negative exponent of P",
+      "Bound the exponent on the negative minor of P"
+    ],
+    [
+      "A nonzero character ensures an invertible upper block, giving rapid integrability.",
+      "On the support, χ evaluated at the upper determinant is nonzero. This gives an invertible upper block, hence rapid decay and integrability."
+    ],
+    [
+      "Record its constant coefficient and compactness of the real group.",
+      "Record its constant Fock matrix coefficient and compactness of the real group."
+    ],
+    [
+      "Check the negative exponent arithmetically",
+      "Check the exponent on the negative minor arithmetically"
+    ]
+  ]
+}

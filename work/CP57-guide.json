@@ -1,0 +1,724 @@
+{
+  "overview": [
+    [
+      "What replaces distance at a finite place?",
+      "A divisibility test",
+      "x-I\\in g\\,\\mathrm{Mat}(R)",
+      "The relevant gap is a denominator.",
+      "Is an integral unit of A a unit of R?",
+      "Its inverse may leave R. The ring in which one takes the inverse matters.",
+      [
+        636
+      ],
+      [
+        837
+      ]
+    ],
+    [
+      "Can changing an earlier floor hide a bad entry?",
+      "Eliminate a quantifier",
+      "v\\in gR^d,\\quad\\beta/g\\in R",
+      "Check the visible column first.",
+      "Which implication needs a proof about earlier motions?",
+      "Recovering the coordinates from the existence of a correction.",
+      [
+        636
+      ],
+      [
+        838
+      ]
+    ],
+    [
+      "Which volume are we actually computing?",
+      "Three measures",
+      "m_U=\\prod_{a<\\varrho}m_a(g)",
+      "Each product counts only the specified directions.",
+      "Does mᵤ equal the whole level volume?",
+      "It is the mass on U. The ambient group also integrates other directions.",
+      [
+        636,
+        638
+      ],
+      [
+        839
+      ]
+    ],
+    [
+      "Why turn one character into a vector?",
+      "One slot per class",
+      "B_Z=\\mu(Z)\\mu(L)/m_U^2",
+      "Matching coordinates produce a close pair.",
+      "What follows from a nonzero sum?",
+      "At least one coset coordinate contributes to both vectors.",
+      [
+        638
+      ],
+      [
+        840
+      ]
+    ],
+    [
+      "How does depth become a count?",
+      "Depth as index",
+      "d_a=\\#(R/I)",
+      "Small sets have large index.",
+      "Which cardinality is finite?",
+      "The number of residue classes in the quotient.",
+      [
+        639
+      ],
+      [
+        841
+      ]
+    ],
+    [
+      "Why must one of the floor ideals be small?",
+      "Clear every entry",
+      "\\sigma^{396n^2}>\\sigma^{400n^2}",
+      "The spare exponent makes the contradiction strict.",
+      "Why is σ below one?",
+      "Only then does increasing the exponent strictly decrease a positive power.",
+      [
+        639,
+        640
+      ],
+      [
+        842
+      ]
+    ],
+    [
+      "Why is one shell allowed many gauges?",
+      "Count before summing",
+      "\\#\\{J:[R:J]\\le H\\}\\le 2H^m",
+      "One height may include several ideals.",
+      "Why choose the least power?",
+      "It also gives a lower bound on the denominator index.",
+      [
+        640
+      ],
+      [
+        843
+      ]
+    ],
+    [
+      "When can we replace a frequency?",
+      "Two phase tests",
+      "\\eta-\\xi=c\\beta",
+      "An inserted character only sees its tested inputs.",
+      "Why keep ξ in the other branch?",
+      "The head comparison requires the actual algebraic identity.",
+      [
+        640,
+        635
+      ],
+      [
+        844
+      ]
+    ],
+    [
+      "What survives the average over Z?",
+      "Inside and outside",
+      "\\mu(Z)^2\\mu(L)\\le\\mathcal M(Z)",
+      "The level group gives a fixed main contribution.",
+      "What suppresses the complement?",
+      "Outside the level group at least one active direction must be deep.",
+      [
+        638,
+        640
+      ],
+      [
+        845
+      ]
+    ],
+    [
+      "Why does fixing one vector help?",
+      "A gain per place",
+      "[K:Z]=p^r-1",
+      "Count nonzero vectors before multiplying the gains.",
+      "Why pair conjugate places?",
+      "Each block has to support the involution used by the local argument.",
+      [
+        641
+      ],
+      [
+        846
+      ]
+    ],
+    [
+      "What is the vector at the top?",
+      "Pair the arrays",
+      "\\langle A_p(\\ell),A_q(\\ell)\\rangle",
+      "Reuse Z in the upper calculation.",
+      "Why are there two coordinate indices?",
+      "Each orbital integral keeps a pair of coset coordinates.",
+      [
+        642
+      ],
+      [
+        847
+      ]
+    ],
+    [
+      "Does the choice of a lift affect the answer?",
+      "Forget the lift",
+      "e=\\ell^{-1}z",
+      "Average over the stabilizer to remove a choice.",
+      "Why right invariance?",
+      "Replacing ℓ by kℓ changes h to hk inside the integral.",
+      [
+        643
+      ],
+      [
+        848
+      ]
+    ],
+    [
+      "When can we add the contributions of several lifts?",
+      "Avoid counting twice",
+      "\\ell_i\\ell_j^{-1}\\in L\\Rightarrow i=j",
+      "A positive integral can pay once for each disjoint class.",
+      "Does positivity justify repeated samples?",
+      "No. Counting the same positive class twice can exceed the integral.",
+      [
+        643
+      ],
+      [
+        849
+      ]
+    ],
+    [
+      "Which vectors have the prescribed last entry?",
+      "Slice the quadric",
+      "x^*x=t\\bar t/N-N",
+      "The last pairing determines the remaining norm.",
+      "Why does the second term have a minus sign?",
+      "The distinguished vector z has form value −N.",
+      [
+        637
+      ],
+      [
+        850
+      ]
+    ],
+    [
+      "Why must the last entry be shared?",
+      "Use the same sphere",
+      "\\int D_t\\,dt=\\mathcal I_{\\varrho}[1]",
+      "The shared entry synchronizes the measures.",
+      "Does a locally constant test freeze the sphere?",
+      "No. Continuity still requires the dependence of the measure on its level.",
+      [
+        643
+      ],
+      [
+        851
+      ]
+    ],
+    [
+      "How do the two ends meet?",
+      "One finite family",
+      "J_{\\varrho+1}=D/B_Z",
+      "Both ends depend on the same subgroup.",
+      "What would unequal normalizers change?",
+      "The descent identity would acquire their ratio.",
+      [
+        638,
+        640,
+        643
+      ],
+      [
+        852
+      ]
+    ]
+  ],
+  "links": {
+    "757": [
+      [
+        "Define the level and nearby pairs",
+        636,
+        116,
+        127
+      ],
+      [
+        "Separate lattice data from the large-rank hypotheses",
+        636,
+        145,
+        183
+      ],
+      [
+        "Preview the finite family in its caller",
+        "New/Spanning/MainTerm/FiniteSieveSystem",
+        286,
+        299
+      ]
+    ],
+    "758": [
+      [
+        "Recover the visible coordinates",
+        636,
+        769,
+        797
+      ],
+      [
+        "Check the correction and the reverse direction",
+        636,
+        798,
+        828
+      ],
+      [
+        "Measure the resulting box",
+        636,
+        829,
+        857
+      ]
+    ],
+    "759": [
+      [
+        "Multiply the translation factors",
+        636,
+        858,
+        888
+      ],
+      [
+        "Check positivity and the Haar comparison",
+        636,
+        960,
+        1005
+      ],
+      [
+        "Identify the unipotent mass",
+        638,
+        184,
+        198
+      ]
+    ],
+    "760": [
+      [
+        "Check independence of the decomposition",
+        638,
+        90,
+        119
+      ],
+      [
+        "Build the coset vector",
+        638,
+        209,
+        232
+      ],
+      [
+        "Extract a common coordinate",
+        638,
+        241,
+        260
+      ],
+      [
+        "Account for a class once",
+        638,
+        423,
+        447
+      ],
+      [
+        "Normalize the squared norm",
+        638,
+        562,
+        576
+      ],
+      [
+        "Bound the paired square",
+        638,
+        632,
+        653
+      ]
+    ],
+    "761": [
+      [
+        "Find a generator in the ambient ring",
+        639,
+        83,
+        104
+      ],
+      [
+        "Use nearness to obtain an ideal",
+        639,
+        134,
+        163
+      ],
+      [
+        "Obtain witnesses from a nonzero pairing",
+        639,
+        168,
+        188
+      ]
+    ],
+    "762": [
+      [
+        "Check prefix products",
+        639,
+        221,
+        248
+      ],
+      [
+        "Build one scale for both lists",
+        639,
+        336,
+        360
+      ],
+      [
+        "Read the denominator ideal",
+        640,
+        64,
+        86
+      ],
+      [
+        "Follow the common multiple and the gap",
+        639,
+        483,
+        545
+      ],
+      [
+        "Convert index to depth",
+        640,
+        133,
+        154
+      ]
+    ],
+    "763": [
+      [
+        "Choose a gauge for an ideal",
+        640,
+        161,
+        186
+      ],
+      [
+        "Count indices below a dyadic height",
+        640,
+        187,
+        235
+      ],
+      [
+        "Apply the shell bound",
+        640,
+        271,
+        295
+      ],
+      [
+        "Obtain finite mass",
+        640,
+        324,
+        342
+      ],
+      [
+        "Inspect the earlier descent call",
+        "New/Spanning/MainTerm/FiniteSieveSystem",
+        308,
+        313
+      ]
+    ],
+    "764": [
+      [
+        "Choose η separately in each case",
+        640,
+        384,
+        428
+      ],
+      [
+        "Use the denominator index",
+        640,
+        434,
+        465
+      ],
+      [
+        "Read the two branches in the final bound",
+        640,
+        477,
+        501
+      ],
+      [
+        "Compare agreement of characters",
+        635,
+        476,
+        485
+      ],
+      [
+        "Compare exact equality",
+        635,
+        955,
+        961
+      ]
+    ],
+    "765": [
+      [
+        "Define the mass",
+        638,
+        192,
+        197
+      ],
+      [
+        "Compute the inside contribution",
+        638,
+        362,
+        385
+      ],
+      [
+        "Force depth outside",
+        640,
+        596,
+        621
+      ],
+      [
+        "Absorb the cost and combine",
+        640,
+        666,
+        699
+      ],
+      [
+        "Restore the translation mass",
+        640,
+        700,
+        728
+      ]
+    ],
+    "766": [
+      [
+        "Count the orbit",
+        641,
+        266,
+        285
+      ],
+      [
+        "Compare the two masses",
+        641,
+        309,
+        363
+      ],
+      [
+        "Make the subgroup",
+        641,
+        383,
+        413
+      ],
+      [
+        "Track the measure scale",
+        641,
+        699,
+        725
+      ],
+      [
+        "Multiply the comparisons",
+        641,
+        757,
+        779
+      ],
+      [
+        "Use one block per selected place",
+        641,
+        827,
+        854
+      ]
+    ],
+    "767": [
+      [
+        "Scale the orbital integral",
+        642,
+        259,
+        268
+      ],
+      [
+        "Check uniform local constancy",
+        642,
+        390,
+        407
+      ],
+      [
+        "Find a compact support",
+        642,
+        440,
+        465
+      ],
+      [
+        "Control the unfolded integral",
+        642,
+        537,
+        554
+      ],
+      [
+        "Read the inverse in the phase",
+        642,
+        699,
+        725
+      ]
+    ],
+    "768": [
+      [
+        "Check the choice of witness",
+        643,
+        62,
+        103
+      ],
+      [
+        "Lift nearby points",
+        643,
+        353,
+        379
+      ],
+      [
+        "Keep the averaged value unchanged",
+        643,
+        397,
+        424
+      ],
+      [
+        "Extend to a step function",
+        643,
+        426,
+        457
+      ]
+    ],
+    "769": [
+      [
+        "Expand the positive sum",
+        643,
+        120,
+        150
+      ],
+      [
+        "Average over the stabilizer",
+        643,
+        189,
+        206
+      ],
+      [
+        "Check disjoint indicators",
+        643,
+        220,
+        237
+      ],
+      [
+        "Charge the sampled lifts",
+        643,
+        238,
+        285
+      ],
+      [
+        "Preview the separation requirement in the caller",
+        "New/Spanning/MainTerm/SiegelTopBound",
+        678,
+        690
+      ]
+    ],
+    "770": [
+      [
+        "Identify the sphere",
+        637,
+        82,
+        97
+      ],
+      [
+        "Check the quadric almost everywhere",
+        637,
+        293,
+        315
+      ],
+      [
+        "Read the scale in the chart",
+        637,
+        389,
+        415
+      ],
+      [
+        "Integrate over the last entry",
+        637,
+        476,
+        509
+      ]
+    ],
+    "771": [
+      [
+        "Read which list selects the sphere",
+        643,
+        525,
+        555
+      ],
+      [
+        "Integrate the common update",
+        643,
+        556,
+        584
+      ],
+      [
+        "Keep the test fixed while the measure moves",
+        643,
+        595,
+        633
+      ],
+      [
+        "Check the common-entry hypothesis",
+        643,
+        697,
+        730
+      ],
+      [
+        "Preview the weighted application",
+        "New/Spanning/MainTerm/SiegelTopBound",
+        930,
+        943
+      ]
+    ],
+    "772": [
+      [
+        "Check that the ratio is finite and positive",
+        638,
+        349,
+        361
+      ],
+      [
+        "Supply absolute convergence",
+        640,
+        324,
+        342
+      ],
+      [
+        "Supply the last descent",
+        643,
+        543,
+        552
+      ],
+      [
+        "Preview the common normalization",
+        "New/Spanning/MainTerm/FiniteSieveSystem",
+        280,
+        303
+      ],
+      [
+        "Inspect both branches in the caller",
+        "New/Spanning/MainTerm/FiniteSieveSystem",
+        308,
+        330
+      ],
+      [
+        "Locate the other use of the density",
+        "New/Spanning/MainTerm/SiegelTopBound",
+        845,
+        875
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1
+  ]
+}

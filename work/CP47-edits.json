@@ -1,0 +1,66 @@
+{
+  "A": [
+    [
+      "Closure requires middle and quotient equivalence given the kernel. A zero kernel proves invariance under isomorphism.",
+      "A closed class contains every zero object. In a short exact sequence with kernel in the class, middle and quotient membership are equivalent. Zero kernels give isomorphism invariance."
+    ],
+    [
+      "An idempotent defining the zero fibre becomes nilpotent when the function vanishes upstairs. It therefore dies at a later stage.",
+      "When the function vanishes upstairs the idempotent defining its zero fibre maps into every prime of the colimit. Its image is nilpotent and idempotent, hence zero, so it dies at a later stage."
+    ],
+    [
+      "Reindex by a permutation to descend the sum. Projection gives cardinality multiplication, and dense pairs and image kill kernel and cokernel locally.",
+      "Reindex to descend the transfer sum, whose projection gives cardinality multiplication. Pair density locally kills kernel differences within fibres and image density kills cokernel generators."
+    ],
+    [
+      "Retract gluing objectwise by recovering torus points uniquely on the true disc. Tensoring perfect rings with test tilts preserves perfection.",
+      "The objectwise retraction sends false-disc generators and unlifted true ones to ∗, and a true point lifted from the torus to ∗ − t for its unique lift t. Tensoring perfect rings with test tilts preserves perfection."
+    ],
+    [
+      "Induct from coordinate forms. Independence survives unit scaling and gives integrality. Otherwise infinitude finds a value avoiding the relation and first coordinate zero.",
+      "Start with coordinate forms. Independence survives unit scaling, while absence of nontrivial common zeros gives integrality. Given a nonzero relation f, choose a with f(a)a₀ ≠ 0."
+    ],
+    [
+      "Only weight d survives in the cup expansion with coefficient ±n(d+1). Injective pair restriction and regularity of η detect vanishing in dimension d.",
+      "Only weight d survives with coefficient ±n(d+1). The free-chain product isomorphism and injective pair restriction detect zero on tests, then regularity cancels η."
+    ],
+    [
+      "The statement indexes distinct classes and avoids a duality argument. Generic chart data include an injective field map and coordinates with a unit entry.",
+      "The statement indexes distinct classes and avoids a duality argument. The generic chart embeds its coordinate ring into a field via κ and has coordinates with a unit entry."
+    ]
+  ],
+  "B": [
+    [
+      "Localization leaves coefficients invariant, making its unit locus dense. Injective base change gives power torsion. Flat tensor exactness lifts regularity for depth induction.",
+      "The coefficients A[1/f] ⊗ N ⊗ B are unchanged on inverting f in B. Density kills the relative target, so injective flat base change forces power torsion. Flatness lifts regularity."
+    ],
+    [
+      "Specializes the triple to an intersection inside B. States finite gluing and detection under lower-degree vanishing on an intersection-closed family.",
+      "Specializes the triple to an intersection inside B. Vanishing below d on an intersection-closed family gives detection through d and gluing at d on finite unions."
+    ],
+    [
+      "Two acyclic covers give flat kernels and express ξ by two extensions and a morphism. Flat quotients preserve exactness when restricting and tensoring.",
+      "Cover N, then its kernel N₁, by sums of representables. Two connecting surjections express ξ by extensions and a map. Flat quotients N and N₁ preserve exactness under arbitrary tensoring after restriction."
+    ],
+    [
+      "Factoring through the middle term kills η. The unit first coordinate trivializes it on the affine chart. States support of the sum pullback on the diagonal.",
+      "A lift to the middle term kills η. The first-coordinate unit locus trivializes the cocycle, excluding (0:1) over nontrivial rings. The summed pullback admits diagonal support."
+    ],
+    [
+      "Correcting a lift by b puts it in the kernel of d, yielding surjectivity. Toda cancellation packages a lifting property, pullback equality and surjectivity under acyclicity.",
+      "Correcting a lift yields surjectivity. If g kills i and δ and g ≫ r = q ≫ s, then j ≫ s lifts along r. Exact Φ with acyclic Φ(coker i) gives pullback detection and ω-surjectivity."
+    ],
+    [
+      "Two polynomial parametrizations glue by Laurent inversion, forcing the function values to be one constant. Evaluating at u₀ and zero compares the points.",
+      "A zero tail already gives the standard point. Otherwise two polynomial families glue by Laurent inversion, forcing constant function values. Evaluate at u₀ and zero."
+    ],
+    [
+      "Algebraicity selects the fibre inside the new chart. Constancy of global functions on the cone and injectivity after field extension identify point classes.",
+      "Algebraicity selects a fibre in the chart. Global functions agree on the cone, and k embeds into any nontrivial comparison algebra K, so equality descends to k."
+    ],
+    [
+      "Transfer supplies the comparison without a trace calculation. A generic chart requires a field embedding and coordinates normalized by Λ₀.",
+      "Transfer supplies the comparison without a trace calculation. A generic chart requires an embedding of its coordinate ring into a field and coordinates normalized by Λ₀."
+    ]
+  ]
+}

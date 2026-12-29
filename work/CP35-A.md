@@ -1,0 +1,412 @@
+## Lib/PadicHodge/PeriodRings/AxTheorem.lean | 1–534
+
+- 1–53. Profinite Galois, integral closure and adic completion imports support two independent threads, functorial θ and approximation of fixed points. Assume p prime and noninvertible in the rings to tilt.
+- 54–83. Lift individual mod p components through quotient maps to check identity and composition on the inverse limit.
+- 84–122. Witt maps into separated targets agree if equal on Teichmüller lifts by finite p-adic expansion. In complete rings untilt commutes with f using iterated roots, giving naturality of θ.
+- 123–156. Over an integrally closed domain divisibility of zeroth terms gives divisibility of successive roots. Separate zero before cancelling to get a compatible quotient.
+- 157–186. Zero detection follows via divisibility by zero. Absolute integral closure supplies successive p-th roots, so untilt and hence θ on Teichmüller representatives are onto.
+- 187–219. Multiplicativity and reflected divisibility transfer domain and valuation ring properties. Introduce Gp and the two integer rings before and after completion.
+- 220–257. Spectral norm invariance extends isometries to Cp. Uniform Lipschitz control and locally constant orbits on a dense set give joint continuity, completion maps preserve multiplication.
+- 258–289. Norm invariance restricts the action to OC. Define χ on the algebraic closure. p is a nonunit and every nonzero integer divides a power of any nonunit by norm decay.
+- 290–327. Clear denominators by powers of p. Closed balls equal powers of (p), so metric completeness gives adic completeness. Absolute integral closure uses Cp.
+- 328–359. Divisibility controls distances to one under powering. Primitive roots are mutual powers, so evaluating the cyclotomic product at one yields ‖ζ−1‖^φ=‖p‖.
+- 360–397. Splitting a polynomial gives a lower bound using all root distances with multiplicities. Radius R₀=ε loses a factor 2^(k+1) on taking the 2^k power in the next step.
+- 398–425. All radii stay ≥ε/16. A positive n≤m has p-adic norm ≥1/m by divisibility. Induct on a bound for distinct points in a J-stable multiset.
+- 426–449. Filter to T at the same distance as z. The sum of (X−t)^(2^k) has leading coefficient #T≠0. Isometries permute T and preserve its polynomial’s root set, small enough for induction.
+- 450–471. Bound the leading norm below by 2^(−k−1), the evaluated sum above by ‖x−z‖^(2^k). Compare with the root product and remove the positive power.
+- 472–490. A singleton support forces its member fixed, giving the base case when all fixed algebraic points are at distance ≥ε. Apply the radius step.
+- 491–513. A dense algebraic approximant closer than ε/16 contradicts that bound on its finite set of conjugates. Get closure membership for arbitrary J.
+- 514–534. For a neighborhood fixing x choose a finite extension with fixing subgroup inside. Its image is closed by finite dimension, so x itself is algebraic.
+## Lib/PadicHodge/PeriodRings/Ainf.lean | 1–1037
+
+- 1–39. Build period rings from AxTheorem. Separate the single θ-kernel from intersections over nonnegative or positive shifts and completeness for pairs of nonunits.
+- 40–72. Algebraic extension cardinal bounds and continuum lower bound identify cardinalities of ℂ and the algebraic closure of ℚp. Package Frobenius and Galois in FrobGal, derive valuation tilt.
+- 73–109. Form Ainf=W(O♭), C♭=Frac(O♭), W(C♭) and θ. Rational exponents have bijective p-power. Zeroth term recovers untilt of a reduced root sequence.
+- 110–132. A character trivial at 1 takes torsion values in OC, so lifting by successive rational division by p and reducing gives a tilt character.
+- 133–169. Transport the complex exponential by a chosen abstract field isomorphism. Injectivity preserves exact denominator order. Define ε via ε^(1/p), with ε♯=1.
+- 170–202. Geometric sum ξ gives ξτ=μ. For a monic polynomial modulo p split off one root and lift that coordinate using absolute integral closure.
+- 203–232. Induction on degree bounds the d-th power of the distance by divisibility by the evaluation. Keep the nearer of two roots using total divisibility. Set up iteration.
+- 233–271. Choose s(m+1) killing coordinate m with this bound. Since dp≤p^(d+1), consecutive approximations agree at n after delay d+1. Their diagonal is compatible and a root, giving absolute integral closure of O♭.
+- 272–308. Witt functor gives ℤp-algebras. Compose tilt of g with iterated powering to realize FrobGal, restrict along the second factor.
+- 309–335. Factor (n,g) as commuting generators to obtain φⁿg and commutation. The untilt of the n-th inverse Frobenius reduces to coordinate n.
+- 336–365. Uniqueness of maps out of 𝔽p ensures Witt maps respect ℤp and yields scalar towers and commuting actions. φ on O♭ is p-th power.
+- 366–389. Transfer group actions via fractions and Witt vectors. Localization gives algebraic closure of C♭.
+- 390–421. Map to Witt vectors of the residue field. For perfect base reduction modulo p is constant coefficient. Even without perfection units are detected there.
+- 422–452. Solve W(F)b−sW(G)b=a from surjectivity modulo p by lifting one digit and applying additive approximation. Absolute integral closure solves the reduced Artin–Schreier polynomial.
+- 453–487. First m coordinates detect congruence modulo p^m. Membership in (p,c) tests divisibility modulo p. If c belongs to a p-saturated ideal and generates its reduction, the error after dividing by p stays inside, so approximation gives generation.
+- 488–513. Identify the action φ with Witt Frobenius coordinatewise and compute iterates on Teichmüller lifts.
+- 514–550. Untilting (n,g)t gives (gt♯)^(p^n). Naturality yields Galois equivariance of θ. Compute zeroth coefficients and reverse conjugate divisibility using inverses.
+- 551–586. Faithful scalar maps follow from injectivity on Witt coordinates. ker θ is p-saturated and reductions untilt to multiples of p, giving a generator criterion. Elements outside (p) become units in W(C♭).
+- 587–609. In a domain Frobenius-fixed Witt coordinates belong to 𝔽p by splitting X^p−X, giving ℤp. Perfection makes φ bijective on Ainf.
+- 610–635. θ is onto. φτ=μ, θτ≠0 by primitive order, while θφʲμ=0 for every j.
+- 636–669. Positive shifts of ξ map to p, unshifted ξ to zero by cancellation. Noninvertibility of τ forces residue of ε^(1/p) to be one, so τ vanishes in Witt residue.
+- 670–702. Write ξ−[ξ₀]=pu. In Witt residue ξ maps to p, [ξ₀] to zero, so u reduces to one and is a unit. Applying θ gives ξ₀♯∣p.
+- 703–741. If g⁻¹ induces p^n-power on residues, extend the congruence by clopen balls to Cp. A differing residue under φⁿg would make a Teichmüller difference a unit, contradicting that congruence after θ.
+- 742–771. p∤τ by θτ≠0 and the Teichmüller formula, hence μ₀≠0 and p∤ξ. Apply the generator criterion to ξ and transfer power divisibility from OC.
+- 772–810. For nilpotent r, one minus r times shift is invertible. Every coordinate of a nonunit t is nilpotent using divisibility by μ₀^(p^k) at suitable powers. This gives t-adic separation.
+- 811–834. Solve the shift equation in each coordinate. Uniqueness makes the solutions compatible after p-th powering.
+- 835–859. If all shifted values vanish and μ₀=a₀c, factor a=ξb. Positive shifts of ξ survive θ, so φb satisfies the same vanishing and the factor becomes c^p. Thus c^(p^n) divides μ₀.
+- 860–887. The intersection of shifted kernels is p-saturated. Failure of μ₀ divisibility would make the preceding c a nonunit, contradicting separation and μ₀≠0. Lift to μ-divisibility.
+- 888–922. Positive shifts alone give τ-divisibility by applying the result to φa and undoing φ. p is prime and all nonunits lie in rad(p,δ) if p∤δ. Specialize Witt solvability to φ−ξⁿ.
+- 923–957. Approximate multiples of δ to every (a,c)-order with a,c nonunits lie in every (p^m,δ) by finite generation and radicals. Their intersection is p-saturated by primality and p∤δ, hence generated by δ.
+- 958–985. Lift shift solvability from sequences in O♭ to sequences in Ainf by taking Witt vectors of a product. ξ is prime since OC is a domain.
+- 986–1003. Positive-shift tests give gτ associated to τ. ξ divides gξ, so reduction shows φⁿgξ∈(p,ξ).
+- 1004–1037. Shift solvability for each generator gives precompleteness. If nonzero pⁿy with p∤y lies in all powers, approximate it by zero to deduce ξy∣pⁿy. Cancel and apply θ for a contradiction. Specialize to one generator and (p,ξ).
+## Lib/PadicHodge/PeriodRings/CrystallineRings.lean | 1–1090
+
+- 1–44. Ainf supplies ξ, μ and τ. Plan extensions of θ and Frobenius, reduction and contraction from Amax back into Ainf.
+- 45–84. Complete Ainf[X]/(pX−ξ) at p to get A. Invert p to get B⁺. Invert μ there for Bmax or complete at ξ for BdR⁺. The comparison with Bcris is outside this proof.
+- 85–110. Record completeness, image of A, element X and localization instances. p is a unit in B⁺.
+- 111–130. Maps into OC respect ℤp after inclusion in Cp by integer approximation. The defining polynomial yields pX=ξ.
+- 131–166. p is regular already on the quotient by primality and p∤ξ, hence on completion. A map with fξ=px into a complete ring extends with X↦x.
+- 167–202. Powers of (p,ξ) map into corresponding p-powers. Approximate elements of A by polynomials in X, clear p to the degree by scaling roots to get an Ainf numerator.
+- 203–238. Lift each action using mξ∈(p,ξ). Uniqueness follows by polynomial approximation and p-regularity. Localize at p to act on B⁺.
+- 239–266. ℚp acts by localization. Writing ξ=t+pu with t Teichmüller, u a unit, t^p∈p²A, hence φξ=p times a unit by completeness.
+- 267–305. For a∣μ, ga∣μ using gτ associated to τ. φμ=φξ·μ keeps the divisibility after inverting p, so all translates become units in Bmax and the action extends.
+- 306–348. Extend θ via X↦0 then invert p. Lift a numerator from OC using surjectivity on Ainf to hit every value in Cp.
+- 349–389. The polynomial ring over Ainf/(p,ξ) is killed by p and hence complete. Extend reduction from Ainf to A with X still indeterminate.
+- 390–418. If reduction vanishes approximate by P(X) modulo p. Its coefficients lie in (p,ξ), proving kernel pA. Monic polynomials are regular after reduction, allowing cancellation modulo each p^m.
+- 419–448. For ξ−pb=νg divide by X−b with remainder from Ainf. Division modulo p suffices using shift solvability for the product Ainf×A.
+- 449–466. Iterate this division with p(X−b)=νg to write pⁿy=a+νⁿz with a in Ainf.
+- 467–493. If p^(m+1) divides the image of a, lift the θ quotient to write a=ξw+p^(m+1)c. Cancel p then monic X to get p^m∣w in A, yielding membership in (p,ξ)^(m+1).
+- 494–519. Set up θ on the completion. p-regularity makes A→B⁺ injective before proving domain properties.
+- 520–542. Clear powers of p in B⁺. The geometric sum gives τ∣ξ−p, hence τ meets the hypothesis of division with remainder.
+- 543–584. Rings killed by pⁿ are adically complete by eventual stabilization. If y∣ξ−pb extend reduction modulo (y,pⁿ) from Ainf to A with X↦b.
+- 585–612. A prime q not dividing y cancels to any power against y-divisibility. Clear a B⁺ quotient to write p^k a=yw inside A.
+- 613–637. Reduce that equality modulo (y,pⁿ) for all n. Assuming p∤y the closedness lemma in Ainf gives y∣p^k a, then cancel p^k.
+- 638–680. For e∣μ, eⁿy integral in A implies p^(2n)y integral. Use e∣ξ(ξ−p)=p²X(X−1), clear any extra denominator and cancel the monic polynomial modulo that power of p.
+- 681–712. Approximate y∈B⁺ with p^m y=a+p^(m+k)μⁿw, w integral in A. Gain τⁿ then ξⁿ in the error using two divisions, allocating 2n extra p powers initially.
+- 713–748. Iterated φ commutes with the structure map. In the approximation with k=0,n=1 all θφ tests kill μ, so any Ainf divisibility criterion from those tests carries to B⁺ after cancelling p.
+- 749–778. Shift zero gives ker θ=(ξ). To test infinite divisibility by ξ−pa, clear y into A and strip its maximal p-power to get c nonzero modulo p.
+- 779–812. B⁺ divisibility of c by all (X−a)^m gives A divisibility by clearing each quotient and cancelling the monic polynomial modulo the denominator.
+- 813–839. Reduction contradicts finite root multiplicity. The reflected p-power bounds give Ainf→B⁺ injective by (p,ξ)-separation, hence μ≠0. Identify B⁺/(ξ) with Cp.
+- 840–865. Define θ on BdR⁺ by first projection. Completion reflects ξ-power divisibility and gives approximations by B⁺.
+- 866–886. Approximate first by B⁺ then by Ainf after multiplying by p^m. The μⁿ error suffices modulo ξⁿ.
+- 887–919. Reduce modulo ξ to get the same kernel. For nonzero θ lift its inverse from Cp, obtaining an inverse modulo ξ and hence invertibility by completeness.
+- 920–948. Every nonzero element is associated to a ξ-power by separation and unit detection. B⁺ embeds by infinite divisibility at a=0. ξ is prime.
+- 949–979. ξ-powers stay nonzero by Ainf injectivity, so BdR⁺ is a domain and DVR. B⁺ and A inherit domain properties. Inverting μ preserves injectivity.
+- 980–1012. For complete Λ with (p) maximal the imported lifting theorem gives an adic basis for A using (0,p). ξ-divisibility descends from B⁺ via θ and iteration gives all powers.
+- 1013–1043. For V in the image of A with ξⁿv=uφw for some w∈V, approximate p^(n+1)v with error τ^(n+1)p^k in A. Start by division, apply φ to the approximation of w.
+- 1044–1066. Multiplying by u yields ξⁿ times the next approximation since φτ=ξτ and one spare ξ=pX improves precision. Descend ξⁿ divisibility of the numerator and cancel in B⁺.
+- 1067–1090. The Ainf approximants are (p,ξ)-Cauchy by reflection of p-divisibility. Their limit maps to p^(n+1)v by separation of A.
+## Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean | 1–447
+
+- 1–44. Combine cyclotomic characters with CrystallineRings to construct a period without logs and prove surjectivity in the fundamental sequence. Regularity is deferred.
+- 45–71. On Teichmüller lifts iterated φ gives p^m-power. Agreement modulo ξ then gives agreement modulo (p,ξ)^m by powered congruence.
+- 72–96. Since p∤μ² test divisibility to every order. On the θ-image of a p^m-th root u of 1+μ the action is the finite cyclotomic exponent a. Power gu≡u^a modulo ξ.
+- 97–123. The two cyclotomic characters agree via equivariant inclusion, giving χ≡a modulo p^m. Binomial linearization and closedness yield μ²∣gμ−χμ already in Ainf.
+- 124–157. For p∣u in A solve c−uφc=w by approximation from the identity modulo p. Target t associated to pμ.
+- 158–181. Write φξ=pu=p+μw. Solve c−pu²φc=w and put t=μ(p+μc). Rewriting shows both φt=pt and a unit factor relative to pμ since p∣μ in A.
+- 182–206. δ=gt−χt has φδ=pδ and is divisible by μ² from the congruence. Applying φ gains two p factors on μ², cancelling one gains net one each step. Separation kills δ.
+- 207–234. Choose such a period without unique normalization and define its image in BdR⁺.
+- 235–269. FrobGal commutes with ℚp on Bmax by localization. Only Gp is extended here to the ξ-adic completion, preserving the kernel ideal.
+- 270–306. Pass to BdR by fractions and embed Bmax by μ-inversion. Formal étaleness from separability lifts the algebraic closure through the completion.
+- 307–334. τ and p are units at θ, hence t is associated to ξ in BdR⁺ and transforms by χ. Applying θ to the lifted algebraic elements recovers their inclusion.
+- 335–370. Prove θ equivariant by approximating modulo ξ after p-scaling. Bmax equivariance follows by localization. For algebraic elements restrict by normality, compare in BdR⁺ and apply θ.
+- 371–392. Represent a BdR class modulo BdR⁺ by approximating the numerator after removing a unit from the denominator, then invert ξ in Bmax.
+- 393–416. Write a=e/(pⁿμ^m)+μw via approximation. Solve e=φc−ξ^m c and w=d−φξ·φd so y=c/(pⁿτ^m)−μd lies both in Bmax and BdR⁺.
+- 417–447. Clear the unit pⁿμ^m in Bmax to check φy−y=a. Correct an arbitrary class representative by this integral solution for the residual error, yielding simultaneous surjectivity.
+## Lib/PadicHodge/TateSen.lean | 1–550
+
+- 1–41. Establish H⁰ vanishing for nontrivial twists using normalized traces and imported Ax. Plan minimal support elimination and filtered BdR invariants.
+- 42–77. Finitely many p-th roots have bounded traces. For higher order use inertia to realize prime-to-p powers as conjugates. Summing powers 1+pi gives trace zero by geometric cancellation.
+- 78–103. A stabilizer inclusion puts z in ℚp(ζ−1). The shifted cyclotomic polynomial gives a spanning list of powers up to degree e−1.
+- 104–139. For algebraic z fixed by ker χ compactness supplies one such stabilizer. Use the primitive-root norm ‖ζ−1‖^e=1/p.
+- 140–177. Nonzero terms have distinct norm exponents modulo e. Binomial expansion bounds traces of powers by C, ultrametricity and ‖ζ−1‖^i≥1/p give Cp times the norm of z.
+- 178–205. For a putative eigenvector y, use Ax to pass closed bounds from algebraic kernel-fixed points to all such points. In particular 1−(γz−z) has a uniform norm lower bound by normality and trace one.
+- 206–232. A bound on 1−yw for algebraic fixed w would contradict w=y⁻¹ by that extension. Choose a power of an inertia lift of p+1 fixing w by recurrence, with χ^n≠1.
+- 233–259. Taking z=yw/(χ^n−1) realizes yw as γz−z, proving full-group vanishing. For a neighborhood relation restrict to an open subgroup and twist.
+- 260–285. Semilinear descent puts x in the algebraic span of full-group fixed vectors of the twist, which vanish since v−u≠0. Introduce elimination.
+- 286–309. In free coordinates over a commutative ring a cross-multiplied difference eliminates a nonzero coordinate when support is nested.
+- 310–337. First support induction finds a normalized pivot in W∩W′ for each nonzero vector, since failed proportionality shrinks support. Second induction subtracts the pivot multiple to prove containment.
+- 338–364. For finite coordinates and twisted stability along a filter above nhds 1, require W′ to contain pure integral algebraic fixed vectors with a unit pivot. Normalize by a largest coordinate.
+- 365–400. The twisted translate has nested support, giving proportionality by the pivot character. Tate kills other weights and Ax makes remaining fixed coordinates algebraic. Check the norm and pivot hypotheses.
+- 401–429. For OverGp the open image gives Cp invariants exactly the image of the fixed algebraic field K by Ax.
+- 430–457. t is prime in BdR⁺ and a unit in BdR. Define Filⁿ by tⁿ for all integers, prove decreasing and multiplicative.
+- 458–483. For nonnegative steps test integral elements by ξ-power divisibility. Fil¹ detects θ zero, hence nonzero algebraic elements lie exactly at steps ≤0.
+- 484–509. Power the action on t for either sign. For an arbitrary BdR⁺-submodule S suppose all differences gx−x lie in S but no x−a for a∈K does.
+- 510–529. Factor x−a=u tⁿ in the DVR fraction field. The bracket χⁿgu−u multiplying tⁿ in the difference cannot be a unit or x−a belongs to S.
+- 530–550. The residue relation forces n=0 by Tate, then the residue belongs to K. Apply this to a=0 then subtract the residue of x, contradicting unit detection. No stability of S required.
+## Lib/PadicHodge/Crystalline/HodgeTateForms.lean | 1–180
+
+- 1–40. Weight u means a γ-semilinear form transforming near 1 with χ^(−u). Jumps count dimensions over the algebraic closure. Use TateSen with open image.
+- 41–69. Identify forms by basis evaluation with arbitrary coordinate functions. For R algebraic over ℤp factor γ through the algebraic closure by range restriction.
+- 70–100. Test transformation pointwise on a spanning set using span induction and eventual fixing of each algebraic scalar. For finite T the full space is Cp-finite by evaluation on generators.
+- 101–134. Reduce a spanning family to a finite independent subfamily. Simultaneously test transformed combinations on finitely many generators, cancel ρg by surjectivity and compare coefficients.
+- 135–159. A coefficient of weight k has twist k−u. Tate forces zero unless k=u, where Ax gives algebraicity. Thus finite Cp spanning within one weight implies finite algebraic spanning.
+- 160–180. For a weighted Cp-basis the matching vectors span each weight and remain independent on restricting scalars. Their count gives the jump multiset.
+## Lib/PadicHodge/Crystalline/HodgeTateJumps.lean | 1–886
+
+- 1–29. From invariant de Rham matrices extract Hodge–Tate frames, jump counts and transformation rules. Pullbacks to products give occurrence results.
+- 30–69. Potential crystallinity here is spanning by periods fixed near 1. HodgeMatrix is W diag(t^k) and the action is tested along a filter above nearOne.
+- 70–104. Frame columns satisfy N(gPⱼ)=χ^(−kⱼ)Pⱼ. Expanding sums gives the corresponding twisting rule for arbitrary coordinates.
+- 105–145. A Hodge frame has integral algebraic determinant-one Y fixed eventually and UY=W diag(t^k), W invertible integrally. Cancel t-powers before applying θ to obtain the twisted columns.
+- 146–173. Common denominator clearing gives an initial factorization with W possibly noninvertible. Cramer shows Wa=cV and aᵢ=1 imply det W=c det W′ after column replacement.
+- 174–200. If a is supported on one weight and Wa=tV, right multiply by the identity with column i replaced by a. This replaces column i of W by V and raises kᵢ by one.
+- 201–230. For invertible invariant U choose among all integral fixed special linear changes one with W determinant minimal for proper divisibility. Identity gives a starting point.
+- 231–259. Invariance survives and det W≠0. To prove it a unit eliminate the kernel of θW by TateSen, as it is stable for twists −k.
+- 260–286. A pure normalized relation lifts to Wa=tV. Column replacement preserves determinant one for the change, integrality and eventual fixing. The new determinant properly divides the old by t, impossible.
+- 287–321. Invert an invertible Hodge–Tate frame to get P⁻¹N=diag(χ^(−k))g(P⁻¹) by the vector identity applied to inverse columns.
+- 322–350. Transport independent rows through basis evaluation. The row relation tests weights on generators and HodgeTateForms then counts jumps.
+- 351–380. For potentially crystalline T map Bmax⊗T to BdR coordinates via δ. Tensor induction gives eventual equivariance by fixing finitely many algebraic coordinates on pure tensors.
+- 381–411. Standard vectors are images of 1⊗eᵢ. Therefore fixed columns span over BdR. State the resulting frame, jumps and inverse-row basis.
+- 412–448. Lift γ to δ, choose invariant basis columns and apply the determinant argument. P=θW is invertible. Its inverse rows have the required weights, so finite free rank counts all jumps.
+- 449–489. Precomposition with an eventually equivariant semilinear map respecting coefficient embeddings gives a linear pullback on each weight.
+- 490–520. For basis-preserving extension this is bijective by evaluation. Algebraicity of target coefficients allows the converse weight test on the target basis, with no crystallinity assumption.
+- 521–549. If γ(a(g))y=χ^(−v)gy eventually for y≠0, multiplying forms by y identifies weight u with u+v for the twist by a, cancelling a nonzero common scalar.
+- 550–577. For finite T, jump zero means no nonzero form. Select a finite Cp spanning family from weighted forms and bound their weights in absolute value. Same-weight descent excludes all others.
+- 578–609. For a perfect pairing into χ^c with potentially crystalline first representation use dual bases. Transpose M of the second action satisfies Mρ=χ^c I, so applying M to a frame column gives the row rule.
+- 610–639. Rows of Pᵀ have weights −c−kᵢ. Count to obtain jump σ(u)=jump ρ(−u−c). The identity row matrix gives −c repeated rank times for scalar χ^c.
+- 640–675. Twisting by χ^c shifts u to u−c using y=1. Set up a family of semilinear maps to finite free potentially crystalline modules and independence of combined coordinates.
+- 676–698. Pullbacks of arbitrary basis forms span if coordinate columns are independent after embedding. Use transposed spanning and evaluation on the source basis.
+- 699–727. Take weighted bases on each target. Equivariance passes weights to pullbacks and same-weight descent shows every source jump occurs on a target.
+- 728–750. For finitely many jointly injective linear maps over an algebraic domain coordinate independence survives scalar extension by faithfulness. This only detects occurrence.
+- 751–771. For jointly injective ℤp maps use all embeddings simultaneously. The relation space is Galois stable by permutation of embeddings, so eliminate using weight zero.
+- 772–792. Galois-fixed integral coefficients come from ℤp. One injective embedding now suffices to recover the coordinate relation, which joint injectivity and source basis independence kill.
+- 793–818. Under finite coefficient extension the embedding count equals rank by applying the coordinate result to identity and the general upper bound. State restriction of scalars and eigenvalue bound.
+- 819–848. Combine basis forms over all embeddings using the scalar tower basis. They span by the pullback result and have the right cardinality.
+- 849–886. Count the pairs of embedding and basis index with weight u. For forms on which ζ acts by w compare basis coordinates after scaling and use same-weight descent. Restricting the count to γζ=w gives the dimension bound.
+## Lib/PadicHodge/Kisin/Charts.lean | 1–829
+
+- 1–41. Chart S=Λ⟦z⟧ sits in Ainf with Teichmüller coordinate. Inverse Frobenius evaluations control fixed tilt elements. Extension to B⁺ comes later.
+- 42–87. Count solutions to x^(p^f)=x using separability and splitting over C♭. Integrality brings every root back to O♭.
+- 88–126. The finite domain is a field and Λ its Witt ring. A chart specifies series evaluation with nonunit X-image z and X^e times a unit plus p associated after evaluation to ξ.
+- 127–161. Evaluate series in a complete adic algebra at an element of its ideal using discrete coefficients. Given x^e v=−p the promised chart still requires a unit series evaluating under θ to v.
+- 162–198. Lift x to a tilt element and evaluate at its nonunit Teichmüller lift. The proposed generator maps to zero and its constant Witt coefficient untilts to a divisor of p, giving association with ξ.
+- 199–230. Teichmüller lifts span Λ over ℤp by lifting generation modulo p. FrobGal preserves these constants and residue Witt reduction is injective on them.
+- 231–269. Define S as range, z as variable and maximal ideal candidate (p,z). IsChartOf requires simultaneous fixers of Λ and θz to belong to the group image.
+- 270–291. e=0 would give a unit associated to ξ. Thus ξ∈(p,z) and p∤z.
+- 292–320. Strip the order of a series mapping to zero. Witt residue kills z while preserving constants injectively, so the stripped constant vanishes, proving injectivity and a series equivalence.
+- 321–355. Put E=z^e A+p. It generates ker θ in Ainf, z divides E−p and z^e belongs to (E,p). Split off series constants in S.
+- 356–390. Transfer maximality of (p,X). Noetherian domain separation plus shift solvability for X and coefficientwise for p give completeness.
+- 391–423. Maximal ideal powers on Ainf are restrictions of (p,z)-powers. Finite generation and radical containment give eventual inclusion in each (p,ξ)-power. Pair completeness gives separation.
+- 424–455. The class of one is independent modulo (p,z). Regularity of p then z modulo p permits extending to an adic basis. Its coordinate at one retracts onto S.
+- 456–478. Choose the basis, index and S-linear coord₀. Applying it to the quotient reflects divisibility of S elements from Ainf.
+- 479–507. Use φz=z^p and stability of constants to approximate φs by series in z^p. Restrict φ to S and set frobE n=φⁿE.
+- 508–532. Iteration agrees with Ainf, powers z to z^(p^n), and preserves E≡p modulo z.
+- 533–561. When g fixes Λ, divisibility of gz−z propagates to gs−s via z-adic approximation. Taking ξ gives control of θ-values.
+- 562–599. Under the series equivalence φⁿE has order N=p^n e modulo the maximal ideal of Λ. Apply Weierstrass division and uniqueness for the remainder of degree <N.
+- 600–630. Express the remainder as a finite vector of Λ coefficients. Introduce inverse-shift evaluations for fixed-point approximation.
+- 631–666. θₙ=θφ^(−n) reduces to tilt component n of the zeroth Witt coordinate and commutes with Galois by induction using φ surjectivity.
+- 667–696. Transport the kernel by φⁿ to (φⁿE). The common kernel is p-saturated and vanishes modulo p in all components, hence is zero.
+- 697–716. If θₙα divides θₙr, lift the quotient to Ainf. Applying an S-linear f to the kernel relation gives α-divisibility of f(r) modulo φⁿE.
+- 717–753. For a ℚp-subalgebra K of Cp, algebraic y fixed by all fixers of the θₙ(S) values in K lies in K. Weierstrass remainders give finite ℤp ranges and hence algebraicity, enabling Galois correspondence.
+- 754–787. For y fixed by pointwise fixers of S, Ax approximates θ_N[y] modulo p by algebraic x with the same invariance. The ranges increase by φ. Joint separation puts x in the ℚp-algebra they generate.
+- 788–829. Clear a nonzero ℤp denominator to place ax in every sufficiently late range. Integrality of x and coord₀ let one divide by a there. Modulo p this matches component N of y with component n of a chart reduction, allowing s to vary.
+## Lib/PadicHodge/Kisin/Bicommutant.lean | 1–579
+
+- 1–43. Starting from Charts, characterize S_B by commutation with integral-image-preserving S-linear operators, and by approximation after clearing p.
+- 44–69. The intersection of pⁿ times the Amax image is zero by injectivity and separation. Additive maps commute with p-powers and FrobGal preserves that image.
+- 70–102. θz divides p and is nonzero. Define S_B as the preimage under left multiplication of the centralizer of S-linear endomorphisms preserving the image of Amax. This includes S.
+- 103–131. For an S-linear f on Ainf, preservation of (p,E)^n=(p,ξ)^n preserves p-divisibility of images in Amax. The graph after clearing denominators covers Amax modulo p on its first projection.
+- 132–167. For p^d(x,z)=(a,fa), p^n∣x implies p^n∣z by cancellation, stronger than the requested 2n bound. Use the p-saturated graph and adic extension on projections.
+- 168–195. Localize the resulting map on Amax at p. It agrees with f on Ainf and preserves the Amax image. Choose an extension.
+- 196–229. The extension is S_B-linear by definition. Extend coordinates this way. Additive maps preserving the integral image and killing Ainf vanish by approximation and p-power cancellation.
+- 230–258. If m·f takes Ainf into S, test commutation for m applied to the extended output by density in the input and then clear denominators of the multiplier argument.
+- 259–287. Extended coordinates therefore land in S_B. Cancel nonzero v in the commutation identities if v and vu lie in S_B to deduce u does. In particular p⁻¹ belongs.
+- 288–325. The chosen coordinate at one retracts onto S_B by linearity and its value on one. S[E/p] lies inside. Define closure with a single p-denominator for all approximation orders.
+- 326–362. Write ξ/p=(E/p)u with u an Ainf unit. On each polynomial monomial the coordinate pulls out (E/p)^n and projects the remaining Ainf coefficient into S.
+- 363–388. Approximability by S[E/p] after p-scaling implies fixedness of that multiple under the extended coordinate by separation, hence membership after cancellation.
+- 389–405. Conversely clear an S_B element into Amax, approximate there by polynomials and apply the same coordinate to obtain the closure condition.
+- 406–443. For arbitrary y approximate p^k y by a∈Ainf modulo p^(k+m). Sufficiently large finite coordinate sums approximate a in (p,z)-powers, hence to that p-order. Apply the projection error and cancel p^k.
+- 444–466. Express y in S_B as the coordinate at one of itself to see φ-stability. φE is associated to p in Amax and invertible in B⁺, with inverse in S_B.
+- 467–490. For ν∈S with ξ∈(p,ν), project p^M b=a+ν^M x from Amax to get a chart remainder and S_B quotient.
+- 491–518. Clear y∈S_B into Amax then use ν=z, M=1. Splitting off the constant yields p^m y=w+zx with w∈Λ and x∈S_B for all large m.
+- 519–549. If g fixes Λ then z divides gy−y in B⁺ using z∣gz via norm invariance. Infinite z-divisibility forces zero via ξ−pu associated to z^e.
+- 550–579. From y∣E^k a in B⁺ descend y∣ξ^k a under p∤y and ξ∈(p,y), then cancel ξ^k assuming θy≠0. Specialize to z.
+## Lib/PadicHodge/Kisin/KummerChartExistence.lean | 1–458
+
+- 1–40. Use HodgeTateForms and Charts to embed Witt coefficients, introduce integral Frobenius powers and seek a Kummer chart for an open image.
+- 41–79. Restrict θ on Λ to algebraic values. Injectivity follows by integrality over ℤp. Galois stability and equivariance identify fixing a coefficient with fixing its algebraic image.
+- 80–115. Define FrobGroup=ℤ×Γ with commuting powers of the Frobenius equivalence and Galois on O♭. Its distinguished generator acts by p-power.
+- 116–141. On Ainf and W(C♭) the generator acts by Witt Frobenius, checking on fractions by restriction. Distinct Teichmüller constants differ by units.
+- 142–183. Hence they stay distinct under maps to fields. Their nonzero images exhaust (p^f−1)-th roots by a primitive generator. Fixing these roots is equivalent to fixing Λ coordinatewise.
+- 184–216. To transport compatible lifts by a closed subgroup assume transitivity for all positive root orders of π. Successive untilts of two candidates have p^n e power π.
+- 217–256. Algebraicity of these roots makes the transporter sets closed. They decrease by powering and are nonempty by transitivity. Compactness gives one element matching all components, hence the Teichmüller lifts.
+- 257–284. KummerChart requires a prime-to-p index subgroup containing elements near 1, mapping onto the simultaneous fixers of Λ and θz, and realizing every natural ε-shift of z. θₐ cancels φ^a.
+- 285–315. differentBound is zero for e=1 and v_p(e)+1 otherwise. Unramified also specifies E=z+p. Obtain the desired shifts from transitivity since ε♯=1.
+- 316–348. Normalized valuation of an irreducible uniformizer gives π^e associated to −p. IsChartFor additionally specifies full-image fixing, index ef, unramified case and a residue Frobenius.
+- 349–379. Imported local Galois facts give e,f with f positive, Frobenius, DVR and π^e v=−p. Absorb v into π if e=1.
+- 380–415. Density of Frobenius powers times inertia gives constant fixing via roots of unity. Evaluate at a lift of π, get π-adic separation from p-adic separation and approximate integers by Teichmüller constants modulo π.
+- 416–458. Iteration lifts integers and V(v)−V(1)+1 gives a unit lift normalized at one. Fixers recover K via integers and inverses. Inertia transitivity gives ε-shifts. Choose subgroup ⊤ here, with e=1 and E=z+p when inertia is contained.
+## Lib/PadicHodge/ArtinSchreierSequence.lean | 1–518
+
+- 1–46. KummerChartExistence supplies FrobGroup. Establish the φ−1 portion of a resolution on W(C♭)⊗ℤp/p^m(1), including a congruence criterion modulo smallPart.
+- 47–78. W(𝔪♭) is the kernel of Witt residue, requiring every coordinate a nonunit. Teichmüller lifts of nonunits qualify. Describe Galois on the tilt.
+- 79–109. Each tilt coordinate of gx is locally constant since it is reduction modulo p of a continuous orbit of an untilted root.
+- 110–147. For valuation continuity on C♭ represent the radius by c/e and choose a nonzero component of c. Equality there for two translates forces their difference inside the ball by divisibility. Pass to fractions.
+- 148–181. Encode (ga−a)d by Witt vectors over continuous functions. Coefficients vanish at one, hence eventually have valuation below one and integral nonunit representatives.
+- 182–214. Match the first m coordinates simultaneously by a vector in W(𝔪♭), giving the asserted congruence modulo p^m. Introduce diagonal tensors.
+- 215–253. Left scalars act on W(C♭)⊗T. FrobGroup acts via both factors using projection to Γ on T. Base change maps and pairings and set up pure tensor induction.
+- 254–286. On pure tensors compute the action, scalar compatibility, maps and pairing by multiplying the first factors.
+- 287–319. For the cyclotomic quotient module define smallPart as W(𝔪♭) times 1⊗1. φ projects to identity and commutes with FrobGroup.
+- 320–349. Γ preserves smallPart by moving χ to the first factor. If φx−x=a+p^m w with a small, solve separately on Ainf and W(C♭) by Artin–Schreier–Witt.
+- 350–380. Subtract a fixed constant from the integral solution to make it small, leaving another fixed constant after correction. A constant small modulo p^m has its first m coordinates zero since nonzero 𝔽p elements are units.
+- 381–411. p^m kills the tensor. Every element is x⊗1, subtraction and φ act on x and constants move between factors.
+- 412–436. The quotient tensor equivalence identifies smallPart membership with congruence to W(𝔪♭) modulo p^m. Surjectivity of φ−1 descends to the tensor.
+- 437–462. A difference in smallPart therefore forces the original tensor constant modulo smallPart. A constant in smallPart vanishes by the coefficient argument.
+- 463–488. If ρg fixes each y eventually modulo p^m, then any W(C♭)-linear L sends gv−v eventually into smallPart. For x⊗y write L(1⊗y)=d⊗1 and apply the continuity estimate.
+- 489–518. Bundle torsion, surjectivity, the constant criterion, injectivity modulo smallPart and the eventual statement. No Γ differential is constructed here.
+## Lib/PadicHodge/Crystalline/FixedRatios.lean | 1–401
+
+- 1–42. Import bicommutant and chart existence. Separate bounded poles, the fundamental kernel and open-subgroup invariance of ratios.
+- 43–83. If all φⁿy lie in Fil^(−a), clear ν^a y by μ^N for μ∣ν. With N>0 each shifted numerator lies in Fil¹ since every φⁿμ is divisible by ξ. Use the B⁺ test to cancel μ repeatedly.
+- 84–115. A φ-fixed BdR-integral period therefore comes from B⁺. Multiply into Amax, use singleton contraction with n=0,u=1 and one more p, then fixed Witt vectors give ℤp, hence the period lies in ℚp.
+- 116–159. To lift a separable root approximation modulo π, choose g inverse to P′ modulo P. Iterating X−gP squares the error by vanishing derivative at the root.
+- 160–199. For a chart of the group, view S_B as a ℚp-algebra by localized linearity. Galois descent at θ gives lifts of fixed-field coefficients there. Newton improves them modulo every ξ^m.
+- 200–225. Test ξ^m divisibility of the weighted sum by E^m in B⁺ with lifted coefficients. S_B-linearity preserves this, giving divisibility between original and transformed sums by DVR valuation, including zero.
+- 226–255. If a nonzero algebraic x=zv with v integral over R then z is a unit via integral closure. Applying the preceding sum result with coefficients 1,−a preserves B=aC under extended coordinates.
+- 256–287. To turn αw₁=w₀ into a cleared ratio factor nonzero Witt denominator as p^r times a unit. Seek this relation for two S_B elements without a common z factor.
+- 288–322. Split both p-scaled elements as Witt constants plus z times S_B. A nonzero algebraic aw₁−w₀ would make z a B⁺ unit by integral closure. Thus aw₁=w₀ and w₁ cannot vanish by common indivisibility.
+- 323–353. For invariant ratio with b′≠0 the BdR quotient lies in K by TateSen with S=0. Clear a common μ-power into B⁺.
+- 354–382. Some extended coordinate of the denominator survives by density. Strip the largest common z-power from both coordinates. S_B membership and the ratio survive cancellation, giving the Witt relation and denominator clearing.
+- 383–401. For a relation near identity select an open subgroup and its Kummer chart. Conclude for some residue degree f.
+## Lib/PadicHodge/Crystalline/Regularity.lean | 1–787
+
+- 1–46. From fixed ratios deduce regularity, operations on admissible representations and inertia descent. Here annihilating polynomials on a linear Frobenius operator encode the needed Weil data.
+- 47–80. Fixed periods spanning over Bmax defines admissibility along F. Full and near-identity filters distinguish crystalline and potentially crystalline. Set finite families for subobjects.
+- 81–117. In fixed expansions Galois acts eventually on coefficients by finite support. For a polynomial map with X of finite order in characteristic zero the kernel generator divides separable Xⁿ−1, so root containment suffices over algebraically closed coefficients.
+- 118–144. Inertia is inverse stable. Joint injections split after Bmax extension by flatness, taking a ℚp-linear left inverse, evaluating at 1⊗y and extending Bmax-linearly for the finite product.
+- 145–176. Under nearOne≤F fixed ratios in finitely supported coordinates have quotients in Bmax by the Witt-ratio lemma and inversion of p. Cancel b and gb to see the quotient fixed along F.
+- 177–205. For a saturated stable submodule eliminate support using a nonzero pivot. Proportionality with translates gives a fixed ratio, and saturation retains its normalized vector.
+- 206–243. A maximal independent fixed family spans. Express by with b≠0 in that family for any remaining fixed y. Compare translates and use regularity to cancel b in the expansion.
+- 244–278. Given equivariant maps to finitely many admissible targets with a joint linear retraction, choose fixed bases to embed into finitely supported coordinates equivariantly along F.
+- 279–309. Retraction gives saturated image and injectivity pulls fixed vectors back. Apply elimination and then the base change splitting to descend admissibility along joint injections.
+- 310–346. For Weil pair (s,m), φ^m s fixes every locally fixed Bmax scalar since a p-power multiple is a finite-field Witt constant and Witt residue is injective there.
+- 347–381. Prescribe β on a fixed basis for potentially crystalline T. Coordinates of any locally fixed period are locally fixed, so the linear extension agrees with φ^m s⊗ρs on Dpcris. At inertia m=0.
+- 382–421. Conjugation preserves nearOne and thus the Weil action carries Dpcris into itself. Compare there to get multiplication of β and deduce powers including identity.
+- 422–451. A map equivariant near identity and at s intertwines β by span induction. In particular β commutes with coefficient endomorphisms.
+- 452–476. For a χ^(−d) twist with d natural, an imported period unit transports fixed periods and contributes p^(md) under the pair. Cancel the unit using Bmax-linearity.
+- 477–515. Descend polynomial annihilation through semilinear joint injections with coefficient map carrying Q to P. Potential crystallinity descends first, then Horner induction intertwines evaluation and the retraction detects zero.
+- 516–544. Crystallinity forces inertia β=1 by testing on global fixed periods. Under potential crystallinity and finite freeness seek this only near identity.
+- 545–567. Express each basis tensor in finitely many locally fixed periods. Simultaneous fixing gives β identity on basis tensors for nearby inertia. Commutation with coefficients extends to all tensors.
+- 568–606. Equivariant pairings carry fixed pairs to fixed periods. If the induced tensor map is surjective, bilinear expansion of both inputs in fixed spans gives target admissibility.
+- 607–640. For potentially crystalline inputs and target, check β compatibility with the pairing on pairs from spanning Dpcris. State the twisted dual result for admissibility and inverse inertia.
+- 641–675. Perfect pairing with a basis yields a joint retraction. Expand the basis tensors in fixed periods, pair against those periods into copies of the admissible character and combine retractions.
+- 676–702. The character is crystalline so β on inertia is identity. Multiplicativity makes inverse inertia on the dual adjoint to inertia on T. Transfer the whole annihilator across the pairing and test against basis tensors.
+- 703–739. Conversely assume all inertia β are identity. For each near-fixed period y choose an open subgroup V in the image of its stabilizer.
+- 740–766. By normality U generated by inertia and V is their product. Elements above U split into a lift fixing y and an inertia preimage fixing y by assumption. Use descent over the field of algebraic elements of Bmax.
+- 767–787. The U-chart constants are integral and U-fixed. Anyone fixing that fixed subfield fixes Λ, and θz=−p since U contains inertia. Thus they lie in U as required by descent, giving global fixed spanning.
+## Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean | 1–1033
+
+- 1–43. Combine Regularity and HodgeTateJumps. Seek an Ainf matrix spanning integral solutions over S and a period matrix of height a+b from jumps in [−a,b].
+- 44–76. τ≠0 by θ. A geometric sum of length m prime to p is a unit when x−1 is a nonunit by completeness and congruence to m.
+- 77–103. For a surjective f and nonunit v∣x−1 with pf(x−1)f(v)∣f(x−1)^p, separate the p-free exponent and apply imported prime-power expansion. Lift the error to keep the unit factor and obtain f(xⁿ−1)∣p^v_p(n) f(x−1).
+- 104–131. Reflect divisibility by φ(τ)^n along φ in B⁺ using the positive-shift test then regularity of μ. Eτ is associated to μ, E to all conjugates by kernel invariance.
+- 132–173. Iterate φτ=μ to factor [ε]^n−1 up to a unit as τ times φ^a E for 0≤a≤v_p(n), absorbing the p-free factor by the geometric sum for n≠0.
+- 174–193. Positive shifted E factors reduce to p modulo z, giving a multiple τE(p^v_p(n)+βz) of [ε]^n−1.
+- 194–219. IsPeriodMatrix requires UW=(Eτ)^h I, φU=vUF with F over S_B left invertible in B⁺, integral Galois multipliers for chart fixers and E^h divisibility of Uy preserved under extensions on y.
+- 220–246. φf′=fφ survives extension by integral-image density. Use φ⁻¹fφ on Ainf for f′, S-linear since φ preserves S.
+- 247–265. For e∣μ and Uy=e^h w with y integral in Amax, first clear all U entries by p^k and pay 2h additional powers to remove e^h.
+- 266–291. Given Ua=r x′ implies Fφa=φ(r)y, take a=W x′ and apply a left inverse of F to deduce φτ^h divisibility. Reflect and cancel τ^h to solve Uy′=E^h x′.
+- 292–314. If solutions in S_B have the same Ainf-relations as elements of P, every such relation gives S-relations by extended coordinates. S-independence then implies Ainf-independence, bounding rank by d.
+- 315–351. IsPeriodBasis includes det Q≠0, S_B entries of Z, UZ=E^h Q, S-spanning and a divisibility test even for B⁺ solutions. U acts injectively by the scaled inverse.
+- 352–379. For Uy=E^h x and U f̂(y)=E^h w first bound y by WU=(Eτ)^h I. The extension keeps the Amax image and the U bound then clears w uniformly in f,x,y.
+- 380–412. For descent set x′=φ⁻¹(vE^h x). Applying φ to Ua=r x′ and cancelling v and U yields Fφa=φ(r)y.
+- 413–437. Solve for y′, use stability with φ⁻¹fφ to obtain w′. Move f̂ through F and φ(E)^h by S_B-linearity. Cancel that power to obtain φw′=vE^h w.
+- 438–469. Collect all p^m wᵢ after uniform clearing in Amax. With ξ=Eη descent has multiplier η^h v⁻¹, so contraction gives a single N=m+h+1 clearing into Ainf.
+- 470–498. Define P by requiring solutions over S_B. U and multiplication by E^h are injective, transferring all relations. Obtain rank ≤d.
+- 499–521. p is prime and p∤z, and p⁻¹ in S_B divides a solution when x is divisible by p. Thus z is regular modulo p on P. Separation, torsion freeness and the rank bound give finite freeness via the imported criterion.
+- 522–547. Pad a basis to d generators, taking corresponding solutions as Z. Obtain spanning Q before knowing nonsingularity. For p∤δ one can cancel a p-power in a dot product test.
+- 548–585. Assume ℓQ=δg. Apply extensions of each coordinate to y solving Uy=E^h x. Uniform N gives Ainf vectors x′ᵢ, spanned by Q over S since these coordinates land in S_B.
+- 586–618. Take a common finite expansion of y accurate to p^(m+k) in the Amax image. The U bound loses k powers. Thus the error approximating p^N x by Q combinations lies in (p,ξ)^m entrywise.
+- 619–644. Dotting gives arbitrarily accurate multiples of δ. Use closedness and p∤δ to remove p^N, proving divisibility even for solutions over B⁺.
+- 645–671. For ℓQ=0 apply the test with δ=zⁿ to x scaled by τ^h using W. Infinite z-divisibility forces τ^h ℓ·x=0 for every x. Hence ℓ=0 and Q is nonsingular.
+- 672–709. Define invariant columns by ρ(g)gM=M. IsPeriodMatrixOf ties U=(Eτ)^a M to height a+b with factor v^a where Eτv=μ.
+- 710–748. A fixed basis supplied by crystalline admissibility gives invertible M in lattice coordinates. Entrywise φ twists remain invariant by commutation.
+- 749–777. Over BdR apply Hodge frame existence with the full filter. Obtain fixed algebraic Y and invertible integral W with MY=W diag(t^k). Inverse rows after θ show each k is a jump.
+- 778–798. A lower bound on k bounds all entries in filtration using the integral inverse of the change matrix. Uniform bounds for all twists place scaled entries in B⁺ via bounded poles.
+- 799–822. Use a Hodge frame for each φⁿM and invert it for exponents −k. Thus both (Eτ)^a M and (Eτ)^b M⁻¹ descend to B⁺ under the two jump bounds.
+- 823–859. Chart fixed ratios with denominator one and p⁻¹ in S_B lift fixed Bmax scalars there. For invariant matrices M,N cancel the common action to see M⁻¹N fixed entrywise.
+- 860–892. The adjugate Y⁻¹ has fixed-field entries. Apply fixed-coefficient sum divisibility to its rows to express transformed values as multiples by sᵢ∈BdR⁺. Test E^n divisibility by ξ^n in completion.
+- 893–940. The diagonal of s commutes with the t powers. Therefore U f̂(y)=W diag(s) W⁻¹ Uy over BdR, preserving each integral ξ-power bound and thus E^n divisibility in B⁺.
+- 941–970. Given crystallinity and bounded jumps choose invariant M, v, inverse w of φE in S_B and scaled U,U′ lifting M and M⁻¹. Check identities after injective inclusion.
+- 971–1003. X=M⁻¹φM and its reverse lift to inverse transitions. UU′ gives the required height. F=(φE)^a X has left inverse w^a X′ and φU=v^a UF.
+- 1004–1033. A chart fixer comes from Γ. Scale its representation matrix by the a-th power of the unit Eτ/g(Eτ) for the Galois field of IsPeriodMatrix. Combine with extension stability to finish.
+## Lib/PadicHodge/Kisin/KummerChartDeRham.lean | 1–484
+
+- 1–37. Import PeriodMatrixBasis to study chart primes, the different bound and linear relations after inverse Frobenius in BdR.
+- 38–77. Embed Γ′ as galMonoid in ℤ×Γ. Write δ=zτ and pₐ=φ^a E. Undoing φ shows p∤pₐ and primality gives p∤δ, so both become units in W(C♭).
+- 78–111. Take P=X^e−R with R the Weierstrass remainder of z^e modulo E. Then E divides P(z), and when e=1 the derivative is one.
+- 112–137. Otherwise if p^m divides θ(P′(z)) for m=v_p(e)+1, lift the quotient via coord₀ modulo E. Uniqueness of remainders of degree <e gives P′=p^m rem(x).
+- 138–176. The leading derivative coefficient is e, contradicting the p-adic norm bound. Thus θ(P′(z)) divides p^m by totality. Γ′ has open image. Each pₐ is prime and divides φ^bτ for b>a but not b=a, separating the primes.
+- 177–198. Galois elements commute with φ powers. z maps to z^(p^a) and δ divides φ^aδ. No pₐ divides δ since θ(zτ)≠0.
+- 199–240. Γ′ fixes Λ and θz, so to get δE∣gs−s for s∈S it suffices to show zμ∣gz−z. The tilt quotient η exists by untilt divisibility and has η♯=1 by cancellation. All θφ tests kill [η]−1, giving μ-divisibility.
+- 241–269. Define φ^{-a} followed by the BdR embedding, and Kₐ generated over the local fixed field by products b φ^{-a}s. The embedding detects zero and Galois preserves the filtration by the action on t.
+- 270–307. The subgroup action commutes with inverse Frobenius on Ainf. Membership in Fil¹ corresponds to pₐ-divisibility. All integer powers of elements prime to pₐ act as filtration-preserving units after embedding.
+- 308–336. Inverse Frobenius sends pₐ back to E, associated to t, controlling even negative powers. Choosing either factor one recovers Kₐ as adjoining both sets separately.
+- 337–369. The image of S lies in that of S_B, giving K₀⊆Kₐ. Apply Tate–Sen with zero submodule to put any fixed element in K₀ and Fil⁰.
+- 370–400. For a finite relation with Kₐ weights in a BdR⁺-submodule W, clear denominators with one common scalar. Expand the resulting coefficients as finite linear combinations of generating products over constants using monoid closure.
+- 401–430. Conjugate f:Ainf→S by φ^{-a} and φ^a to keep S-linearity. Apply the chart divisibility theorem to the flattened sum with fixed-field coefficients. S_B-linearity computes the extension and yields an integral multiplier.
+- 431–455. Undo common scaling. Replacing every r by f(r) preserves the relation in W. For integral x∈Kₐ and a Galois sum fixed on S modulo pₐ, approximate a p-power multiple of x by r∈Ainf modulo Fil¹.
+- 456–484. Treat this approximation as a two-term relation. Applying coord₀ replaces r by φ^{-a}coord₀(φ^a r). Transfer the Galois congruence using filtration stability and remove the p-power since pₐ∤p.
+## Lib/PadicHodge/RadiusLemma.lean | 1–542
+
+- 1–37. Introduce the radius lemma for charts and its relation to Dwork’s trick. The desired factorization after Frobenius includes a quantitative span assertion for vectors natural modulo E^A.
+- 38–62. E∣ξ allows zero correction. Record the factorial valuation recurrence, using v_p((n+1)!)≤n+1 to control Nat subtraction. Apply chart descent to τ-divisibility of E^h a in B⁺.
+- 63–100. Iterate single-factor descent for τ, cancel its power in the domain, then repeat for z using θz≠0. This gives descent for τ^m z^n and its specializations.
+- 101–132. Cancel E^h in the bicommutant and use the extended coordinate fixing S_B to recover S membership. Descend τ^m and cancel to obtain Ainf[1/τ]∩S_B[1/E]=S with denominators cleared.
+- 133–158. Frobenius powers restrict to chart Frobenius and raise z to p-powers. For t fixing Λ and θz, first write ty−y=zb for y∈S_B, then test τ∣b via all positive θφ iterates.
+- 159–187. Scale φ^{i+1}y into Amax and project modulo E, where t fixes θS. Cancel θφ^{i+1}z≠0. Separately p∣ξ in Amax implies p∣z^e, hence p^n∣z^N for en≤N.
+- 188–215. Evaluate X at z^N/p². Clearing p^{2D} brings truncations into S with tail divisible by z^{ND}. For N>0 z-adic separation shows the projected value equals the original.
+- 216–239. Define the S-vectors whose images have natural representatives modulo E^A. To bound their span for a formal matrix unit evaluated through Amax, take truncation order δ with eA≤Nδ.
+- 240–260. The tail lies in p^A Amax and is fixed by projection. Hence p^{2δ}ev(G) is represented by s(G)∈S modulo E^A. Apply this entrywise, using quotient evaluation and reduction maps.
+- 261–283. If VM reduces to a natural scalar, its columns generate the image of M inside the span. Use approximants M,M′ to p^{2δ} times V⁻¹,V. Both M and p^{4δ}I−MM′ qualify, yielding the bound.
+- 284–309. Assume tY=YG and τz∣G−I. For A=qYᵢ−z^{n+1}W integral and W over S_B, use the lifting exponent identity with v=v_p(n+1), E=p+zr, and τz-divisibility of tW−W.
+- 310–340. Form α(AG−tA), cancelling Y and extracting τz^{n+1}. Descend this divisor into Ainf, cancel, then project to obtain p^{v+1}Wⱼ=s+zW′ with s∈S and W′∈S_B.
+- 341–375. To evaluate p²φ^l(Wᵢⱼ) when Y=I+zW, use separation at ev X via z∣ev X. Build a family indexed by admissible rows weighted by p^{n−v_p(n!)+2}, starting at n=0.
+- 376–401. Increase n, rescale q and A by p^{v+1} and add the correction z^{n+1}s to A. The factorial recurrence and φ^l z=p²ev X give a constant plus ev X times the next family value.
+- 402–430. When 3e≤p^l use z^{p^l}=p³T to evaluate power series at pT in Amax. Given Z′Z=E^h I, project p^{-h}Z′ to S_B and extract constant terms modulo z.
+- 431–454. These terms form B fixed by all Λ-fixers. Project the product identity using Z over S_B, then E^h−p^h=zq and the entry decompositions give BZ=I+zW with W over S_B.
+- 455–482. IsRadiusFactorization records invariance of C under Λ-fixers, φ^l Z=(φ^l E)^b CV and the span bound for an Amax unit V. The theorem requires tz=[ε]z, fixed Λ and θz, and integral G in tZ=ZG.
+- 483–508. Construct evaluation and normalize by B. The relation persists for BZ. Use Z′(tZ−Z)=E^h(G−I) and the descent lemma to deduce τz∣G−I entrywise, enabling the row construction.
+- 509–542. The formal matrix I+XF and series ε=1+X·C(pφ^l r) are units by constant terms. Their values are φ^l(BZ) and φ^l(E)/p. Absorb ε^b into V, invert p^bφ^l(B) to obtain the fixed C, then invoke the span bound.
+## Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean | 1–508
+
+- 1–39. Import PeriodMatrixBasis. The goal is an existence theorem for matrices, with partial inverses, Frobenius and Galois action. It states neither a categorical equivalence nor a finite-height conclusion.
+- 40–69. For rows separating modulo a ring map, maximize the set of rows chosen while determinant survives. A missing row would give an adjugate column annihilating the set by replacement, hence force the determinant to vanish.
+- 70–100. Over a valuation domain normalize a minimal-support kernel vector by a coordinate dividing every entry. Any endomorphism carrying the vector back into the kernel fixes it, since the difference misses the normalized coordinate.
+- 101–130. Assume p-saturation of Q on S-vectors. Taking adic coordinates of rows commutes with pairing against S-vectors. The reduced z is a nonunit, giving separation on the tilt.
+- 131–153. If every coordinate vanishes modulo p, the vector vanishes modulo every reduced z-power, hence modulo p. Saturation gives separation and a matrix N of coordinate rows with π det N≠0. A mapped kernel vector with one entry one kills the determinant.
+- 154–177. Kernel vectors transport under a FrobGal action and left multiplication after reducing by π. Combine saturation, QB=ρφQ with π det B≠0 and Q=ρ′gQ for all S-fixers to target p∤det Q.
+- 178–201. Suppose otherwise. Normalize a kernel vector a of πQ. The transport and minimal-support results force invariance under S-fixers. For each component M, represent its entries by component M+n of πs for a common n and S-vector s.
+- 202–220. For K=π(det B·det N)≠0, iterate B with its Frobenius twists to get C satisfying πQ·πC·a^{p^n}=0 and K·π det C∣K^{p^n}. The determinant induction uses p≥2.
+- 221–245. The shifted component kills QCs. The chart divisibility result transfers this through coordinate maps, killing NCs there. The normalized coordinate forces the shifted determinant to vanish, then the divisibility forces component M of K to vanish. Vary M for contradiction.
+- 246–275. Transport UZ=E^h Q through m when ρmU=UF and w·mE=Er. Next, assume every UY=E^h X gives X=QL over Ainf. Applying this to UU′=(Eτ)^h I gives a preimage of τ^h I.
+- 276–299. Approximate p^n U over Ainf with a common exponent and p^n μ^h error. The approximation factors through U via U′. Apply the span assumption after scaling by E^h and recover U=QY using p⁻¹ and the preimage of τ^h I.
+- 300–326. From φQ=vQB, if p∣det B then induction and Frobenius bijectivity force every p-power to divide det Q, contradicting nonvanishing. Prepare the Frobenius case using the narrower S_B span result.
+- 327–347. Transport via φ and u=(φE)⁻¹. Columns of v⁻¹φQ have witnesses in (Eu)^h FφZ over S_B. The basis property gives an S-matrix B by assembling their coordinates.
+- 348–369. For g fixing Λ and θz apply the same transport to g, using the period matrix action and gE=Er for a unit r. Absorb r^h into ρ to get UgZ=E^hρgQ.
+- 370–395. If Qs=pw, Zs/p still has entries in S_B and witnesses w. Express w=Qs′ by the basis property and use det Q≠0 for cancellation, proving p-saturation.
+- 396–421. An S-fixer is an S-linear map preserving the integral image. Evaluating commutation at one shows gZ=Z. It fixes Λ and θz, so the Galois formula and cancellation give Q=ρgQ.
+- 422–440. Given p∤det Q, apply the basis divisibility assertion with rows of adj(Q) to each column of UY=E^h X. Divide adj(Q)X by det Q entrywise and cancel to recover X=QL.
+- 441–469. The frame theorem packages QL=τ^h I, UZ=E^h Q, Z′Z=E^h I, Frobenius on Q and an integral right action on Z. Start with exists_basis, U′ and the Frobenius data.
+- 470–489. Use inverses of φE and p in S_B to produce B and establish saturation. Invoke the determinant argument, then the unrestricted Ainf span conclusion to obtain L and factor U through Q.
+- 490–508. Cancel Q using regular determinant in B⁺ to deduce Z′Z=E^h I. Apply unrestricted span to UgZ, then cancel U via its injective vector action to obtain gZ=ZG for the larger θz fixer.
+## Lib/PadicHodge/Kisin/Modules.lean | 1–737
+
+- 1–33. Import crystalline duality, Artin–Schreier and the Kummer de Rham file. Introduce lattices carrying prescribed jump sets, their Kisin submodules in W(C♭)⊗L, projectors indexed by letters, and bounds on forms.
+- 34–76. State scope explicitly. Upper bounds per letter are sought. Triviality of Galois action modulo the variable is outside the result. Set conventions for Frobenius, filtration and saturation.
+- 77–107. Define saturation as the preimage of monoid torsion on the quotient, with explicit witnesses. It contains the original module and admits cancellation of divisors of monoid elements.
+- 108–139. Induct on products of generators to prove properties on the saturation. Letters are units of the finite field in the tilt, cyclic of order q=p^f−1, invertible in ℤ_p by reduction.
+- 140–168. Define the Frobenius permutation, Teichmüller map into S, and coefficients O with a root ζ satisfying ζ^q=1. No exact-order assumption is imposed.
+- 169–195. JumpLattice assumes crystalline class data on Γ′ and embedding bounds contained in jumpSet i whenever ζ maps to θω(i). Define inverse letter steps and standard orders zero before l and −u afterwards.
+- 196–219. In the diagonal tensor define scalar extensions of maps and the Ainf-lattice generated by 1⊗L. Forms are Ainf-linear maps into BdR required to commute with Γ′ on these generators.
+- 220–248. Package semilinearity under ℤ×Γ. kisinAinf intersects τ-saturation with integrality tests on all positive Frobenius iterates for every form. crysForms further requires Bmax values on generators through a linear map.
+- 249–279. Extract S-modules via K₀-valued form tests. Apply to kisinAinf for N and to its saturation by the φ^a E for kisinLoc. Also define Frobenius translates via inverse-action preimages.
+- 280–311. Extend intertwining maps. Use ω(i)⁻¹ζ to define the letter eigenspace and average its powers to project. Type u means Fil^{−u} on projected generators.
+- 312–346. Sum jump multiplicities over embeddings above i. Define fracSpan by nonzero-divisor saturation, jumpBound by a natural infimum and valueAt a by precomposition with inverse Frobenius.
+- 347–376. Tensor induction proves equivariant maps commute with the full action. Any O-linear map preserves the integral span. Equivariance makes the pullback of a form invariant.
+- 377–400. Keep the saturation witness and pull back each test form to prove functoriality for kisinAinf, K₀-valued points and Frobenius translates.
+- 401–429. Compute powers of the letter operator on pure tensors. Its fixed vectors are the ζ-eigenvectors of eigenvalue ω(i). Tensor induction also gives naturality of projectors.
+- 430–456. An action transporting inverse Teichmüller factors transports projectors. Γ′ fixes those factors and φ^l raises them to the p^l power, corresponding to the letter permutation.
+- 457–493. The geometric sum and order dividing q place the projector image in the letter part. Averaging fixes that part. Thus Galois preserves membership both ways, while φ^a reads it at the inverse letter step.
+- 494–518. Simplify the zeroth Frobenius translate and unit actions. Counting the Witt quotient modulo p as a finite free module quotient and as the finite field gives rank f.
+- 519–548. Evaluate functionals on a chosen ℤ_p-basis. These tensors generate the integral span, so equal evaluations imply agreement there and then on fracSpan by cancellation in BdR.
+- 549–582. Conjugate a form by Γ and compare basis values for Γ′. This extends equivariance to fracSpan. Semilinearity preserves the integral span and transports its nonzero denominators.
+- 583–617. Compute valueAt on arbitrary integer powers of φ^b E units via surjectivity to handle negative powers. Projected generators remain integral, giving invariance after projection. Evaluation commutes with pullback.
+- 618–644. Sum the projectors. Nonconstant characters have zero sum since cyclicity and reduction of Teichmüller lifts witness nontriviality. Interchange the sums and retain only the constant term.
+- 645–676. For type u at i divide projected values by t^{-u}. The coefficient in BdR⁺ is unique by cancellation. Apply θ to get a semilinear leading coefficient map into ℂ_p.
+- 677–699. The symbol transforms by χ^{-u} and the prescribed ζ eigenvalue. Choose a basis from the symbols and bound its cardinality by jumpMultiplicity via the potentially crystalline jump theorem.
+- 700–719. Uniqueness of coordinates forces Γ′-invariance of the ℂ_p coefficients, hence fixed algebraic lifts. Subtraction preserves invariance and kills the leading coefficient, improving the filtration to type u−1.
+- 720–737. Outside jumpSet i, each matching embedding has zero multiplicity by the prescribed inclusion and class assumptions. The bound forces an empty spanning family, so every type n form has type n−1.

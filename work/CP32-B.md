@@ -1,0 +1,238 @@
+## New/Congruences/FirstOrder/OnePrime.lean | 1–865
+
+- 1–53. Reduction, coefficients, transfer and logarithms provide the abstract input for the local operators. The target ring can be noncommutative.
+- 54–83. Reduction at m/k kills elements x with kx in mR, hence kills m. Realize it by quotienting by the central scalar μ with kμ=m, using k-regularity to recover x=μy.
+- 84–117. Translating the finite group sum preserves it on either side. A conjugation sum equal to n converts n times an invariant into a norm product on its invariant side.
+- 118–141. After applying σ, right invariance on single factors extends by the submonoid they generate, so the norm factorization works modulo σ.
+- 142–177. Pairwise commutation across distinct subrings defines the product map. Moving one updated factor last proves multilinearity over naturals and the sum expansion.
+- 178–212. Choosing derivatives exactly on S preserves commutation with any common centralizer. At ∅, expansion of the norm factors recovers the whole group sum.
+- 213–248. Replacing entry j by one exhibits the same left factor before and after insertion. Package this identity with the empty term and commutation.
+- 249–266. For squarefree monomials of G(t−Xⱼr), coefficients at S missing j and S+j are tb and tb′−rb.
+- 267–302. Pair those terms against complementary family coefficients. Nmⱼt kills the b′ term exactly and ∂ⱼt ≡ Nmⱼr cancels the other two after reduction.
+- 303–333. For δ=n²δ′ and i≥|S| seek δⁱN(S) ≡ Y Nm. At ∅ take Y=δⁱ. For i=e+1 prepare A=nδ′δᵉN(S).
+- 334–355. For j in S replace n∂ⱼ(g−1) by NmⱼZ and apply induction on S without j. Slide δ′ right before introducing Y since only δ′Nm Z is known to vanish.
+- 356–373. Outside S norm invariance is immediate. Thus nA, the desired multiple, factors with Y=AΨ. Both factors n have distinct roles.
+- 374–423. The parabolic has first column supported at zero, so multiplying on the right scales the first column and the first entry defines a units character.
+- 424–455. A conjugate of a diagonal preserving the first line reads off any diagonal eigenvalue on the support of the conjugator’s first column. Prepare the orbit formula for diag(x,1,…).
+- 456–476. The first line is fixed with period one and contributes x. Each other orbit has a column coordinate off zero where even the return power acts by one.
+- 477–504. Characters into residue units kill transvections since the additive parameter group has size q and the target size q−1. Permutations move the distinguished diagonal entry.
+- 505–541. Agreement on diagonals and transvections extends by matrix generation to transfer=det. Postcomposition with a character commutes with the transversal product.
+- 542–582. Residue units use a default one outside the unit case. The stabilizer pulls back to the block parahoric and the first entry reduces there.
+- 583–625. Determinants reduce compatibly. On pro-Iwahori both values are one by unitriangularity. A residue generator maps to additive one since m divides q−1.
+- 626–676. When m dies, additive expressions depend only on weights modulo m. The constant weight yields the norm and either side of group multiplication shifts a weight by minus the character.
+- 677–699. Fix representatives h, their sum and inverse sum. The derivative negates the product with a weighted middle term. The subgroup component of gx records the correction to its representative.
+- 700–732. The bijection g=hpx⁻¹ expands a weighted subgroup sum and specializes to the full norm. Comparing transversals writes transfer as the product of these corrections’ character values.
+- 733–757. Sum over inverse representatives. At each g the lifted logarithm weights add modulo m to the lift of the transferred character.
+- 758–782. Shifting the logarithm by one gives minus the norm after reduction. The next statement needs only right shift covariance of B.
+- 783–811. Permute inverse representatives under right multiplication. Each correction changes the lifted weight by a constant modulo m, giving a right multiple B(1)Q.
+- 812–827. The k-step difference of x(x+k) equals −2kx modulo m. Killing all such differences gives vanishing of the logarithm at precision m/(2k).
+- 828–856. Apply the subgroup conjugation identity to left-fixed B(1). The outer coset sum supplies the full norm in n∂(g−1) with right factor Z=−ΨB(1)Q.
+- 857–865. For right-invariant L killing B(1), multiplying LΨB(1) by |H| gives zero. Regularity in R permits cancellation there and proves LZ=0.
+
+## New/Congruences/FirstOrder/HeckeStrings.lean | 1–496
+
+- 1–56. For a weak lift the normalized matrices each have eigenvalue one. The goal is a chain of length t=n−r and control of the remaining factor.
+- 57–74. Apply the imported simultaneous valuation estimate to linear forms, one per column. The coefficient on the diagonal gives the required lower bound.
+- 75–101. Pull integral combination coefficients through ιℓ⁻¹. Checking the sum on a common eigenbasis proves both membership in Good by closure and all eigenvalue bounds at once.
+- 102–125. For any endomorphism, multiply scaled bounds over all characteristic roots with multiplicity. The exponent on ε and on the scaling factor is the dimension.
+- 126–154. Monic multiplication bounds recover strict coefficient smallness via the attained supremum. Ultrametricity preserves it at one.
+- 155–175. From AB ≡ C ≡ A′B with integral C, monic B, obtain integral A and small A−A′ by two monic estimates.
+- 176–192. Since ‖A′(1)‖≥1, the same holds for A(1). Lift A/A(1) coefficientwise into the integers to get a multiple evaluating exactly to one.
+- 193–218. For degree d, bad choices at all d+1 successive powers would require distinct roots. A repeated bad root makes the difference of two small errors a unit by power separation.
+- 219–245. Apply avoidance to the roots of A’s characteristic polynomial and multiply the bounds for det(1−yⁱA). The open unit ball is also closed here, making the lower bound persist locally.
+- 246–277. Unit scaling preserves small coefficient errors, with factor −uⁿu⁻ⁱ even past degree n where the matrix coefficient vanishes. Geometric Frobenius reads the inverse normalizing value.
+- 278–305. At a split place away from ℓ, imported local compatibility gives annihilation by the Hecke polynomial on inverse arithmetic Frobenius.
+- 306–319. Untwist the root one to the complex root X₀. The size identity ‖X₀‖²qᵗ=qⁿ lets the imported spherical unitarity result extend it to X₀qⁱ for i<t.
+- 320–344. Since q>1 the complex powers are distinct. Pairwise coprimality gives divisibility by the whole chain after substitution.
+- 345–379. On the mostFrobenii filter intersect attachment to precision 1/2, eigenform conditions and exclusions. The conclusion remains conditional on a residual factor S with large value at one.
+- 380–400. Factor off the complex chain and map to the inverse cyclotomic chain B. Unit χ scaling gives χⁿι(T)B close to the normalized characteristic polynomial.
+- 401–414. Normalize the quotient via the integral multiple lemma, discard the scalar factor for divisibility and transport back. T divides the resulting e with e(1)=1.
+- 415–449. Stability under all polynomial evaluations outside the conjugation-closed exclusions also preserves orthogonal complements because the adjoint uses the conjugate place and argument.
+- 450–478. Embed Z into smooth forms. Integral translations trivial on the chosen places lie in its level, giving the spherical condition.
+- 479–496. Extract individual split operators from all polynomial evaluations. The imported spanning theorem reduces containment to nonzero isotypic vectors and injectivity brings it back to Z.
+
+## New/Congruences/FirstOrder/TiedTraces.lean | 1–816
+
+- 1–64. The setting distinguishes systems at principal level, integral local translations, and scalar functions preserving integral forms. The desired trace comparisons use different local groups.
+- 65–89. A local choice matches uniformizer and tame unit with their Artin classes, normalizing the residue logarithm to one on the unit.
+- 90–109. Existence uses a tame unit generating the residue units, the uniformizer lift of geometric Frobenius and m dividing q−1.
+- 110–140. First-entry logarithm transfers to determinant logarithm. The diagonal diamond has determinant log one.
+- 141–178. Restrict the residue action to one factor and then the line subgroup. Local commutation extends to all factors by the centralizer submonoid.
+- 179–214. The parahoric acts through reduction. Invariance under first-entry and determinant kernels together suffices for pro-Iwahori invariance.
+- 215–235. A line logarithm eigenvector lifts to the parahoric eigencondition by reading the reduced first entry.
+- 236–259. Determinant eigenvectors lift to the maximal compact version by reduction of determinants.
+- 260–289. At prime norm off level the split operator and diagonal eigenvalue function agree system by system. Its support away from ℓ gives preservation of integral forms.
+- 290–310. A common integral twist scales the ith characteristic coefficient by a power of a(g), already in the algebra.
+- 311–329. Untwisted coefficients are simultaneous Frobenius limits. Closedness and eventual integral multiples of Hecke eigenvalues give membership for each g.
+- 330–352. Congruence compares every coefficient at all g. Construct an exact indicator on the finite system set assuming integral characteristic coefficients.
+- 353–374. For each excluded system subtract one distinguishing coefficient from its value there. The product vanishes off the class and has norm ≥1 on it by ultrametricity.
+- 375–385. Invert these latter values integrally. One minus the product of one minus the normalized separators is the exact indicator, including for an empty class.
+- 386–415. Trace is minus the penultimate coefficient. Expand P into powers to put tr(P(h)g) in the algebra. Subtracting two such traces inserts γ−1.
+- 416–427. The tied ideal spans ℓ^ν times traces and traces of γⱼ−1−αⱼ(φⱼ−1)Hⱼ(φⱼ) against g. Squarefree extraction later ignores squares without imposing them as generators.
+- 428–452. To compare weighted actions it suffices to compare on eigenvectors whose character avoids the specified root at the shift.
+- 453–472. In one system the weighted expression is linear in F. Local support keeps it in that system. An additive character yields an inverse-character vector which vanishes when that inverse character takes the specified root.
+- 473–486. Extend from the complex character basis and substitute f. Both Hecke factors initially act on the original vector by scalars.
+- 487–511. On determinant eigenvectors the aim is to replace the tame difference by diamond minus one, with twist trivial at tame generators.
+- 512–530. Imported parahoric compatibility annihilates inertia by X−ι(ψ(1)), so it acts by a scalar. Extract the same scalar difference from the trace and the diamond action.
+- 531–552. Define polynomial evaluation at U normalized by a(φ), via substitution before evaluation on smooth forms.
+- 553–578. The line comparison requires ψ(n!)≠1. Logarithm normalization gives the large-order test for the tame unit. Put the Frobenius twist into p.
+- 579–590. Apply the imported parahoric Frobenius identity inside a trace containing inertia minus one. Triviality of the tame twist identifies that factor exactly.
+- 591–620. Use shift and root both zero in the character-basis argument. The diamond comparison then applies to every determinant weight.
+- 621–634. With constant weight and p=1, invariance of the norm under the diamond kills the tame trace exactly.
+- 635–646. A first-entry weighted norm lands in pro-Iwahori invariants because the corresponding shifts are zero.
+- 647–674. On this image polynomial evaluation gives an integral local operator. Pointwise equality makes the chosen operators additive in the weight, defining B.
+- 675–703. The error between applying B with plain tame trace and a line sum with polynomial tame trace is additive. To kill its logarithm at precision ℓ^ν/(2n!), test n!-step differences.
+- 704–719. The shifted character test with root one excludes exactly the cases lacking the line comparison, proving the required reduced equality.
+- 720–747. Lifting a line group element to the parahoric shows B(1) is left fixed. The constant norm gives parahoric invariance, preserved by polynomial evaluation.
+- 748–776. Assume the scaled chain through qᵗ wherever δ survives on base systems and p=(X−qᵗ)H. The full norm puts S=Nm B(1) at base level.
+- 777–797. Imported unitary pairing vanishing makes active base eigenforms orthogonal to B(1)’s image. Their invariance carries this through each residue translate in S.
+- 798–816. Since δ commutes with S, δSy pairs to zero with δ on every base system, including inactive ones. Test against Sy at base level to contradict positivity unless δSy=0.
+
+## New/Congruences/FirstOrder/FittingBlock.lean | 1–763
+
+- 1–39. Work over a DVR with polynomial relations on finitely many generators. Functions dual to the relations will price successive enlargements.
+- 40–57. HasTriangleCost requires a vanishing set L, equality up to C for the current tame pair after earlier tests, and a joint length bound. Terminal tests require both tame values zero everywhere, Frobenius pairs equal on I.
+- 58–83. Adjoin all vectors without constant term. The imported length estimate enlarges again to K at scalar cost f measured by forms modulo C-torsion.
+- 84–101. Since C times each generator lies in K, the determinant C^|s| is available. Lift back modulo the augmentation ideal to a Fitting element with constant coefficient fC^|s|.
+- 102–123. Earlier Xᵢ-weighted differences plus ties give earlier tame equalities on dual forms. Duality then puts C times the current tame difference into T, hence C Xⱼ times the Frobenius difference.
+- 124–152. The desired polynomial multiple of ∏ᵢ∈I Xᵢ requires both ties, basis relations, p nonzero killing the given image, and every skipped earlier variable annihilating the quotient.
+- 153–165. First enlarge N to K at cost e so all subsequent forms vanish on A. The original form module contains them by contravariance.
+- 166–183. Adjoin Frobenius differences in order. Earlier included differences are already present and skipped variables kill outright. Apply the triangle via duality to pay C Xⱼ per addition.
+- 184–201. At zero variables both tame values vanish individually by the ties. Added differences ensure the Frobenius tests, allowing the two length costs together to fit b.
+- 202–213. Pull back through both Fitting comparisons. F=(e C^|I|)d has constant valuation at most b+(|I|+|s|)v(C).
+- 214–252. IsTraceIdeal specifies inclusions of variables and characteristic coefficients in S and of p-scaled traces and traces of tied products in its submodule. Several relations can use the same variable.
+- 253–271. Ribet cocycles already satisfy linear relations from the representation families. Intersect with vanishing on T and at γ separately.
+- 272–293. Rank-one character cocycles vanish at δ and satisfy a conditional annihilation at a when zero at γ. A detecting set determines the zero function.
+- 294–315. A common Ribet element multiplies every β into the trace submodule and has no proper squarefree divisor terms on the selected systems. Only at π is the top coefficient prescribed.
+- 316–344. Inductively correct a row using current character unit rows times its coordinate errors. These corrections vanish under all previously treated characters.
+- 345–366. For the combined determinant one needs common unit rows on the extra coordinates and rows lifting each desired smaller matrix with zero extra coordinates after specialization.
+- 367–389. Weight the latter rows by character separators. After specialization the diagonal blocks are identity and μₑBₑ, so only the smaller size enters the exponent of μₑ.
+- 390–412. Interpret rows as relations among generators. The smaller list suffices modulo each character kernel, and the smaller matrices need only be relations there.
+- 413–426. Expand every kernel multiple in the full generating family with coefficients still in the kernel by induction on sums and scalar multiples.
+- 427–447. Subtract those error rows both from redundant-generator expressions and from lifted smaller relations. This gives genuine relations with prescribed character evaluations.
+- 448–463. Successively multiply elements preserving all character values one and killing one more map each time, without a commutativity assumption on A.
+- 464–481. Evaluate the product of differences against every other value at a, then scale by the provided quotient. This separates a character up to the prescribed multiple without division in A.
+- 482–501. Unfold the Fitting span to a finite combination of determinants and choose preimage rows for each matrix separately.
+- 502–530. The forbidden-support ideal excludes all divisors of the full squarefree monomial. A variable of earlier type is in the colon by the earlier product because its exponent becomes two.
+- 531–556. Telescope the corrected product with corrected factors on the left. They contain every earlier variable, so each error falls in the forbidden ideal by its colon hypothesis.
+- 557–564. Even after multiplying by F the errors have no squarefree coefficients. Grouping by type leaves precisely the full monomial times F∏Γₑ, read by its constant coefficient.
+- 565–583. For a group algebra element of augmentation zero, seek a representative in the generator span modulo simultaneous matrix kernels, absorbing the discrepancy into the trace relations.
+- 584–608. Extend the generator decomposition by induction including the augmentation scalar. Its disappearance leaves an error invisible to all representations even after right multiplication by ρ₀.
+- 609–634. The main matrix block assumes matrix spanning, relations for cocycles and generators, and vanishing rows after specialization. The input length bounds cocycles over Frac(O)/O.
+- 635–652. Spanning gives surjectivity. Apply the imported determinant estimate to evaluation on generators and convert a row annihilator w into a linear map Ψ.
+- 653–667. The assumed rows give the cocycle and linear relations, the indicated zero values, and Ψ(z(gen i))=wᵢ. This identifies the annihilator with a vector in the bounded image.
+- 668–699. In the rank-one case applying Ψ to rows similarly gives character cocycles. At c(γ)=0 the extra fixed relation becomes (ξ(g)−1)c(a)=0.
+- 700–724. Under a character keep only the extra S₀ coordinates. The projected relation module contains the p-multiples needed for duality.
+- 725–738. Rows at the detecting set project to relations because their unit coordinates are discarded. Thus all dual functions vanish there and everywhere, producing the S₀ unit rows by duality.
+- 739–763. Subtract the extra coordinates times their unit rows inside N. Character evaluation now vanishes on S₀ and the remaining coordinates are given by the indicated negative block over the identity.
+
+## New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean | 1–714
+
+- 1–62. The aim is to deform the norm at principal auxiliary level and read a projection denominator using one squarefree coefficient. The historical references motivate the derivative and root-chain input.
+- 63–93. Integral operators compose on forms. Nonzero naturals act regularly by evaluating in a complex vector space.
+- 94–117. Additivity of the polynomial trace lets one replace X−qᵗ by X−1 in the reduced operator when q maps to one.
+- 118–150. A positive chain length where δ survives is assumed for each base system. The local theorem asks for exact norm annihilation, a reduced derivative tie and a correction Z killed after δ Nm.
+- 151–168. Write t=t′+1 and use p=(X−qᵗ′)H. Sandwich B(log) between the two coset sums and negate, yielding an integral local derivative.
+- 169–193. Move the Hecke action through the inverse coset sum, transfer the line log to determinant, then replace inertia by diamond. The negative shift cancels the derivative sign, and q≡1 finishes.
+- 194–212. The subgroup Higman operator supplies c. Right shifts, invariance of B(1), chain annihilation by δ Nm and regularity give the correction Z for each local group element.
+- 213–229. Distinct auxiliary supports stay disjoint even after conjugation, so their local operators commute by lifting to local group algebras.
+- 230–263. The family theorem requests vanishing for the full squarefree coefficient against the tied ideal, plus factorization through the norm after |J| powers of c²δ′.
+- 264–276. Assemble commuting local factors and invoke the whole-group Higman operator. The cardinality bound works simultaneously for all subsets and fixes Y(∅) exactly.
+- 277–300. Strengthen the induction to arbitrary polynomial multiples. ℓ^ν dies in the target, and the two coefficients paired by insertion cancel for each tied generator.
+- 301–323. Base-level forms are fixed, so the conjugation sum provides Ψ with Nm Ψ y=c y.
+- 324–359. For δ=c²Aδ₀ and n₁=n₀c², δⁱ−n₁ⁱAⁱ is divisible by δ₀−n₀. After any Hecke scalar this difference kills a δ₀-eigenvector y of value n₀.
+- 360–389. Commute the norm past δs, then use Nm u=dc l and Aδ₀l=n₀Ay. The result is n₁dc As y.
+- 390–416. Apply this formula to each coefficient with Y of the complementary subset on the left. No commutation with arbitrary Y is required.
+- 417–432. Proper subset terms vanish on y. At the full subset the known Y(∅)=δⁱ supplies i further powers, giving n₁ⁱ⁺¹dc Aⁱ⁺¹ times the top action.
+- 433–467. The clearing theorem assumes (δ₀−n₀)𝒟 in the tied ideal and 2n! n₁^(|J|+1) dividing ℓ^ν. Its conclusion preserves d and c, with d l integral initially.
+- 468–486. Set i=|J|. Use the divisibility witness μ′ to construct a reduction with kernel multiples of n₁ⁱ⁺¹μ′. Apply the family theorem at Aδ₀.
+- 487–501. Write G for the full coefficient of 𝒩𝒟. Moving Hecke constants into the polynomial and using tied annihilation yields n₁ⁱ⁺¹Aⁱ⁺¹G ≡ δⁱ⁺¹G.
+- 502–511. Use i powers to factor through the norm, retaining one δ on the polynomial coefficients. Lift this congruence to a difference equal to n₁ⁱ⁺¹μ′W.
+- 512–533. Evaluate on integral u=Ψ(d l). Only the top term remains. The modulus equation gives nonzero n₁ⁱ⁺¹, cancellable over ℂ, exposing an integral operator applied to u.
+- 534–549. Pass to the quotient by the pullback of the colon by f. All β vanish there, so the product difference multiplied by f belongs to the ideal.
+- 550–583. Turning a family Ribet element into one polynomial over the Hecke algebra requires the element hypothesis for every admissible trace submodule and retains the valuation bound at π.
+- 584–607. Evaluate coefficientwise on systems. The image of the tied ideal over the image algebra meets all four trace requirements, so the hypothesis applies.
+- 608–624. Recover β from constant coefficients of preimages. Extensionality in every coefficient and every system lifts ideal membership for each β with the same f.
+- 625–653. The final application takes δ₀ as a product of differences. It only requires chains on congruent base systems with nonzero product, along with integrality and sufficient precision.
+- 654–672. One diagonal s must meet the valuation bound at π and work for all base l,y,d with integral d l, selected support for y and agreement on active systems.
+- 673–692. Take the congruence indicator A and lift the common polynomial. The product lemma puts (δ₀−n₀)f in the tied ideal. Multiplying the top by A^(|J|+1) preserves its value at π.
+- 693–704. On the selected support all δᵢ vanish, making δ₀ act by n₀. Agreement on the active systems supplies Aδ₀l=n₀Ay.
+- 705–714. Each proper subset has strictly smaller exponent vector and kills y. Nonvanishing of Aδ₀ enforces congruence and the product condition, completing the chain input.
+
+## New/Congruences/FirstOrder/KummerMaps.lean | 1–866
+
+- 1–43. Over the real subfield F use relations for an even extension of the inverse cyclotomic twist. Their restrictions pair against even classes over E.
+- 44–64. A ν-split datum avoids ℓ and fixes ℓ^ν-th roots under Frobenius. Conjugate places have the same prime below, with unchanged norm for prime norm upstairs.
+- 65–91. Restriction of scalars gives an open index-two inclusion G→G_F. Chosen conjugation over F squares to one.
+- 92–111. Frobenius, inertia and cyclotomic values agree under inclusion. Conjugation is implemented by c and total complexity excludes every complex conjugation from G.
+- 112–143. Index two selects either σ or σc in G. This defines a retraction sending g and gc to g.
+- 144–159. The two branches are continuous on clopen cosets, giving continuity via the embedding.
+- 160–179. Products under the retraction acquire conjugation of the second factor when the first lies outside G.
+- 180–203. Finite inertia over F lies in G. Otherwise it acts as conjugation on E, forcing a unit y−ȳ supplied by the primitive-root assumption into a prime.
+- 204–214. Thus inertia above any collection lifts via the retraction to inertia upstairs.
+- 215–237. Cyclotomic values ignore the conjugation discrepancy, yielding a continuous character cyc⁺ unramified away from ℓ.
+- 238–257. Every complex conjugation has cyc⁺ value one by two minus signs. Define Gν as the open normal intersection of G and the ordinary modular cyclotomic kernel.
+- 258–276. Reduction of cyc⁺ via the retraction has kernel containing Gν, hence open. Equality with Gν is unnecessary.
+- 277–297. The discrete module uses (cyc⁺)⁻ᵉ modulo ℓ^ν and is trivial on that kernel.
+- 298–321. Choose closure places above primes of F from the given family when possible and otherwise from the default place. Both choices lie over the requested prime.
+- 322–344. Inverse geometric Frobenius of the chosen member is arithmetic Frobenius below. Local primes comprise those below the family and those above ℓ.
+- 345–366. At the chosen family places away from ℓ, inertia and an arithmetic Frobenius are in the open kernel of cyc⁺ modulo ℓ^ν. Hence so is the decomposition group.
+- 367–400. Package the setting with subgroup Gν. Coboundaries obey vanishing on the full decomposition group at family primes away from ℓ and on the exact cyc⁺ kernel above ℓ.
+- 401–419. A Kummer map represents a relation off T by pairing a with aψ(g)/ℓ^ν in ℚ/ℤ. The reciprocity property enters through relation membership.
+- 420–455. Kummer type keeps local constancy, additivity on Gν, oddness and the conjugation weight. Inversion negates and powers act by multiplication on Gν.
+- 456–480. Evaluate the relation at one and use the injection into ℚ/ℤ to transfer local constancy and addition. The dual conjugation multiplier is cyc·(cyc⁺)ᵉ.
+- 481–492. For complex conjugation this multiplier is −1. For G the characters agree and yield exponent e+1.
+- 493–503. An even cocycle extends by composing with the retraction since conjugation of the second factor leaves its value unchanged.
+- 504–528. Assume vanishing at the initial Frobenii and local kernel, plus the stated ramification exclusions. Inertia vanishing carries to the extension.
+- 529–551. On ker cyc⁺ twice the extension at g equals its value at g². This vanishes for conjugations, and above ℓ the square is in G and the prescribed local kernel.
+- 552–569. Away from ℓ at a family prime, inertia and an inverse Frobenius have zero value. Decomposition-group vanishing completes the local conditions for the doubled cocycle.
+- 570–584. Conjugation-closed ramification allowances upstairs descend to the original prime list below.
+- 585–605. Reciprocity uses distinct primes below the new family outside T, normalized tame generators over F and an even class zero at the initial family Frobenii.
+- 606–625. Separate coefficient-module values by additive maps to ℤ/ℓ^ν. Extend each resulting doubled cocycle and assemble split primes with arithmetic Frobenii.
+- 626–639. Apply relation reciprocity in ℚ/ℤ then injectivity. Returning to geometric Frobenii negates every summand together, preserving zero and the factor two.
+- 640–665. Choose generators normalized over F and lift via inertia containment. The comparison with arbitrary inertia is made for the value of an even class.
+- 666–681. Away from ℓ the twist is trivial on inertia. The locally constant additive restriction into the ℓ^ν-torsion module yields a natural multiple of the normalized generator value.
+- 682–704. If ψ vanishes at every other new Frobenius, seek annihilation on the actual chosen tame generator by any n divisible by 2ψ(φⱼ) modulo ℓ^ν.
+- 705–719. The sum collapses on normalized generators. Move to the chosen one by the multiple relation, then use modular divisibility to obtain n-annihilation without cancelling two.
+- 720–737. Restrict reductions to Gν and span over the residue field. Equal reductions imply divisibility of the difference by ℓ via integer representatives.
+- 738–756. Every relation gives a Kummer map. Its value at one is ℓ^ν-torsion and determines the entire additive character.
+- 757–777. Uniqueness at one and finiteness of relations imply finitely many maps, hence a finite reduction span over the finite field.
+- 778–802. Choose a lift per reduced relation and map it into the Kummer reduction span. Injectivity suffices to compare cardinalities.
+- 803–815. On Gν equal reductions give differences ℓt, hence character differences in ℓ times the dual. Outside Gν both relations vanish.
+- 816–844. For ν positive the module has exactly ℓ elements killed by ℓ. The exact cyc⁺ kernel lies in Gν or its c-coset, as the counting input requires.
+- 845–866. The imported relation count uses at least four infinite places. Distinct primes below the family inject into the local primes off ℓ, so ℓ^(|I|+1) bounds the reduction count below and forces dimension >|I|.
+
+## New/Congruences/FirstOrder/TrianglePrimes.lean | 1–706
+
+- 1–55. The choice must handle even classes, odd Kummer maps and a prescribed Frobenius filter together. Ordered entries couple an exponent and a test point.
+- 56–96. Distinct cyclotomic powers differ up to sign and a unit by uᵃ−1 for 0<a<t. Charge h per difference and 3h for the initial divisor, fitting yh as t+2≤y.
+- 97–108. Induct on finite subsets by removing the largest element. Avoidance of the earlier span proves independence.
+- 109–125. For ν>0 reduce the joint additive image modulo ℓ. Independence of component functions makes the span of evaluations the whole target.
+- 126–145. Lift any vector modulo ℓ, leaving a coordinatewise ℓ-multiple. The ideal generated by ℓ is nilpotent and inside the Jacobson radical. Nakayama gives exact surjectivity.
+- 146–171. The Kummer reduction dimension exceeds the number of given comparison functions, so some actual map lies outside their span.
+- 172–199. Conjugation by γ multiplies exponent-d maps by u^(d+1). Powering by the residue representative of u⁻¹ removes one u. Multiply by a compensating power to realize uᵈ−uᵃ and iterate.
+- 200–232. Append the new map to the independent same-type family. Surjectivity gives a point with new value one and old same-type values zero.
+- 233–241. Apply the product over all other exponents. It kills every other type via a zero factor and leaves the new value equal to the separator product, possibly zero modulo ℓ^ν.
+- 242–269. At δ^(ℓ^ν) g gᶜ(u/uᶜ), additivity is needed only when the first factor has exact trivial cyclotomic character. This holds for the ratio. The δ term dies by torsion.
+- 270–286. Oddness cancels g with its conjugate and doubles the u value. Local constancy keeps this identity near the prescribed point.
+- 287–306. For even classes over varying coefficient rings seek a single neighborhood. Use the imported finiteness of cyclic-valued cocycles unramified away from ℓ.
+- 307–323. Test by separating additive maps to that cyclic target. Evenness now cancels the u contribution and doubles the g value.
+- 324–339. A well-founded recursive choice takes a witness depending only on predecessors. Induction certifies every choice.
+- 340–353. An entry stores a ν-split Frobenius datum, finite exclusions and a candidate map with no reciprocity condition yet.
+- 354–377. MayFollow requires a genuine Kummer map for the earlier family of this exponent, containing its local primes in the exclusions and adding a new reduction direction.
+- 378–393. All earlier maps vanish at the new Frobenius. Twice the new value divides the loss. Even classes unramified off ℓ see twice the test value. Require freshness below, avoidance and membership in W.
+- 394–429. Finitely many real primes and ℓ can be excluded cofinitely. The existence step also assumes W is large near a suitable δ^(ℓ^ν)-translate of each point.
+- 430–447. Choose the outside-span map, separating element and translate. Intersect local constraints from all earlier maps, the new one, even classes and the open cyclotomic kernel.
+- 448–463. Chebotarev gives a datum meeting W, all finite exclusions and that neighborhood. Two doublings give four times the separator product, dividing ℓ^(yh) by reduction from ℤℓ.
+- 464–483. Unpack the avoidance union to certify MayFollow. Separately a split datum near one gives the default inhabited entry for recursion.
+- 484–506. Iterate along a finite linear order. The factor-four hypothesis is conditional on a nonempty index set.
+- 507–522. Earlier conditions give distinct primes below, Kummer type for all previous entries and independence within the current exponent by avoidance of earlier spans.
+- 523–542. In the completed family ordering yields injectivity below. The split data and chosen generators immediately give a tame generator family.
+- 543–574. For the current even class, partition allowed ramification into earlier places and the suffix beginning at j. Require zero on all earlier tame generators and earlier Frobenii of matching type.
+- 575–585. Evenness and the inverse cocycle rule give zero also on inverse conjugate generators. The tame-family lemma therefore removes earlier ramification.
+- 586–602. The suffix avoids the current exclusions. All later Frobenii kill the current map, so reciprocity on the suffix leaves j alone. Twice its coefficient divides n, giving the required tame annihilation.
+- 603–623. Inverse Frobenius fixes roots of unity, implying q≡1. Distinct primes below separate conjugate pairs, with prime norm excluding self-conjugacy.
+- 624–655. Assume cyclotomic containment, conductor plus t below y, generator and separation bounds, the size alternative, infinite places and the W condition. The conclusion fixes J and types before ν and gives a triangle for γ⁻¹.
+- 656–673. Use imported detecting points with γ⁻¹. For a positive exponent both four and the power difference divide ℓʰ, giving the four-times-square allowance at 3h.
+- 674–692. Order exponent and point pairs lexicographically. At each positive depth choose entries, package Taylor–Wiles places, and supply the tame implication from the suffix argument.
+- 693–706. The count uses the test-point estimate when ℓ≤y², with h=0 trivializing the cost otherwise. Evaluation at the matching pair gives doubling. Product and square divisibility descend as needed. DenominatorBound 247–277 and 329–387 supply W and multiply normalized factors across congruent weak lifts. Lines 507–517 and 577–640 use ribet_columns and choose depth after J to meet the exact modulus. Lines 713–721, 818 and 1198–1234 use Hecke stability, diagonal combination and the determinant estimate.

@@ -1,0 +1,703 @@
+{
+  "overview": [
+    [
+      "What must survive one integration?",
+      "Follow a shared entry",
+      "J_n\\longrightarrow J_{n-1}\\longrightarrow J_0",
+      "One common integration variable connects two lists.",
+      "What changes when a phase is inserted?",
+      "At frequency zero we recover a lower form. A nonzero frequency calls for an estimate.",
+      [
+        621,
+        611,
+        629
+      ],
+      [
+        809
+      ]
+    ],
+    [
+      "Why measure a class of vectors?",
+      "Measure a representative",
+      "v'-v\\in\\operatorname{span}\\{e_i:i<a\\}",
+      "Forgetting a direction lets us shorten a lift.",
+      "Is agreement the same as orthogonality?",
+      "Agreement compares two lifts. Orthogonality tests the dual coordinates of one vector.",
+      [
+        622,
+        626
+      ],
+      [
+        810
+      ]
+    ],
+    [
+      "How does a dual vector find the missing coordinate?",
+      "Recover a coefficient",
+      "\\langle\\zeta,e_a\\rangle=1",
+      "A normalized pairing reads one coefficient without interference.",
+      "What breaks if the pairing is two?",
+      "The observed change doubles, so subtracting it directly overshoots.",
+      [
+        622,
+        624
+      ],
+      [
+        811
+      ]
+    ],
+    [
+      "Why test every prefix of a list?",
+      "Check all prefixes",
+      "P_l=\\prod_{a<l}p_a",
+      "Short representatives bound products above. The gauge controls their reciprocals.",
+      "Can the final product hide a bad prefix?",
+      "Yes. The list (1/t,t) has product one but needs L at least t.",
+      [
+        622,
+        624,
+        628
+      ],
+      [
+        812
+      ]
+    ],
+    [
+      "Which variables are already averaged out?",
+      "Separate one floor",
+      "Q_l=Q_{l+1}*\\theta_l",
+      "The lower index contributes the rightmost factor.",
+      "Why keep the order?",
+      "A shear before a scaling can give a different result from the same shear after it.",
+      [
+        623,
+        626
+      ],
+      [
+        813
+      ]
+    ],
+    [
+      "Where could cancellation be lost?",
+      "Keep shared motion",
+      "|\\int C|\\le\\int|C|",
+      "Only one layer of absolute values is moved inside.",
+      "Is the pivot quantity equal to the original magnitude?",
+      "Two opposite contributions can cancel exactly before taking absolute values.",
+      [
+        625
+      ],
+      [
+        814
+      ]
+    ],
+    [
+      "Why does the dimension appear only once?",
+      "Compare measures",
+      "h^2d\\quad\\text{versus}\\quad h^2d^2",
+      "Use the directional bound before the total energy bound.",
+      "Why two factors of h?",
+      "There are two independent quotient integrations.",
+      [
+        626,
+        617,
+        628
+      ],
+      [
+        815
+      ]
+    ],
+    [
+      "What does one extra complex direction buy?",
+      "Count free directions",
+      "(s+1+3n)-3n=s+1",
+      "One additional complex coordinate makes the inverse power integrable.",
+      "What if only s directions remained?",
+      "The radial comparison would diverge logarithmically.",
+      [
+        623,
+        626
+      ],
+      [
+        816
+      ]
+    ],
+    [
+      "Why is depth the reciprocal of an area?",
+      "Read the disc",
+      "|c|^2D<1",
+      "A costly shared dual makes the disc smaller.",
+      "May the two minimizations choose unrelated classes?",
+      "No. Only the lifts of the same class may differ.",
+      [
+        623,
+        626
+      ],
+      [
+        817
+      ]
+    ],
+    [
+      "Why must a distant contribution have a deep direction?",
+      "Argue backwards",
+      "\\forall y\\ \\text{active},\\ \\exists a\\ge j",
+      "A simultaneous set of cheap witnesses would place x inside the ball.",
+      "Can two active points use different floors?",
+      "Yes. The existential choice is made after y is fixed.",
+      [
+        628,
+        624
+      ],
+      [
+        818
+      ]
+    ],
+    [
+      "How do infinitely many shells fit in a finite bound?",
+      "Sum by height",
+      "H=2^i,\\quad\\sum_i H^{-1}=2",
+      "One power of inverse height pays for infinitely many shells.",
+      "Why not keep only a constant bound?",
+      "Summing that bound would grow with the number of shells.",
+      [
+        627,
+        628
+      ],
+      [
+        819
+      ]
+    ],
+    [
+      "Why do two different oscillations get the same bound?",
+      "Compare frequencies",
+      "u=|\\nu|^{-1}",
+      "Different phase calculations feed a common shell estimate.",
+      "What if p and q agree here?",
+      "The reciprocal difference is zero, so the unequal-entry estimate does not apply.",
+      [
+        629,
+        628,
+        611
+      ],
+      [
+        820
+      ]
+    ],
+    [
+      "How do the top two forms connect?",
+      "Cross the last column",
+      "J_n(p,q)=\\langle\\Xi(p),\\Xi(q)\\rangle",
+      "The top is positive by construction. The integral links it to the lower floors.",
+      "Is zero a valid list entry?",
+      "The update supplies one there. The integral identity uses equality almost everywhere.",
+      [
+        629
+      ],
+      [
+        821
+      ]
+    ],
+    [
+      "How can the full function control the cut?",
+      "Split near and far",
+      "3+b^{-12}\\le b^2",
+      "The two parts use different estimates before their errors are added.",
+      "Why not integrate the pointwise bound everywhere?",
+      "A constant bound may have infinite integral over the full group.",
+      [
+        629,
+        628,
+        619
+      ],
+      [
+        822
+      ]
+    ],
+    [
+      "Which theorem can chapter 728 now use?",
+      "Return the local bounds",
+      "d|J|\\le B,\\ d\\ge1\\Rightarrow |J|\\le B",
+      "The cut receives a family of forms with compatible bounds.",
+      "Is the overlap bound used to produce the system?",
+      "No. It takes a system as input. The local construction uses the full coefficient bound and the cut estimates.",
+      [
+        629,
+        621,
+        611,
+        616
+      ],
+      [
+        823
+      ]
+    ]
+  ],
+  "links": {
+    "729": [
+      [
+        "The original call",
+        621,
+        398,
+        415
+      ],
+      [
+        "Read the local requirements",
+        611,
+        929,
+        949
+      ],
+      [
+        "Build the family",
+        629,
+        696,
+        743
+      ]
+    ],
+    "730": [
+      [
+        "Size arithmetic",
+        622,
+        112,
+        128
+      ],
+      [
+        "Two coordinate predicates",
+        622,
+        195,
+        206
+      ],
+      [
+        "Existence of a short lift",
+        622,
+        373,
+        397
+      ],
+      [
+        "The complex scale",
+        626,
+        1088,
+        1107
+      ],
+      [
+        "Euclidean lengths",
+        626,
+        1189,
+        1204
+      ]
+    ],
+    "731": [
+      [
+        "Recover and subtract",
+        622,
+        321,
+        367
+      ],
+      [
+        "One-way comparison",
+        622,
+        401,
+        419
+      ],
+      [
+        "Restore one direction",
+        624,
+        99,
+        121
+      ],
+      [
+        "Accumulate the cost",
+        624,
+        162,
+        180
+      ]
+    ],
+    "732": [
+      [
+        "Read IsHead",
+        622,
+        421,
+        427
+      ],
+      [
+        "Preserve leading minors",
+        624,
+        60,
+        83
+      ],
+      [
+        "Identify products",
+        624,
+        281,
+        292
+      ],
+      [
+        "Choose one scale",
+        628,
+        194,
+        216
+      ],
+      [
+        "Exclude oversized prefixes",
+        628,
+        262,
+        300
+      ]
+    ],
+    "733": [
+      [
+        "Two measure constructions",
+        623,
+        149,
+        174
+      ],
+      [
+        "Remove one floor",
+        623,
+        502,
+        516
+      ],
+      [
+        "Regroup the shears",
+        623,
+        695,
+        726
+      ],
+      [
+        "Specialize the top floor",
+        626,
+        330,
+        342
+      ]
+    ],
+    "734": [
+      [
+        "Kernel hypotheses",
+        625,
+        57,
+        86
+      ],
+      [
+        "Two ways to bound the integral",
+        625,
+        89,
+        116
+      ],
+      [
+        "Fubini and the inequality",
+        625,
+        488,
+        524
+      ]
+    ],
+    "735": [
+      [
+        "Normalize the shear measure",
+        626,
+        233,
+        250
+      ],
+      [
+        "Compare on a ball",
+        626,
+        501,
+        521
+      ],
+      [
+        "Transfer invariant integrals",
+        626,
+        558,
+        570
+      ],
+      [
+        "The directional estimate",
+        617,
+        183,
+        196
+      ],
+      [
+        "Apply it twice",
+        628,
+        229,
+        254
+      ],
+      [
+        "Read the normalization",
+        628,
+        122,
+        125
+      ]
+    ],
+    "736": [
+      [
+        "Reserve two blocks",
+        623,
+        181,
+        197
+      ],
+      [
+        "Two volume tests",
+        623,
+        232,
+        257
+      ],
+      [
+        "Choose the orthonormal columns",
+        626,
+        681,
+        704
+      ],
+      [
+        "Count free coordinates",
+        626,
+        891,
+        900
+      ],
+      [
+        "Construct the common bound",
+        626,
+        993,
+        1035
+      ]
+    ],
+    "737": [
+      [
+        "Stable values and depth",
+        623,
+        198,
+        229
+      ],
+      [
+        "The strict test",
+        626,
+        330,
+        339
+      ],
+      [
+        "Shared class cost",
+        626,
+        1189,
+        1204
+      ],
+      [
+        "Compute the disc area",
+        626,
+        1274,
+        1311
+      ]
+    ],
+    "738": [
+      [
+        "Try the same value in every disc",
+        628,
+        311,
+        347
+      ],
+      [
+        "Check the quantifier order",
+        628,
+        348,
+        368
+      ],
+      [
+        "Compare the full space",
+        624,
+        162,
+        190
+      ],
+      [
+        "Read the position ball",
+        628,
+        81,
+        96
+      ]
+    ],
+    "739": [
+      [
+        "The two shell requirements",
+        627,
+        44,
+        67
+      ],
+      [
+        "One gauge covers a shell",
+        628,
+        422,
+        463
+      ],
+      [
+        "Reserve inverse height",
+        627,
+        174,
+        230
+      ],
+      [
+        "Sum the geometric bound",
+        627,
+        243,
+        283
+      ],
+      [
+        "Why the least index matters",
+        628,
+        88,
+        115
+      ]
+    ],
+    "740": [
+      [
+        "Compare the two calls",
+        629,
+        648,
+        671
+      ],
+      [
+        "Choose the scale",
+        628,
+        662,
+        689
+      ],
+      [
+        "Pay the exponent costs",
+        628,
+        597,
+        627
+      ],
+      [
+        "Match the requested decay",
+        611,
+        929,
+        944
+      ]
+    ],
+    "741": [
+      [
+        "Top vector and continuity",
+        629,
+        73,
+        102
+      ],
+      [
+        "Match the last entry",
+        629,
+        130,
+        157
+      ],
+      [
+        "Change to chart coordinates",
+        629,
+        179,
+        211
+      ],
+      [
+        "Insert the phase",
+        629,
+        255,
+        264
+      ],
+      [
+        "Earlier floors",
+        629,
+        678,
+        695
+      ],
+      [
+        "Separate the two cases",
+        629,
+        726,
+        742
+      ]
+    ],
+    "742": [
+      [
+        "Change one factor",
+        629,
+        311,
+        329
+      ],
+      [
+        "Floor zero",
+        629,
+        353,
+        373
+      ],
+      [
+        "Pay for the ball",
+        629,
+        477,
+        509
+      ],
+      [
+        "Outside the ball",
+        628,
+        539,
+        560
+      ],
+      [
+        "Normalize and simplify",
+        629,
+        561,
+        576
+      ],
+      [
+        "Add both bounds",
+        629,
+        586,
+        640
+      ],
+      [
+        "Earlier cut error",
+        619,
+        289,
+        310
+      ]
+    ],
+    "743": [
+      [
+        "Define all floors",
+        629,
+        696,
+        725
+      ],
+      [
+        "Supply the obligations",
+        629,
+        726,
+        758
+      ],
+      [
+        "Fill the field",
+        621,
+        392,
+        415
+      ],
+      [
+        "Read the resulting system",
+        611,
+        1038,
+        1051
+      ],
+      [
+        "The later use",
+        616,
+        240,
+        252
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1
+  ]
+}

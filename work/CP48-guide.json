@@ -1,0 +1,997 @@
+{
+  "overview": [
+    [
+      "What has to travel from one theory to the other?",
+      "Transport the line formula",
+      "(a,b)\\mapsto a+\\eta b",
+      "A single nonzero product will rule out a bad field test.",
+      "Are we identifying the two cohomology theories here?",
+      "No. We transfer a consequence about one operation and then prove the basis property with the new coefficients.",
+      [
+        516,
+        535
+      ],
+      [
+        679
+      ]
+    ],
+    [
+      "What does proper base change compare?",
+      "Restrict to the closed fibre",
+      "Y_k=Y\\times_A k",
+      "The map to be proved bijective is a map of cohomology groups.",
+      "Which prime is allowed in the coefficients?",
+      "The source assumes that ℓ is a unit of A. In residue characteristic p, the prime p itself is excluded.",
+      [
+        531,
+        532
+      ],
+      [
+        680
+      ]
+    ],
+    [
+      "What is a place recording?",
+      "Keep a projective ratio",
+      "[a:b]=[c:d]\\ \\Rightarrow\\ ad=bc",
+      "A denominator may reduce to zero while the pair remains valid.",
+      "Why can the proof cancel an intermediate pair?",
+      "The numerator and denominator together generate the unit ideal. A common zero would invalidate that argument.",
+      [
+        531,
+        528
+      ],
+      [
+        681
+      ]
+    ],
+    [
+      "Why split a ring into two larger rings?",
+      "Cover by two choices",
+      "t\\in O\\quad\\text{or}\\quad t^{-1}\\in O",
+      "Both choices hold for a unit. Their intersection must be counted.",
+      "Why are the rings enlarged while the spaces shrink?",
+      "Requiring more elements to belong to a valuation ring leaves fewer admissible places.",
+      [
+        530,
+        532
+      ],
+      [
+        682
+      ]
+    ],
+    [
+      "Why must every overlap value be a difference?",
+      "Eliminate the overlap error",
+      "u=f|_{3}-g|_{3}",
+      "Gluing matching pairs and realizing every difference are separate claims.",
+      "Why do idempotents enter the proof?",
+      "A locally constant function with finitely many possible values partitions the spectrum into subsets that are both open and closed.",
+      [
+        530,
+        529,
+        521
+      ],
+      [
+        683
+      ]
+    ],
+    [
+      "Why can we look for a last counterexample?",
+      "Push a failure up a chain",
+      "B=\\bigcup_i B_i",
+      "Any proposed finite witness to a repair must already appear at a stage.",
+      "Is there a uniform finite number of steps?",
+      "No. Continuity controls an individual obstruction at a union and the proof uses maximality.",
+      [
+        532,
+        528
+      ],
+      [
+        684
+      ]
+    ],
+    [
+      "When is the closed fibre enough?",
+      "Return through the cover",
+      "H^n(Y)\\simeq H^n(Y_k)",
+      "First assemble the pieces of the space of places. Then descend to Y.",
+      "Does the whole family have the cohomology of a point?",
+      "Only the selected pieces were computed that way. Their overlap data can contribute to cohomology of the whole.",
+      [
+        532,
+        528
+      ],
+      [
+        685
+      ]
+    ],
+    [
+      "Which way does vanishing travel?",
+      "Follow an open zero set",
+      "b\\notin P\\Rightarrow b\\notin(0)",
+      "A nonempty open in the spectrum of a domain contains the generic point.",
+      "Why use field extension invariance as well as openness?",
+      "The original field test can be larger than the residue field of the prime beneath it. Injectivity allows us to descend the zero first.",
+      [
+        532,
+        521,
+        535
+      ],
+      [
+        686
+      ]
+    ],
+    [
+      "What makes a tilted test useful?",
+      "Compare two rings of a test",
+      "W(S^\\flat)/(\\xi)\\simeq S",
+      "The tilted and generic rings of the same test have different characteristics.",
+      "Does tilting mean reducing S modulo p?",
+      "The tilt records compatible roots. Its Frobenius is bijective, a property that the reduction alone need not have.",
+      [
+        524,
+        535
+      ],
+      [
+        687
+      ]
+    ],
+    [
+      "Why split a divisibility question in two?",
+      "Make two elements comparable",
+      "f=gX\\quad\\text{or}\\quad g=fY",
+      "A surviving class provides a choice of chart without prescribing the same chart for every pair.",
+      "Why perfect the charts?",
+      "The later descent is on perfect algebras. A polynomial quotient need not be perfect before that operation.",
+      [
+        526,
+        525
+      ],
+      [
+        688
+      ]
+    ],
+    [
+      "Why do points in tilts suffice here?",
+      "Test a surviving obstruction",
+      "H^{n>0}=0,\\quad H^0=F(B)",
+      "The quotient and the faithfully flat step need different justifications.",
+      "Does passage to a quotient preserve any nonzero element?",
+      "No. Survival is proved for the specific obstruction and kernel before descent is invoked.",
+      [
+        526
+      ],
+      [
+        689
+      ]
+    ],
+    [
+      "How can π survive after reducing modulo π?",
+      "Watch the denominator",
+      "\\pi\\notin\\pi\\mathfrak m",
+      "The same symbol π can vanish in one quotient and survive in the other.",
+      "What does Lean mean by the index false?",
+      "The two basis indices are Boolean. The slot false carries η, while true carries 1. This is an index convention.",
+      [
+        535
+      ],
+      [
+        690
+      ]
+    ],
+    [
+      "What does integration over a line do?",
+      "Remove a line parameter",
+      "\\int_{\\mathbb P^1}\\eta b=b",
+      "Uniqueness makes the second coordinate well defined.",
+      "Why does the proof apply the inverse map first?",
+      "The input is a class. Its two coordinates must be recovered before the second one can be selected.",
+      [
+        514,
+        533
+      ],
+      [
+        691
+      ]
+    ],
+    [
+      "How does a diagonal move a calculation?",
+      "Change one coordinate at a time",
+      "\\int_y(\\eta(x)+\\eta(y))=1",
+      "Support allows substitution. Integration then removes the added parameter.",
+      "Can two unrelated sections be exchanged?",
+      "They must agree on the zero locus used in the supported product.",
+      [
+        533
+      ],
+      [
+        692
+      ]
+    ],
+    [
+      "What can we recover from a point?",
+      "Start with one polynomial",
+      "\\sum_i\\rho_i r_i=\\pi",
+      "Only the sum after pullback is prescribed.",
+      "Why can different lifts cause trouble?",
+      "A class killed by pullback can be nonzero. The connecting map accounts for it.",
+      [
+        533,
+        534
+      ],
+      [
+        693
+      ]
+    ],
+    [
+      "Why introduce a second variable beside the root?",
+      "Replace a root by displacement",
+      "f(x)\\sim x-y",
+      "The symbol means equality up to a unit on the chosen pairs.",
+      "Why keep track of the second factor?",
+      "A different root can make the product zero while the displacement stays nonzero.",
+      [
+        534
+      ],
+      [
+        694
+      ]
+    ],
+    [
+      "How can an empty list prove vanishing?",
+      "Use a comparison with no classes",
+      "0\\simeq K\\iff K=0",
+      "Surjectivity supplies all the force of this test.",
+      "Is an empty list automatically a basis?",
+      "Only the zero space has an empty basis. This is the content of the comparison in this case.",
+      [
+        536
+      ],
+      [
+        695
+      ]
+    ],
+    [
+      "Which way does smooth base change go?",
+      "Lift first, then specialize",
+      "H_s\\leftarrow H_A\\to H_\\Omega",
+      "Two restrictions have a common source.",
+      "Which restriction do we invert first?",
+      "Invert smooth restriction to lift a generic class to A. Proper restriction then tests the lifted identity on the special fibre.",
+      [
+        536,
+        532,
+        464
+      ],
+      [
+        696
+      ]
+    ],
+    [
+      "What replaces the empty family at p?",
+      "Insert one basis vector at a time",
+      "m\\otimes x\\mapsto (m\\otimes -)_*x",
+      "Identify the two maps on individual entries.",
+      "Why can the index set be infinite?",
+      "A direct sum only uses finitely many indices in each individual element.",
+      [
+        522,
+        524,
+        537
+      ],
+      [
+        697
+      ]
+    ],
+    [
+      "What does primitive comparison actually give?",
+      "Separate the three conclusions",
+      "|H^n(Y_\\Omega,\\mathbb F_p)|<\\infty",
+      "The ordinary mod p group survives a zero choice of auxiliary module.",
+      "Would comparing zero to zero prove finiteness?",
+      "No. Finiteness is an additional requirement carried along in the definition of a good pair.",
+      [
+        537
+      ],
+      [
+        698
+      ]
+    ],
+    [
+      "Which residue classes actually need lifts?",
+      "Lift only what occurs",
+      "q(y)=q(z)\\Rightarrow y-z\\in pH",
+      "A choice on the entire target can be used only on its image.",
+      "Where does uniqueness matter?",
+      "Matching successive differences determines the whole sequence in a derived complete module.",
+      [
+        523,
+        527,
+        537
+      ],
+      [
+        699
+      ]
+    ],
+    [
+      "Why does fixing finitely many numbers control a matrix entry?",
+      "Fix only the required digits",
+      "gt\\equiv t\\pmod{p^k H}",
+      "Each precision can use its own open subgroup.",
+      "What if the measurement divides by p?",
+      "Bound its whole image first, then choose k large enough to absorb the denominator.",
+      [
+        527,
+        537
+      ],
+      [
+        700
+      ]
+    ],
+    [
+      "Where do the two comparisons meet the matrices?",
+      "Return to the eigenquotient",
+      "T_s\\mapsto\\theta_s",
+      "The action and its polynomial use different results.",
+      "Does continuity force the desired characteristic polynomial?",
+      "Even constant identity matrices act continuously. The polynomial requires the geometric argument.",
+      [
+        465,
+        464
+      ],
+      [
+        701
+      ]
+    ]
+  ],
+  "links": {
+    "599": [
+      [
+        "Recall the tilted result",
+        516,
+        1041,
+        1054
+      ],
+      [
+        "Find the proposed contradiction",
+        535,
+        371,
+        389
+      ],
+      [
+        "See which theory supplies the witness",
+        535,
+        454,
+        475
+      ]
+    ],
+    "600": [
+      [
+        "Read both properness requirements",
+        531,
+        46,
+        61
+      ],
+      [
+        "Locate the exact theorem",
+        532,
+        625,
+        651
+      ],
+      [
+        "Find residue injectivity",
+        532,
+        717,
+        738
+      ]
+    ],
+    "601": [
+      [
+        "Build the ratio at each place",
+        531,
+        80,
+        135
+      ],
+      [
+        "Read the equivalence relation",
+        531,
+        202,
+        223
+      ],
+      [
+        "Check properness",
+        531,
+        469,
+        500
+      ],
+      [
+        "Get a dense cover",
+        528,
+        767,
+        795
+      ]
+    ],
+    "602": [
+      [
+        "Choose the missing ratio",
+        530,
+        178,
+        204
+      ],
+      [
+        "See what splitting requires",
+        530,
+        351,
+        385
+      ],
+      [
+        "Adjoin both choices",
+        530,
+        458,
+        486
+      ],
+      [
+        "Identify the intersection and cover",
+        532,
+        319,
+        353
+      ]
+    ],
+    "603": [
+      [
+        "Read the exact sequence",
+        530,
+        305,
+        319
+      ],
+      [
+        "Descend matching subsets",
+        529,
+        535,
+        566
+      ],
+      [
+        "Produce every difference",
+        529,
+        589,
+        617
+      ],
+      [
+        "Find the simultaneous equations",
+        529,
+        295,
+        308
+      ],
+      [
+        "Check the lifting hypothesis",
+        521,
+        387,
+        415
+      ],
+      [
+        "See the exact correction",
+        529,
+        249,
+        289
+      ]
+    ],
+    "604": [
+      [
+        "Compute the valuation case",
+        532,
+        213,
+        251
+      ],
+      [
+        "Combine the two restrictions",
+        532,
+        382,
+        418
+      ],
+      [
+        "Find the maximal obstruction",
+        532,
+        443,
+        517
+      ],
+      [
+        "See the chain argument",
+        528,
+        185,
+        234
+      ]
+    ],
+    "605": [
+      [
+        "Compare the two ideals",
+        532,
+        520,
+        554
+      ],
+      [
+        "Pass from maximal ideals to places",
+        532,
+        584,
+        617
+      ],
+      [
+        "Check the connected-piece criterion",
+        528,
+        413,
+        434
+      ],
+      [
+        "Descend to the proper functor",
+        532,
+        625,
+        679
+      ]
+    ],
+    "606": [
+      [
+        "Handle extensions of fields",
+        532,
+        761,
+        792
+      ],
+      [
+        "Specialize a finite stage",
+        521,
+        294,
+        310
+      ],
+      [
+        "Find finitely many denominators",
+        532,
+        907,
+        934
+      ],
+      [
+        "Describe the open zero set",
+        532,
+        958,
+        986
+      ],
+      [
+        "Reach the generic point",
+        535,
+        337,
+        368
+      ]
+    ],
+    "607": [
+      [
+        "Check the product tilt",
+        524,
+        97,
+        138
+      ],
+      [
+        "Identify the kernel",
+        524,
+        139,
+        174
+      ],
+      [
+        "Compare maps into a tilt",
+        524,
+        268,
+        298
+      ],
+      [
+        "Build a covering test",
+        524,
+        461,
+        486
+      ],
+      [
+        "Place these tests over the generic point",
+        535,
+        454,
+        473
+      ]
+    ],
+    "608": [
+      [
+        "Read the actual coefficients",
+        526,
+        66,
+        92
+      ],
+      [
+        "Perfect a quotient",
+        525,
+        180,
+        201
+      ],
+      [
+        "Compare the two charts",
+        525,
+        415,
+        439
+      ],
+      [
+        "Preserve a nonzero class",
+        526,
+        672,
+        725
+      ]
+    ],
+    "609": [
+      [
+        "Factor through a valuation ring",
+        526,
+        509,
+        533
+      ],
+      [
+        "Check survival and descent",
+        526,
+        584,
+        634
+      ],
+      [
+        "Use a lifted test point",
+        526,
+        786,
+        827
+      ],
+      [
+        "Conclude acyclicity",
+        526,
+        906,
+        937
+      ]
+    ],
+    "610": [
+      [
+        "See the false slot vanish under the assumption",
+        535,
+        309,
+        336
+      ],
+      [
+        "Pass to the generic point",
+        535,
+        337,
+        361
+      ],
+      [
+        "Test π in the correct quotient",
+        535,
+        454,
+        500
+      ],
+      [
+        "Reduce a larger basis to two terms",
+        535,
+        65,
+        99
+      ],
+      [
+        "Apply the field basis argument",
+        535,
+        397,
+        451
+      ]
+    ],
+    "611": [
+      [
+        "Decode the Boolean indices",
+        514,
+        1044,
+        1065
+      ],
+      [
+        "Define integration and its naturality",
+        533,
+        451,
+        499
+      ],
+      [
+        "Check both line formulas are required",
+        533,
+        511,
+        528
+      ]
+    ],
+    "612": [
+      [
+        "Match two sections on the support",
+        533,
+        214,
+        249
+      ],
+      [
+        "Move one coordinate at a time",
+        533,
+        299,
+        345
+      ],
+      [
+        "Read the induction on parameters",
+        533,
+        784,
+        818
+      ],
+      [
+        "Find the expansion required",
+        533,
+        883,
+        912
+      ]
+    ],
+    "613": [
+      [
+        "Read both requirements",
+        533,
+        607,
+        646
+      ],
+      [
+        "Find the retraction argument",
+        533,
+        883,
+        914
+      ],
+      [
+        "See which two regions disappear",
+        534,
+        493,
+        535
+      ],
+      [
+        "Pass to the relative object",
+        534,
+        592,
+        612
+      ],
+      [
+        "Account for different lifts",
+        533,
+        724,
+        771
+      ]
+    ],
+    "614": [
+      [
+        "Look at the root pairs",
+        534,
+        349,
+        388
+      ],
+      [
+        "Compare the two preimages",
+        534,
+        655,
+        711
+      ],
+      [
+        "Remove the extra line",
+        534,
+        292,
+        329
+      ],
+      [
+        "Check the local comparison",
+        534,
+        242,
+        258
+      ],
+      [
+        "Use the nested open regions",
+        534,
+        615,
+        646
+      ]
+    ],
+    "615": [
+      [
+        "Read the chart theorem",
+        536,
+        113,
+        148
+      ],
+      [
+        "Cover the affine chart",
+        536,
+        155,
+        188
+      ],
+      [
+        "Find Empty and nofun",
+        536,
+        281,
+        306
+      ]
+    ],
+    "616": [
+      [
+        "Identify tests away from the fibre",
+        536,
+        194,
+        229
+      ],
+      [
+        "Read the restriction statement",
+        536,
+        260,
+        286
+      ],
+      [
+        "Apply charting",
+        536,
+        301,
+        322
+      ],
+      [
+        "Compare proper restriction",
+        532,
+        620,
+        634
+      ],
+      [
+        "Watch both arrows at work",
+        464,
+        130,
+        167
+      ]
+    ],
+    "617": [
+      [
+        "Follow a pure tensor",
+        522,
+        62,
+        83
+      ],
+      [
+        "Start at a represented test",
+        522,
+        135,
+        156
+      ],
+      [
+        "Pass through the cover",
+        524,
+        590,
+        611
+      ],
+      [
+        "Identify the basis map",
+        537,
+        244,
+        288
+      ]
+    ],
+    "618": [
+      [
+        "Extend points componentwise",
+        537,
+        67,
+        100
+      ],
+      [
+        "Assemble the product point",
+        537,
+        108,
+        141
+      ],
+      [
+        "Separate the conclusions",
+        537,
+        219,
+        246
+      ],
+      [
+        "Pass from the point to Y",
+        537,
+        308,
+        342
+      ]
+    ],
+    "619": [
+      [
+        "Read the approximation argument",
+        523,
+        66,
+        96
+      ],
+      [
+        "Pass completeness to cohomology",
+        523,
+        187,
+        220
+      ],
+      [
+        "Inspect invFun and its input",
+        527,
+        166,
+        185
+      ],
+      [
+        "Apply the zero module case",
+        537,
+        358,
+        370
+      ]
+    ],
+    "620": [
+      [
+        "Look at reduction coefficients",
+        527,
+        77,
+        106
+      ],
+      [
+        "Locate exactness",
+        527,
+        114,
+        133
+      ],
+      [
+        "Choose a uniform precision",
+        537,
+        376,
+        403
+      ],
+      [
+        "Fix the generators and divide the difference",
+        537,
+        404,
+        429
+      ]
+    ],
+    "621": [
+      [
+        "Read the eigenquotient inputs",
+        465,
+        152,
+        176
+      ],
+      [
+        "Find the continuity argument",
+        465,
+        728,
+        741
+      ],
+      [
+        "Find the lift and the closed fibre",
+        464,
+        130,
+        167
+      ],
+      [
+        "Separate the remaining conclusions",
+        465,
+        752,
+        761
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    3,
+    2,
+    3,
+    2,
+    2,
+    2
+  ]
+}

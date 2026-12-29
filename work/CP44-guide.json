@@ -1,0 +1,955 @@
+{
+  "overview": [
+    [
+      "What has to agree besides the count?",
+      "Reopen the comparison",
+      "i_2\\circ j=i_1",
+      "Equality of counts leaves the matching of labels unresolved.",
+      "Are two equal lists of fibre sizes enough?",
+      "Permuting the labels can preserve both sizes and change the labelled points.",
+      [
+        457,
+        482
+      ],
+      [
+        593
+      ]
+    ],
+    [
+      "Is this a point on a torus or a point of the base?",
+      "Separate two levels",
+      "A_x=A\\times_S\\mathrm{Spec}\\,R",
+      "A point of the base selects a fibre. A level label picks a point in that fibre.",
+      "Does one embedding settle both equalities?",
+      "Fibrewise separation compares points over the same base. Equality of the base maps has its own hypothesis.",
+      [
+        466,
+        482
+      ],
+      [
+        594
+      ]
+    ],
+    [
+      "Where does the lattice of periods come from?",
+      "Get the periods",
+      "[u]=[v]\\iff u-v\\in L",
+      "The period lattice is the zero class for the arithmetic label map.",
+      "Why use the inverse frame?",
+      "The test asks for coordinates of a vector in the basis given by the frame.",
+      [
+        473,
+        481
+      ],
+      [
+        595
+      ]
+    ],
+    [
+      "How does a small chart reach every complex point?",
+      "Reach every point",
+      "mA(\\mathbb C)=A(\\mathbb C)\\subseteq H",
+      "Surjectivity of multiplication turns a finite-index image into the full group.",
+      "Would finite index alone do this?",
+      "The even integers have index two and miss every odd integer.",
+      [
+        476,
+        474
+      ],
+      [
+        596
+      ]
+    ],
+    [
+      "Why are the coordinates allowed to change?",
+      "Allow a common factor",
+      "[af_1:af_2]=[f_1:f_2]\\quad(a\\ne0)",
+      "A common multiplier preserves the ratios of coordinates.",
+      "Can each entry have its own multiplier?",
+      "Independent multipliers generally change the ratios and the projective point.",
+      [
+        470
+      ],
+      [
+        597
+      ]
+    ],
+    [
+      "What goes wrong when we divide by 2ⁿ−4?",
+      "Isolate degree two",
+      "(2^n-4)G_n=P_n",
+      "A quadratic correction handles the single vanishing coefficient.",
+      "Does zero times G₂ force G₂ to be zero?",
+      "It forces the corrected right side to vanish. Choosing G₂ equal to zero is a normalization.",
+      [
+        475
+      ],
+      [
+        598
+      ]
+    ],
+    [
+      "How do we get a first nonzero function?",
+      "Find a survivor",
+      "ma+(-ma)=0",
+      "Opposite total shifts restore the desired multiplier.",
+      "Does nonzero mean everywhere nonzero?",
+      "It means some value survives. Specifying the point requires the extra argument.",
+      [
+        471
+      ],
+      [
+        599
+      ]
+    ],
+    [
+      "Why does the dimension come out as a square root?",
+      "Count operators",
+      "d^2=[L^*:L]",
+      "Shifts fill a matrix space with d² entries.",
+      "How can d² shifts fit in d dimensions?",
+      "The shifts act on vectors. The operators themselves live in dimension d².",
+      [
+        471
+      ],
+      [
+        600
+      ]
+    ],
+    [
+      "Why temporarily enlarge the lattice?",
+      "Choose a line",
+      "[L_\\Lambda^*:L_\\Lambda]=1",
+      "More periods cut the possible seeds down to a line.",
+      "Which space gets smaller?",
+      "The functions satisfy extra equations as the period lattice grows.",
+      [
+        481
+      ],
+      [
+        601
+      ]
+    ],
+    [
+      "Why give different names to proportional coordinates?",
+      "Track every label",
+      "c(t,\\ell)X_{t+\\ell}=X_t",
+      "Repeated lines retain translation data.",
+      "Can one freely rescale each entry?",
+      "Independent rescaling can spoil the phase law that ties the entries together.",
+      [
+        481,
+        472
+      ],
+      [
+        602
+      ]
+    ],
+    [
+      "Which size can survive a change of representative?",
+      "Measure torsion values",
+      "M^{4n}\\le C M^n",
+      "The larger exponent bounds all the finite maxima at once.",
+      "Is v assumed continuous for complex limits?",
+      "Density is used before applying v, to find a nonzero complex value.",
+      [
+        477
+      ],
+      [
+        603
+      ]
+    ],
+    [
+      "Why take the fourth power of an average?",
+      "Control a phase",
+      "\\overline{S}^{\\,4}=S^4",
+      "Four copies allow a change of variables that implements conjugation.",
+      "Must the fourth power be positive?",
+      "Even (1+i)⁴ is −4. Reality alone gives no sign.",
+      [
+        478
+      ],
+      [
+        604
+      ]
+    ],
+    [
+      "How do higher powers rule out a common zero?",
+      "Descend to degree one",
+      "X_t(z)=0\\ \\forall t\\Rightarrow F(z)=0",
+      "A single surviving product forces some surviving factor.",
+      "Is this proved for all degrees d?",
+      "The iteration treats powers of r. Taking d=r already suffices for the common zero argument.",
+      [
+        479,
+        481
+      ],
+      [
+        605
+      ]
+    ],
+    [
+      "Where does the finite stopping rule come from?",
+      "Bound the tests",
+      "a_j\\le\\sigma(j)\\quad(j\\le d)",
+      "A failed degree offers finitely many ways to enlarge the ideal.",
+      "Does the cutoff remove all higher rank assumptions?",
+      "It propagates an upper bound for monomials. The target fibre ranks remain hypotheses.",
+      [
+        480
+      ],
+      [
+        606
+      ]
+    ],
+    [
+      "How can sampled values enforce flatness?",
+      "Lift a basis",
+      "\\det A\\notin\\mathfrak m",
+      "A pivot that survives reduction can be used over the local ring.",
+      "Why use the same sample labels?",
+      "A single evaluation matrix over the base must specialize to the matrices used for comparison.",
+      [
+        480
+      ],
+      [
+        607
+      ]
+    ],
+    [
+      "What can disappear at a point but survive nearby?",
+      "Detect tiny differences",
+      "I/I^2=0\\Rightarrow I=0",
+      "A proper finitely generated ideal over a local ring cannot equal its square unless zero.",
+      "Is vanishing at one field point enough in general?",
+      "The argument needs the section to be killed by a unit integer and uses the local base.",
+      [
+        468,
+        474
+      ],
+      [
+        608
+      ]
+    ],
+    [
+      "What exactly is being paired?",
+      "Recover the class",
+      "C(y)-C(0)=\\langle\\beta y,y\\rangle",
+      "The extra arithmetic action recovers the missing quadratic information.",
+      "Can we just divide the diagonal pairing by two?",
+      "Doubling may have a kernel. The supplied β identity avoids this step.",
+      [
+        466,
+        467,
+        481,
+        482
+      ],
+      [
+        609
+      ]
+    ],
+    [
+      "When can a translation act on sections?",
+      "Lift translation",
+      "\\langle y,\\mathrm{id}\\rangle=0\\iff t_y^*C=C",
+      "A vanishing class difference permits a choice of operator on sections.",
+      "Does that force translation to fix each section?",
+      "The lift can move sections around. Even its overall scale is a choice.",
+      [
+        472
+      ],
+      [
+        610
+      ]
+    ],
+    [
+      "Why does the number of labels kill a translation?",
+      "Force torsion",
+      "n=|H|,\\qquad ny=0",
+      "A sum of translations isolates the seed line.",
+      "Why can we cancel Ψ?",
+      "A translation lift is injective. Merely knowing two powers are proportional would be insufficient.",
+      [
+        472
+      ],
+      [
+        611
+      ]
+    ],
+    [
+      "Which kernel must the comparison kill?",
+      "Descend a map",
+      "g=j\\circ g'",
+      "The kernel of the map applied first must be killed by the other.",
+      "Why go beyond field points?",
+      "Fields erase nilpotents. A map could vanish on every visible point and remain nonzero on the kernel scheme.",
+      [
+        467,
+        469,
+        457
+      ],
+      [
+        612
+      ]
+    ],
+    [
+      "Where does the second annihilator come from?",
+      "Use two annihilators",
+      "\\gcd(n,p^m)=1",
+      "First kill the tested value, then recover the local section.",
+      "Is the p-power equation required everywhere?",
+      "One nonempty affine test suffices with the other hypotheses. The invertible torsion argument does the rest.",
+      [
+        482,
+        457
+      ],
+      [
+        613
+      ]
+    ],
+    [
+      "How does an odd number of labels remove the ambiguity?",
+      "Match the whole list",
+      "U_{2s}J U_s=U_s J",
+      "Inversion gives a comparison on doubled labels. Odd order reaches them all.",
+      "Does equality of bundle classes already identify two base points?",
+      "The proof recovers the labelled systems first, then invokes an explicit separation hypothesis.",
+      [
+        482,
+        472
+      ],
+      [
+        614
+      ]
+    ],
+    [
+      "What did the count actually accomplish?",
+      "Close the comparison",
+      "i_x\\circ j=i_{x'}",
+      "The labelled family turns factorization into actual equality.",
+      "Which part would fail if labels were forgotten?",
+      "The projective systems could no longer be matched by the translation argument, and the base separation test would lack its inputs.",
+      [
+        457,
+        453,
+        467
+      ],
+      [
+        615
+      ]
+    ]
+  ],
+  "links": {
+    "513": [
+      [
+        "Identify the call to rigidity",
+        457,
+        507,
+        525
+      ],
+      [
+        "See what the count feeds",
+        457,
+        1027,
+        1048
+      ],
+      [
+        "Read the actual hypotheses",
+        482,
+        584,
+        599
+      ]
+    ],
+    "514": [
+      [
+        "Check the group and base change",
+        466,
+        69,
+        89
+      ],
+      [
+        "Pull a section back",
+        466,
+        239,
+        266
+      ],
+      [
+        "Identify the labelled sections",
+        482,
+        62,
+        84
+      ],
+      [
+        "Read the separation condition",
+        482,
+        96,
+        116
+      ]
+    ],
+    "515": [
+      [
+        "Construct the frame lattice",
+        473,
+        329,
+        361
+      ],
+      [
+        "Relate vectors to labels",
+        473,
+        414,
+        456
+      ],
+      [
+        "Add the polarization",
+        481,
+        247,
+        281
+      ],
+      [
+        "Name the period lattice",
+        481,
+        421,
+        445
+      ]
+    ],
+    "516": [
+      [
+        "Construct the exponential",
+        476,
+        266,
+        289
+      ],
+      [
+        "Supply the chart",
+        476,
+        722,
+        753
+      ],
+      [
+        "Use divisibility",
+        476,
+        758,
+        778
+      ],
+      [
+        "Count torsion classes",
+        474,
+        745,
+        766
+      ]
+    ],
+    "517": [
+      [
+        "Read the transformation rule",
+        470,
+        97,
+        134
+      ],
+      [
+        "Correct a shift",
+        470,
+        139,
+        152
+      ],
+      [
+        "Commute two shifts",
+        470,
+        315,
+        325
+      ],
+      [
+        "Keep the same space",
+        470,
+        435,
+        455
+      ]
+    ],
+    "518": [
+      [
+        "Separate the quadratic term",
+        475,
+        54,
+        84
+      ],
+      [
+        "Extend by halving",
+        475,
+        100,
+        151
+      ],
+      [
+        "Use separation",
+        475,
+        304,
+        325
+      ],
+      [
+        "Recover coordinates",
+        475,
+        396,
+        422
+      ]
+    ],
+    "519": [
+      [
+        "Average the diagonal",
+        471,
+        146,
+        164
+      ],
+      [
+        "Change the form",
+        471,
+        216,
+        242
+      ],
+      [
+        "Balance the shifts",
+        471,
+        655,
+        683
+      ]
+    ],
+    "520": [
+      [
+        "Encode tuples",
+        471,
+        382,
+        407
+      ],
+      [
+        "Recover them",
+        471,
+        431,
+        467
+      ],
+      [
+        "Separate operators",
+        471,
+        475,
+        512
+      ],
+      [
+        "Compare dimensions",
+        471,
+        520,
+        576
+      ],
+      [
+        "Turn shifts into characters",
+        471,
+        408,
+        430
+      ]
+    ],
+    "521": [
+      [
+        "Locate the dual",
+        481,
+        629,
+        647
+      ],
+      [
+        "Read the annihilator condition",
+        481,
+        718,
+        746
+      ],
+      [
+        "Extract a generator",
+        481,
+        764,
+        793
+      ]
+    ],
+    "522": [
+      [
+        "Define the list",
+        481,
+        806,
+        821
+      ],
+      [
+        "Change a representative",
+        481,
+        857,
+        879
+      ],
+      [
+        "Translate and invert",
+        481,
+        898,
+        942
+      ],
+      [
+        "State the abstract laws",
+        472,
+        375,
+        391
+      ]
+    ],
+    "523": [
+      [
+        "Read the size and product conditions",
+        477,
+        58,
+        99
+      ],
+      [
+        "Remove lift dependence",
+        477,
+        122,
+        156
+      ],
+      [
+        "Compare powers",
+        477,
+        274,
+        307
+      ],
+      [
+        "Obtain positivity",
+        477,
+        385,
+        401
+      ]
+    ],
+    "524": [
+      [
+        "Locate the finite kernel",
+        478,
+        213,
+        245
+      ],
+      [
+        "Permute quadruples",
+        478,
+        264,
+        302
+      ],
+      [
+        "Reassemble the mean",
+        478,
+        395,
+        414
+      ]
+    ],
+    "525": [
+      [
+        "Multiply balls",
+        479,
+        442,
+        462
+      ],
+      [
+        "Test strict containment by values",
+        479,
+        644,
+        661
+      ],
+      [
+        "Use the trivial valuation",
+        481,
+        1003,
+        1025
+      ],
+      [
+        "Identify the integral span",
+        481,
+        1050,
+        1104
+      ],
+      [
+        "Exclude a common zero",
+        481,
+        1107,
+        1130
+      ]
+    ],
+    "526": [
+      [
+        "Prove eventual sufficiency",
+        480,
+        73,
+        108
+      ],
+      [
+        "Separate the two quantifiers",
+        480,
+        126,
+        139
+      ],
+      [
+        "Pass to leading exponents",
+        480,
+        300,
+        336
+      ]
+    ],
+    "527": [
+      [
+        "Build the cofactor relation",
+        480,
+        237,
+        277
+      ],
+      [
+        "Deduce flatness",
+        480,
+        378,
+        427
+      ],
+      [
+        "Inspect the output",
+        480,
+        537,
+        555
+      ],
+      [
+        "Construct the closure",
+        480,
+        862,
+        884
+      ]
+    ],
+    "528": [
+      [
+        "Recover tangent coordinates",
+        468,
+        299,
+        320
+      ],
+      [
+        "Act on tiny points",
+        468,
+        481,
+        523
+      ],
+      [
+        "Pass to the whole section",
+        468,
+        535,
+        555
+      ],
+      [
+        "Define first jets",
+        474,
+        153,
+        180
+      ],
+      [
+        "Compare jets",
+        474,
+        565,
+        591
+      ]
+    ],
+    "529": [
+      [
+        "Define the pairing",
+        466,
+        195,
+        207
+      ],
+      [
+        "Derive the recurrence",
+        467,
+        120,
+        145
+      ],
+      [
+        "Recover square scaling",
+        467,
+        209,
+        225
+      ],
+      [
+        "Identify the extra law",
+        481,
+        196,
+        223
+      ],
+      [
+        "Move conjugate factors",
+        482,
+        171,
+        220
+      ]
+    ],
+    "530": [
+      [
+        "Read the lift condition",
+        472,
+        69,
+        98
+      ],
+      [
+        "Compare two lifts",
+        472,
+        279,
+        305
+      ],
+      [
+        "Turn pairing into a lift",
+        472,
+        355,
+        369
+      ]
+    ],
+    "531": [
+      [
+        "Isolate the seed line",
+        472,
+        399,
+        443
+      ],
+      [
+        "Commute the powers",
+        472,
+        504,
+        529
+      ],
+      [
+        "Use the embedding",
+        472,
+        530,
+        538
+      ]
+    ],
+    "532": [
+      [
+        "Obtain finite fibres",
+        467,
+        52,
+        68
+      ],
+      [
+        "Spread flatness",
+        469,
+        230,
+        271
+      ],
+      [
+        "Recognize the isogeny",
+        457,
+        660,
+        677
+      ],
+      [
+        "Use finite local tests",
+        469,
+        89,
+        122
+      ],
+      [
+        "See a kernel test",
+        457,
+        705,
+        724
+      ]
+    ],
+    "533": [
+      [
+        "Unpack the spanning condition",
+        482,
+        495,
+        510
+      ],
+      [
+        "Read the two annihilators",
+        482,
+        543,
+        582
+      ],
+      [
+        "Apply both coprimality arguments",
+        457,
+        466,
+        498
+      ]
+    ],
+    "534": [
+      [
+        "Find the separation assumption",
+        482,
+        96,
+        106
+      ],
+      [
+        "Compare lifts",
+        472,
+        448,
+        471
+      ],
+      [
+        "Use negation and doubling",
+        472,
+        472,
+        498
+      ],
+      [
+        "Recover both equalities",
+        482,
+        584,
+        620
+      ]
+    ],
+    "535": [
+      [
+        "Start from counts",
+        457,
+        705,
+        724
+      ],
+      [
+        "Descend the pairing",
+        457,
+        507,
+        525
+      ],
+      [
+        "Compare complex models",
+        453,
+        780,
+        804
+      ],
+      [
+        "Return to the neighbours",
+        457,
+        1027,
+        1048
+      ],
+      [
+        "Descend via the zero section",
+        467,
+        368,
+        388
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    2
+  ]
+}

@@ -1,0 +1,980 @@
+{
+  "overview": [
+    [
+      "How can geometry turn a form into matrices?",
+      "Find the first action",
+      "[T_sv]=\\theta_s[v]",
+      "Force the measured scalars on a space already carrying Galois symmetries.",
+      "Could this kill everything?",
+      "Yes. If T acts as 2 and the required scalar is 3, the relation kills every vector.",
+      [
+        425,
+        465
+      ],
+      [
+        570
+      ]
+    ],
+    [
+      "Which primes must the level avoid?",
+      "Protect selected primes",
+      "N\\mid\\mathfrak N",
+      "Fix one required factor before choosing the final level.",
+      "Does avoiding a prime in N suffice?",
+      "A later multiple can introduce that prime. The caller controls the new factors too.",
+      [
+        450,
+        452,
+        425
+      ],
+      [
+        571
+      ]
+    ],
+    [
+      "How can a large prime remove hidden symmetries?",
+      "Remove stabilizers",
+      "\\mathrm N(I)> (2n)^d",
+      "Divisibility and a strict size bound force exact equality.",
+      "Why is trace n insufficient?",
+      "A nonidentity unipotent shear also has trace n. Preservation of the positive form is essential.",
+      [
+        450,
+        425
+      ],
+      [
+        572
+      ]
+    ],
+    [
+      "How do separate complex tori become a family?",
+      "Record the family",
+      "[x:y]=[ax:ay]\\quad(a\\ne0)",
+      "Keep the level coordinates together while passing to the arithmetic closure.",
+      "Is closure sufficient?",
+      "The family and its properties on special fibres still require proof.",
+      [
+        455,
+        453,
+        425
+      ],
+      [
+        573
+      ]
+    ],
+    [
+      "Why is the dimension exactly n−1?",
+      "Check smoothness",
+      "\\dim T_{\\rm special}\\le n-1",
+      "An immersion and a tangent bound meet along an arc.",
+      "Which dimension is this?",
+      "The base of the universal family has relative dimension n−1. The tower uses a fibre power.",
+      [
+        454,
+        455
+      ],
+      [
+        574
+      ]
+    ],
+    [
+      "Why build a tower of covers?",
+      "Keep the neighbours",
+      "p_g:W_i\\longrightarrow Z",
+      "One cover can remember all translations in a finite expression.",
+      "Must one level know every translation?",
+      "Each finite request works on all sufficiently deep levels. The depth can depend on the request.",
+      [
+        453,
+        454,
+        458,
+        451
+      ],
+      [
+        575
+      ]
+    ],
+    [
+      "Why does the sum come from downstairs?",
+      "Descend an operator",
+      "\\pi^*T_j=\\sum_{\\dim A=j}p_{g_A}^*",
+      "Invariance gives an image candidate. Descent gives existence and injectivity gives uniqueness.",
+      "Can one summand descend?",
+      "A change of labels may move it. The weighted sum is the object proved invariant.",
+      [
+        451,
+        465
+      ],
+      [
+        576
+      ]
+    ],
+    [
+      "What does a subspace mean geometrically?",
+      "Name the kernel",
+      "\\ker(\\psi_A|_{w})\\simeq A",
+      "A geometric kernel has a finite linear description on the selected torsion.",
+      "Can two labels meet after reduction?",
+      "The original labelling is injective. Its composite with reduction can have a kernel.",
+      [
+        457
+      ],
+      [
+        577
+      ]
+    ],
+    [
+      "How can an infinitesimal point force a collision?",
+      "Find a lost direction",
+      "u^m=0,\\ u\\ne0\\ \\Rightarrow\\ m>1",
+      "A nonzero tangent vector excludes a fibre of size one.",
+      "Does ε² = 0 imply ε = 0?",
+      "The ring of dual numbers keeps ε as a nonzero first-order direction.",
+      [
+        456
+      ],
+      [
+        578
+      ]
+    ],
+    [
+      "Why twist a neighbour by the missing dimension?",
+      "Balance the fibres",
+      "q^{n-r}q^r=q^n",
+      "The Frobenius power compensates for the extra labels above the same point.",
+      "What about a point outside the image?",
+      "Its fibre is empty on both sides. This depends on equality of the two images.",
+      [
+        457
+      ],
+      [
+        579
+      ]
+    ],
+    [
+      "Why do the subspace coefficients cancel?",
+      "Cancel by fibre",
+      "\\sum_{A+W=B}\\mu(A)=0",
+      "An invisible direction forces every cumulative sum to vanish.",
+      "What fails for W = 0?",
+      "The fibre at zero contains just the zero subspace with weight one.",
+      [
+        458,
+        451
+      ],
+      [
+        580
+      ]
+    ],
+    [
+      "How does a point count become a matrix equation?",
+      "Read the inverse",
+      "F^2-T_1 F+qT_2=0",
+      "The inverse Galois action undoes the residue power in the comparison.",
+      "Is geometric Frobenius always trivial?",
+      "The trivial action here concerns absolute Frobenius on the special fibre. The Galois action remains in the equation.",
+      [
+        464,
+        465
+      ],
+      [
+        581
+      ]
+    ],
+    [
+      "Why take a quotient instead of picking eigenvectors?",
+      "Impose the readings",
+      "[T_s v]=\\theta_s[v]",
+      "The universal quotient can kill the entire simultaneous eigenline.",
+      "Does the quotient pick an invariant complement?",
+      "No complement is chosen. In a Jordan block the eigenline can map to zero in the quotient.",
+      [
+        465
+      ],
+      [
+        582
+      ]
+    ],
+    [
+      "What would certify a missing weight?",
+      "Separate a missing weight",
+      "p(\\theta)=1,\\quad p(T)|_h=0",
+      "A missing jump would give a normalized combination that kills the weight upstairs.",
+      "Can we use only the ordinary eigenvalues?",
+      "A polynomial vanishing at an eigenvalue may still act on a Jordan block. The lemma kills the whole specified space.",
+      [
+        465
+      ],
+      [
+        583
+      ]
+    ],
+    [
+      "What does “occurs in weight h” actually say?",
+      "Unpack occurrence",
+      "\\forall p,\\ p(\\theta)=1\\Rightarrow\\exists b:\\neg N_h(bp)",
+      "The witness b comes after p. A single nonzero count for one p would be too weak.",
+      "Does every b work?",
+      "One witness per normalized p suffices. Its product with p must be regular.",
+      [
+        460,
+        450,
+        465
+      ],
+      [
+        584
+      ]
+    ],
+    [
+      "Why mark one root at a fixed point?",
+      "Find the plus line",
+      "J=2P_\\mu-I",
+      "A regular matrix separates the eigenlines. The reflection selects one.",
+      "Does a mark specify a vector?",
+      "It specifies a line. Rescaling a vector in that line does not change the reflection.",
+      [
+        459,
+        460
+      ],
+      [
+        585
+      ]
+    ],
+    [
+      "Where does the fixed point denominator go?",
+      "Count the missing labels",
+      "L\\,|\\Delta|\\cdot\\frac1L=|\\Delta|",
+      "The number of vector solutions cancels the same lattice index in the local term.",
+      "Is every fibre the same size?",
+      "The solution count can vary with the triple. The deck group factor is common at this level.",
+      [
+        460,
+        458
+      ],
+      [
+        586
+      ]
+    ],
+    [
+      "Why choose two auxiliary places?",
+      "Keep all powers alive",
+      "(bp)^k\\varphi\\ne0",
+      "One place selects the character. The other keeps the powers regular and nonzero.",
+      "Does p fixing φ make every product harmless?",
+      "A multiplier could kill φ at the first step. The constructed multiplier preserves the needed fixed space and nonvanishing.",
+      [
+        461,
+        463
+      ],
+      [
+        587
+      ]
+    ],
+    [
+      "Why do reducible terms vanish?",
+      "Cancel split terms",
+      "(1-\\chi(j)^{-1})S=0",
+      "The character changes a sum that a permutation leaves unchanged.",
+      "Why insist the character be nontrivial here?",
+      "With factor one the equation becomes S = S and imposes no restriction.",
+      [
+        450,
+        462
+      ],
+      [
+        588
+      ]
+    ],
+    [
+      "Where exactly is odd rank needed?",
+      "Change the signs",
+      "\\prod\\mathrm{signs}=(-1)^{n-1}",
+      "Odd rank provides the product required for the permutation of classes.",
+      "Does parity itself give the permutation?",
+      "It verifies the sign constraint of a separate arithmetic theorem.",
+      [
+        462
+      ],
+      [
+        589
+      ]
+    ],
+    [
+      "How can a single coefficient measure a trace?",
+      "Extract the trace",
+      "[X^{D+l_j}]\\sum_i X^{D+l_i}=\\#\\{i:l_i=l_j\\}",
+      "A known positive multiplicity allows division over the complex numbers.",
+      "Why ask for all multipliers?",
+      "The argument uses their products to span the polynomial tests needed for the character.",
+      [
+        450,
+        463
+      ],
+      [
+        590
+      ]
+    ],
+    [
+      "Why test every positive power?",
+      "Use all positive powers",
+      "\\forall k>0,\\ \\mathrm{tr}(A^k)=0\\Rightarrow A^N=0",
+      "A nonzero vector surviving all powers contradicts nilpotence.",
+      "Would the first trace suffice?",
+      "The diagonal entries 1 and −1 cancel for odd powers. Their squares add to two.",
+      [
+        463,
+        461
+      ],
+      [
+        591
+      ]
+    ],
+    [
+      "What reaches the original form?",
+      "Return to the rank",
+      "D+l_j=z+\\mu",
+      "The same shift makes the degree nonnegative and is removed by the character twist.",
+      "Does occurrence give the exact list?",
+      "Extra weights and repeated copies still have to be controlled after combining embeddings.",
+      [
+        463,
+        465,
+        425
+      ],
+      [
+        592
+      ]
+    ]
+  ],
+  "links": {
+    "490": [
+      [
+        "Open the geometric call",
+        425,
+        516,
+        544
+      ],
+      [
+        "Separate the two promises",
+        465,
+        35,
+        54
+      ],
+      [
+        "Read the exact output",
+        465,
+        689,
+        705
+      ]
+    ],
+    "491": [
+      [
+        "Read all the exclusions",
+        450,
+        344,
+        353
+      ],
+      [
+        "Construct the factor",
+        452,
+        350,
+        390
+      ],
+      [
+        "Check the quantifiers",
+        452,
+        447,
+        469
+      ],
+      [
+        "Select the final level",
+        425,
+        712,
+        745
+      ]
+    ],
+    "492": [
+      [
+        "Force the trace",
+        450,
+        819,
+        841
+      ],
+      [
+        "Use positivity",
+        450,
+        859,
+        881
+      ],
+      [
+        "Define neatness",
+        450,
+        886,
+        914
+      ],
+      [
+        "Pick the extra prime",
+        425,
+        717,
+        731
+      ]
+    ],
+    "493": [
+      [
+        "Record level points",
+        455,
+        200,
+        242
+      ],
+      [
+        "Build the family",
+        455,
+        305,
+        338
+      ],
+      [
+        "Check spanning coordinates",
+        453,
+        485,
+        510
+      ],
+      [
+        "Choose the ring",
+        425,
+        529,
+        544
+      ]
+    ],
+    "494": [
+      [
+        "Test a stationary direction",
+        454,
+        107,
+        152
+      ],
+      [
+        "Differentiate along torsion",
+        454,
+        152,
+        192
+      ],
+      [
+        "Use both bounds",
+        455,
+        464,
+        493
+      ],
+      [
+        "Cover the base",
+        455,
+        503,
+        532
+      ]
+    ],
+    "495": [
+      [
+        "Check when data coincide",
+        453,
+        892,
+        913
+      ],
+      [
+        "Recover points in the closure",
+        454,
+        404,
+        430
+      ],
+      [
+        "Construct the cover",
+        458,
+        388,
+        414
+      ],
+      [
+        "Read the level quantifiers",
+        451,
+        75,
+        102
+      ],
+      [
+        "Check the fibre condition",
+        451,
+        125,
+        141
+      ]
+    ],
+    "496": [
+      [
+        "Match the central factor",
+        451,
+        491,
+        507
+      ],
+      [
+        "Commute on fixed vectors",
+        451,
+        539,
+        558
+      ],
+      [
+        "Descend and compose",
+        451,
+        694,
+        739
+      ],
+      [
+        "Apply descent to cohomology",
+        465,
+        713,
+        739
+      ]
+    ],
+    "497": [
+      [
+        "Construct the labels",
+        457,
+        57,
+        71
+      ],
+      [
+        "Check the equivalence",
+        457,
+        414,
+        437
+      ],
+      [
+        "Use the kernel test",
+        457,
+        989,
+        1007
+      ]
+    ],
+    "498": [
+      [
+        "Locate the tangent line",
+        456,
+        334,
+        365
+      ],
+      [
+        "Read the section count",
+        456,
+        508,
+        534
+      ],
+      [
+        "Construct a parameter",
+        456,
+        694,
+        731
+      ],
+      [
+        "Test the exponent one",
+        456,
+        809,
+        852
+      ]
+    ],
+    "499": [
+      [
+        "Compare every fibre",
+        457,
+        819,
+        847
+      ],
+      [
+        "Turn counts into maps",
+        457,
+        907,
+        943
+      ],
+      [
+        "State the factorization",
+        457,
+        945,
+        977
+      ],
+      [
+        "Compare the marked points",
+        457,
+        1004,
+        1050
+      ]
+    ],
+    "500": [
+      [
+        "Sum over lower subspaces",
+        458,
+        51,
+        83
+      ],
+      [
+        "Apply the geometric result",
+        458,
+        86,
+        143
+      ],
+      [
+        "See the model requirement",
+        451,
+        141,
+        153
+      ]
+    ],
+    "501": [
+      [
+        "Move absolute Frobenius",
+        464,
+        75,
+        106
+      ],
+      [
+        "Read the inverse power",
+        464,
+        121,
+        134
+      ],
+      [
+        "Restrict to the special fibre",
+        464,
+        155,
+        202
+      ],
+      [
+        "Group by dimension",
+        465,
+        581,
+        606
+      ],
+      [
+        "Compare the crystalline case",
+        465,
+        657,
+        678
+      ]
+    ],
+    "502": [
+      [
+        "Read the universal property",
+        465,
+        132,
+        147
+      ],
+      [
+        "Form the quotient",
+        465,
+        154,
+        183
+      ],
+      [
+        "Apply it to cohomology",
+        465,
+        712,
+        744
+      ],
+      [
+        "Pass the local properties",
+        465,
+        752,
+        767
+      ]
+    ],
+    "503": [
+      [
+        "State the separator",
+        465,
+        282,
+        307
+      ],
+      [
+        "Use the quotient and commutation",
+        465,
+        307,
+        332
+      ],
+      [
+        "Pair against all weights",
+        465,
+        341,
+        369
+      ],
+      [
+        "Transport the coefficients",
+        465,
+        510,
+        533
+      ]
+    ],
+    "504": [
+      [
+        "Read the two definitions",
+        460,
+        48,
+        64
+      ],
+      [
+        "Check regularity",
+        450,
+        456,
+        461
+      ],
+      [
+        "Move p through pullbacks",
+        465,
+        450,
+        479
+      ],
+      [
+        "Apply the contradiction",
+        465,
+        526,
+        533
+      ]
+    ],
+    "505": [
+      [
+        "Construct the reflection",
+        459,
+        83,
+        122
+      ],
+      [
+        "Check uniqueness",
+        459,
+        122,
+        175
+      ],
+      [
+        "Change representatives",
+        459,
+        210,
+        231
+      ],
+      [
+        "Identify the fixed pair",
+        460,
+        242,
+        268
+      ]
+    ],
+    "506": [
+      [
+        "Read the congruence and index",
+        460,
+        176,
+        214
+      ],
+      [
+        "Parametrize each fibre",
+        460,
+        418,
+        460
+      ],
+      [
+        "Identify the tangent polynomial",
+        458,
+        146,
+        176
+      ],
+      [
+        "Cancel the denominator",
+        460,
+        465,
+        525
+      ]
+    ],
+    "507": [
+      [
+        "Read both local requirements",
+        461,
+        47,
+        68
+      ],
+      [
+        "Check positive powers",
+        461,
+        197,
+        248
+      ],
+      [
+        "Get injectivity",
+        461,
+        250,
+        290
+      ],
+      [
+        "Iterate the product",
+        461,
+        327,
+        385
+      ],
+      [
+        "Verify the support of p",
+        463,
+        323,
+        340
+      ]
+    ],
+    "508": [
+      [
+        "See the exact type condition",
+        450,
+        320,
+        325
+      ],
+      [
+        "Split using an idempotent",
+        462,
+        195,
+        239
+      ],
+      [
+        "Check support and translation",
+        462,
+        571,
+        615
+      ],
+      [
+        "Pass to orbits",
+        462,
+        635,
+        669
+      ]
+    ],
+    "509": [
+      [
+        "Count the signs",
+        462,
+        671,
+        693
+      ],
+      [
+        "Translate the frame condition",
+        462,
+        718,
+        737
+      ],
+      [
+        "Check the permutation",
+        462,
+        754,
+        795
+      ],
+      [
+        "Combine the two cases",
+        462,
+        807,
+        847
+      ]
+    ],
+    "510": [
+      [
+        "See where X goes",
+        450,
+        467,
+        492
+      ],
+      [
+        "Interpolate over the marks",
+        463,
+        135,
+        184
+      ],
+      [
+        "Compute the multiplicity",
+        463,
+        206,
+        239
+      ],
+      [
+        "Change the family of tests",
+        463,
+        254,
+        279
+      ]
+    ],
+    "511": [
+      [
+        "Compare with the zero action",
+        463,
+        49,
+        61
+      ],
+      [
+        "Fix a normalized p",
+        463,
+        303,
+        331
+      ],
+      [
+        "Apply nullity to each power",
+        463,
+        332,
+        355
+      ],
+      [
+        "Keep the vector alive",
+        461,
+        361,
+        385
+      ]
+    ],
+    "512": [
+      [
+        "Read the shift promise",
+        463,
+        590,
+        612
+      ],
+      [
+        "Calculate the exponent",
+        463,
+        674,
+        707
+      ],
+      [
+        "Check the output",
+        465,
+        689,
+        704
+      ],
+      [
+        "Filter the list and untwist",
+        425,
+        780,
+        809
+      ],
+      [
+        "See the limits of the result",
+        465,
+        89,
+        104
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1
+  ]
+}

@@ -1,0 +1,312 @@
+## Lib/General/Analysis/HolomorphicIntegrals.lean | 1–691
+
+- 1–23. Integration of operators acts on vectors. The compact parameter family is analytic as a map into continuous functions, giving analytic finite integrals.
+- 24–42. The overview separates dominated holomorphy from Hua’s upper bound, with a coarser matrix estimate for at least seven columns.
+- 43–65. Choose a bounded preimage of the pointwise integral by inverse function, unspecified if none exists. Restrict scalars to pass a real derivative through a complex operator.
+- 66–87. A bounded witness guarantees the chosen operator evaluates correctly. For Banach spaces and integrable orbits, lift each orbit linearly to L¹.
+- 88–110. L¹ convergence supplies an almost everywhere converging subsequence, identified pointwise by continuity of each operator. Apply closed graph and compose with L¹ integration.
+- 111–134. On compact R₁ with finite Borel measure, continuous functions are integrable. The strong integral of evaluation therefore evaluates as ordinary integration.
+- 135–153. Analytic family means eventual equality to an analytic continuous-function-valued map. Compose with bounded integration, without requiring finite parameter dimension here.
+- 154–176. Parametrize Cauchy’s formula on a circle and cancel 2πi. Evaluation of a ring inverse at a unit yields the reciprocal.
+- 177–196. Induct on parameter dimension with joint continuity and slice differentiability near p for every compact index. Dimension zero uses the constant function at p.
+- 197–214. Split one complex coordinate and choose a closed polydisc satisfying both hypotheses. The difference ζ−w is a unit on K times the boundary circle for interior w.
+- 215–235. Apply induction in the remaining variables to the weighted boundary data. Multiply by the analytic inverse kernel and contract against the pushforward of angle measure.
+- 236–255. Nearby evaluation of this bounded average reduces to Cauchy’s formula on each coordinate disc and recovers f. Bundle the paired hypotheses.
+- 256–277. Compactness yields a common parameter neighborhood of analyticity along any continuous compact family in the second variable. Pull back joint continuity and first-variable differentiability.
+- 278–296. For finite-dimensional target take each basis coordinate over a singleton, integrate against Dirac and recombine to obtain analyticity from nearby differentiability.
+- 297–320. Polynomial induction using the product rule with a variable identifies the derivative as the sum of evaluated formal partials times projections.
+- 321–338. A doubling law forces the value at zero to vanish and makes all dyadic difference quotients equal. Differentiability at zero then identifies the map with its derivative.
+- 339–366. A ball bound B gives a centre difference bound 2B times relative distance by Schwarz. Rank-one expansion over a finite basis upgrades orbit measurability to operator measurability.
+- 367–385. For measurable slices under a common integrable bound and pointwise differentiability, take a ball around each nearby parameter and obtain pointwise derivatives.
+- 386–400. Directional derivatives are measurable slope limits. Combine the operator criterion with the integrable Schwarz estimate 2g/r to differentiate under the integral.
+- 401–421. For positive measurable N use complex powers and factor through the integrable upper endpoint. This supplies measurability even at the lower endpoint where only finite norm integral was assumed.
+- 422–447. Split N above and below one to dominate by the sum of endpoint norms. Obtain integrability and continuity on the closed interval, then complex differentiability locally inside and real analyticity by restriction.
+- 448–472. Equip submodules with the compatible normed structure. A surjective strict derivative between Banach spaces maps neighborhoods onto neighborhoods, so local vanishing after composition forces an entire function to vanish everywhere.
+- 473–500. Shift away the real part and apply the inverse-power integral to obtain the Gamma ratio for positive imaginary part and exponent s above one half.
+- 501–524. Factor C* and C around a rank-one update and use the determinant lemma. In complex dimension k, the radial integral at exponent k+1 gives πᵏ/k!.
+- 525–546. With M positive definite write M=C*C and change variables vS+a=yC. Invertible S gives the Jacobian cancelling one power of |det C|².
+- 547–565. Translate and substitute in the lower integral. Since r≥k the remaining radial inverse power is bounded by that at k+1, giving the one-row estimate.
+- 566–585. State Hua’s iterated bound with exponent row count plus r and nonnegative coefficient. Induct on the row set while varying the positive matrix and exponent.
+- 586–604. Absorb the inserted fixed row into M by a positive semidefinite update. Identify the inner integral and apply induction with r+1.
+- 605–626. Pull out the accumulated constants and integrate one last row. For k≥7 bound πᵏ/k! by one via a numerical base case and induction.
+- 627–645. Left multiplication on matrices with k columns is conjugate to a Kronecker product. Restricting scalars gives real determinant |det S|²ᵏ.
+- 646–662. Push forward Haar measure and remove translation to get inverse determinant scaling. Continuity establishes measurability of the shifted Gram determinant.
+- 663–677. Set up the coarser estimate with positive definite G, invertible S, nonnegative coefficient and at least seven columns. Separate the measurable unshifted integrand.
+- 678–691. Expand the Gram product as a sum over rows. Apply Hua with identity and zero shift, discard the volume factor bounded by one and reinsert the Jacobian.
+
+## Lib/ClassField/HeckeL/EulerProduct.lean | 1–621
+
+- 1–25. Euler products of bounded coefficients yield logarithmic prime means after discarding higher residue degrees at bounded cost. The overview distinguishes ideal series from prime sums.
+- 26–46. Set up finite places as nonzero primes, local uniformizer ideles, chosen archimedean embeddings and complex-valued coefficients over a number field.
+- 47–65. Hecke type requires open kernel and cancellation against the angular exponents on principals. Unramified means trivial on valuation-one units. Outside S use the chosen uniformizer value and on S use zero.
+- 66–88. Extend the exponential of the negative logarithm sum from s>1. At one a right limit must be established separately. Density l requires a prime-norm sum with bounded error after adding l log(s−1).
+- 89–112. Positive e and f in the fundamental identity bound the number of primes above each rational prime by the degree. Equal least norm factors give the same prime below.
+- 113–129. Group a finite sum by least factors, bound multiplicities by the degree and bound the reciprocal squares over the enclosing integer interval by one.
+- 130–147. The imported nonzero Dedekind residue gives some t in (1,s] with nonzero zeta. Divergence would give zero by convention, so convergence transfers from t to s.
+- 148–166. Partition ideals by norm and count finite fibers, treating norm zero separately. Bound a weighted prime term by q⁻ᵗ for t≤s using q>1.
+- 167–184. For s≥1 the log increment has input of norm at most 1/q≤1/2. Compare the logarithm to the linear term for prime q and zero otherwise.
+- 185–202. Prime norms give a quadratic Taylor remainder at most 1/q². Composite norms satisfy p²≤q for least factor p, so the whole logarithm costs at most 2/p².
+- 203–220. The denominator stays in the slit plane. For 1≤σ≤s bound its logarithm uniformly by 2q^(−σ).
+- 221–244. Choose 1<σ<s to get a summable neighborhood bound from the ideal series. Dominated convergence gives continuity, hence agreement with the extension inside the interval.
+- 245–269. Extract summability and the exponential identity, then exponentiate the logarithm sum and invert its nonzero limit to obtain unconditional product convergence.
+- 270–286. For finite Q the product P of denominators is analytic at one by restriction from complex s, and nonzero there by the slit-plane bound.
+- 287–299. For s>1 the erased product agrees off Q. The new factors on Q are one, and division by the old finite product multiplies by P.
+- 300–322. A nonzero right limit c after scaling by (s−1)ˡ yields a continuous logarithm candidate. Divide its exponential by c to approach one inside the slit plane.
+- 323–339. Subtract the principal logarithm of the ratio. The difference lifts the constant c and is constant by connectedness and the exponential covering, giving boundedness.
+- 340–362. Sum the uniformly summable errors against the prime-norm linear terms. Adding the bounded logarithm produces the density error, with main term −l log(s−1).
+- 363–383. For 2≤σ≤s factor q^(−σ) into q^(2−σ)/q² and bound using q≥2 and p≤q.
+- 384–396. Sum by the degree estimate. Nonvanishing follows from the exponential representation and the log modulus is controlled by the norm of the logarithm sum.
+- 397–417. For a completely multiplicative ideal coefficient of norm at most one, dominate by the ideal series. Sieve out divisibility by primes of a finite set inductively.
+- 418–435. Adding v removes terms at vI equal to the old sieved terms at I times t(v). Other sieving primes divide vI exactly when they divide I.
+- 436–452. Reindex by injective multiplication by v and subtract the removed sum. Every proper ideal eventually disappears while the unit ideal contributes one.
+- 453–468. Dominated convergence sends the sieved sum to one. Its finite multiplying products approach the inverse Euler product, so uniqueness identifies the original series.
+- 469–491. Finite weighted combinations preserve density. Combine the bounded errors and intersect the finitely many eventual summation statements before distributing the weights.
+- 492–511. For eventual real-part comparison on degree-one primes, subtract the two expansions and isolate the finite exceptional set. Assume the reversed strict density inequality.
+- 512–528. The difference has nonnegative real part off that set because q⁻ˢ is positive real. Bound the exceptional contribution plus the logarithmic term by the norm of the error difference.
+- 529–547. Continuity of the finite sum and divergence of the signed log term contradict boundedness. For constants regroup the unit ideal-character series by norm.
+- 548–564. Counting each fiber recovers Dedekind zeta, including the zero term. Its imported simple pole gives density one and scaling gives any constant density c.
+- 565–586. Finitely many degree-one primes would give the impossible comparison 1≤0. For extensions start with the constant density c upstairs and group by places below.
+- 587–605. A prime norm upstairs forces equality with the norm downstairs by the inertia power formula. On the equal-norm subset all the summands coincide.
+- 606–621. Support lies inside this subset. Reindex its constant sum by inclusion and use fiberwise summation to give density c for c times the relative degree-one count.
+
+## Lib/ClassField/HeckeL/IdelicThetaSum.lean | 1–447
+
+- 1–21. The theta sum over principal ideles should be nearly constant on a module fiber. The error allowed is a positive power of the module times the larger tent sum.
+- 22–42. Separate the finite module and integral adeles. For a perturbation of distance by at most εr/3 compare a lowered tent with the radius r/3 tent.
+- 43–61. At distance at least r/3 both vanish. Otherwise the loss is at most 2εr/3, absorbed by ε times the radius r tent.
+- 62–86. Define principal ideles by the diagonal range and the module by multiplying absolute archimedean norm and finite module. The tent around one requires d(x_f−1) integral.
+- 87–109. Both module factors are positive and continuous, using determinant continuity at infinity. The finite condition is clopen so the tent is continuous.
+- 110–132. Combine the real determinant change of variables with the finite Haar scaling via generalized index. Multiplication pushes volume to inverse module times volume.
+- 133–150. Compare multiplication matrices for the lattice and integral bases to cancel the finite principal module. Read off the support constraints of a nonzero tent.
+- 151–164. After multiplication by any idele, support remains compact by pulling back a closed ball and a translated multiple of integral adeles.
+- 165–181. For a shift w with dw_f integral the finite membership condition is unchanged. Bound the distance change by the norm at infinity and apply the lowered tent inequality.
+- 182–203. Define open adelic boxes about zero. If a preimage has greater volume than an additive fundamental domain, seek a principal translate small at infinity with integral scaled finite part.
+- 204–219. The diagonal range is countable and the preimage measurable. Blichfeldt gives two members with difference a nonzero diagonal field element.
+- 220–237. Make the difference into a principal idele. Triangle inequality gives the doubled radius bound and subtraction preserves integrality. All principal ideles land in the additive range.
+- 238–256. The map forgetting invertibility is continuous and injective on principal ideles, so discreteness of the diagonal additive range suffices.
+- 257–276. To sum over that range instead of the principal coset, radius at most one removes the zero term. Every contributing point comes from a unit of K.
+- 277–291. Compact support intersects the discrete subgroup in a finite set. Reindex via principal ideles and absorb an extra principal factor by permutation.
+- 292–309. An archimedean radius multiplier t>0 contributes t to the field degree power, and idele pullback contributes inverse module. Prepare a per-cell average estimate.
+- 310–327. On a volume-one cell with bounded integral representatives, the translated restriction is a probability measure. Use compact support and convexity to reduce the estimate to pointwise control.
+- 328–343. Multiplication by a small representative c makes the cell offset at most Rtr/3 at infinity and integral after d at finite places. Apply the shift bound and define theta.
+- 344–365. For 0<r<1 aim for a common approximation for each module l>0. Obtain a bounded volume-one fundamental domain and discreteness from the imported lattice result.
+- 366–379. Transfer uniqueness by injectivity. Choose n with n times the radius r/6 box volume above one, δ reciprocal degree and t=(nl)^δ. Take the lowered tent integral in volume scaled by l⁻¹.
+- 380–398. Pulling back the box at radius tr/6 multiplies the original volume by n. Blichfeldt supplies γ making bγ small enough, with theta unchanged by reindexing.
+- 399–420. Sum the per-cell integral bounds, using the fundamental domain decomposition. Changing variables by bγ gives the common integral since γ has module one. Factor Rt into C l^δ.
+- 421–447. Package principal discreteness together with the estimate, replacing the larger theta by its absolute value via positivity of the prefactor.
+
+## Lib/ClassField/HeckeL/ContinuationAtOne.lean | 1–957
+
+- 1–26. For real parameters, nontriviality gives an analytic extension near one and a density. Nontriviality of the square supplies the additional nonvanishing argument.
+- 27–52. The overview specifies angular type, zeroed coefficients and right-limit convention. The continuation uses a Riemann sum estimate for the adelic tent.
+- 53–72. An unramified local value is a uniformizer value raised to minus the logarithm of the valuation, by adjusting to a unit.
+- 73–91. The open unit intersection containing one has finite nonzero Haar volume by compact containment. State the integral of a summable weighted family of translated indicators.
+- 92–107. Invariance gives each indicator the same nonzero integral. Norm summability justifies termwise integration. Introduce the uniformizer recursion for integral arguments.
+- 108–128. Require support integral off S and unit on S, dependence only on S on integral ideles, and matching prime coefficients. At a prime in S the shifted test and coefficient both vanish.
+- 129–143. Outside S the integral arguments agree at S, so the test is unchanged. The uniformizer contributes ψ at that idele and the module power q⁻ˢ.
+- 144–158. Factor a nonzero fractional ideal with all exponents nonnegative into natural powers and pull the product back to integral ideals.
+- 159–182. If divisor exponents detect integrality, the support conditions imply the divisor is integral everywhere, since units on S are integral too.
+- 183–201. Extract open kernel and the principal relation. To show all finite character values have norm one, consider the kernel of the norm.
+- 202–216. The norm kernel contains the open kernel and all principals by angular cancellation. Imported finite index forces every norm to be a nonnegative root of unity, bounding the masked coefficients.
+- 217–232. Powers preserve open kernel and scale the angular type. For nonzero type on a CM field choose a coordinate with nonzero exponent to contradict triviality.
+- 233–246. Density of the embedded field away from zero would force the angular product to be one at a continuous test point where a single exponential instead gives minus one.
+- 247–270. Extend prime values by normalized factorization and set the zero ideal value to zero. Multiplicativity and prime induction give the global norm bound.
+- 271–292. State finite Tate evaluation above one for an arbitrary S. Besides support and locality require the test times ψ on units to equal the indicator of an open neighborhood V of one.
+- 293–312. Choose ideal coefficients and the imported divisor map. Integral divisors give integral ideles, so adjoining a prime scales the integrand by its weighted coefficient.
+- 313–328. Express each divisor part as a translated unit-intersection indicator times the ideal term. Zero is vacuous and divisor one uses module one and the test on units.
+- 329–345. In the prime step divide the translating idele by the uniformizer and write the variable as uniformizer times x. Cancel the prime in divisors and use the recursion.
+- 346–367. On support exactly one integral divisor contributes. Finite norm fibers give countability, allowing indicator integration against the ideal series. Its nonzero value proves integrability.
+- 368–390. Package the Tate formula and integrability with the separate nonzero volume guarantee for unit ideles in V.
+- 391–413. Extend the chosen place embedding to a continuous real algebra map by projecting the real or complex coordinate and conjugating if necessary.
+- 414–435. Remove from integral adeles the compact image of units outside the open kernel. The resulting neighborhood contains 1+MÔ, so d=M⁻¹ gives a level trivializing ψ on its unit part.
+- 436–456. For ψ nontrivial seek a full character X trivial on principals but nontrivial on some module-one idele. Multiply ψ by the extended angular factors.
+- 457–479. The defining relation handles principals and nonzero coordinates give continuity at infinity. Rescale a finite witness by a positive real at infinity to normalize its module without changing its phase.
+- 480–497. For a continuous archimedean weight taking value one at identity, seek small tents with integrability for all real s and nonzero integral at one when the radius is positive.
+- 498–517. Fit a closed ball among units with positive real weight. Exclusion of zero forces radius below one and compact support gives integrability for each smaller tent.
+- 518–531. The real part is nonnegative on the support and positive at one for positive radius. Continuity yields a strictly positive real integral.
+- 532–550. A nonintegral multiplier with integral scaled difference from one forces a unit. If both arguments are integral the scaled difference is automatically integral.
+- 551–573. State the finite tent formula with some nonzero constant κ and finite T. Choose the level d and take T precisely where d is nonintegral.
+- 574–589. Express the finite condition by valuations. The level gives global integrality and the strict valuation argument gives units on T. On units the product with ψ is the level indicator.
+- 590–607. On integral arguments the condition outside T is automatic, so agreement on T suffices. Apply finite Tate evaluation with κ the unit-intersection volume.
+- 608–630. For discrete principals, a character trivial there and a module-one translate g, assume the weighted tent factors into two integrable functions. State quotient integrability and evaluation as the product of integrals.
+- 631–645. Weil integration of the translated product sums over principals. Their trivial character and module and the module of g leave the stated theta weight. Remove g by invariance and split the integral.
+- 646–664. Specialize to a splitting character with integrable archimedean and finite tent factors, recording the given finite integral I.
+- 665–685. Verify pointwise factorization by splitting the module power when the level condition holds and using zero otherwise. Apply the unfolding identity.
+- 686–707. For positive N a difference bounded by C N^δ times two absolute weights has finite norm integral at σ if both weighted terms are integrable at σ+δ.
+- 708–722. For equal positive modules, choose a common approximating number. Triangle inequality gives the required two-weight difference estimate.
+- 723–745. For ψ nontrivial choose X and module-one c with X(c)≠1. Use the small tent at r/3 and the finite integral with κ nonzero to seek F=G times the partial product above one.
+- 746–762. The common approximation on module fibers cancels in Θ(a)−Θ(ca), gaining a positive power δ of the module. Use discreteness for quotient integration.
+- 763–778. Unfold at g of module one and at identity for s>1. Weight the difference by X(c)X(a) and the module power.
+- 779–795. Subtract the two evaluations to expose (X(c)−1)κ. For 1−δ<σ<1 the larger tents are integrable with weights at σ+δ>1, giving finite norm integral of the difference at σ.
+- 796–810. Apply Mellin analyticity between σ and 2 to the difference, and between 0 and 2 to the archimedean integral. Their factorization gives analytic F,G with G(1) nonzero.
+- 811–835. For any finite S change omissions by forming F P_S/(G P_T) with P the finite product of denominators. Nonzero denominator at one persists locally and both erasure identities apply to the right.
+- 836–860. The exponential formula is continuous above one. Its agreement with the analytic function near one from the right gives a right limit and thus continuity of the extension on [1,∞).
+- 861–878. Seek density −m for a natural vanishing order with global positive-side nonvanishing if m=0. The exponential representation already excludes zeros strictly above one.
+- 879–898. Nearby right-hand values exclude an identically zero analytic germ. Factor off (s−1)^m. For m=0 uniqueness of right limits identifies the endpoint with the remaining nonzero value.
+- 899–915. Cancel (s−1)^m only on the strict right to obtain the scaled limit. Apply the prime density theorem and package it with continuity.
+- 916–933. Nontrivial square implies nontrivial ψ. Apply the order result separately to ψ and its square, obtaining densities −m₁ and −m₂.
+- 934–957. Outside finite S the unit phase gives 3+4 Re z+Re z²=2(1+Re z)². Compare weighted densities with constant −3, forcing m₂+4m₁≤3 and hence m₁=0.
+
+## Lib/ClassField/HeckeCharacter/Basic.lean | 1–829
+
+- 1–24. In a CM field consider continuous characters on norm-one adeles, prescribing an archimedean monomial and tame residue data. Rational integral compatibility is the existence test.
+- 25–45. Weight-zero characters factor through finite class groups. The overview also distinguishes algebraic conjugation on finite arguments from the permutation of weights.
+- 46–67. Define the subgroup of continuous circle characters trivial whenever the specified map lands in the diagonal field. Check closure using pointwise operations.
+- 68–88. Specialize to ideles and norm-one adeles. Restrict Hecke characters to finite ideles with values in complex units and evaluate at local uniformizers.
+- 89–109. The continuous homomorphism divStar sends x to x/x̄. On principal arguments the result comes from the field, so composition preserves rational triviality.
+- 110–123. Define base change by composition. On unitary arguments the conjugate is the inverse, so base change evaluates the original character at the square.
+- 124–143. HasWeight imposes finite support of nontrivial residue characters and the stated product formula on all points with integral finite part.
+- 144–164. Introduce Hilbert 90 and level subgroups. Rational norm-one points form a subgroup since inversion is conjugation and respects the diagonal embedding.
+- 165–185. Define integral level S by integrality and reduction to one at S. Closure under division uses star stability and reduction of (u/v)v=u.
+- 186–208. Reduction to one is the strict valuation inequality on x−1. Finitely many open conditions give an open subgroup containing every point with finite part one.
+- 209–233. The finite norm condition allows imported finite idele Hilbert 90 to solve u_f c̄=c with c invertible. Dividing by divStar of c leaves finite part one.
+- 234–252. An idele satisfying y=uȳ maps to u. In an involutive field with a nonzero anti-invariant j, use 1+a for a norm-one element a unless a=−1, when j works.
+- 253–271. Remove the finite part and solve the archimedean coordinates separately using i. Combine these units with the finite solution to prove divStar surjective.
+- 272–289. Surjectivity makes base change injective by evaluation on preimages. Reduction of integral unitary points gives a homomorphism to residue units.
+- 290–314. For principal finite ideles split off a rational norm-one point leaving finite part one. For everywhere units both y and y⁻¹ are integral, hence so is y/ȳ.
+- 315–330. Define the tame level class group by quotienting by the join of rational and integral level points. Finite Hilbert 90 represents every class by divStar of a finite idele.
+- 331–347. The preimage of this join is open and contains principals, so imported finite index gives finiteness of the surjective quotient image.
+- 348–367. At empty level the induced map kills both principal and everywhere-unit ideles, hence contains the kernel of the imported map to the ideal class group.
+- 368–389. Compare kernel indices and then use subgroup cardinal divisibility to see that the empty-level order divides the field class number. Begin character existence.
+- 390–412. Extract integrality and level reduction from membership. Conversely any integral unitary finite part suffices at empty level.
+- 413–434. Reduction agrees with the residue-unit homomorphism so it is a unit. Every field embedding respects conjugation and sends a norm-one point to the unit circle.
+- 435–456. Each archimedean component has norm one. For an integral rational unitary element this places its corresponding integer-ring unit in the torsion subgroup, killed by torsionOrder.
+- 457–476. A residue character trivial outside S takes value one there because reductions are units. Thus the full finite-support product reduces to the product over S.
+- 477–497. By injectivity and star compatibility, a field element representing a rational unitary point is unitary. Prepare to remove tame factors on level S.
+- 498–518. At S each reduction is one so the tame product disappears. The trivial character has zero weight, and products have ramification inside the union of supports.
+- 519–536. Use the union as a common product set. Nonzero archimedean components allow splitting integer powers of the summed weight and the residue factors multiply termwise.
+- 537–552. Inversion negates weight and inverts tame characters. Induct up and down over integers to get the corresponding formula for all integer powers.
+- 553–575. Given a homomorphism trivial on rationals with the prescribed integral formula, its norm kills the rational and level subgroups. Factoring through the finite quotient forces norm one.
+- 576–590. Near identity the character equals a continuous monomial, so continuity extends globally. Restrict its codomain to the circle and use finite support to obtain HasWeight.
+- 591–608. Assume compatibility on rational integral norm-one points. The monomial and tame formula define a homomorphism on integral points killing the rational intersection.
+- 609–624. Extend the homomorphism in complex units while killing all rational points. On integral inputs recover the full product formula, then apply the continuity and norm criterion.
+- 625–643. Define tameChars as pairs of zero-weight characters and tame data supported in S. Seek such a pair pulling back each class group character.
+- 644–660. Extend from the residue image to the whole product of residue units, since trivial reduction lies in the level kernel. Decompose into coordinate characters and extend by trivial data off S.
+- 661–674. On integral points this residue product equals the pulled-back character. Apply the existence criterion with zero weight and rational triviality.
+- 675–690. Conversely a weight-zero character with tame support in S kills the level subgroup and rational points, so descends to the class quotient.
+- 691–707. Inject pairs into the finite class-character data together with their S-components. This keeps track of the residue choices as well as the character.
+- 708–725. For any fixed weight and tame data, divide by one witness when present. Cancellation embeds the family into tame pairs at empty level, proving finiteness.
+- 726–744. Weight-zero values have finite order via the class group. For points with archimedean component one seek a positive power whose value is an explicit embedding monomial.
+- 745–761. Raise to the level quotient order and split as rational g times level element z. Take γ=g⁻¹ in the field. Integrality and nonzero reductions show z has unit valuations.
+- 762–783. The character kills g and has no tame contribution on z. Since u is one at infinity, z has exactly the components Φ(γ), yielding the power formula.
+- 784–804. For an automorphism σ permuting chosen embeddings by p, replace the monomial by its permutation and apply σ only to the quotient by the original monomial.
+- 805–829. The two monomials cancel on rational points. On integral points reindex to get weight e∘p⁻¹ and conjugated tame data. Reapply existence to obtain continuity and agreement with σ on finite arguments.
+
+## Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean | 1–433
+
+- 1–23. Compute local base change, the restriction of the Weil splitting character and the local data of a positive-weight character supported on split places.
+- 24–46. The theta integral will allow arbitrary character pairs. Recall norm-one characters and the divStar map, then place a single local element into the ideles.
+- 47–63. Fix a CM type, a finite place and weight data. Transport HasWeight along equality of exponents.
+- 64–80. Assume trivial tame character at the conjugate place and require the local argument to be a unit only when split. Write its valuations as a single exceptional component.
+- 81–93. For split places unit valuation gives integrality of x/x̄ everywhere. At a fixed place the two valuations cancel even for a nonunit.
+- 94–106. The archimedean monomial is one. The conjugate place contributes trivially on its unit reduction and all other places except w reduce to one.
+- 107–120. In the split case the w component of the quotient is x itself, so the finite base change evaluates the residue character directly on local units.
+- 121–139. If conjugation fixes w and the residue character there is trivial, the formula gives one on the entire local multiplicative group.
+- 140–159. The Weil unit formula gives weight one with trivial tame part on U(1). Integer powers give constant weights, including the natural power specialization.
+- 160–174. Multiplication by the restricted splitting character to power n adds n at every place without changing tame data. Rank twist uses the floor of half the cardinality.
+- 175–196. On x/x̄ the splitting character evaluates to its square by the imported conjugation law. Introduce the semilocal and theta constructions.
+- 197–218. Fix spaces and semilocal parameters. A SplitTameChar stores an automorphic character, residue data, weight proof and finite set of ramified places.
+- 219–232. Require nonempty ramification, disjointness from conjugates, exact agreement with nontrivial residue characters and strictly positive weights.
+- 233–251. ReadsAt requires conjugate disjointness, integral detection by the cut idempotent and a continuous additive section recovering precisely those components.
+- 252–267. Define localChar as the product of finite local Hecke values times k-th powers of square roots of norms on units, extended by zero on nonunits.
+- 268–289. Conjugating projection and section transfers ReadsAt using conjugate valuations and idempotents. Evaluation at the ramified places qualifies via extension by zero.
+- 290–307. Project integral tuples to local residues. Apply the Schrödinger operator to a vacuum with a matrix function pulled back by the projection, then integrate with the specified real vector.
+- 308–326. Define thetaIntegral over the quotient for T with arbitrary characters. Evaluation preserves integrality and a tuple is a unit of the integer ring exactly when all residues are nonzero.
+- 327–345. Zero residue means valuation below one. Combine with integrality to identify integral units by equality of all valuations to one.
+- 346–363. The semilocal character is localChar at k=0 for the base change. For arbitrary k prepare the residue product formula on integer-ring units.
+- 364–376. Unit norms remove the half powers. Each ramified place is split with trivial conjugate character, giving its required residue factor.
+- 377–399. For integral norm-one points the projected tuple is a unit. Identify its local reductions with reduceU1 to rewrite the global weight formula using semilocalChar.
+- 400–415. For TameLocalChar take the product residue ring and the product of inverse residue characters. Lift components independently and identify the reduction kernel by valuations.
+- 416–433. A nonzero coordinate of a lets one solve for a unit change 1+ay detected by the corresponding nontrivial character, giving primitivity. On nonunits a zero residue kills both sides of the inverse formula.
+
+## Lib/ClassField/HeckeCharacter/SplittingCharacters.lean | 1–191
+
+- 1–20. Splitting characters of rank k should correspond to norm-one characters via base change times υ⁻ᵏ. The overview includes products, stabilization, signatures and parity.
+- 21–37. Clearing the conjugate denominator gives divStar y=u exactly when y=uȳ. The kernel consists of conjugation-fixed ideles.
+- 38–55. To descend a Hecke character trivial on this kernel, use second countability and local compactness to make the continuous surjection a quotient map by open mapping.
+- 56–78. Lift through the surjection using kernel containment and deduce continuity. For a rational norm-one point field Hilbert 90 supplies a principal preimage, where the Hecke character is trivial.
+- 79–100. Conversely base change kills all fixed ideles. Define rank-k splitting by agreement with υᵏ there, and move the inverse twist across the spaceChar equation.
+- 101–118. On fixed arguments υ equals its inverse. Splitting is thus triviality of χυᵏ there, equivalent to a unique lift by descent and base-change injectivity.
+- 119–139. Choose the unique character and record its equation. Products add ranks. Inversion at fixed rank requires twisting the inverse by restricted υᵏ whose base change contributes υ²ᵏ.
+- 140–160. Each added hyperbolic plane is compensated by one restricted υ. The standard character has exponent the negative-sign count, so its space character is υ raised to minus the signature.
+- 161–175. Decompose rank into the remainder modulo two plus twice the quotient. Rank twist leaves base change in even rank and one extra υ⁻¹ in odd rank.
+- 176–191. Apply parity to the inverse norm-one character and invert the result. The odd correction becomes υ, while even rank again gives base change.
+
+## Lib/ClassField/HeckeCharacter/TameModulus.lean | 1–435
+
+- 1–24. Evaluate norm-one characters at standard-level determinants by residue characters and local values. The overview announces surjectivity of reduction for a conjugate-disjoint modulus.
+- 25–47. Recall unitary matrices preserving the standard lattice, their adelic determinants and the semilocal character. Set up the integral determinant calculation.
+- 48–72. Given an injective finite list covering tame support, reduction of the determinant agrees with determinant of the reduced matrix by the ring map formula.
+- 73–89. The finite determinant is integral and its infinite part one. Restrict the tame product to the given list, obtaining triviality for empty tame support.
+- 90–107. If ψ is trivial on A and its conjugates and k is supported there, k reduces to identity at every nontrivial tame factor. Their product is one.
+- 108–130. Pass to local determinant calculations. Trivial tame part gives triviality of the restricted splitting character on standard-level determinants.
+- 131–145. In even rank the parity formula removes the splitting twist. Triviality of each component on P gives identity of the combined matrix by entries.
+- 146–169. Evaluate localChar on the determinant at P as a product of single-place Hecke values and norm powers. Combine them using multiplicativity and the determinant idele supported on P.
+- 170–192. Glue arbitrary invertible local matrices at the split ramification set into a supported unitary point. At standard level the integral character formula reduces the determinant value to semilocalChar.
+- 193–220. For a modulus with conjugate-disjoint support seek a supported standard-level lift of an invertible residue matrix. Lift all entries to integral finite adeles by surjectivity.
+- 221–235. At each dividing place the local integer matrix has invertible residue by mapping the original GL element. Local-ring invertibility yields a lift in the local GL group.
+- 236–250. Glue by the split-place construction. The result lies in standard level with required support, and equality on the modulus components implies the full reduction agrees.
+- 251–268. Choose liftMod, prove its reduction and hence surjectivity. Define a level by pulling back a subgroup of residue GL within the standard stabilizer.
+- 269–286. A principal level at any a in the modulus reduces to identity. Taking the nonzero ideal norm supplies an open subgroup, proving openness of the pullback.
+- 287–303. Surjectivity identifies the relative index with the residue subgroup index. For a principal modulus reduction to identity is equivalent to entrywise divisibility of k−1.
+- 304–322. Form the residue-ring character by multiplying the residue-field characters at dividing places. Any nonunit lies in a maximal ideal giving a zero factor below it.
+- 323–340. IsTameFor requires nonempty support, exact nontrivial residue support at modulus places and equality with that product. Prepare determinant evaluation under the weaker containment hypothesis.
+- 341–357. The previous determinant product factors through reduction modulo the modulus by compatibility of residues. Inversion negates the weight and inverts the induced character.
+- 358–376. Twisting by a character with trivial tame part adds weights while retaining χ. The determinant evaluation for IsTameFor follows by extracting the tame witness.
+- 377–395. For split tame characters and an everywhere-unit finite idele u, state cancellation of the finite base change between the inverse semilocal values at u and its conjugate.
+- 396–411. The quotient u/ū is integral with infinite part one, so use the semilocal formula. Both projections are integral units, allowing inversion and cancellation by multiplicativity.
+- 412–435. Conjugate the product of local uniformizer ideles to get c supported on the conjugate places. Evaluating its conjugate recovers each chosen uniformizer and the inverse module is the product of residue sizes.
+
+## Lib/ClassField/HeckeCharacter/AlgebraicValues.lean | 1–476
+
+- 1–24. Algebraic finite idele characters have open kernel and a principal formula with negative embedding exponents. An angular character becomes algebraic by the half-power twist when paired exponents sum to k.
+- 25–44. The overview singles out conjugate and p-adic norms on points trivial at infinity, and the splitting character twisted by inverse square root of the module.
+- 45–66. Distinguish the character component of AlgHeckeChar from the additive exponent function. Seek a positive power determined by a principal element with matching valuations.
+- 67–86. Join principals to the open subgroup of units in the kernel. The imported finite index gives a positive exponent N splitting yᴺ into γ times such a unit, so the principal formula computes θ(y)ᴺ.
+- 87–100. Since the residual unit has module one, the product of absolute conjugate embedding values of γ is the inverse Nth power of the finite module, using rationality of the field norm.
+- 101–118. In the CM case with paired sum j, composed field embeddings still respect conjugation. Thus the two paired norms agree even with arbitrary complex ring homomorphism σ.
+- 119–138. Reindex the product by conjugate embeddings and multiply the two formulas. Compare 2N-th powers of nonnegative quantities to obtain the j-th power of the square root of the finite module.
+- 139–160. For each embedding into the p-adic completion the residual unit again has norm one. Replace the embedded norm of γ by the corresponding component norm to power N and cancel Nth powers.
+- 161–171. If y is a unit at every place above p then each induced place gives norm one and so does the character value.
+- 172–191. Apply a complex automorphism to the character and precompose the exponent indexing by the inverse. Kernel containment yields openness and a permutation of embeddings proves the principal identity.
+- 192–211. Record the pointwise conjugation rule and exponent transport. Begin conversion of unitary characters with chosen CM type to algebraic ones.
+- 212–239. For paired exponents with sum k and difference the angular type, multiply ψ by the k-th power of the module square root. Its kernel contains the old open kernel intersected with everywhere units.
+- 240–255. At each place split zᵃ z̄ᵇ into the angular power a−b and norm power a+b. Combine with the principal module and pair embeddings to verify the algebraic formula.
+- 256–268. On a local idele the twist is the square root of q raised to k times the valuation logarithm, which has sign opposite to the order.
+- 269–292. For a continuous Hecke character with prescribed infinite monomial, nonarchimedean local constancy gives open finite kernel. Split a principal idele into finite and infinite parts for cancellation.
+- 293–312. Introduce base change of a character with weight e. A purely archimedean argument gives finite part one in the quotient and the angular exponent should double.
+- 313–328. Apply the integral weight identity and use z/z̄=(z/|z|)² on nonzero coordinates. The resulting finite base change has Hecke type 2e.
+- 329–350. Choose algebraic exponents e on the CM type and −e on conjugates. Their sum is zero, so this algebraic character has the unchanged finite base change.
+- 351–366. For u one at infinity, finite Hilbert 90 gives y matching the finite part by y/ȳ. Both infinite parts are one, so the algebraic character at y equals μ(u).
+- 367–381. Each embedding belongs to a chosen pair, so paired exponents sum to zero. Apply the complex norm formula at y to see all such conjugate values have modulus one.
+- 382–404. Pair terms in the p-adic norm formula. The conjugate embedding reads the conjugate place, and inversion combines the two powers into the norm of u at the chosen place raised to −e.
+- 405–423. Use the Weil unit formula at infinity to build the algebraic splitting character with k=−1 and exponents zero on chosen embeddings and −1 on conjugates.
+- 424–439. Identify its finite value with chiFin, the splitting character divided by the module square root. Record both exponents.
+- 440–458. Apply the general positive-power identity. Unit quotient gives equal valuations and only conjugate embeddings survive, leaving the product of Φ applied to the conjugate principal element.
+- 459–476. In the p-adic formula only conjugate terms remain with exponent one. Identify their embeddings as weightEmbedding to obtain the product of component norms.
+
+## Lib/ClassField/Avatar/HeckeBaseChange.lean | 1–451
+
+- 1–23. Two base changes occur here. Pulling a norm-one character back along divStar supplies an L-function. Composing an algebraic character with a norm and constructing a parallel twist concern other applications.
+- 24–44. Recall finite Hecke type and its algebraic conversion, tame weights and local coefficients. A chosen uniformizer supplies a coefficient outside the omitted set.
+- 45–68. Fix a CM type and infinite exponents. The splitting character is unramified at every finite place by its valuation formula.
+- 69–86. AutChar.L masks S together with its conjugate. Interpreting this as the partial Hecke L-function requires covering ramification. Prepare an angular computation for a twist.
+- 87–104. For finite component one, rewrite the idele as the inclusion of its archimedean unit. Divide the doubled base-change powers by the splitting character powers to obtain type 2e−k.
+- 105–123. Specialize the twist to rank r. For L_ne_zero take the untwisted finite base change of type 2e. Its square has nonzero type 4e if e≠0, so the CM nontriviality lemma and finite conjugate closure give nonvanishing for real s≥1.
+- 124–142. Trivial tame data at w and its conjugate imply the base change kills local units, by evaluating the residue formula. Apply this also at the conjugate.
+- 143–155. Conjugating a finite idele inverts its divStar image. Unramifiedness removes the choice of conjugate uniformizer, giving reciprocal values.
+- 156–176. If tame support lies in S, the inverse character coefficients equal those of the original at conjugate places. Both vanish on the conjugate closure, and outside use reciprocity of the two values.
+- 177–186. Reindex the logarithm sum by the norm-preserving conjugation involution. The extensions defining both L-functions are equal as functions.
+- 187–210. For the algebraic twist choose exponents j+e−k and j−e. Their sum gives module exponent j−k/2 while their difference matches angular type 2e−k.
+- 211–231. With trivial tame characters at both places, base change, splitting and module factors are all trivial on local units. Introduce parallel twists and spherical data.
+- 232–257. Group embeddings by restriction to the base field. Identify each fiber with embeddings over its chosen complex algebra structure, proving the norm product with inherited powers.
+- 258–274. Pull back the finite character by the adelic norm. Continuity preserves open kernel and the principal norm identity converts the exponent function by restriction of embeddings.
+- 275–296. Record continuity of the cyclotomic character in the coefficient field. On the one-dimensional scalar representation the d-th cyclotomic power gives the Tate twist in a decomposition chart.
+- 297–318. Undo the twist using exponent −d. Goodness is preserved by cyclotomic triviality on inertia away from ℓ and the crystalline twist theorem above ℓ.
+- 319–331. Jump multiplicity at u after twisting is the old one at u+d. A singleton jump n+d therefore becomes n.
+- 332–353. For s with s⁻¹ a q-Frobenius, transfer annihilation from X−qᵈc to X−c on the twist. The nonzero scalar qᵈ permits checking qᵈ(X−c).
+- 354–376. Away from ℓ use cyclotomic value q on s⁻¹. Above ℓ the Weil pair gives q=ℓᵏ, and the linear Frobenius twist law supplies precisely the scaling qᵈ.
+- 377–395. Ring maps commute with the Hecke polynomial. Seek a single continuous twist controlling spherical data at places where ω is unramified and has constant natural type d above the place.
+- 396–415. The target shifts jumps by minus the type and removes factors c⁻ʲ in the coefficients. Take θ=ω/|·|ᵈ and twist by the d-th cyclotomic power times its avatar.
+- 416–431. At a qualifying place w the adjusted character remains unramified and has uniformizer value q_wᵈ c. Imported zero-type avatar compatibility gives goodness, jumps and the linear Frobenius annihilator.
+- 432–451. Apply the scalar twist results and the general twisting laws. Substitution of ι(c)X in the target polynomial multiplies each term by ι(c)^(a−j), matching the given polynomial times a constant.

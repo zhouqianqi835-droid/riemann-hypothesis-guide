@@ -1,0 +1,66 @@
+{
+  "A": [
+    [
+      "A zero block leaves the other class unchanged in either slot.",
+      "A block of dimension zero leaves the other class unchanged in either slot."
+    ],
+    [
+      "evaluate one zero block",
+      "evaluate one block of dimension zero"
+    ],
+    [
+      "The affine recursion v ↦ Y+τv tracks the error divided by m for every iterate of the identity.",
+      "Iterating v ↦ Y+τv from zero gives Z(i) with τ^[i](I)=I+mZ(i), requiring no division by m."
+    ],
+    [
+      "hyperplaneSum selects invertible rank-one perturbations.",
+      "hyperplaneSum selects invertible I+u lᵀ, including I when u=0."
+    ],
+    [
+      "only on Frobenius-fixed points",
+      "only at z satisfying z^Q=z for Q=q^(deg P)"
+    ],
+    [
+      "At a split place with a unique extension place",
+      "At a split place with a unique extension place of full residue degree"
+    ]
+  ],
+  "B": [
+    [
+      "Independent functions span all evaluation rows collectively, contradicting vanishing determinant on the identity.",
+      "For independent functions the evaluation rows (v i x)ᵢ as x varies span n → k. Universal determinant vanishing would then extend by multilinearity to the identity."
+    ],
+    [
+      "Semisimplicity supplies a stable complement to the vertical space and its projection conjugates the triangular action to the direct sum.",
+      "Semisimplicity supplies a stable complement to the vertical space. Pair the first coordinate with the second coordinate of projection along this complement to conjugate the action to the direct sum."
+    ],
+    [
+      "Nilpotence gives divisibility by a power of P via characteristic polynomial composition.",
+      "Nilpotence gives charpoly(P(g)) = X^dim V, so composition gives charpoly(g) ∣ P^dim V."
+    ],
+    [
+      "the root order changes with the residue size",
+      "the root order condition is unchanged since qᵤ^g = q_w^(pg)"
+    ],
+    [
+      "Expansion gives Parseval by linearity.",
+      "Expanding the first slot gives Parseval with conjugated coefficients by conjugate linearity."
+    ],
+    [
+      "Cuspidality excludes two positive blocks.",
+      "Cuspidality forces the block average to vanish when both blocks have positive dimension."
+    ],
+    [
+      "forces a zero block, necessarily the quotient",
+      "forces a block of dimension zero, necessarily the quotient"
+    ],
+    [
+      "Subtract N times the difference from that matrix.",
+      "Replace g by g−N(g−v), where v is fixed with determinant outside M."
+    ],
+    [
+      "Degree induction starts at one",
+      "Degree induction starts at the polynomial one in degree zero"
+    ]
+  ]
+}

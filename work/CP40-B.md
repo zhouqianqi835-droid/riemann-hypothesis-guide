@@ -1,0 +1,238 @@
+## Lib/General/Groups/CharacterTheory.lean | 1–847
+
+- 1–34. The overview distinguishes class function tests via Wedderburn from central projections acting on invariant forms with transported conjugation.
+- 35–69. finMean divides finsum by the cardinality and classInner conjugates its first entry. Group algebra coefficients record the original values.
+- 70–102. Irreducibility packages a representation character, unit self pairing and a right translate formula against every class function.
+- 103–136. Expanding the finite mean permits interchange with a finite sum and conjugation. The constant formula uses nonemptiness.
+- 137–166. Equivalence preserves the mean. Surjective additive pullback uses a product decomposition with kernel and then Fubini.
+- 167–198. Tensor products and the trivial line make the span of characters a subalgebra over the indicated semiring.
+- 199–226. The zero representation and direct sums give a submonoid already closed under natural combinations. Pullback composes the action.
+- 227–247. Averaging a character counts invariants. Fourier inversion swaps the two finite sums so orthogonality singles out the chosen point.
+- 248–270. Restricting to powers of g and multiplying by an inverse linear character gives natural Fourier coefficients.
+- 271–297. The cyclic expansion turns inversion into conjugation and expresses values as integral sums of roots of unity bounded by total multiplicity.
+- 298–327. Duality realizes conjugation. Pairing with a semiring combination reduces to mapping the weighted sum of natural multiplicities into ℂ.
+- 328–358. Span induction preserves conjugation invariance. The tensor discussion assumes finite factors but allows a general auxiliary group.
+- 359–389. Conjugation swaps the two coefficient expressions in convolution. Products of coefficient functions respect multiplication by distributing over all families.
+- 390–410. Away from one coordinate, unit coefficients exclude all tuples outside the single factor inclusion. The action thus reduces to restriction.
+- 411–435. Splitting off the killing factor on the right gives vector annihilation. A single zero factor also kills a product coefficientwise.
+- 436–468. Coefficient maps and tensor products preserve central idempotence. The block section introduces a general coefficient semiring.
+- 469–498. Dual block characters evaluate at inverses to give the traces. Testing commutation against single block matrices forces scalar blocks.
+- 499–516. Right translation corresponds to multiplying by the inverse basis element. Taking the block trace extracts a scalar times the character.
+- 517–546. Left multiplication has trace |G|φ(g) in the group basis and the degree weighted trace sum in matrix units. Expansion gives Parseval by linearity.
+- 547–572. A nonzero integral coefficient exhausts the unit squared norm. Positive degree and nonnegative real value at one exclude the negative sign.
+- 573–603. The expansion family records translation and reconstruction. Wedderburn supplies positive block sizes and the translated pairing from the scalar action.
+- 604–632. The two trace evaluations reconstruct the function. A nonzero pairing with I detects a common coefficient to which the restricted integrality hypothesis applies.
+- 633–663. Coefficients in the scalar image give span membership. For recovery of a, invert each nonzero block scalar and use the annihilation hypothesis on zero blocks.
+- 664–683. The combined lemma packages three implications with separate hypotheses for irreducibility, semiring membership and recovery by left multiplication.
+- 684–706. The mean of a product character computes the tensor averaging trace. Vanishing kills the projection, then a translated partial trace gives operator vanishing.
+- 707–733. Tracing the conjugate weighted operator proves necessity of orthogonality. Sufficiency applies the translated result at the identity to the dual character.
+- 734–754. Pairing the scaled central coefficients with any character gives the projection rank on its conjugate representation, proving natural span membership.
+- 755–783. Character degrees for complementary projections sum to group order. The value bound at one then yields the uniform coefficient bound.
+- 784–812. Apply the inversion formula after mapping coefficients by σ. The transported semilinearity and invariance pair the terms indexed by s and its inverse.
+- 813–847. Left translation through the homomorphism is isometric. Symmetry with σ equal to one identifies a star projection whose norm bound gives the squared coordinate estimate.
+
+## Lib/General/LinearAlgebra/MatrixPolynomials.lean | 1–225
+
+- 1–28. The overview separates trace and weight conditions from polynomial evaluation over commutative rings.
+- 29–57. Injective row and column choices give injective renaming of the generic determinant for a fixed τ.
+- 58–76. Trace nondegeneracy tests the representation span. Weight injectivity compares equal degrees bounded by (n+1)².
+- 77–103. Independent functions span all evaluation rows collectively, contradicting vanishing determinant on the identity. Dependence passes to columns.
+- 104–129. Monomial induction treats star on coefficients, Horner recursion treats entrywise ring maps.
+- 130–159. Shifting the coefficient map expands the twisted norm. Intertwining extends to polynomials, yielding adjoint commutation for normal x.
+- 160–174. Evaluate difference divisibility in the outer variable and take determinants to get divisibility by the original characteristic polynomial.
+- 175–192. The unit constant coefficient gives coprimality modulo z. Conversely evaluating Bézout at Y uses Cayley–Hamilton.
+- 193–207. Lift fixed entries of g and its inverse. Injectivity descends their product identity.
+- 208–225. The diagonal twisted norm recurrence multiplies each entry by σ of the shorter product.
+
+## Lib/LocalGL/Green/HallAlgebra.lean | 1–1115
+
+- 1–36. The outline distinguishes the induction unit from constOne and links block averaging to reciprocity.
+- 37–72. Similarity quotients all sizes of endomorphisms including singular ones. Hall inherits the pointwise additive and topological structures.
+- 73–100. Coordinates choose the class of g. Stability permits restriction and passage to the quotient.
+- 101–131. Dimension descends by equivalence and charpoly by conjugation. Multiplication sums over stable subspaces and rankPart cuts support.
+- 132–160. The unit restricts constOne to size zero. evalGL evaluates on the associated endomorphism.
+- 161–189. Inverse and composite conjugacies verify equivalence. Transport through coordinates gives the intrinsic intertwiner criterion.
+- 190–215. Apply the criterion to the chosen representative to recover g up to conjugacy. Representatives suffice for extensionality.
+- 216–239. Expanding the product shows lower support bounds add because dimensions of subspace and quotient add.
+- 240–267. The triangular map sends (w,v) to (bw,xw+av). Finite k ensures finite families of subspaces and maps.
+- 268–289. A surjective intertwiner identifies the quotient by its kernel, an injection the restriction to its range.
+- 290–305. Stability pulls back. For an injection and a subspace in the range the pullback is isomorphic to that subspace.
+- 306–329. Image and preimage reindex sums above the kernel by subspaces contained in the image.
+- 330–359. Compose a surjection with the quotient map to compare induced classes. Applying the sum formula to an equivalence frees the product from chosen coordinates.
+- 360–381. A form whose cyclic map has kernel the annihilator of the whole dual yields separation by evaluating all translated forms at one.
+- 382–401. Decompose the torsion module into cyclic quotients. Summed multiplication forms intertwine X with its transpose.
+- 402–428. The unit picks bottom or top. Associativity sums over stable flags, identifying the middle quotient with its image.
+- 429–449. Annihilators exchange restriction and quotient on the transpose, proving commutativity via the dual inclusion and quotient.
+- 450–474. The unit minus constOne vanishes at zero, so its mth power vanishes below m. Scalars factor out of induction.
+- 475–497. The geometric series terminates at each class. Continuity of each finite product sum permits the topological inverse formula.
+- 498–529. Block averaging integrates the off-diagonal map. mulMoebius uses the induction inverse of constOne as a pointwise multiplier.
+- 530–555. Cuspidality excludes two positive blocks. skew pairs in the second block over units, while greenCuspidal induces the weighted root sum against constOne.
+- 556–580. Conjugating the two representatives gives an equivalence of off-diagonal maps preserving the full block class.
+- 581–611. Extend the prescribed restriction and add a quotient lift. The product of means expands over the two induced map spaces with product denominator.
+- 612–639. Mackey reindexing uses a compatible y and shear class s. The off-diagonal is as−sb+y and membership tests v+sw in A over w in B.
+- 640–659. Setting w to zero recovers A. Testing both negative graphs recovers B and equality of shear classes, leaving y determined.
+- 660–686. Take the vertical intersection and first projection, extend a section and negate its second component. Stability of graph vectors gives compatibility of y.
+- 687–711. Quotient size times compatible subspace size gives the full denominator. Restriction and quotient form a surjective additive map.
+- 712–732. Pullback preserves the mean. Shearing identifies induced classes, and either zero size collapses the block average.
+- 733–754. A basis adapted to subspace and quotient gives a triangular matrix, hence the characteristic polynomial product.
+- 755–777. The chosen representative acts identically exactly when the original does, by surjectivity of the intertwiner.
+- 778–795. Coordinates transport automorphism means to rankInner, then the matrix equivalence gives the GL version.
+- 796–820. All dimensions through n occur by injections. Weighting subspaces by reciprocal fiber size recovers the dimension sum.
+- 821–841. Swap stable pairs to sum over stabilizers. Extending an isomorphism identifies the orbit with all subspaces of equal dimension.
+- 842–866. A complement parametrizes stabilizers by two automorphisms and one map. Projection and passage to the quotient give the inverse.
+- 867–891. Orbit–stabilizer supplies the required weight. Matching restriction, quotient and whole class yields the iterated block mean.
+- 892–919. Support in rank d and commutativity select (n,d) on the antidiagonal, proving adjunction with skew.
+- 920–941. The zero class is unique. Conjugating the pairing with the unit at rank zero gives pointwise multiplication there.
+- 942–961. Cuspidality kills interior pairs and d positive separates the endpoints. Conjugation and zero block evaluation give the pairing rule.
+- 962–985. In the final argument cuspidality confines skew to size zero. In the testing argument it gives the proposed derivation.
+- 986–1008. Move the mean through the Mackey sum. The pairing rule at each subspace recovers the untouched factor from its zero block average.
+- 1009–1032. Reindexing preserves similarity. A GL class function factors through classes since an intertwiner gives a conjugating matrix.
+- 1033–1059. Reciprocity allows extra levels in s. Removing the maximum and placing it first forces the upper right block to vanish.
+- 1060–1079. Diagonal blocks are invertible. Other level sizes are unchanged so adjunction permits induction on complementary indices.
+- 1080–1099. Reassembling the smaller parabolic with the maximum block and free lower left map gives an inverse parametrization.
+- 1100–1115. Reindex the mean by the block equivalence. Index bijections match remaining levels, and splitting functions on a sum identifies the whole class.
+
+## Lib/LocalGL/Green/CuspidalFunctions.lean | 1–741
+
+- 1–28. The stated pairing tests Green cuspidals against B weighted pointwise by μ and averages on extension units.
+- 29–56. The notes cite Green, Springer and Carter for the character context, and Hall, Krasula and Crapo for the vanishing argument.
+- 57–88. A maximal disjoint element gives a proposed complement. Modularity prevents a zero meet outside their join, so subtracting two lower sums forces vanishing by induction.
+- 89–115. The induction inverse identity gives a sum over stable restrictions. The invariant lattice is finite modular, allowing the complement criterion.
+- 116–136. Pullback under inclusion gives the required lower sums. Restriction to top represents g, and μ equals one at size zero.
+- 137–163. Double cancellation by constOne and the Mackey formula establish the factorization of the block average of μ.
+- 164–194. Only nonzero μ terms matter. Semisimplicity supplies a stable complement to the vertical space and its projection conjugates the triangular action to the direct sum.
+- 195–217. Uniqueness of the inverse proves μ real. The Green convolution identity reduces to cancellation of two induction sums.
+- 218–236. Characteristic polynomial factorization adds the two root sums. The remaining Möbius sum vanishes except at size zero where the root sum is empty.
+- 237–265. Mackey and the weighted block formula split the average into two parts, each with a Möbius sum on a positive dimensional block.
+- 266–289. Nilpotence gives divisibility by a power of P via characteristic polynomial composition. Monicity removes the associate and degrees determine the exponent.
+- 290–318. A unit characteristic polynomial allows exponent zero. Otherwise coprimality fails for an irreducible divisor, so its evaluation is singular and admits a Fitting decomposition.
+- 319–336. An intertwiner from quotient to kernel extends to a commuting endomorphism, hence kills the complementary range. This proves injectivity of the Sylvester map.
+- 337–361. Surjectivity removes every off-diagonal by shear. The nonzero constant block average forces a zero block, necessarily the quotient since P(g) is singular.
+- 362–385. If any Green value survives, primary support gives the repeated Frobenius orbit at each eigenvalue, precisely the scaling test.
+- 386–413. Restriction roots are roots of the full characteristic polynomial. Pull the common scale out termwise in the induction expansion.
+- 414–445. Reindex GL onto standard finite coordinates. Induction regroups its order into powers of q and factors q^(i+1)−1.
+- 446–464. Stable subspaces above U correspond to those of its quotient. The inverse identity gives zero when U is proper.
+- 465–489. Generator stability means full extension scalar stability. The proposed nodal polynomial captures μ at zero and Green values by a derivative at one.
+- 490–513. Form M from quotient μ weighted by powers of subspace dimension. Top gives the leading term and evaluation at Q^j counts j-tuples.
+- 514–534. Each shorter tuple spans a proper space, giving a zero upper sum. Interpolation identifies M with N, whose constant term comes from bottom.
+- 535–556. Restriction contributes the minimal polynomial root sum times extension dimension. The negative convolution with μ therefore differentiates M at one.
+- 557–583. The product formula assumes V nontrivial. Commutation with the generator extends to all extension scalars by adjoin induction.
+- 584–609. Restricting scalars identifies the centralizer with GL over F. Splitting the X−1 factor in N gives the derivative and the signs needed for the order formula.
+- 610–639. Semisimplicity makes the minimal polynomial squarefree, so divisibility by P^j implies annihilation by P.
+- 640–661. The resulting root field action forces degree divisibility and permits embedding into L. Equal dimensions over the root field give the conjugacy.
+- 662–692. For the induced sum over L, failure of multiplication conjugacy forces the pointwise product to vanish by primary support and semisimplicity.
+- 693–711. At multiplication by y use k(y) and its simple roots. Evaluating the minimal polynomial excludes every nonroot from the conjugating fibers.
+- 712–741. Galois transport identifies each root fiber with the centralizer. Summing over invertible maps excludes zero and gives the unit mean. A final instance supplies prime characteristic.
+
+## Lib/LocalGL/Green/TauFunctions.lean | 1–803
+
+- 1–28. The stated results cover θ symmetries, orthonormal τ factors, and a normalized degree bound for squarefree labels.
+- 29–59. The notes cite Green and Chen for the finite GL characters and all-matrix ring. The scope explicitly excludes Hall polynomials.
+- 60–91. Coefficient vectors enumerate monics of fixed degree. faithfulChar uses epsilon and the typeclass separately requires algebraic closure and injectivity.
+- 92–114. The chosen exponent has a specification on (Q−1)st roots when Q≥2 via the primitive complex exponential. θ raises T to this exponent.
+- 115–136. A root witness justifies epsilon and determines the linear case. τ applies the degree sign to the matching rank of the cuspidal function.
+- 137–164. labelChar is multiplicative on all polynomials, assigning zero to zero. Label conditions impose squarefreeness and a unit constant term. Hyperplane weights invert the determinant character.
+- 165–191. labelIdem uses conjugated coefficients scaled by degree over group order and vanishes outside the label condition. The next section previews θ symmetry.
+- 192–225. Pass to units using nonvanishing and compare the exponentials. N=(Q−1)m nonzero permits cancellation of m.
+- 226–256. Symmetry on roots gives multiplicativity in the name. The geometric sum for Q^r−1 turns a change of size into evaluation at the norm power.
+- 257–285. Trivial restriction forces every unit raised to the chosen exponent to be one by faithfulness. Cyclicity makes the exponent divisible by the unit order.
+- 286–310. Restricting θ gives a homomorphism with trivial kernel. Equality of finite cardinalities permits inversion to obtain charName.
+- 311–339. The inverse description recovers the original character on every element. Power relations pass through the isomorphism.
+- 340–366. Normalized factors reduce a monic irreducible to its single τ. The upcoming cuspidality assertion explicitly leaves irreducibility open.
+- 367–390. Rank selection either annihilates the block average or reduces to Green cuspidality. Mapping split roots by Frobenius preserves multiplicities.
+- 391–410. Nonzero constant term excludes a zero root, turning Frobenius fixation into the required unit order relation.
+- 411–428. At rank deg P the scaling lemma reduces powering the name to powering the argument. The zero branch uses a nonzero exponent.
+- 429–452. Every alternative root is a Frobenius conjugate. The power identity transfers this conjugation to the eigenvalues, permuting the Brauer sum.
+- 453–480. Averaging the character quotient gives unit orthogonality. Multiplication by u has the repeated Frobenius orbit as spectrum via its minimal polynomial.
+- 481–510. Separability and minimal polynomial uniqueness turn a root count into the equality indicator. The second skew claim additionally assumes P(1) nonzero.
+- 511–535. Embed the root field of a same-degree factor into L. Name its nonzero root by a character and translate orthogonality into equality of names.
+- 536–555. Pair against B weighted by μ and induced with constOne. The cuspidal pairing rule gives a unit mean and rank zero correction. Different degrees vanish immediately.
+- 556–583. Equal degrees cancel the signs. The Brauer sum removes the rank zero correction, and orthogonality counts occurrences of the first root in the second orbit.
+- 584–605. With B constant, μ cancels constOne. Excluding a root at one makes the character nontrivial, forcing zero mean and then vanishing skew.
+- 606–632. Degree induction starts at one and permits adjoining any monic irreducible with nonzero constant and a root witness.
+- 633–652. Factoring lowers the degree and leaves a squarefree monic cofactor. Perfectness promotes squarefreeness to separability for base change.
+- 653–675. The product bound uses q−m ≤ q^(m+1) and a nonnegative new factor. A singleton basis realizes the generator one.
+- 676–701. At the identity the centralizer is all automorphisms. Pairing against the identity indicator times μ isolates the signed factor divided by q^d−1.
+- 702–725. Adjunction and conjugation leave only identity classes. θ(1)=1 specializes the scalar formula and the remaining factor multiplies through.
+- 726–751. Induction accumulates factors q^d−1 into B bounded by q^r. The advertised degree result gives inequalities on the identity value.
+- 752–777. The signed pairing precludes B zero. Evaluation of μ at the identity yields the product of factors −(q^i).
+- 778–803. Cancel signs to identify the real identity value. Apply B≤q^r twice and insert the GL order product into the real inequality.
+
+## Lib/GaloisRep/Hilbert90/TameActions.lean | 1–728
+
+- 1–35. The introduction distinguishes the two congruence conclusions and previews limits through factorial quotients. The notes cite Speiser, Serre, Chase–Harrison–Rosenberg and Scholze.
+- 36–67. Tameness fixes m, supplies trace one modulo m and positive period p, and requires any prime with trivial intermediate iterate to contain m.
+- 68–100. A cyclic shift preserves the product and its additive counterpart. Iteration of m times σ extracts the product of the conjugates of m.
+- 101–120. At level one the field case uses minimality of the automorphism order at the zero prime. The identity has period one at every level.
+- 121–144. An involution negates the inverse of a unit difference, giving trace one after multiplying by x. The unit difference excludes inertia at primes.
+- 145–166. Compactness of integral finite adeles supplies the ultrafilter limit. Neighborhoods given by nonzero integer multiples translate convergence into divisibility.
+- 167–189. Additive maps preserve divisibility by natural numbers. Retract the ambient limit for existence and push candidates into the ambient ring for uniqueness.
+- 190–210. Finite coordinates permit simultaneous eventual divisibility. Coordinate uniqueness followed by additive retraction gives the product version.
+- 211–234. At level zero the trace condition is exact. Summing the orbit of e times x gives a retraction onto the fixed ring.
+- 235–259. Semiconjugacy transports the trace and pulls primes back for the inertia test, with target periodicity assumed. Integer ideals admit the induced map.
+- 260–289. Choose limits of arbitrary lifts. Operations passing to each quotient commute with these limits since any fixed positive modulus eventually divides N!.
+- 290–311. Constants and σ specialize the binary operation argument. An infinite quotient would admit an injective sequence eventually constant along the hyperfilter.
+- 312–337. Quotient periodicity follows on representatives. The factorial version packages the algebra map with finiteness and tameness at every coordinate.
+- 338–361. Away from the level, pick an element moved modulo the prime for each intermediate power. Multiply orbit differences inside the span of the orbit ring.
+- 362–387. The product vanishes on positive indices below p and escapes P at zero. The linear combination of τ iterates sends orbits to fixed vectors, extracting the desired scalar.
+- 388–420. Artinian stabilization yields d^l(1−dy)=0. The norm of (1−d)(1−dy) is fixed, divisible by m, one modulo M and zero at primes excluding d.
+- 421–438. Apply the fixed vector span result to the identity matrix to obtain a combination equal to r times the identity with r outside P.
+- 439–456. Expand the transposed determinant by rows. Every mixed column matrix is fixed, so universal determinant membership would force a power of r into P.
+- 457–477. For c congruent to one the semilinear action preserves matrices of the form 1+mV. Recursion supplies explicit errors for the iterated identity.
+- 478–494. Semilinearity of iterates and periodicity make the orbit sum fixed. Trace congruence gives its expression as one plus m times a matrix.
+- 495–519. The Artinian Hilbert 90 proof uses left multiplication after applying σ. Its iterates contain the ordered twisted norm and the cocycle condition gives periodicity.
+- 520–543. Maximize the determinant basic open among congruent fixed points. At a bad maximal ideal all determinant conjugates vanish, yielding a separator and a local fixed matrix.
+- 544–565. Subtract N times the difference from that matrix. This keeps congruence and all old good primes while adding M, contradicting maximality.
+- 566–587. In the profinite branch reduce c in each factorial quotient. Reduction intertwines σ and preserves the ordered norm, allowing independent Artinian solutions.
+- 588–604. The matrix algebra limit map sends the family of units to a unit, preserving the fixed equation and the level congruence.
+- 605–630. Put x on a one by one diagonal. The determinant of the Hilbert 90 solution equals its entry and satisfies the scalar equation and congruence.
+- 631–655. In a finite ring the subgroup reducing to one is stable under all powers of σ. Norm and coboundary are homomorphisms on this subgroup.
+- 656–675. Norms are fixed by cyclicity. Hilbert 90 puts the norm kernel inside the coboundary image.
+- 676–698. Index reversal gives enough norms to exhaust the fixed subgroup. The preimage and inverse both satisfy the level condition. The extension requires finite or profinite R.
+- 699–728. Apply finite surjectivity coordinatewise. The limit map preserves divisibility for both unit and inverse and intertwines every iterate in the product.
+
+## Lib/GaloisRep/BaseChange/ShintaniLift.lean | 1–400
+
+- 1–34. At a split place inert in a prime degree step, the proposed transfer uses a common semidirect product lift and nonvanishing of the conjugate weighted operator.
+- 35–68. Inflation is supported on integral GL. The finite action is sought on the intersection of the kernel invariants with a subrepresentation.
+- 69–94. Normality preserves kernel invariants. The restricted action descends by surjective reduction and expands as a sum over chosen lifts.
+- 95–122. Distinct lift cosets cover the support and right invariance permits Hecke summation. Kernel fixation leaves precisely nonvanishing in HasLabel.
+- 123–143. Lift each reduced entry to a global integer. Equivalence of the pulled back valuation preserves the strict inequality expressing residue equality.
+- 144–175. Matching assumes a unique upper place, local triviality of μ, compatible residue maps and full residue degree. The power calculation only needs a stabilizing σ inducing φ.
+- 176–206. Start at the identity. The twisted norm recurrence preserves integrality and reduces to multiplication by φ of the preceding reduction, exactly the semidirect power law.
+- 207–233. Lift arithmetic Frobenius. Nontriviality on residues excludes identity and inertia, and uniqueness of the place forces stabilization.
+- 234–260. DescendsTo and the class property are the finite input. Full residue degree identifies Frobenius order with the step degree, so the lift is nontrivial.
+- 261–278. The unramified criterion identifies K with the matching integral level, importing cocycle splitting and indicator matching.
+- 279–302. Compactness gives finite support modulo principal level. Reduction verifies level stability and pullback, converting twisted conjugation into ordinary conjugation in the semidirect group.
+- 303–324. Indicator support contains the two inflated supports. Its witness equates integrality and the reduced norm equation gives the required power.
+- 325–347. Prime degree turns nonidentity into the fixed field condition for descent. Outside the integral group the inflations vanish. Transfer additionally assumes the primitive root and a character downstairs.
+- 348–369. The natural span lift gives a genuine common character S. Kernel fixation puts f in the finite action on which the restricted Hecke operator is conjugate weighted.
+- 370–385. Zero trace would force orthogonality and kill f. Matching therefore produces an eigenform x in the image of the translated S operator.
+- 386–400. In finite representations vanishing for the restriction implies vanishing for the translate. Block recovery gives a=cba, so the restriction operator b cannot kill nonzero x=ay.
+
+## Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean | 1–515
+
+- 1–30. The overview connects a uniformiser ratio and the local Artin map to split depth-zero compatibility via prime degree inert steps.
+- 31–52. PolyKillsAt distinguishes the action on the representation away from ℓ from that on periods above ℓ. The cited compatibility results give context for the restricted conclusion.
+- 53–73. A map annihilating the place ideal factors through the surjective residue map. The section fixes an embedded number field and closure place.
+- 74–90. A tame exponent requires nonzero level and inertia membership, plus compatible reduction and a root of a uniformiser whose displacement has the specified character value.
+- 91–112. IsLabelledAt is conditional on each exponent witness. The polynomial multiplies linear factors over a multiset after applying the character power and ℓ-adic identification.
+- 113–130. For a unit representing s under Artin, factor q^f−1 by q−1 and choose a global integer lifting the unit residue.
+- 131–146. Raising z to the quotient power gives the root for the tame symbol comparison. Reduction and θ symmetry identify the character value on the name.
+- 147–168. A nonzero constant excludes zero roots. The minimal polynomial degree lies between one and r, hence divides r!, giving both order bounds.
+- 169–194. Lift the residue embedding through the quotient by the center prime into K. Existence at factorial level includes exponent one and a coprimality clause for the generator.
+- 195–214. The order N is a unit at A. Cyclotomic reduction and injectivity preserve primitivity, so a coprime power matches the complex primitive root.
+- 215–242. That power of the generator realizes exponent one. Every inertia ratio has a power expression and primitivity at the generator forces coprimality.
+- 243–266. Factoring the two residue maps gives the tower. Cardinality determines rank p, and ramification index one preserves the uniformiser as level pg becomes g.
+- 267–301. The level one claim assumes all roots of c satisfy the residue unit order relation. Its conditional conclusion bundles finite type, jumps and annihilation.
+- 302–317. Obtain a local unit by the Artin comparison, split c into character names by Frobenius fixation and use separability to get injectivity of the appended family.
+- 318–335. The sorted Iwahori eigenvector lies in the cyclic span. Its fiber counts give multiplicity one on split roots and t on determinant characters.
+- 336–350. Artin evaluation converts the root product into the polynomial of unit eigenvalues. Fiber counts and cyclic span compatibility permit the sorted eigencharacter theorem.
+- 351–373. For a prime p use the additive valuation logarithm modulo p. The uniformiser witnesses nontriviality and all local units map trivially.
+- 374–402. Inertia lies in the symmetrised kernel. Unique place and ramification one give residue degree p. Matching names lets the common lift multiply by rank restricted determinants.
+- 403–427. Prime induction on level allows the field to change. Level zero has no exponent witnesses and level one uses the sorted case.
+- 428–449. Inertia fixes the step field. Transport the exponent through the unramified tower and choose new characters by transporting their names. A self lift certifies character status.
+- 450–464. Shintani transfer supplies a labelled eigenform. Separability maps to the extension, the root order changes with the residue size, and the product polynomial maps with its powers.
+- 465–480. Obtain an attached representation upstairs and apply induction. Both inertia in the symmetrised kernel and decomposition in the original kernel give stepKer membership for descent.
+- 481–498. The final claim concerns split depth-zero types and retains multiplicities. The commentary describes the annihilation clause as weaker than full parameter information.
+- 499–515. Apply the root bound at d!, where d is the degree of c alone. An exponent one witness extracts finite type and jumps, leaving annihilation conditional on every exponent.

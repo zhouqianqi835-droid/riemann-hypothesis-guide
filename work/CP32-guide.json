@@ -1,0 +1,480 @@
+{
+  "overview": [
+    [
+      "Why are we choosing primes again?",
+      "Return to denominators",
+      "(x,y)\\mapsto (x-y/d,0)",
+      "Two integral directions can still give a projection with a denominator.",
+      "Why do we need more auxiliary places?",
+      "The new places supply operators for the comparison of systems at base level.",
+      [
+        276,
+        305
+      ],
+      [
+        369
+      ]
+    ],
+    [
+      "Why look for a chain of roots?",
+      "Find the chain",
+      "X_0,\\ X_0q,\\ldots,X_0q^{t-1}",
+      "A pointwise eigenvalue and unitarity supply a chain in a local polynomial.",
+      "Does one root per group element give a common vector?",
+      "Rotation axes show why the pointwise test alone cannot give that conclusion.",
+      [
+        302
+      ],
+      [
+        370
+      ]
+    ],
+    [
+      "How can a weighted sum detect inertia?",
+      "Weight a norm",
+      "(\\rho(\\gamma)-I)L\\equiv-N\\pmod m",
+      "Shift every weight by one to turn a difference into a group sum.",
+      "What if a denominator is a nonunit?",
+      "The reduction map must kill every x with kx equal to a multiple of m. The specific quotient in the existence lemma also gives the converse.",
+      [
+        301
+      ],
+      [
+        371
+      ]
+    ],
+    [
+      "What does a trace know about a Hecke operator?",
+      "Use traces",
+      "b=\\operatorname{tr}((T-I)A)",
+      "The trace of a local Galois expression determines a scalar action on selected forms.",
+      "Can the common scalar be cancelled?",
+      "Only with nonvanishing. The identity is useful even when that scalar is zero.",
+      [
+        303
+      ],
+      [
+        372
+      ]
+    ],
+    [
+      "Why take one coefficient from every prime?",
+      "Read one coefficient",
+      "[X](N+XD)(t-Xr)=Dt-Nr",
+      "The tied ideal disappears after one specific coefficient is read.",
+      "What about quadratic terms?",
+      "Multiplication by a polynomial cannot lower the exponent back to one.",
+      [
+        301,
+        303,
+        305
+      ],
+      [
+        373
+      ]
+    ],
+    [
+      "What survives on the desired systems?",
+      "Retain one term",
+      "f\\,\\delta_i\\in\\mathcal J",
+      "A common polynomial family and the norm give an integral operation on selected inputs.",
+      "Must all low total degrees vanish?",
+      "Only proper divisors of the specified monomial are tested. An exponent of two already lies outside that set.",
+      [
+        304,
+        305
+      ],
+      [
+        374
+      ]
+    ],
+    [
+      "How can a triangle control a determinant?",
+      "Pay for the triangle",
+      "F\\prod_{j\\in I}X_j\\in\\operatorname{Fitt}(N)",
+      "A triangular condition supplies variable factors at a controlled cost.",
+      "Can we cancel the multiplier C?",
+      "A nonunit can kill a nonzero difference. The bound retains its valuation.",
+      [
+        287,
+        304
+      ],
+      [
+        375
+      ]
+    ],
+    [
+      "Where does the next independent test come from?",
+      "Find another test",
+      "\\dim_{\\mathbf F_\\ell}V>k",
+      "A strict dimension surplus supplies a map independent of all earlier ones of this type.",
+      "Which primes must be distinct?",
+      "The places must have distinct primes below them in the maximal real subfield.",
+      [
+        283,
+        306
+      ],
+      [
+        376
+      ]
+    ],
+    [
+      "Can a new prime leave all earlier tests untouched?",
+      "Separate exponents",
+      "D_e=\\prod_{k\\ne e}(u^e-u^k)",
+      "The new map reads a controlled product of differences before doubling. Earlier maps vanish at the new Frobenius.",
+      "Why keep the product?",
+      "Differences may fail to be units. Their valuations measure how much separation costs.",
+      [
+        307
+      ],
+      [
+        377
+      ]
+    ],
+    [
+      "Which equation remains after reciprocity?",
+      "Use the ordered list",
+      "n\\,z(\\tau_j)=0",
+      "After earlier ramification is removed, later terms vanish by the construction of their primes.",
+      "Is the prime set fixed before precision?",
+      "The index set and its order are fixed. The places can depend on precision.",
+      [
+        284,
+        306,
+        307
+      ],
+      [
+        378
+      ]
+    ]
+  ],
+  "links": {
+    "289": [
+      [
+        "Review the earlier call",
+        276,
+        415,
+        434
+      ],
+      [
+        "Read the operator problem",
+        305,
+        7,
+        24
+      ],
+      [
+        "Preview the projection theorem",
+        "New/Congruences/FirstOrder/DenominatorBound",
+        1321,
+        1333
+      ]
+    ],
+    "290": [
+      [
+        "Identify the first root",
+        302,
+        284,
+        323
+      ],
+      [
+        "Factor the chain",
+        302,
+        326,
+        345
+      ],
+      [
+        "Control the quotient",
+        302,
+        346,
+        375
+      ],
+      [
+        "Extend to stable spaces",
+        302,
+        456,
+        493
+      ],
+      [
+        "Preview the caller",
+        "New/Congruences/FirstOrder/DenominatorBound",
+        265,
+        281
+      ]
+    ],
+    "291": [
+      [
+        "Define reduction",
+        301,
+        54,
+        78
+      ],
+      [
+        "Transfer the first entry",
+        301,
+        508,
+        535
+      ],
+      [
+        "Choose a residue index",
+        301,
+        606,
+        632
+      ],
+      [
+        "Shift the weights",
+        301,
+        759,
+        769
+      ],
+      [
+        "Read the factor two",
+        301,
+        812,
+        833
+      ]
+    ],
+    "292": [
+      [
+        "Recover integral coefficients",
+        303,
+        305,
+        330
+      ],
+      [
+        "Find the indicator",
+        303,
+        333,
+        373
+      ],
+      [
+        "See the diamond action",
+        303,
+        495,
+        523
+      ],
+      [
+        "Apply the Hecke polynomial",
+        303,
+        554,
+        574
+      ],
+      [
+        "Use the chain",
+        303,
+        748,
+        766
+      ]
+    ],
+    "293": [
+      [
+        "Take the chosen coefficient",
+        301,
+        250,
+        292
+      ],
+      [
+        "Define the tied ideal",
+        303,
+        416,
+        430
+      ],
+      [
+        "Build the local correction",
+        305,
+        130,
+        151
+      ],
+      [
+        "Multiply over places",
+        305,
+        248,
+        279
+      ]
+    ],
+    "294": [
+      [
+        "Read the trace conditions",
+        304,
+        232,
+        252
+      ],
+      [
+        "Define the common element",
+        304,
+        294,
+        309
+      ],
+      [
+        "Extract the top term",
+        305,
+        449,
+        484
+      ],
+      [
+        "Return to base level",
+        305,
+        495,
+        532
+      ],
+      [
+        "Read the conditional result",
+        305,
+        641,
+        679
+      ],
+      [
+        "Preview the call",
+        "New/Congruences/FirstOrder/DenominatorBound",
+        622,
+        649
+      ]
+    ],
+    "295": [
+      [
+        "Recall the length step",
+        287,
+        680,
+        704
+      ],
+      [
+        "Specify the cost",
+        304,
+        46,
+        56
+      ],
+      [
+        "Pull back a variable",
+        304,
+        107,
+        136
+      ],
+      [
+        "Obtain the product",
+        304,
+        137,
+        161
+      ]
+    ],
+    "296": [
+      [
+        "Recall the reduction count",
+        283,
+        444,
+        466
+      ],
+      [
+        "Extend the character",
+        306,
+        218,
+        245
+      ],
+      [
+        "Check the exponent",
+        306,
+        460,
+        486
+      ],
+      [
+        "Control the restriction",
+        306,
+        785,
+        821
+      ],
+      [
+        "Get the strict inequality",
+        306,
+        825,
+        862
+      ]
+    ],
+    "297": [
+      [
+        "Choose outside the span",
+        307,
+        153,
+        175
+      ],
+      [
+        "Separate the readings",
+        307,
+        201,
+        240
+      ],
+      [
+        "Double the test value",
+        307,
+        274,
+        316
+      ],
+      [
+        "Read the constraints",
+        307,
+        359,
+        392
+      ],
+      [
+        "Find a place",
+        307,
+        417,
+        467
+      ]
+    ],
+    "298": [
+      [
+        "Recall the triangle",
+        284,
+        93,
+        123
+      ],
+      [
+        "Use the factor two",
+        306,
+        588,
+        621
+      ],
+      [
+        "Leave one term",
+        306,
+        692,
+        718
+      ],
+      [
+        "Apply to the tail",
+        307,
+        551,
+        601
+      ],
+      [
+        "Fix the index set",
+        307,
+        643,
+        683
+      ],
+      [
+        "Read the cost",
+        307,
+        684,
+        705
+      ],
+      [
+        "Preview the joint choice",
+        "New/Congruences/FirstOrder/DenominatorBound",
+        329,
+        369
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2
+  ]
+}

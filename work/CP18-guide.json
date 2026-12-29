@@ -1,0 +1,546 @@
+{
+  "overview": [
+    [
+      "How could the multiplier be zero?",
+      "A single zero integral may hide cancellation. Give the second block every possible test vector and ask if any good form can still escape.",
+      "T_{i,\\zeta}(y)=\\int y F_i\\theta^\\circ_\\zeta",
+      "The period is one complex reading.",
+      "Why ask for every input?",
+      "A common multiplier will measure an entire space. We need to rule out every invisible direction.",
+      [
+        177,
+        175
+      ],
+      [
+        170
+      ]
+    ],
+    [
+      "How does an integral recover one value?",
+      "Rotate a function, undo a known phase and average. Pairing with a model function then returns the value at the identity.",
+      "\\int H\\overline{m_u}=I_uH(1)",
+      "The integral has to converge.",
+      "Why use the conjugate?",
+      "It contributes the inverse phase, exactly the correction the rotation needs.",
+      [
+        172
+      ],
+      [
+        171
+      ]
+    ],
+    [
+      "Where can a large value hide?",
+      "A short vector would give a symmetry that makes the value too small to be a peak.",
+      "e^{2-2\\pi}<\\tfrac12",
+      "A peak only has to beat half the supremum.",
+      "How does a short vector impose a bound?",
+      "A shear leads to a periodic holomorphic function. Moving to the disk makes Schwarz’s lemma available.",
+      [
+        173,
+        175
+      ],
+      [
+        172
+      ]
+    ],
+    [
+      "How do the unwanted terms get small?",
+      "A finite average filters a lattice sum. The surviving nonzero points are spaced far enough apart for decay to control their total.",
+      "\\frac1N\\sum_{k=0}^{N-1}e^{2\\pi i kd/N}=\\mathbf1_{N\\mid d}",
+      "Multiples survive the elementary filter.",
+      "Where does spacing enter?",
+      "Every nonzero map moves some short basis vector to a nonzero target vector.",
+      [
+        174,
+        175
+      ],
+      [
+        173
+      ]
+    ],
+    [
+      "One target, many approximations",
+      "Use one auxiliary peak to construct a target. Each eligible base point can choose a new combination to approach it.",
+      "\\exists F_0\\ \\forall g\\ \\exists a\\ \\forall h",
+      "The target has nonzero value at the identity.",
+      "Why keep the coefficients fixed as h varies?",
+      "The next integral takes them outside the sum. A different coefficient at every point would change the test.",
+      [
+        175,
+        174
+      ],
+      [
+        174
+      ]
+    ],
+    [
+      "Why freeze one choice before averaging?",
+      "At every rotated peak there is a good approximation. Replace them all by one before averaging. The total error is too small to hide the signal.",
+      "0<S\\le(4B+1)\\,2B^{-19}S",
+      "This is impossible for B greater than ten.",
+      "What produces the four?",
+      "Two approximations are each within one error of the target. The whole form is bounded by twice its peak.",
+      [
+        175,
+        174,
+        172
+      ],
+      [
+        175,
+        176
+      ]
+    ],
+    [
+      "How do two kernels enter a single lift?",
+      "Combine the two blocks at a moved lattice. Each admissible input picks a unique shared correction.",
+      "\\overline{Dv}=c_\\gamma\\sum_Y\\theta''_Y\\theta^\\circ_Y",
+      "Both factors must use the same Y.",
+      "Where do the two blocks come from?",
+      "The two letter polynomials multiply under the Cartan product. The congruence test relates their finite inputs.",
+      [
+        176,
+        177
+      ],
+      [
+        177
+      ]
+    ],
+    [
+      "What does gluing cost?",
+      "Count the directions that can introduce a denominator in each column. One power of M pays for the whole sum.",
+      "\\ell_1=\\sum_\\tau(aN_\\tau^++dN_\\tau^-)",
+      "A column cannot repeat a direction.",
+      "Does this also exclude false lifts?",
+      "That conclusion uses a separate vanishing theorem for periods at split places.",
+      [
+        176,
+        177
+      ],
+      [
+        178
+      ]
+    ],
+    [
+      "Why do all twists give the same map?",
+      "The adjoint reads the lift back into a tuple. Multiplying its pairing by the exchange scalar removes the twist.",
+      "P=c'_\\vartheta G_\\vartheta^*\\Theta_\\vartheta",
+      "No inverse appears here.",
+      "How do pairings give a map identity?",
+      "For each input the vectors agree against every test tuple. Pairing against their difference shows equality.",
+      [
+        177
+      ],
+      [
+        179
+      ]
+    ],
+    [
+      "When is it safe to divide?",
+      "One copy at a time recovers every test. Separation makes the period map injective on a space of positive dimension.",
+      "\\frac{\\Gamma_j(\\vartheta)}{\\Gamma_j(1)}=\\frac{|c'_1|^2}{|c'_\\vartheta|^2}",
+      "Chapter 63 can now divide by the multiplier.",
+      "Why require positive dimension?",
+      "The zero map on the zero space is injective. We need a nonzero input whose period cannot vanish.",
+      [
+        177,
+        175,
+        111
+      ],
+      [
+        180,
+        181
+      ]
+    ]
+  ],
+  "links": {
+    "126": [
+      [
+        "Keep the multiplier",
+        177,
+        288,
+        319
+      ],
+      [
+        "Choose the second vector",
+        175,
+        717,
+        725
+      ],
+      [
+        "State separation",
+        175,
+        844,
+        863
+      ],
+      [
+        "Look ahead to the pairing",
+        177,
+        1006,
+        1017
+      ]
+    ],
+    "127": [
+      [
+        "Shift the weight",
+        172,
+        145,
+        163
+      ],
+      [
+        "Unwind one phase",
+        172,
+        190,
+        213
+      ],
+      [
+        "Recover a value",
+        172,
+        239,
+        264
+      ],
+      [
+        "Compare near the identity",
+        172,
+        598,
+        619
+      ],
+      [
+        "Read the gap",
+        172,
+        641,
+        654
+      ]
+    ],
+    "128": [
+      [
+        "Map the strip to a disk",
+        173,
+        347,
+        364
+      ],
+      [
+        "Extend the shear",
+        173,
+        433,
+        456
+      ],
+      [
+        "Extract an isotropic vector",
+        173,
+        556,
+        583
+      ],
+      [
+        "Contradict a peak",
+        173,
+        607,
+        621
+      ],
+      [
+        "Locate the second peak",
+        175,
+        869,
+        884
+      ]
+    ],
+    "129": [
+      [
+        "Estimate the overlap",
+        174,
+        86,
+        103
+      ],
+      [
+        "Move a short basis",
+        174,
+        197,
+        214
+      ],
+      [
+        "Bound the surviving tail",
+        174,
+        368,
+        381
+      ],
+      [
+        "Choose the finite average",
+        174,
+        449,
+        467
+      ],
+      [
+        "Fix one input",
+        174,
+        500,
+        518
+      ],
+      [
+        "Specialize the scale",
+        175,
+        112,
+        134
+      ]
+    ],
+    "130": [
+      [
+        "Choose the carrier peak",
+        175,
+        366,
+        382
+      ],
+      [
+        "Return to the selected rows",
+        175,
+        390,
+        421
+      ],
+      [
+        "Recover a nonzero value",
+        175,
+        549,
+        575
+      ],
+      [
+        "Read the quantifiers",
+        175,
+        595,
+        610
+      ],
+      [
+        "Compare the integrals",
+        175,
+        655,
+        680
+      ],
+      [
+        "Pay for growth",
+        174,
+        805,
+        818
+      ]
+    ],
+    "131": [
+      [
+        "Pass to real translates",
+        175,
+        778,
+        802
+      ],
+      [
+        "Test one class",
+        175,
+        815,
+        842
+      ],
+      [
+        "Rotate the peaks",
+        174,
+        981,
+        1007
+      ],
+      [
+        "Fix one approximant",
+        174,
+        1020,
+        1040
+      ],
+      [
+        "Reproduce after averaging",
+        174,
+        939,
+        963
+      ],
+      [
+        "Cancel positive factors",
+        174,
+        1041,
+        1050
+      ],
+      [
+        "Compare the powers",
+        175,
+        885,
+        907
+      ]
+    ],
+    "132": [
+      [
+        "Split the letters",
+        176,
+        115,
+        141
+      ],
+      [
+        "Transport the finite test",
+        176,
+        166,
+        189
+      ],
+      [
+        "Track the character",
+        176,
+        283,
+        315
+      ],
+      [
+        "Use the same correction",
+        176,
+        328,
+        356
+      ],
+      [
+        "Sum over classes",
+        176,
+        393,
+        413
+      ],
+      [
+        "Choose the lattice",
+        177,
+        208,
+        231
+      ]
+    ],
+    "133": [
+      [
+        "Count divided directions",
+        176,
+        445,
+        470
+      ],
+      [
+        "Factor the columns",
+        176,
+        512,
+        527
+      ],
+      [
+        "Bound both blocks",
+        176,
+        573,
+        603
+      ],
+      [
+        "Clear denominators",
+        177,
+        552,
+        571
+      ],
+      [
+        "Estimate at the trivial twist",
+        177,
+        751,
+        765
+      ],
+      [
+        "Check false lift hypotheses",
+        177,
+        852,
+        876
+      ],
+      [
+        "Pair the slices",
+        177,
+        949,
+        964
+      ]
+    ],
+    "134": [
+      [
+        "Choose the first scale",
+        177,
+        235,
+        262
+      ],
+      [
+        "Form the sum",
+        177,
+        345,
+        359
+      ],
+      [
+        "Descend the tuple",
+        177,
+        411,
+        430
+      ],
+      [
+        "Move the adjoint",
+        177,
+        455,
+        474
+      ],
+      [
+        "Count translates",
+        177,
+        499,
+        527
+      ],
+      [
+        "Separate the scalar",
+        177,
+        997,
+        1026
+      ],
+      [
+        "Prove the map identity",
+        177,
+        1030,
+        1051
+      ],
+      [
+        "Return to false lifts",
+        177,
+        1053,
+        1063
+      ]
+    ],
+    "135": [
+      [
+        "Test one copy",
+        177,
+        1067,
+        1080
+      ],
+      [
+        "Invoke separation",
+        175,
+        855,
+        865
+      ],
+      [
+        "Exclude zero dimension",
+        177,
+        1082,
+        1088
+      ],
+      [
+        "Recover the ratio",
+        111,
+        204,
+        221
+      ],
+      [
+        "Return to determinants",
+        111,
+        629,
+        642
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    0,
+    3,
+    0,
+    3,
+    3,
+    6,
+    4,
+    2,
+    1,
+    0,
+    2
+  ]
+}

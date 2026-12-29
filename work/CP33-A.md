@@ -1,0 +1,489 @@
+## Lib/GaloisRep/Main/LocalConditions.lean | 1–529
+
+- 1–49. Local conditions at valuation rings are compared through conjugation and restriction. The period ring criteria for admissibility and jumps come from imports.
+- 50–80. GalRep is an abstract homomorphism. The extra local embedding specifies an equivariant map to the ℓ-adic closure and the induced decomposition action on columns.
+- 81–112. Good means trivial inertia away and crystalline along every local datum. Finite type weakens both near one. Killing uses ordinary evaluation away and the operator at each compatible Weil pair above ℓ.
+- 113–150. Compare multiset counts at the embedding using g⁻¹ with jump dimensions at γ induced by g. Occurrence only tests positivity. Spherical combines good, comparison and killing at s with s⁻¹ arithmetic Frobenius.
+- 151–193. Frobenius pulls back through the embedding. The implication from integrality to a strict norm bound defines a closed set, so density supplies the reverse test.
+- 194–213. Taking q=1 matches inertia to degree zero Weil pairs. Equivariance identifies cyclotomic characters.
+- 214–252. A left inverse detects zero vectors. Surjectivity of c compares decomposition groups by testing at c x.
+- 253–273. Transport the inertia discrepancy through c and restrict φ to a homomorphism of decomposition groups.
+- 274–312. The composed embedding induces the pulled back place. An imported existence theorem gives the local group map, identified by density with the composite, hence open.
+- 313–343. Map the filter near one exactly. Turn matrix intertwining on S into linear intertwining eventually via the open embedding and continuity of inclusion.
+- 344–361. Pull potential crystallinity through the singleton jointly injective family and the admissibility comparison under restriction.
+- 362–392. For killing also require s in S. Join the filter near one with the point s, apply joint injectivity with unchanged coefficients, then identify period operators.
+- 393–418. Two inverse identities allow basis transport for jumps. Mapping the filter identifies the Hodge–Tate map spaces.
+- 419–447. Units persist under comap. Away from ℓ openness of φ passes neighbourhoods and P′ cancels P. Above ℓ use potential crystallinity transfer.
+- 448–470. Restriction along i cancels c on E, recovering exactly the embedding indexing J. Transfer the relation via equality of jumps.
+- 471–494. Polynomial semiconjugacy followed by P′ gives killing away. Above ℓ transport the same Weil pair through the pulled back datum.
+- 495–529. Package the three implications. Only jumps demand a right inverse too, and killing only applies at elements of S.
+
+## New/Congruences/LocalLoss/Basic.lean | 1–661
+
+- 1–64. Local loss depends on sparse high weights and crystalline relations. The field, sparsity and admissibility are supplied by the data.
+- 65–99. Record the CM sign and inverse local embedding. A common lift index controls low or high jumps. Bound small multiplicities per embedding and negative ones across conjugates.
+- 100–128. Resolve signs to separate high jumps. The loss takes the valuation of (2b)! times the product over (b−30h³,b+30h³] raised to h³. Add b vℓ(M) and multiply by 10⁶m/k.
+- 129–165. Extend e to the cyclotomic overfield. Fixing conductor roots fixes its generating power basis and thus e(E).
+- 166–186. The sign determines both the image of √−d and whether the chosen CM representative inverts ζ.
+- 187–220. Compare representatives on ζ using the place ratio exponent k. Apply g′ι to transport the identity back to the ℓ-adic field.
+- 221–243. Raising to ℓᵃ allows the prescribed action. Primitivity gives q₁-divisibility, cancel ℓᵃ only modulo coprime m and use the involutive sign to recover k.
+- 244–277. Two b endpoints exclude an interior b-place for the specified small primes and short arcs. Both signed ratios modulo the prime-to-ℓ part contradict sparsity.
+- 278–309. Opposite signs when ℓ divides q₁ force x=(1+√−d)/2 and 1−x to be conjugate locally, hence of equal norm.
+- 310–321. The product has norm below one by parameter divisibility, impossible since the sum is one.
+- 322–341. Otherwise ℓ dividing the conductor is d. A power of d describes action on ζ, and equal b-classes force dⁿ=−1 mod q₀ against the parameter lemma.
+- 342–383. Ribet cocycles satisfy the ordinary rule and kill every finitely supported scalar relation among the families u(g)−1. Bilinearity gives closure.
+- 384–409. For quotient coefficients, finite X and noetherian O, apply Artin–Rees to the relation image L to control deep multiples.
+- 410–423. Graph candidates pair Lθ+a^(k+1)v with Cθ. Sending basis h to gh minus g and multiplying v by u(g) gives stability.
+- 424–439. If the first entry vanishes, Artin–Rees puts Lθ in a times the image. Kernel containment and aC=0 force Cθ=0. Singletons give all prescribed pairs.
+- 440–469. Option indices encode the main representation and one-dimensional inverse cyclotomic powers.
+- 470–498. Choose a chart over each v dividing ℓ by imported place realization and open embedding results.
+- 499–528. Define coefficient embeddings, crystalline cocycles and the union of zero-extended relations. Colength measures Ribet cocycles modulo their intersection with the obeying submodule.
+- 529–544. Evaluating a pushed relation restricts its argument, yielding an intersection of local inverse images.
+- 545–573. Extend coefficient embeddings algebraically into ℂℓ and realize each as the restriction of a Galois element.
+- 574–594. Local Tate action uses exponent −c. Two complex embeddings agree exactly when gg′⁻¹ belongs to the completion subgroup.
+- 595–606. Use inversion to match left cosets with embedding fibers, so the index counts distinct embeddings.
+- 607–632. Equal embeddings imply equal places by the strict norm test and local Galois isometries.
+- 633–661. Disjoint place ranges bound the sum of natural weights by the global sum without requiring surjectivity.
+
+## New/Congruences/LocalLoss/CrystallineCocycles.lean | 1–649
+
+- 1–61. Input cup bounds and the period rank theorem govern normalized length. matrixLattice packages matrix action on columns.
+- 62–96. For potentially crystalline L choose representatives for coefficient embeddings and local complex embeddings. Add coefficient jump multisets for restriction to ℤℓ.
+- 97–117. Left multiplication permutes coefficient embeddings while right multiplication permutes the local complex embeddings. Double counting matches the two jump sums weighted by index and coefficient degree.
+- 118–127. Count negative members and cancel the positive coefficient degree in the imported rank identity. The lattice rank term remains since these are cocycles.
+- 128–154. Bounding negative counts by cardinality gives cocycle rank at most twice index times lattice rank after scalar restriction and cancellation.
+- 155–169. A cup exponent k makes the defect a quotient of cocycles modulo ℓᵏ. A basis gives normalized length k times cocycle rank.
+- 170–201. Nonvanishing permits valuation comparison. The factorial term guarantees 2b<ℓ(v+1) for loss v.
+- 202–223. A multiple in the short product forces v≥h³. Bound floor logs of H≤4b by 2 log(4b) via log ℓ≥1/2.
+- 224–236. Taking absolute values excludes nearby nonzero multiples at 0 and G+δ by size and at b+δ by the interval hypothesis.
+- 237–265. Record explicit size margins, the gap for negative jumps and the multiplicity cap μ in the low window.
+- 266–288. The chart must read thickness and sign at thick embeddings and everywhere for large primes. Small primes require sparse triples and either good unramified data or uniform sign.
+- 289–327. Group jumps by letter and include zero. For ℓ≤Q widen the low radius to 2G so unread thin far windows fit too.
+- 328–355. Ramification and logarithm bounds put the different bracket below or at h. The remaining log costs at most hG, absorbed by K when 2(b+δ)<h²K.
+- 356–382. For small primes impose opposite signed letter windows and aim for exponent 10⁴K(J+1), J=floor logℓ(h³).
+- 383–400. The next ℓ-power covers h³ and supplies depth with cost 2K. Separate the unramified distance and constant sign alternatives.
+- 401–412. Frobenius iteration raises letters to ℓ-powers. Apply imported sparse cup bound with depth and different costs and enlarge the exponent.
+- 413–438. For ℓ>Q and loss v≥h³ assume unramified chart and strict 2v<(K+1)Q.
+- 439–453. The sizes bound both far centers and W+4η in terms of K and ℓ. Apply arbitrary pattern cup control and absorb its log into Km.
+- 454–467. For v<h³, ℓ≥9G. Interval avoidance gives a gap of radius 6(2(v+1)+η+W) around zero and signed centers.
+- 468–505. State the small loss defect estimate with the extra alternative of few low jumps or a nonpositive low second window.
+- 506–521. Height and separation allow imported vanishing and length estimates at depth 2(v+1).
+- 522–536. With few low jumps and v≥floor(h/5), bound W+1 by K and 2(v+1)+1 by 6v, then normalize using f=index.
+- 537–545. Otherwise the second window is nonpositive low or the negative gap excludes the critical interval. Both give zero.
+- 546–585. The target is index times any y covering 10⁵(rank·floor(2v/Q)·m+μv). Chart, window and jump hypotheses are explicit.
+- 586–604. Set K=floor(2v/Q) and retain the strict division estimate, factorial inequality and short product obstruction.
+- 605–620. Convert both window families to letters. Every exponent 10⁴Kx with x≤m is affordable.
+- 621–637. For ℓ≤Q use sparsity with J+1≤m. Otherwise unramified and ℓ≥7 follow and v≥h³ allows the arbitrary pattern argument.
+- 638–649. Remaining small loss excludes a multiple near b. Since e=1, use f=index in the gap estimate.
+
+## New/Congruences/LocalLoss/CrystallineDefect.lean | 1–669
+
+- 1–55. Target dual defects per place weighted by summand. Far windows start two string bounds below the chosen weight.
+- 56–98. The low window of radius h²+1 includes small jumps and characters. The far window has margin on both ends so u↦−u−1 fits the opposite sign and width 4D.t.
+- 99–112. Multiset induction counts each dual low jump once and bounds the original magnitude by 2h².
+- 113–148. Action on a primitive letter determines action on all roots of its order. In an unramified chart equal letters fix constants and θz=−ℓ, hence give equal complex embeddings.
+- 149–164. Project a Frobenius-fixed root onto its prime-to-ℓ part. The residue Frobenius formula and cancellation give order dividing ℓᶠ−1.
+- 165–204. Apply this to the field generator. Letter powers act on its projected root and both gaps are ≤12 times tower exponent, so the short arc lemma excludes three b-places.
+- 205–231. Obtain a Kummer chart of the correct degree with Frobenius in the completion group. Letters must distinguish all embeddings only at large primes.
+- 232–254. Conductor primes are small. Else inertia fixes E. Enlarge O for a primitive letter, label thick values existentially and choose signs using any thick representative at conductor primes.
+- 255–277. The degree of E bounds ramification. Equal letters determine embeddings off the conductor and the common sign lemma handles thick representatives on it.
+- 278–289. All primes up to seven divide the conductor. The alternative sign function is constant there. Lift a putative thick triple to contradict spacing.
+- 290–317. Congruence one modulo the conductor gives the full local group. Both main weight branches imply 2|u|≥h.
+- 318–341. A level prime contributes at least one to vℓ(M). Imported magnitude inequalities pay twice the tame exponent even after division by D.t.
+- 342–377. Enlarge floor quotients to real ones and replace D.t by x≤D.t in denominators. The combined crystalline cost 3·10⁵ρmv/(kx) fits the budget.
+- 378–402. IsSummandClass restricts allowed jumps to actual summand jumps, specifies main rank and all multiplicities and permits tame level or crystalline conditions.
+- 403–414. Substitute data in the size assumptions using log bounds and i≤m.
+- 415–448. Negative allowed jumps come from the main weights. Negative dual jumps correspond to nonnegative main jumps. Their separation and the dual counting lemma give the few-low criterion.
+- 449–461. Character dual jump −c−1 is in the nonpositive low region.
+- 462–503. State tame control for the reversed inertia condition K(s⁻¹), uniform signed windows and 0<x≤D.t.
+- 504–513. The level prime exceeds both possible weight thresholds. Full local image permits imported tame cup control followed by exponent-to-length comparison.
+- 514–549. For sufficiently large O quantify over adapted classes and one member, charging rank times index times defectBound divided by 1 or D.t.
+- 550–578. Choose lifts of coefficient embeddings and read actual counts. Every allowed jump is main or a character, hence both signed window inclusions apply.
+- 579–590. Dualize the class. In the tame case the complex embedding is constant by the level congruence.
+- 591–605. In the crystalline case filter the dual image to actual nonzero jumps and transport chart readings along chosen lifts.
+- 606–620. Apply the sizes estimate. Main uses few low jumps, characters use the nonpositive alternative. Rank is preserved by duality.
+- 621–669. Repackage the separate class, jump and rank premises for the place theorem, retaining the eventual coefficient ring quantifier.
+
+## New/Congruences/LocalLoss/LocalLattices.lean | 1–273
+
+- 1–46. Transfer the prescribed local conditions from representations to coefficient lattices, using filters and annihilating polynomials on periods.
+- 47–70. A root of order dividing ℓᵃ−1 comes from a Teichmüller lift. The Witt module rank bounds its integral monic minimal polynomial degree by a≤r.
+- 71–90. Multiply the minimal polynomials for degree ≤Nr and use the lcm exponent for a second vanishing polynomial. Restrict the matrix lattice to the decomposition group.
+- 91–116. Compose coordinate inclusion with the given conjugating matrix. This injective semilinear map sends the standard basis to a basis and intertwines the actions.
+- 117–132. Apply admissibility under joint injection to this singleton family for filters above nearOne.
+- 133–149. The same map, equivariant everywhere and respecting coefficients, transfers killing at the Weil pair.
+- 150–170. Outside S and places over ℓM, goodness plus the unit test makes inertia trivial.
+- 171–196. Fix the chart embedding, bottom filter over M and top elsewhere. Killing over M tests every representation in the class. Jump support uses a chosen lift of γ.
+- 197–218. Local jump equality follows via the semilinear basis change for every g inducing the coefficient embedding.
+- 219–246. To show class membership, use potential crystallinity over M and actual crystallinity elsewhere when taking the supremum with nearOne.
+- 247–254. Nonzero multiplicity gives membership for the chosen lift. Specialize universal killing to R and transfer it.
+- 255–273. Combine all multiplicity equalities with local class membership.
+
+## New/Congruences/LocalLoss/TateDualBound.lean | 1–272
+
+- 1–49. Bound failure of local crystalline relations using imported Tate duality and the graph construction.
+- 50–72. ComesFromClass allows any class lattice and equivariant quotient map carrying a crystalline cocycle to the given map. Reduction kernel is coordinatewise ℓᵐ multiples.
+- 73–99. For an integral lift q equivariant modulo ℓᵐ divide the linear discrepancy gq−q uniquely. Evaluation on dual vectors gives a cocycle whose multiple is a coboundary, hence crystalline by saturation.
+- 100–121. For N of such images compare its relative length modulo actual crystalline reductions with the dual defect. Require an open embedding and target lattice in class.
+- 122–137. Choose a functional turning evaluation into perfect ℤℓ duality. Reduction is onto and equivariant with prescribed kernel.
+- 138–150. Imported continuity for reductions and writing action as coboundary plus constant give a discrete module.
+- 151–168. Projectivity lifts t linearly. Its discrepancy supplies the extra cocycle for the pairing tested in cupOrthogonal. Thus the image is a continuous cocycle orthogonal to that subgroup.
+- 169–180. Apply local duality also to actual reductions. Divisibility of the relative indices implies the length comparison.
+- 181–209. Restrict the Artin–Rees graph for a Ribet cocycle. Injective first projection makes it torsion free, giving a lattice.
+- 210–219. Second projection recovers the cocycle. Columns of the first projection embed jointly into the given class lattices, transferring membership.
+- 220–231. The graph element above the scaled identity witnesses that a power times the lifted map is a coboundary. Saturation gives crystallinity.
+- 232–256. State the restriction bound assuming source family and target all lie in the same class.
+- 257–272. Pass to the restriction image N. Actual reductions A lie inside relation solutions B, so the quotient modulo B costs at most that modulo A, controlled by duality.
+
+## Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean | 1–1168
+
+- 1–64. Odd component cocycles use the inverse character and vanish at complex conjugation. The two goals are common annihilation and detection by few evaluations for large ℓ.
+- 65–101. Extract local constancy, twisted addition, vanishing and membership of Frobenius and inertia in decomposition groups.
+- 102–128. Fixing Nm-th roots trivializes both characters on m-torsion. The cocycle kernel is open. If it contained a cyclotomic subgroup, commutators and Sah’s identity would force (χ(γ)−1)z=0 when zγ=0.
+- 129–152. For finite coefficients the discrete action is continuous by open stabilizers. Inertia outside Nℓ fixes N-th roots, so imported unramified finiteness applies.
+- 153–170. Prescribe cyclotomic value a on inertia above ℓ. Congruence handles the ℓ-part of N, inertia rigidity its complement, leaving character value aᵉ.
+- 171–181. Component vanishing off ℓ applies to inertia fixing Nm-th roots.
+- 182–203. Above ℓ commute the inverse of the chosen inertia element past g. The commutator lies in the local splitting set and g acts trivially on m-torsion, giving (aᵉ−1)xg=0.
+- 204–230. Conjugation σ⁻¹φσ multiplies xφ by uᵉψ(u) for φ fixing Nm-th roots. On involutions there 2 kills the value.
+- 231–248. Equal places below two translates of B force a stabilizer element. Splitting makes its cyclotomic action trivial, so the indices agree.
+- 249–272. Conversely transport any place over the rational prime to B and remove its cyclotomic action by the representative to exhaust all places.
+- 273–298. State reciprocity for fixed y with a local unit times m-th power alternative away from q and ℓ. Weighted conjugate orders annihilate 2(aᵉ−1)xφ.
+- 299–322. Descend y to the fixed field and use complete splitting to identify residue sizes and rational orders with integer orders there.
+- 323–346. Test by arbitrary additive characters into ℚ/ℤ. Scaling gives a character killed by m, trivial at complex conjugations and above ℓ and unramified elsewhere.
+- 347–370. Use conjugated Frobenii above q in principal idele reciprocity. Off q the decomposition or unit hypothesis removes each contribution.
+- 371–375. Rewrite each conjugate by the character weight, recovering the desired equation under every additive test.
+- 376–390. For ℓ-torsion κ of the dual character, its additive image in algebraic units is a coboundary over the cyclotomic field by Hilbert 90.
+- 391–420. Each weighted sum killing nonzero c lies in the maximal ideal. Summed coordinate identities equate φ(Nℓ)z to tz there, so their unit difference kills z.
+- 421–449. For mod ℓ reciprocity take a basis of the cyclic O-span of κτ over 𝔽ℓ. Inertia τ at the split prime fixes the relevant roots.
+- 450–466. Record τ’s displacement j on an ℓ-th root of q. Extend basis coordinates into algebraic units, then solve the corresponding Hilbert 90 equations.
+- 467–479. Apply Artin reciprocity to each ℓrᵢ. Torsion ensures invariance. Off T and ℓ the dual vanishing ensures inertia fixes rᵢ.
+- 480–499. Compare the conjugate rᵢ with the prime root scaled by its integer order mᵢᵤ. Their difference in additive notation has unit ℓ-multiple. Principal-unit rigidity identifies mᵢᵤj with the scaled coordinate.
+- 500–510. The extra factor u upgrades uᵉψ(u) to the dual character and cancels conjugation. The nonzero Frobenius test and unit totient imply κτ=0.
+- 511–548. A group cannot be covered by two proper subgroups. Apply Chebotarev to the resulting nonempty open difference to find a split Frobenius outside both. Realize places by ℓ-adic embeddings.
+- 549–573. Define triviality on every decomposition group above a prime. Split the floor sum via disjoint injections of units and ℓ-multiples.
+- 574–589. Cancel ℓ in the floor at multiples and extract ℓᵉψ(ℓ). Remaining nonunits have vanishing ψ.
+- 590–617. For the floor difference sum infer character parity from complex conjugation and handle the trivial precision-zero quotient separately.
+- 618–635. Negation reindexes units with opposite character weight modulo ℓⁿ⁺¹. The difference sum is twice the unit contribution U.
+- 636–648. Apply the Stickelberger hypothesis with the same w at consecutive precisions. Positive e promotes the lower precision error and produces Euler factor 1−ℓᵉψ(ℓ).
+- 649–668. Nilpotence makes that factor a unit. Its inverse times w witnesses divisibility of (a^(e+1)−1)X by the difference sum.
+- 669–696. If 4X²z survives, oddness and Sah give visibility of 2X²z on the cyclotomic subgroup. Find a detecting split Frobenius and choose a with the two power differences jointly dividing X.
+- 697–713. The imported Jacobi family at that level supplies a fixed element which is a unit away from the selected prime.
+- 714–723. Apply Artin reciprocity with cyclotomic representatives. Jacobi orders are the floor differences.
+- 724–740. Multiply the law by the two divisibility witnesses to force 2X²zσ=0 in the quotient, contradicting detection without dividing by two.
+- 741–756. Naturals prime to ℓ are units. For ℓ>N both factors of φ(Nℓ) qualify.
+- 757–787. Use CRT to arrange 1 modulo N and a primitive root modulo ℓ. The strict exponent range gives both required units for ℓ>N+e+3.
+- 788–809. At split r inertia fixes the N-th roots and lies away from ℓ. Seek one Frobenius detecting decomposition triviality for ℓ-torsion.
+- 810–834. Conjugate to each place above r. The open kernel contains inertia and the transported Frobenius since the original acts trivially on ℓ-torsion. It contains decomposition.
+- 835–862. Failure of detection by m points gives a nonzero cocycle vanishing on the selected Frobenii for ≤m primes. Its last nonzero ℓ-power multiple is trivial above all of them.
+- 863–884. To remove r from the allowed ramification of an ℓ-torsion dual cocycle, take a component witness trivial above T but nontrivial above r.
+- 885–901. A detecting Frobenius at r remains visible after unit scaling. Triviality above T supplies the away condition, so reciprocity removes r. Elsewhere use the existing vanishing.
+- 902–927. Divisibility of nonzero X by one extra ℓ-power would force ℓ to divide its coprime part and be a unit. Record finiteness for both cocycle spaces.
+- 928–941. Oddness with two invertible gives visibility on every cyclotomic subgroup for each nonzero component cocycle.
+- 942–974. Choose simultaneous detecting Frobenii for each eligible pair of cocycles. Finiteness makes the set Q of their primes finite.
+- 975–1010. Define tightness as removability of the entire split exceptional set for dual cocycles killed by ℓ. Record inertia vanishing without exceptional primes.
+- 1011–1027. The removal lemma followed by old tightness proves tightness after insertion when a separating component witness exists.
+- 1028–1056. Descend in i for sets S⊆Q of size ≤i with {p}∪S tight. At i=m the coefficient modulus kills κS.
+- 1057–1071. To apply tightness at i it suffices to kill y=ℓ^(i+1)κS. Induction makes y unramified off ℓ, and nonzero y would be visible by its normalization at γ.
+- 1072–1084. Blindness supplies a nonzero ℓ-torsion witness trivial above {p}∪S. Simultaneous detection finds a new r, preserving tightness after insertion.
+- 1085–1093. Induction for the enlarged set kills its scaled inertia value, equal by the Kolyvagin identity to the nonzero Frobenius value of y.
+- 1094–1120. Set m=vℓ(X)+1 with X nonzero and assume no such detecting tuple exists. Large ℓ gives the units and precision divisibility for descent.
+- 1121–1141. Choose γ on inertia with unit character difference, then finite Q and a detecting auxiliary p splitting also modulo the product of Q. The singleton p is tight.
+- 1142–1152. Use the imported Gauss sum system. Descent to i=0 gives κ∅ unramified off ℓ and thus zero on inertia at p.
+- 1153–1168. Its value formula kills the floor difference sum modulo ℓᵐ. Divisibility and the other unit force ℓᵐ∣X, making ℓ a unit contrary to the surviving ℓ-torsion witness.
+
+## Lib/Cyclotomic/OddSha.lean | 1–681
+
+- 1–49. The target is a finite level cocycle model shaOdd. No identification with a cohomological Ш is claimed. Positive twists use imported explicit Stickelberger integers and the preceding component bounds.
+- 50–89. Detection separates small and large primes. Compare places over ℓ with primes over the principal ideal to bound their number by field degree.
+- 90–114. Cyclotomic degree ≤M and the discriminant estimate bound class number. The idele power index costs at most 2^(3M²), giving combined exponent M³+5M²+M.
+- 115–142. Each nontrivial detector order costs a factor ≥2. With M=Nℓ²≤y⁵ and M>2 the order count plus φ(M) is ≤M⁴≤y²⁰.
+- 143–160. On M-torsion the inverse Tate action is trivial when the cyclotomic value matches one fixing M-th roots.
+- 161–171. A place away from ℓ supplies a place of E below the same closure valuation, still away from ℓ.
+- 172–206. Construct uniform detectors using K=ℚ(μ_M), totally complex since M>2. Its absolute group acts over E by cyclotomic containment.
+- 207–219. Combine the imported homomorphism detectors with representatives for the cyclotomic image, harmlessly indexing all units. Bound the image cardinality.
+- 220–233. Induct on a killing ℓ-power. Multiplication by M saves a power so the vanishing tests force Mz=0. The cocycle then adds on left multiplication by G_K.
+- 234–245. Restriction to G_K is a locally constant unramified-away homomorphism killed by M. The selected homomorphism tests force zero.
+- 246–255. Factor any g into an element of the kernel and its chosen coset representative. Both values vanish.
+- 256–291. Given a generator modulo the cyclotomic kernel and vanishing there, keep only kernel factors of the detectors. The closed zero subgroup contains the closure of generator powers.
+- 292–320. For e=0 the target becomes everywhere unramified homomorphisms. Seek length ≤coefficient valuation of the class number.
+- 321–343. The local condition kills inertia above ℓ, unramifiedness elsewhere. Class field tests with orders whose product divides the class number give the length.
+- 344–367. When all component terms are conjugation invariant, compare their sum at g and cgc. Oddness gives annihilation by 4φ(N), avoiding division.
+- 368–401. Lift conjugates of the local conditions. Away from ℓ transport inertia and its place. Above ℓ decomposition and trivial cyclotomic character persist for e≠0.
+- 402–425. With enough roots of unity construct components using fixed lifts and character weights. Vanishing of odd components will suffice up to 4φ(N).
+- 426–446. Choose a normalized section σ of the cyclotomic action and lift conjugated commutators into G_E since they fix N-th roots.
+- 447–459. The twist acts trivially on these commutators, so x adds there. Closed embedding transfers continuity to the lifted maps.
+- 460–475. The weighted term depends only on its representative modulo the cyclotomic subgroup. Right multiplication permutes cosets, giving the required inverse-character cocycle rule.
+- 476–485. The commutator at complex conjugation is trivial. At other required elements the difference of two lifted conjugate values vanishes.
+- 486–505. Even components are invariant and odd ones vanish by premise. Character orthogonality leaves only the identity coset, yielding the difference formula and annihilation.
+- 506–526. Bound each 16φ(N)Xₑ² by 2^(4y⁶). At most y factors and the y²⁰ power give 2^(4y²⁷).
+- 527–548. Scaling commutes with the component sum. Apply 4X² to kill odd components and 4φ(N) to kill what remains.
+- 549–565. Evaluation embeds the module into copies of torsion killed by m. At most k tests bound length by the valuation of mᵏ.
+- 566–582. For ℓ≤y² the general unramified detectors work by forgetting the extra odd conditions.
+- 583–609. For ℓ>y² use vℓ(X)+1 evaluations per odd component from Kolyvagin descent.
+- 610–621. Lift evaluations through the commutator maps. Count unit labels, characters and detector indices using vℓ(X)≤y⁶, giving ≤y²⁰ tests.
+- 622–632. Their vanishing kills all odd components. The remaining annihilator 4φ(N) is coprime to ℓⁿ, giving zero.
+- 633–658. Seek a single nonzero integer for all primes, precisions and e<t. Choose explicit Stickelberger bounds for positive e.
+- 659–681. Raise the product of positive twist annihilators to y²⁰ and multiply by the class number. Each required bound divides this integer, using the prime split at y².
+
+## New/Congruences/FirstOrder/TateTwistCocycles.lean | 1–299
+
+- 1–56. The triangle asks for agreement at successive tame pairs up to ℓʰ plus a length budget for passing to local vanishing and then removing common torsion.
+- 57–77. For e≠0 the local splitting set is independent of e. Conjugation preserves the twist, so adding the conjugated cocycle gives an invariant locally constant cocycle.
+- 78–90. Conjugated inertia stays outside the conjugation-stable exceptions. Decomposition and cyclotomic kernel transport to the conjugate place above ℓ.
+- 91–114. Values on inverse conjugates equal negatives because τ acts trivially and φ acts trivially modulo ℓᵛ. This sign turns agreement into even-part vanishing.
+- 115–142. Conjugate a local splitting element to the chosen place. The Tate action is trivial and at e=0 the extra inertia condition holds.
+- 143–154. Imported crystalline vanishing makes evaluation there a single-supported relation. Obedience kills the conjugated value and the cocycle identity returns zero on the original element.
+- 155–180. For nonzero e assume local vanishing, no ramification outside ℓ, controlled g₀ and matching-type φ tests. Aim to bound length modulo ℓʰ-torsion by shaOdd length.
+- 181–192. Map z to z∘conjGal−z, an odd cocycle with the required conditions by subtracting twice z from its even sum.
+- 193–203. Kernel elements are invariant. The prime triangle reads twice their even sums at test points, so 4z vanishes there.
+- 204–215. Writing d=cyclotomicInv(g₀)ᵉ−1, the extra g₀ condition makes 4dz vanish on all detectors. Since 4d² divides ℓʰ the kernel lies in the required torsion.
+- 216–246. Target triangle cost for any twist index with budget the sum of crystalline relative length and odd length, under the Selmer and g₀ hypotheses.
+- 247–269. Choose the local splitting set. Prior agreement becomes vanishing for the even sum, so the imported prime triangle yields current agreement up to ℓʰ.
+- 270–283. The first cost follows from crystalline relations implying local vanishing. Killing both tame copies gives unramifiedness away from ℓ.
+- 284–299. When e=0 there is no sign condition and S lies in shaOdd. Otherwise paired φ values kill the even sums, so use the odd map and kernel estimate.
+
+## New/Congruences/FirstOrder/RibetMatrices.lean | 1–1017
+
+- 1–50. Ribet rows live over Λ[G] for Λ=O[Xⱼ]. Imported Fitting and cocycle criteria will supply determinant bounds on two sorts of blocks.
+- 51–81. Extend matrix representations linearly over Λ. Singles act by scalar multiples, and polynomial evaluation commutes with the resulting algebra map.
+- 82–113. Extend characters similarly. Embed coefficient rows as scalar multiples of the identity. Define the main action with variables set to zero.
+- 114–133. Specialization recovers the group matrix, kills variable multiples and sends coordinate entries to scalar matrices.
+- 134–153. Read a row as ∑rᵢ(genᵢ−1) with coefficients on the left. Character row evaluation discards the initial coordinates.
+- 154–168. traceLeftIdeal is spanned by elements whose traces against every g lie in the given trace submodule.
+- 169–186. The augmentation kernel I enters tieIdeal via pI and Iρ₀. Include the common representation kernel and ties τ−1−Xⱼεⱼ(φ)(φ−1) for both copies.
+- 187–213. Record inclusions separately. Multiplication by ρ₀ is on the right and requires the left coefficient to be in I.
+- 214–238. tiedRows pulls back tieIdeal along rowValue. For n=c₁(γ−1), the normalizer n+(1−n)(a−1) has a corresponding coordinate row.
+- 239–257. Trace respects constant extension. Generators list δ, s₀ and s. Coordinates expand all families u(g)−1 simultaneously.
+- 258–284. Evaluate coordinate row values as matrix combinations. Under the coordinate premise this gives the action of g−1.
+- 285–297. All row values augment to zero. A common kernel value suffices for tied membership.
+- 298–322. The identity gh−1=(g−1)+g(h−1) makes the cocycle row tied. Generator coordinates differ from unit rows by tied rows.
+- 323–343. Linear relations transport by composition of combinations. Every p-multiple row is tied through pI.
+- 344–378. Split the coordinate tie into the defining tie and common kernel errors, preserving the order of multiplication by εⱼ(φ).
+- 379–409. The normalizer row realizes ρ₀ under all actions. Its left multiples by g−1 are tied since the difference lies in the common kernel.
+- 410–425. A singleton row at δ with entry o(δ) is tied if o(X)(X−1) kills every corresponding matrix.
+- 426–455. Scaled identity and the two terms of a tie have the needed traces under IsTraceIdeal, by constant extension and polynomial action.
+- 456–469. Expand the difference against g, send the variable through the coefficient extension and use the stipulated trace relation.
+- 470–489. Common kernels, pI and ties enter traceLeftIdeal. Iρ₀ stays as a separate summand.
+- 490–517. If γ acts as scalar y and c₁(y−1)=1 then (γ−1) times the normalizer row specializes on the main block to the γ coordinate row.
+- 518–530. Any coboundary vanishing at γ is zero by the unit difference, explaining the normalized representative.
+- 531–547. The main block determinant requires full matrix span and a bound for divisible-quotient Ribet cocycles vanishing at τ and γ.
+- 548–560. At zero the ties realize τ rows. Combine with γ, generator, cocycle and linear relation rows to apply imported block existence.
+- 561–585. On a character trivial at γ drop δ coordinates, then apply A. Forms annihilating the resulting relations modulo p must give character cocycles.
+- 586–610. Matching evaluations on retained columns puts the image in K. The four row tests yield twisted addition, δ vanishing, linear relations and annihilation of the normalized combination.
+- 611–638. Character image membership is equivalent to row value membership modulo tieIdeal, kernel-entry rows and δ-only rows.
+- 639–658. Split a tied lift into δ part, character kernel errors and the scalar lift of the given row.
+- 659–673. Conversely subtract the two error rows to get the prescribed tied lift without changing character values off δ.
+- 674–704. If ε(ξφ)=1+pc, adding the tied correction pXc z(φ) removes the excess to give an exact character tie after A.
+- 705–742. For one character seek Γ times its assigned variables in the Fitting ideal after eliminating s₀ and adjoining the colon of the earlier variables. Charge bₑ+(type count+|s|)v(C).
+- 743–757. Define the subtraction map using the supplied ν rows. The enlarged image gives character cocycles and absorbs p multiples.
+- 758–775. Unit rows on s and corrected ties permit the imported triangle Fitting bound. Monotone types ensure any earlier unequal type contributes a variable in the colon.
+- 776–802. Restore δ rows by block triangularity. Characters trivial at δ give determinant multiplier ∏oᵥ(1).
+- 803–846. CharacterRows records separate weighted determinant expansions, colon corrections and a tied matrix for each joint choice with common multiplier ∏oᵥ(1)C^|s|.
+- 847–878. Restrict to s₀ coordinates on each character. Detection by s of the induced forms supplies unit rows via the imported criterion.
+- 879–883. Common unit row existence synchronizes these s₀ entries across all characters.
+- 884–912. Expand Fitting membership into weighted determinants and lift each row. Subtract unit rows to clear s₀ while keeping the desired eliminated s entries.
+- 913–949. Assemble under simultaneous separation by qₑ, character triangle costs, detection, polynomial killing at δ and the congruences for ε.
+- 950–971. Fix common unit rows. Apply the one-character bound and split into genuine Fitting element plus colon error.
+- 972–989. Lift determinant expansions and combine one matrix per character using separating elements. Forgetting δ first costs C^|s| in each determinant.
+- 990–1017. Lift back to tied rows and restore δ by singleton rows. The block formula supplies the full multiplier and all CharacterRows fields.
+
+## New/Congruences/FirstOrder/RibetMethod.lean | 1–563
+
+- 1–42. The representation may have nontrivial kernel. Flatten block matrices as an algebra equivalence preserving scalar diagonals.
+- 43–63. To put block characteristic coefficients in the base image use imported Amitsur span closure and reduce to one nonzero block row.
+- 64–83. Factor that row as column times row. Reversing gives a single diagonal block. Rectangular characteristic polynomial comparison shifts coefficients by powers of X.
+- 84–108. For a polynomial matrix seek an adjugate identity after applying ρ coefficientwise. Extend ρ to polynomials using the matrix polynomial equivalence.
+- 109–121. Constants span over R[X]. Apply the imported span lemma to obtain the characteristic coefficients over R[X].
+- 122–136. Block closure and imported Cayley–Hamilton give determinant P and B′ with represented product P times identity. Identify the scalar diagonal.
+- 137–148. Constant coefficient evaluation commutes with determinant. Reading each block gives the coefficientwise identity.
+- 149–174. In the quotient coefficients act by left multiplication and X by right multiplication by πρ₀. Associativity ensures commuting actions even for noncentral ρ₀.
+- 175–192. Coefficient equality after π suffices for equal actions. Induct on scalar polynomials to identify their action on πr with π(rP(ρ₀)).
+- 193–206. The row relation kills the vector under B−XB₁. Substitute the adjugate diagonal and interchange finite sums, giving π(yᵢP(ρ₀))=0.
+- 207–226. Ribet polynomial sought over R, constant term the represented block determinant and right evaluation annihilating the generated left ideal modulo a two-sided ideal containing ker ρ.
+- 227–242. Express each row relation using left combinations of y, yielding B₁. Apply polynomial adjugate existence to B−XB₁.
+- 243–260. Equality through ρ descends modulo the ideal by kernel containment. Kill each generator by right evaluation and extend to the entire left span.
+- 261–273. Recover the constant term by setting X=0 and traces by characteristic coefficients. A scalar witness z₀ in the span makes δ times the test trace the trace of ρ₁z₀P(ρ₀) in the ideal.
+- 274–299. Assemble a family over S[G] using the product of its matrix actions over L and compatibility of constants.
+- 300–318. Group algebra induction recovers the original action pointwise. The group basis and evaluation of characteristic coefficients give the span criterion.
+- 319–336. Simultaneous reindexing of rows and columns separates the main matrix and one diagonal block per character, factoring the determinant.
+- 337–358. The lifted family and adjugate existence put every represented determinant function in S.
+- 359–374. Test traces against all elements to form a two-sided ideal. Left closure uses cyclicity.
+- 375–403. A left span of elements tested against group elements suffices. Induct on the span and multiplier, rotating traces and using S-module closure.
+- 404–418. At a point where ρ₁ρ₀ acts by zero, divide P by X to reduce the test trace to its constant coefficient times the trace of ρ₁.
+- 419–437. The adjugate of a lifted element yields a left multiple acting as the scalar determinant family.
+- 438–448. Ring maps carry left combinations into the corresponding mapped span.
+- 449–468. A test supported only on character zero multiplies a normalizer vanishing there to zero on every block.
+- 469–500. State the simultaneous element for tied matrices. One f in S multiplies every span determinant into the trace submodule and has prescribed block values at designated points.
+- 501–522. Lift to S[G], use the two-sided trace ideal and transport each row by trace cyclicity and the mapped span property.
+- 523–536. The representation kernel satisfies the trace tests. Apply the Ribet polynomial and take f to be the trace of ρ₁P(ρ₀).
+- 537–544. Each determinant obtains a scalar witness in the left span. The resulting ideal trace lies in the prescribed submodule by testing against one.
+- 545–563. On designated points only the constant coefficient remains. Evaluate it as the block determinant and the test trace as μ₀, then factor.
+
+## New/Congruences/FirstOrder/RibetLemma.lean | 1–685
+
+- 1–42. First order gluing over a DVR works for abstract groups. Variables record paired tame relations. The goal is one element for every combination determinant.
+- 43–82. Extend the reindexed block decomposition to the polynomial group algebra by entrywise expansion.
+- 83–98. Simultaneous coordinates turn each combination determinant into the determinant of its scalar row value.
+- 99–130. Ribet’s row criterion needs a factor from the particular left span of generator differences. Every group element acts as one plus such a row value.
+- 131–140. Decompose using tieIdeal_le and replace the augmentation factor by a span member using the imported comparison, absorbing the error into traceLeftIdeal.
+- 141–165. Since S contains the variables it receives the polynomial ring as constant families. Group characteristic coefficients extend as constants.
+- 166–184. The family determinant result applied to row values puts every combination determinant in S.
+- 185–199. The trivial character supplies a zero column at each designated point, forcing these determinants to vanish there.
+- 200–240. Given k separating blocks from characters and q₀ isolating character zero, seek a weighted sum of Ribet elements serving every ω.
+- 241–260. The normalizer vanishes at character zero and kq₀ has the required test action. Each row of (1−k)B₀+kMᵢ remains tied.
+- 261–270. Apply the tied matrix result for each i, with polynomial coefficient lift and the generator left span.
+- 271–281. Sum the elements with lifted weights. The combination row lies in that span and trace submodule closure preserves the conclusion.
+- 282–291. Evaluate the mixed matrices separately. On designated points the main block reads B₀ and characters read Mᵢ.
+- 292–315. For each block normalize yₓ−γₓ by the unit yₓ−1, killing that block and giving one on characters. Combine over finitely many blocks.
+- 316–340. Noetherian finite generation extracts s₀ spanning all matrix difference families. Adding δ and s leaves enough generators for simultaneous coordinates.
+- 341–370. Sum over joint character matrix choices by distributing products of sums. Each determinant contributes the same c₀, giving c₀ᵗ times the product of determinant sums.
+- 371–391. Taking constant coefficients and valuations adds bₑ and (|J|+t|s|)v(C), since type fibers partition J.
+- 392–426. An injective linear coefficient map preserves and reflects both cocycle and linear relation equations.
+- 427–454. The finite matrix coordinates give relations forcing each divisible-quotient cocycle value to be a combination of finitely many generator values.
+- 455–462. Product of their coordinate denominators is nonzero and kills this entire cocycle.
+- 463–484. To pass a uniform bound b to K/O use a=p^(b+1), with p a nonzero nonunit. Divide reduced coefficients by a to reach a-torsion.
+- 485–499. Lift a-torsion coordinatewise. Injectivity reflects vanishing and relations, bounding the torsion length by the finite precision estimate.
+- 500–520. Every member is torsion. A proper a-torsion submodule would have length at least v(a)≥b+1 by the DVR lemma, contradicting the bound.
+- 521–550. Summarize the seven hypotheses and coefficient budget. The first order assertion concerns only monomials dividing the full squarefree product.
+- 551–578. The distinguished block must span all matrices. Require scalar separators for each block, trace conditions, character differences dividing C as a product and old tame killing.
+- 579–595. Every character cocycle submodule needs triangle cost and detection. One coefficient c is sought with a uniform valuation estimate.
+- 596–612. Build the character projector and C-scaled individual character selectors. Choose finite generators and normalize at the distinguished scalar.
+- 613–621. Obtain B₀ using the divisible length bound and CharacterRows using both character hypotheses.
+- 622–636. Apply gluing with q₀ and products of determinant weights, separating the main determinant D and c₀=∏oᵥ(1)C^|s|.
+- 637–650. Factor the joint sum to read f on designated points as D times C c₀ᵗ times all character determinant sums.
+- 651–661. Imported colon control removes corrections at divisor monomials. Only the full target can survive and its coefficient is the mapped constant term of the multiplier product with D C c₀ᵗ.
+- 662–685. D contributes b₀. Summing both C^|s| costs and the selector gives b₀+∑bₑ+t∑v(oᵥ(1))+(2t|s|+|J|+1)v(C).
+
+## New/Congruences/FirstOrder/TraceRelations.lean | 1–982
+
+- 1–56. Combine trace and lattice comparisons with estimates from local classes. The normalized valuation on O counts length in units of the length of O/ℓ.
+- 57–94. Choose oddClassBound from the odd-class result. It is nonzero, at most 2^(4(N+t+3)^27)h_E, and controls all e<t and precisions eventually by adjoining roots.
+- 95–122. Local cost is 4f times defectBound. Writing v for vℓ(chosenGroupOrder) and H for halfGap, denominatorError is the finite natural t vℓ(oddClassBound)+(8ft+2+(4t+1)H^22+H)v.
+- 123–155. Add local cost, (1+2t)twistError, denominatorError and v to form clearingBound. A positive rank absorbs the three terms independent of rank when Selmer and ramification obey the twist allowance.
+- 156–183. For sep=Hh with h≤v use nDetect≤2(k+nTest) and (k+nTest)sep≤H^22 h to absorb (2t′ nDetect+k+1)sep.
+- 184–197. A tame cost ≤2ram+8fv per character leaves 2t′ram plus denominatorError after collecting odd, separation and 2v costs.
+- 198–208. A singleton linear relation forces vanishing on the common kernel.
+- 209–242. Injective projection of the Artin–Rees graph makes z depend only on the action modulo a deep power. Continuity into finite quotients yields local constancy. Kernel killing and local relations give Selmer membership.
+- 243–271. Double traces by using a conjugated inverse on the false copy. Conjugate self-duality and trace cyclicity turn this into the required trace. Keep the original on true.
+- 272–299. For inverse cyclotomic χ, χτ′=1 and χφ′ raised to i equals 1+ℓ^νdᵢ. Expand G=(X−1)H and collect the errors indexed by (t−1)i.
+- 300–322. The variables belong to S and scaled traces lie in the specified submodule. The new relation is χ(g)^(t−1) times the old expression at g′ corrected by −Xⱼerr.
+- 323–354. Restrict scalars to O and compare the common image of H′ to transfer both doubled conditions.
+- 355–365. The lattice map preserves traces, polynomial actions and characteristic polynomials.
+- 366–395. Reindex the Sigma of optional summands into the main r slots and t character slots, obtaining diagonal inverse powers.
+- 396–417. The lattice sought must realize the twisted traces and twisted O-span, given trace nondegeneracy.
+- 418–432. Test yMy=0 on matrix units indexed b,a to get y_ab²=0 on the main block. Test the identity on the character factors.
+- 433–456. Read trace equality as a sum and apply conjugacy using nondegeneracy and semiprimeness. Compatibility with inclusions gives integral lattices.
+- 457–486. Pick the specified block where designated and the other supplied lattice elsewhere.
+- 487–519. Twists agree on the stated kernel and remain unramified away from ℓ, M, Q and its conjugate by the U1 and main hypotheses.
+- 520–541. The finite precision estimate targets normalized Ribet cocycles vanishing at γ and both tame copies modulo their intersection with the crystalline relations.
+- 542–557. Pass to Selmer via the graph, then drop new places using vanishing on both tame generators. Charge crystalline colength plus Selmer length.
+- 558–592. Character modules need a triangle estimate with colength plus shaOdd and detection by s together with both tame copies.
+- 593–612. The old tame set covers level and Q up to conjugation. Away from the allowed ramification γ lies in inertia, giving the required zero at g₀.
+- 613–624. Remove old places via δ. Apply the Tate twist triangle, then detect by killing τ before using s.
+- 625–661. A place above both ℓ and M forces the residue prime to equal the level prime. Use the inertia spectrum and roots bound with degree (r+t)r.
+- 662–684. Bound crystalline colength by the sum of dual defects using relative lengths of intersections and TateDualBound for open embeddings.
+- 685–709. Identify the main summand jumps locally with the original ones. The Tate action gives a single jump e on each character.
+- 710–733. Disjoint embedding ranges bound the sum of local degrees by 2f.
+- 734–755. The main rank r′ and t′≤t character contributions weighted by 1/t cost at most 2r′ defectBound before multiplying by the degree sum.
+- 756–792. Obtain eventual common classes at every v for the typed lattices and designated summands with the required local equalities.
+- 793–809. Intersect eventual conditions over finitely many places and split the reindexed columns equivariantly.
+- 810–826. Choose the bottom subgroup above M and top elsewhere. Use the period polynomial condition at M and chosen support lifts for J′, invoking LocalLattices for all lattices.
+- 827–840. Embed each summand into its designated lattice. Joint injectivity of projections accounts for every allowed jump.
+- 841–857. Apply the local result with the tame and crystalline alternatives, rank bounds and jump checks, then sum.
+- 858–890. For M away from ℓ the roots have order dividing chosenGroupOrder. Finite type is used to deduce the actual power relation despite possible repeated roots.
+- 891–919. Seek old tame relations with total cost at most 2ram+8fv.
+- 920–939. Take Q together with places above M away from ℓ, pairing generators with inverse conjugates.
+- 940–951. Use ψ′(δ)−X on Q and a geometric sum above M. Check coverage of all required places.
+- 952–968. Pull the quadratic condition at Q and the power relation at M back through injective lattice maps.
+- 969–982. Both copies have the same valuation at 1. Combine the ramification allowance and at most 4f level places.
+
+## New/Congruences/FirstOrder/RibetElement.lean | 1–420
+
+- 1–69. Assemble the conjugate self-dual case with tame triangles and a Selmer estimate at one lift. The leading monomial uses all variables once.
+- 70–86. A polynomial has finite coefficient range, hence descends eventually. Simultaneous descent for a finite family preserves value 1 at 1 by injectivity.
+- 87–103. Frobenius on both copies is 1 modulo ℓ^ν on each character. Polynomial differences preserve this congruence. Normalized valuation of ℓ^m is m.
+- 104–128. State the passage from integral costs to the normalized estimate for d including the extra 2v on the left.
+- 129–144. Bound each normalized odd cost by vℓ(oddClassBound), distribute normLength through sums and use the numerical denominator estimate.
+- 145–176. For each designated x request Good together with its twisted model and seek compatible lattices in the entire family.
+- 177–187. Simultaneous eventual choices suffice. Twisting multiplies by units, preserving full span. Use trace nondegeneracy to realize the block lattices.
+- 188–198. The coefficient function −1 at g alone realizes det(1−u(g)) as a combination determinant via the lattice map.
+- 199–238. For the divisible cocycle estimate require a common local class, joint defect bound, controlled ramification, continuity and finite normalized Selmer estimate.
+- 239–249. Take the main loss to be the sum of its local dual defects. Bound the character colengths at ν by the remaining terms after splitting off none.
+- 250–255. At every M pay that same main loss plus the divisible Selmer length by the finite precision inequality and comparison.
+- 256–267. Finiteness after normalization ensures a natural b₀. The prime is a nonzero nonunit, so RibetLemma passes this uniform b₀ to the divisible quotient.
+- 268–295. State ribet_columns for a lift setting and auxiliary twist, targeting one element common to all determinants with bounded full coefficient.
+- 296–324. Require a triangle with h≤v, representations of type with quadratic inertia, traces on lifts, twisted lattices, tie ideal and a finite Selmer allowance at π.
+- 325–340. Identify coordinates by cardinality. Select the Selmer model specifically at π, taking the given lattice existence at other points.
+- 341–352. Choose one O meeting local, odd, polynomial and lattice conditions. Transfer continuity and inertia vanishing.
+- 353–363. Triviality of the twist on decomposition groups over ℓ identifies T π there with the original lattice. Deduce common classes, loss and b₀.
+- 364–375. Obtain old tame relations and detection points. Adding g₀ and doubled tame generators costs at most 2(|K|+|s|+1) points.
+- 376–387. Map the character separation divisibility into O, reindex the block and check triviality at γ and old inertia.
+- 388–402. Transport the trace ideal to doubled families and verify H′ congruences. Character cost is crystalline colength plus shaOdd and includes detection.
+- 403–420. Apply the common Ribet element lemma, replace b₀ by its sum and normalize using t′≤t. Specialize the combination determinants to singleton weights to return to the original representations.
+
+## New/Congruences/FirstOrder/DenominatorBound.lean | 1–1333
+
+- 1–58. The target is a determinant lower bound for an endomorphism clearing projected integral forms orthogonal to false lifts. The hypotheses concern a spanning set of lifts and an auxiliary twist.
+- 59–81. For ℓ>halfGap² lift a generator of the residue units by rational inertia. It fixes E by the prime-to-ℓ conductor bound.
+- 82–92. Its residue order ℓ−1 exceeds every exponent 0<a<t, giving units u^a−1.
+- 93–119. At any ℓ choose a level place away from it. Frobenius gives u equal to its norm and u^a−1 divides N=chosenGroupOrder, hence divides ℓ^v with v=vℓ(N).
+- 120–143. Use a topological generator modulo the cyclotomic kernel with the 4-divisibility condition. Generator divisibility transfers the two witnesses with h=0 for large ℓ and h=v otherwise.
+- 144–159. Weak lifts require eigenvalue 1 for every normalized Galois matrix. IsNonzeroIn records membership and nonvanishing after passage to smooth forms.
+- 160–183. A lift with twisted lattice requires trace splitting and the Selmer bound only at the distinguished system. The operator budget is sel+2t′ram+r′local+denominatorError.
+- 184–204. Level places are bad and excluded from both halves of the auxiliary modulus, so the inverse avatar kills their inertia.
+- 205–243. Seek Frobenii off level and bad places realizing the Hecke root chain for congruent weak lifts, with twisted main characteristic value at 1 of norm at least 1.
+- 244–264. Scalar inertia killed by both characters shifts the twisted eigenvalues by a power of y^(ℓ^ν). Residual separation and continuity give an entire neighborhood meeting the norm bound.
+- 265–278. Pull this neighborhood into the Frobenius filter and intersect with off-level and avoidance conditions. Apply the chain lemma simultaneously to finitely many systems.
+- 279–328. The Taylor–Wiles places must work at every positive precision with a fixed index order and exponents. At each place one normalized polynomial must serve every congruent weak lift.
+- 329–350. Define Near by coefficient congruences and weak lifting, and W by the Frobenius conditions just proved.
+- 351–362. Use conductor gap, rank and f≥4 for the prime triangle theorem. Obtain J and exponents before choosing ν, with places in W at that precision.
+- 363–373. Trace identities for all powers factor the characteristic polynomial at x₀ into twisted and chain factors. W supplies both exclusions.
+- 374–388. Use the twisted factor for S on Near and multiply the resulting e over this finite set. Divisibility persists and the product evaluates to 1 at 1.
+- 389–398. A preserved lattice for the compact group proves characteristic coefficient integrality.
+- 399–423. For each nonweak system choose a witness g and a nonzero integral value det(1−u(g)) by evaluating the characteristic polynomial at 1.
+- 424–446. The product over such systems of their witness value minus each tested determinant vanishes on all of them by the matching factor.
+- 447–463. Any nonzero integral element divides some positive power of ℓ by finite valuation. The normalizing avatar kills tame generators off ℓ.
+- 464–506. Formulate the common multiplier for an indexed family of systems with type and quadratic inertia conditions, using the preimage of the lift systems and the tied trace module.
+- 507–518. Choose the main summands and apply ribet_columns. Subadditivity bounds the valuation of N²d by the budget because 2v was already reserved.
+- 519–566. The desired diagonal map at x₀ acts on a lift-supported form agreeing with a base form on weak lifts. With the latter integral after scaling by N, seek integrality after applying N² times this map.
+- 567–583. Obtain integral characteristic polynomials at all allowed levels. The finite product of determinant differences kills every nonweak base system.
+- 584–597. Fix h, generator, row and J first. Then choose ℓ^(ν+1) divisible by 2 n! ((∏value) N²)^(|J|+1), nonzero by the witness choices. Only then choose the places.
+- 598–619. Realize normalization as a continuous integral twist trivial at the tame generators. Lift x₀ to the new level. Nonvanishing of the product forces a base system to be weak, allowing the chain for congruent systems.
+- 620–640. Supply the common multiplier for every permitted trace module and use the imported diagonal-operator lemma. The vanishing product converts its agreement test to the one assumed.
+- 641–666. Choose one split off-level place outside the excluded set and obtain the Hecke polynomial for every relevant nonzero base eigenform.
+- 667–681. Weak lifting gives the final chain root. Its nonvanishing converts the root equation to vanishing of the reversed polynomial at liftHeckeRoot and hence of the operator.
+- 682–705. State the abstract projection step for a stable Z, type range in the image of E and a kernel condition outside M.
+- 706–718. Inside U=type range ∩ Z⊥ take K cut out by one Hecke operator kernel. Commutation and orthogonal stability give invariance.
+- 719–726. Prove U∩K⊥≤M on isotypic vectors. Any nonzero one outside M lies in K by hypothesis and would be orthogonal to itself.
+- 727–738. The projected difference lies in U by symmetry. Elements of K are false lifts fixed by the type projector, so symmetry and orthogonality put this difference in K⊥.
+- 739–759. IsLiftGenerator packages membership in Z, a type in the lift setting inside the E image, lifted Hecke data, a compatible main summand and the divisible Selmer estimate.
+- 760–784. Enlarge the Selmer allowance by monotonicity. Hecke polynomial operators preserve spans of lifts because each acts by a scalar on each generator.
+- 785–809. A nonzero projected generator must have the specified type by orthogonality of distinct tuple idempotents.
+- 810–825. If there were no supporting system then the stable line through the generator would lie in the projection kernel by isotypic testing, a contradiction.
+- 826–850. Attached representation and lift Hecke polynomials give normalized lift trace by the main summand hypothesis. The two rank differences agree definitionally.
+- 851–866. Specialize Hecke stability to the lift generators.
+- 867–886. Each type projection kills or fixes each generator, preserving their span.
+- 887–904. Package both invariance properties for the subsequent projection argument.
+- 905–937. The lift setting supplies base data containing the type range. The single Hecke polynomial annihilating weak lifts verifies the abstract condition outside M.
+- 938–952. Identify integrality at the chosen isomorphism with coordinate integrality on integral points using the Weyl gauge in both directions.
+- 953–978. At x=x₀ take the finite-bound witness from v₀. Other systems need only the twisted lattice furnished by a witness at bound ⊤.
+- 979–992. On a form already in the type range the projected diagonal action is scalar via the inverse isomorphism.
+- 993–1020. If the diagonal entries vanish on all systems supporting the generators, the composite kills their span by the kill-or-fix alternative and base-level inclusion.
+- 1021–1046. For one nonzero lift generator seek a linear map to algebraic forms diagonal on all generators, valuation-controlled at the chosen one and integral on the indicated projected inputs.
+- 1047–1067. The unrestricted generator span equals Z. Choose type and system for v₀, obtain base data and use the distinguished witness to produce the diagonal operator.
+- 1068–1089. Compose type projection, smooth-form inclusion and diagonal map, scaled by N². Check the scalar actions by cases and identify the scalar at v₀ by cancellation.
+- 1090–1104. Support of the projected component follows by span. For agreement on weak lifts choose M as the kernel of the test diagonal composite. Outside M a nonweak base system would have zero test scalar, a contradiction.
+- 1105–1111. Apply the diagonal integrality result with the two type components and convert back from coordinate integrality.
+- 1112–1144. Hecke eigenspace preservation follows by expressing each Hecke polynomial in the same lift basis. Diagonal maps commute, preserving eigenvector equations.
+- 1145–1170. The endomorphism goal requires simultaneous bounds on all eigenvalues and integrality on every tested projection.
+- 1171–1187. Choose an independent spanning basis from finite-bound generators. For each index get a map diagonal on the entire basis but controlled there at its own index.
+- 1188–1197. Transfer each map to an endomorphism of Z by matching smooth-form images on the basis. Thus each satisfies the integrality predicate Good.
+- 1198–1208. Integral combinations preserve Good. Choose a diagonal combination with each coordinate norm at least that of the corresponding distinguished entry.
+- 1209–1216. Every eigenvalue occurs on the diagonal, so norm comparison reverses to give the uniform valuation bound. The lift basis also gives Hecke eigenspace preservation.
+- 1217–1235. A valuation cap B on Nμ gives norm ≥ℓ^(−B). Multiply over the dimension and rewrite as an exponential lower bound for det(NΛ).
+- 1236–1258. With ramification and Selmer allowances equal to twistError, seek the determinant estimate and integral pairings with forms integral at all places over ℓ.
+- 1259–1271. If every generator is zero then Z is zero. The identity has determinant 1 and all projected vectors and pairings vanish.
+- 1272–1281. Otherwise a lift setting gives positive main rank and both rank bounds. The numerical clearing estimate pays the additional v for scaling Λ by N.
+- 1282–1293. Bound each scaled eigenvalue valuation by r′ clearingBound and apply the exponential determinant estimate.
+- 1294–1306. Integer scaling preserves integral forms. Class automorphism orders divide N, so this additional factor clears the pairings by the inner-product bound.
+- 1307–1333. Package the determinant, integral projection and pairing conclusions as DenominatorLe at clearingBound times log ℓ, conditional on the auxiliary twist and generator span.

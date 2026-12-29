@@ -1,0 +1,62 @@
+{
+  "A": [
+    [
+      "For two finite commuting families",
+      "For two commuting families of arbitrary size on finite-dimensional complex spaces"
+    ],
+    [
+      "The denominator is nonzero as a polynomial by the zero dominant coefficient.",
+      "At weight zero the coefficient at δ of alternant ε δ is one. Since this alternant equals the denominator times Yδ, the denominator is a nonzero polynomial."
+    ],
+    [
+      "Claim a compact average over gk times the sign m_{−(λ−ρ)−Λ}(J).",
+      "For the signed lowest weight Λ, set w(k)=|m_Λ(k)|²/T_Λ and σ=m_{−(λ−ρ)−Λ}(J). Then σ ψ(g⁻¹xg)=∫_K w(k)F(gk) dk."
+    ],
+    [
+      "its cross gap is H.",
+      "its opposite-sign differences have absolute value at least H."
+    ],
+    [
+      "finite S",
+      "finite-dimensional S"
+    ],
+    [
+      "stable finite subspace",
+      "stable finite-dimensional subspace"
+    ],
+    [
+      "finite invariant p",
+      "finite-dimensional invariant p"
+    ],
+    [
+      "nonempty U(p,q)",
+      "U(p,q) of positive rank"
+    ]
+  ],
+  "B": [
+    [
+      "the norm is both hw_T",
+      "the squared Gram norm is both hw_T"
+    ],
+    [
+      "Product supports add, with only the two maxima attaining the summed level.",
+      "Product support lies in the sum of the supports. Cancellation can remove terms, as in (x+1)(x−1), but only the two maxima attain the summed level."
+    ],
+    [
+      "Restrict a commuting family to a finite-dimensional invariant subspace S over an algebraically closed field.",
+      "Restrict to a finite-dimensional invariant subspace S over an algebraically closed field. Commutation is required only on S."
+    ],
+    [
+      "so some weight space escapes U.",
+      "so some generalized weight space escapes U. For a single Jordan block of size two the ordinary eigenline can equal U."
+    ],
+    [
+      "Compact units preserve W_t. Move them across the inner product",
+      "Same-sign matrix units E_ac and E_ca preserve W_t. Move E_ac across the inner product as E_ca by unitary adjunction"
+    ],
+    [
+      "the highest-vector average",
+      "the highest-vector average from KernelFixes 99–114"
+    ]
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "A": [
+    [
+      "Take e = 0 for zero-level tameness.",
+      "Apply the universal tame hypothesis separately at multiplier zero, keeping e for the supported level em."
+    ],
+    [
+      "Eligibility keeps all those indices in the sample, giving weighted count [K:L].",
+      "Eligibility makes all these function terms nonzero. At the selected representatives they receive inverse stabilizer weights, giving count [K:L]."
+    ],
+    [
+      "Require r's value and K-membership tests at every conjugate y⁻¹eνy.",
+      "At γ = y⁻¹eνy the value comparison needs N(y⁻¹ry) = γ = baseChange(g). The K test needs only N(δ′) = γ and φ(δ′) ≠ 0."
+    ],
+    [
+      "The two double coset tests include a conditional equivalence when a itself has norm γ, and containment in aK for any contributing preimage.",
+      "The two coset tests require γ = ι(x) = N(a) for equivalence and only γ = N(δ) for containment of a contributing δ in aK. Coefficientwise norm evaluation gives N(a) = γ directly when σ fixes γ."
+    ]
+  ],
+  "B": [
+    [
+      "The target condition ensures every such coordinate belongs to the sample support.",
+      "Eligibility puts the coordinate in the nonzero terms at x. The sample assigns weights only at the chosen representatives."
+    ],
+    [
+      "The cyclic sum is fixed.",
+      "Cyclic shift gives sσ(M)=M. Since M is invertible, σ alone fixes it only if s=1."
+    ]
+  ]
+}

@@ -1,0 +1,622 @@
+{
+  "overview": [
+    [
+      "Why ask for two conclusions at once?",
+      "Compute on a spanning family",
+      "\\sum_i b_i C z_i",
+      "The same action formula will be used at exponent zero and at positive exponents.",
+      "Does a spanning family have to be a basis?",
+      "A redundant family suffices to determine a linear operator.",
+      [
+        549,
+        465
+      ],
+      [
+        715
+      ]
+    ],
+    [
+      "How does comparison start on a chart with roots?",
+      "Reflect divisibility at every precision",
+      "\\kappa(pu)=p\\kappa(u)",
+      "The induction cancels p in the target.",
+      "Would agreement modulo p alone suffice?",
+      "Reduction from integers to integers modulo p agrees at the first digit but forgets the second.",
+      [
+        548
+      ],
+      [
+        716
+      ]
+    ],
+    [
+      "How do both root calculations remove the same choice?",
+      "Remove roots on both sides",
+      "p\\eta_a\\mid\\mu",
+      "Two different calculations justify forgetting the same choice.",
+      "Why must the coordinate be a unit?",
+      "The divided power calculation uses invertibility of v and the periodic argument starts with roots of a unit.",
+      [
+        548
+      ],
+      [
+        717
+      ]
+    ],
+    [
+      "What changes when we enlarge the scalars?",
+      "Distinguish an image from its span",
+      "z\\mapsto 1\\otimes1\\otimes z",
+      "Spanning allows linear combinations with the new scalars.",
+      "Does this make the original pullback onto?",
+      "Even the integers span the rationals over the rationals while missing 1/2.",
+      [
+        548
+      ],
+      [
+        718
+      ]
+    ],
+    [
+      "Why choose a different prime ideal on each cell?",
+      "Choose the prime locally",
+      "\\forall i\\ \\exists j\\ \\forall r\\in Q_j",
+      "The index j can depend on the cell i.",
+      "Can the same factor work on a product?",
+      "A factor with positive valuation on the first cell may be a unit on the second.",
+      [
+        549
+      ],
+      [
+        719
+      ]
+    ],
+    [
+      "How does the proof arrange for x to vanish?",
+      "Use one choice for two bounds",
+      "b=\\max(N,3)",
+      "A single Frobenius power meets both constraints.",
+      "Does every positive exponent fix k?",
+      "Only the compatible exponents are used. The zero exponent is always available.",
+      [
+        548,
+        549
+      ],
+      [
+        720
+      ]
+    ],
+    [
+      "Why does one call pass an empty list?",
+      "Read the two calls side by side",
+      "\\text{crystalline}\\ \\land\\ \\sum_i m_i u_i^*L_i=0",
+      "The empty call takes the first conclusion. The geometric call takes the second.",
+      "Does the empty sum prove the Hecke polynomial identity?",
+      "It supplies no polynomial information. The actual relation is needed for that.",
+      [
+        549,
+        465
+      ],
+      [
+        721
+      ]
+    ],
+    [
+      "How large must the residue field be?",
+      "Combine two different quantifiers",
+      "\\forall O_0\\ \\exists O\\ge O_0",
+      "Make the universal conditions hold first, then enlarge once more.",
+      "Can two frequent properties always be combined?",
+      "Even and odd integers each occur arbitrarily far out, but never together.",
+      [
+        550,
+        275
+      ],
+      [
+        722
+      ]
+    ],
+    [
+      "Why repair the characters of the wrong parity?",
+      "Keep the determinant nonzero",
+      "(-1)^e+\\psi(-1)",
+      "Correct the vanishing character sums without losing the useful ones.",
+      "Why compute modulo m²?",
+      "Cancelling a factor m from a multiple of m² leaves a multiple of m.",
+      [
+        551,
+        315
+      ],
+      [
+        723
+      ]
+    ],
+    [
+      "What does the word derivative mean here?",
+      "Read the exponent in the right group",
+      "\\ell^n\\cdot y\\ \\leftrightarrow\\ y^{\\ell^n}",
+      "The group written additively has multiplication as its original operation.",
+      "What happens to the derivative at the empty set?",
+      "The translation operators disappear and the character sum still acts.",
+      [
+        552
+      ],
+      [
+        724
+      ]
+    ],
+    [
+      "How can adding a prime move a reading to inertia?",
+      "Change the subset and the argument",
+      "\\exists\\tau\\in I_q",
+      "An inertia value at the enlarged level recovers a Frobenius value downstairs.",
+      "Is the reading the same for every τ?",
+      "Only one suitable inertia element is required for each specified situation.",
+      [
+        552,
+        314
+      ],
+      [
+        725
+      ]
+    ],
+    [
+      "When is checking the entries enough?",
+      "Check which inverse is allowed",
+      "g_{\\bar w}=(g_w^{-1})^*",
+      "The paired component is forced by the unitary condition.",
+      "Does the selected row test check every row?",
+      "Only when the row indexing covers every row. The definition allows fewer.",
+      [
+        554,
+        555
+      ],
+      [
+        726
+      ]
+    ],
+    [
+      "Why correct an already invertible solution?",
+      "Fix the form and keep the level",
+      "(kb)^*(kb)=b^*Hb=I",
+      "A fixed correction preserves the descent equation.",
+      "Why require the correction to be close to I?",
+      "Otherwise the new solution could leave the level required by the matching argument.",
+      [
+        553,
+        272,
+        395
+      ],
+      [
+        727
+      ]
+    ],
+    [
+      "How much does a twisted norm determine?",
+      "Return to matching",
+      "a\\,z(\\gamma)^*=z(\\gamma)",
+      "The product equation alone need not determine a unique quotient.",
+      "What if the evaluated polynomial vanishes?",
+      "The equation then says zero equals zero. The support and invertibility conditions cannot be dropped.",
+      [
+        556,
+        395
+      ],
+      [
+        728
+      ]
+    ]
+  ],
+  "links": {
+    "635": [
+      [
+        "Read the scope and limitations",
+        549,
+        30,
+        49
+      ],
+      [
+        "Separate the two conclusions",
+        549,
+        713,
+        736
+      ],
+      [
+        "See the call with no terms",
+        465,
+        743,
+        751
+      ]
+    ],
+    "636": [
+      [
+        "Identify the comparison and lift",
+        548,
+        247,
+        270
+      ],
+      [
+        "Use the Witt case",
+        548,
+        289,
+        308
+      ],
+      [
+        "Find the cancellation step",
+        548,
+        407,
+        435
+      ],
+      [
+        "Move to an étale chart",
+        548,
+        445,
+        476
+      ]
+    ],
+    "637": [
+      [
+        "Prove the fractional divisibility",
+        548,
+        495,
+        521
+      ],
+      [
+        "Substitute μ in the criterion",
+        548,
+        631,
+        667
+      ],
+      [
+        "Represent the roots",
+        548,
+        677,
+        706
+      ],
+      [
+        "Check the p-adic side",
+        548,
+        810,
+        839
+      ],
+      [
+        "Forget the extra coordinates",
+        548,
+        843,
+        870
+      ],
+      [
+        "Put the shift action back",
+        548,
+        778,
+        802
+      ]
+    ],
+    "638": [
+      [
+        "Check flat base change",
+        548,
+        1002,
+        1039
+      ],
+      [
+        "Compare the two scalar extensions",
+        548,
+        1109,
+        1134
+      ],
+      [
+        "Read the exact spanning claim",
+        548,
+        1182,
+        1212
+      ],
+      [
+        "Identify the generators",
+        548,
+        1247,
+        1278
+      ]
+    ],
+    "639": [
+      [
+        "Prove the contradiction",
+        549,
+        94,
+        122
+      ],
+      [
+        "Use the quotient domain",
+        549,
+        138,
+        163
+      ],
+      [
+        "Read the local conclusion",
+        549,
+        205,
+        234
+      ],
+      [
+        "Select a group of cells",
+        549,
+        245,
+        285
+      ]
+    ],
+    "640": [
+      [
+        "Choose the coefficient action",
+        548,
+        130,
+        161
+      ],
+      [
+        "Arrange the residue field and reduction",
+        549,
+        751,
+        780
+      ],
+      [
+        "Transport a crystalline class",
+        549,
+        784,
+        805
+      ],
+      [
+        "Prove spanning and fixedness",
+        549,
+        806,
+        824
+      ],
+      [
+        "Check uniqueness of the twisted lift",
+        549,
+        499,
+        516
+      ]
+    ],
+    "641": [
+      [
+        "Cancel on generators",
+        549,
+        658,
+        703
+      ],
+      [
+        "Read the conjunction",
+        549,
+        713,
+        735
+      ],
+      [
+        "First conclusion with an empty family",
+        465,
+        743,
+        750
+      ],
+      [
+        "Second conclusion with actual maps",
+        465,
+        660,
+        679
+      ],
+      [
+        "Return both results to the quotient",
+        465,
+        756,
+        761
+      ]
+    ],
+    "642": [
+      [
+        "Bound valuation and degree",
+        550,
+        44,
+        74
+      ],
+      [
+        "Keep the root order visible",
+        550,
+        90,
+        114
+      ],
+      [
+        "Enlarge beyond any given field",
+        550,
+        125,
+        163
+      ],
+      [
+        "Combine the quantifiers",
+        275,
+        318,
+        335
+      ]
+    ],
+    "643": [
+      [
+        "Check the order of quantifiers",
+        551,
+        136,
+        153
+      ],
+      [
+        "Track the lost factor of m",
+        551,
+        250,
+        273
+      ],
+      [
+        "Read the parity correction",
+        551,
+        393,
+        427
+      ],
+      [
+        "See where X is used",
+        315,
+        650,
+        661
+      ]
+    ],
+    "644": [
+      [
+        "Expand the finite operators",
+        552,
+        228,
+        256
+      ],
+      [
+        "Inspect the exponent",
+        552,
+        392,
+        426
+      ],
+      [
+        "Read the cocycle conditions",
+        552,
+        601,
+        626
+      ],
+      [
+        "Assemble the family",
+        552,
+        974,
+        1003
+      ]
+    ],
+    "645": [
+      [
+        "See the telescoping step",
+        552,
+        499,
+        527
+      ],
+      [
+        "Choose the inertia element",
+        552,
+        922,
+        953
+      ],
+      [
+        "Find the conditional vanishing",
+        552,
+        976,
+        989
+      ],
+      [
+        "Check descent and cancellation",
+        314,
+        1142,
+        1162
+      ]
+    ],
+    "646": [
+      [
+        "Check both integrality conditions",
+        554,
+        205,
+        221
+      ],
+      [
+        "Close the row condition under division",
+        554,
+        258,
+        274
+      ],
+      [
+        "Insert a matrix at a split place",
+        555,
+        302,
+        328
+      ],
+      [
+        "Use the unitary shortcut",
+        555,
+        378,
+        398
+      ]
+    ],
+    "647": [
+      [
+        "Read the three frame properties",
+        553,
+        346,
+        370
+      ],
+      [
+        "Correct the matrix",
+        553,
+        373,
+        402
+      ],
+      [
+        "Find a unit solution",
+        553,
+        472,
+        507
+      ],
+      [
+        "Use the quotient",
+        272,
+        119,
+        130
+      ],
+      [
+        "Carry the level through the correction",
+        395,
+        349,
+        369
+      ]
+    ],
+    "648": [
+      [
+        "Define the norm and tameness",
+        556,
+        51,
+        67
+      ],
+      [
+        "Cancel adjacent factors",
+        556,
+        83,
+        98
+      ],
+      [
+        "Read matching and splitting separately",
+        556,
+        148,
+        186
+      ],
+      [
+        "See the two conclusions",
+        395,
+        301,
+        315
+      ],
+      [
+        "Find the role of the correction",
+        395,
+        357,
+        373
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1
+  ]
+}

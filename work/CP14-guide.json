@@ -1,0 +1,487 @@
+{
+  "links": {
+    "89": [
+      [
+        "See both standard weights",
+        137,
+        436,
+        455
+      ],
+      [
+        "Check the block coordinates",
+        138,
+        57,
+        90
+      ],
+      [
+        "Find the target identity",
+        134,
+        321,
+        352
+      ]
+    ],
+    "90": [
+      [
+        "What does the sum mean?",
+        138,
+        136,
+        150
+      ],
+      [
+        "Reverse the representatives",
+        138,
+        165,
+        186
+      ],
+      [
+        "Normalize both blocks",
+        138,
+        254,
+        285
+      ],
+      [
+        "Bound the supporting cosets",
+        138,
+        409,
+        427
+      ],
+      [
+        "Transport the functional",
+        138,
+        428,
+        449
+      ],
+      [
+        "Read the result on columns",
+        138,
+        598,
+        638
+      ],
+      [
+        "Compare normalized determinants",
+        138,
+        507,
+        545
+      ]
+    ],
+    "91": [
+      [
+        "Build the difference",
+        136,
+        122,
+        139
+      ],
+      [
+        "Translate the small term",
+        136,
+        161,
+        186
+      ],
+      [
+        "Check both stable spaces",
+        136,
+        281,
+        305
+      ],
+      [
+        "Average the translates",
+        142,
+        150,
+        207
+      ],
+      [
+        "Use multiplicity one",
+        134,
+        241,
+        272
+      ]
+    ],
+    "92": [
+      [
+        "Build the shear sum",
+        142,
+        294,
+        343
+      ],
+      [
+        "Separate the three cases",
+        142,
+        344,
+        360
+      ],
+      [
+        "Recover the multiplicity",
+        142,
+        384,
+        416
+      ],
+      [
+        "Define the special tests",
+        142,
+        518,
+        540
+      ],
+      [
+        "Use the extra plane",
+        142,
+        686,
+        712
+      ],
+      [
+        "Finish on standard data",
+        142,
+        763,
+        810
+      ]
+    ],
+    "93": [
+      [
+        "Read the period assumption",
+        137,
+        774,
+        789
+      ],
+      [
+        "Check the two alternatives",
+        137,
+        1013,
+        1034
+      ],
+      [
+        "Compare stabilizers",
+        137,
+        1062,
+        1088
+      ],
+      [
+        "From coefficients to functions",
+        137,
+        1101,
+        1119
+      ],
+      [
+        "Cancel the common constant",
+        137,
+        1164,
+        1184
+      ]
+    ],
+    "94": [
+      [
+        "Rotate at an evaluation point",
+        139,
+        191,
+        208
+      ],
+      [
+        "Find a spare line",
+        139,
+        231,
+        273
+      ],
+      [
+        "Average in finite dimension",
+        139,
+        297,
+        325
+      ],
+      [
+        "From vectors to functionals",
+        139,
+        360,
+        385
+      ],
+      [
+        "Deal with the empty orbit",
+        139,
+        451,
+        482
+      ],
+      [
+        "Check the shifted weight",
+        137,
+        1079,
+        1088
+      ]
+    ],
+    "95": [
+      [
+        "Split the derivative",
+        140,
+        137,
+        154
+      ],
+      [
+        "Localize the factorization",
+        140,
+        241,
+        260
+      ],
+      [
+        "Verify the period",
+        140,
+        668,
+        687
+      ],
+      [
+        "Prescribe the slice",
+        140,
+        748,
+        786
+      ]
+    ],
+    "96": [
+      [
+        "Read the small constant term",
+        141,
+        413,
+        426
+      ],
+      [
+        "Track both scalars",
+        141,
+        508,
+        540
+      ],
+      [
+        "Choose the cone",
+        141,
+        562,
+        575
+      ],
+      [
+        "Switch to the dual cone",
+        141,
+        590,
+        602
+      ],
+      [
+        "Remove several planes",
+        141,
+        621,
+        651
+      ],
+      [
+        "Recover the desired input",
+        134,
+        284,
+        307
+      ]
+    ],
+    "97": [
+      [
+        "Construct the weight",
+        135,
+        167,
+        179
+      ],
+      [
+        "Absorb a unitary motion",
+        135,
+        386,
+        403
+      ],
+      [
+        "Check the quantifier order",
+        135,
+        404,
+        418
+      ],
+      [
+        "Recover a fixed value",
+        135,
+        453,
+        470
+      ],
+      [
+        "Define universal vanishing",
+        143,
+        46,
+        49
+      ],
+      [
+        "Continue the product",
+        143,
+        83,
+        139
+      ],
+      [
+        "Imported integer nonvanishing",
+        "Lib/SiegelWeil/Tower/FunctionalEquation",
+        424,
+        427
+      ],
+      [
+        "Iterate the descent",
+        143,
+        153,
+        181
+      ],
+      [
+        "Use every vector upstairs",
+        134,
+        501,
+        535
+      ],
+      [
+        "Hit the vacuum",
+        134,
+        537,
+        563
+      ]
+    ]
+  },
+  "labParagraphs": [
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    1,
+    2,
+    2,
+    5,
+    6
+  ],
+  "overview": [
+    [
+      "What are we trying to compare?",
+      "Return to the square in chapter 83. Its two routes use different functions of a matrix. A block determinant supplies a family we can calculate with.",
+      "\\det\\binom{Z}{R}\\det K=\\det(ZY)",
+      "Y starts K and R ends its inverse, in block order.",
+      "Can the multiplier depend on Z?",
+      "For each character the same multiplier has to work for every integral Z and every point.",
+      [
+        137,
+        138,
+        134
+      ],
+      [
+        119
+      ]
+    ],
+    [
+      "What does the column test remember?",
+      "Sum over changes of coordinates. For a primitive test at a full frame, just one coset can contribute.",
+      "\\Lambda(\\Phi)=T(\\Psi)",
+      "Matching determines the measured answer.",
+      "Does writing a sum prove it converges?",
+      "The total linear extension in Lean has the finite-sum rule on finitely supported inputs. Check that hypothesis first.",
+      [
+        138
+      ],
+      [
+        120,
+        121
+      ]
+    ],
+    [
+      "How does one comparison spread?",
+      "Translate the discrepancy. Its kernel is stable. Compact averaging can reproduce the desired test up to a positive scalar.",
+      "I(x)\\Psi\\in P,\\quad I(x)>0\\implies\\Psi\\in P",
+      "P is where the discrepancy vanishes.",
+      "Why does the scalar survive averaging?",
+      "The phases cancel and a positive weight survives on an open set. Try turning the weight off.",
+      [
+        136,
+        142,
+        134
+      ],
+      [
+        122
+      ]
+    ],
+    [
+      "Why are selected frequencies enough?",
+      "Average shears with character weights. At primitive indices the special tests give zero. At other integral indices a Gauss sum cancels.",
+      "f=\\sum_r\\eta(\\det r)S(\\pi^{-1}\\widetilde r)",
+      "One weighted sum produces a generator.",
+      "Could those cancellations make f useless?",
+      "A second calculation finds positive multiplicity at one frame after rescaling.",
+      [
+        142
+      ],
+      [
+        123
+      ]
+    ],
+    [
+      "What is left after unfolding?",
+      "The same frequency picks a frame on each side. Only the inclusion leaves a whole complementary space free to move.",
+      "|C|=K|I_0|",
+      "The equal-rank average supplies the character dependence.",
+      "Must the period be nonzero here?",
+      "The identity still works when the period vanishes. That case will power a contradiction.",
+      [
+        137
+      ],
+      [
+        124
+      ]
+    ],
+    [
+      "Why can a possible frame contribute zero?",
+      "Rotate a spare negative direction. The frame stays fixed but every polynomial contribution has a strictly positive power of the phase.",
+      "P(z)=\\operatorname{avg}_{|\\eta|=1}g(\\eta)=g(0)=0",
+      "The strict weight gap eliminates the constant term.",
+      "Is there one line for all evaluation points?",
+      "The dimension count is made separately at each point z.",
+      [
+        139,
+        137
+      ],
+      [
+        125
+      ]
+    ],
+    [
+      "How can we keep a chosen input?",
+      "Separate motion of the span from a change of columns. A localized smooth weight lets us prescribe a zero slice and control which signs can appear.",
+      "y=k(y)x_0c",
+      "The unitary part alone cannot stretch a frame.",
+      "Why ask for smooth motion?",
+      "The resulting tests need Schwartz regularity. An unrelated choice of isometry at every frame would leave that unproved.",
+      [
+        140
+      ],
+      [
+        126
+      ]
+    ],
+    [
+      "How do the extra dimensions come off?",
+      "Take the same constant term on both sides. One gives a slice, the other a cone average. Keep track of both multipliers.",
+      "c_{\\rm down}=c_{\\rm up}\\kappa/\\gamma",
+      "The normalized ratio survives each step.",
+      "What if the next exponent is zero?",
+      "For negative e the dual formula uses −e instead of e+1, keeping the cone exponent positive.",
+      [
+        141,
+        134
+      ],
+      [
+        127
+      ]
+    ],
+    [
+      "Where must vanishing stop?",
+      "If every equal-rank test failed, universal vanishing would pass down to a vacuum integral equal to a positive volume.",
+      "e\\ge-k\\implies e+1>-k",
+      "At the very bottom the integer is still inside the interval.",
+      "What allows a negative evaluation point?",
+      "Continue the scalar product identity from near 2. Only integer nonvanishing is used when cancelling the factors.",
+      [
+        135,
+        143,
+        134
+      ],
+      [
+        128,
+        129,
+        130
+      ]
+    ]
+  ]
+}

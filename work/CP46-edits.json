@@ -1,0 +1,82 @@
+{
+  "A": [
+    [
+      "Cancellation gives dual membership of cz, then lattice membership, contradicting z nonzero by Bézout.",
+      "Cancellation puts cz in the dual. Since d acts trivially there modulo L and d(cz) lies in L, so does cz. Bézout contradicts z nonzero."
+    ],
+    [
+      "Multiplication by r identifies the required dual lattice over r-torsion.",
+      "The dual of the lattice over T[r] for rB equals the lattice over T, using that r times each test period lies in L."
+    ],
+    [
+      "Cross terms vanish along rays so positivity is convex in squared radius.",
+      "Cross terms vanish along rays, giving a convex combination of positive real parts with weight t² and hence star convexity about zero."
+    ],
+    [
+      "Finite generation would force one half integral unless this image vanished.",
+      "A nonzero finitely generated lattice image would make 1/2 integral over ℤ, a contradiction."
+    ],
+    [
+      "A coordinate nonzero at zero remains nonzero under both lifts, so scalar cancellation proves necessity and injection gives sufficiency.",
+      "Choose a coordinate nonzero at zero. Injectivity keeps its evaluation after both lifts nonzero as a function, enabling scalar cancellation and the converse."
+    ],
+    [
+      "Nonzero multiplication reaches dense points via division in V, hence is surjective by properness.",
+      "Multiplication by each positive natural number reaches dense points via division in V, hence is surjective by properness."
+    ],
+    [
+      "Commutation with first projections proves naturality of lifts and identifies infinitesimal points.",
+      "Commutation with first projections shows that base change carries any lift to a lift. Reduction to zero implies infinitesimality."
+    ],
+    [
+      "Obtain the tangent line, parameter, coefficient functionals and reduction map.",
+      "Obtain the tangent line, parameter and reduction map. For τⁱ ≠ 0 choose a functional reading the residue of b on each τⁱb."
+    ],
+    [
+      "The β phase identity gives multiplier power 2r equal to one.",
+      "The β phase identity makes the exponential at the chosen torsion lift have 2r-th power one."
+    ]
+  ],
+  "B": [
+    [
+      "The phase against each d-kernel summand is one.",
+      "For each d-kernel class z, the phase of da against d z.out is one."
+    ],
+    [
+      "Subtracting the identity translated twice from its plain comparison isolates a phase-minus-one error.",
+      "The ordinary value is the twice-shifted value minus a sum weighted by phase minus one."
+    ],
+    [
+      "Cancelling forces cz into the dual, then L.",
+      "Cancelling forces cz into the dual. Since d acts trivially modulo L there and d(cz) lies in L, so does cz."
+    ],
+    [
+      "The rescaled β identity makes the squared degree-r multiplier one.",
+      "At this torsion lift the rescaled β identity makes the exponential raised to 2r equal one."
+    ],
+    [
+      "Dual functionals extract coefficients.",
+      "For τⁱ ≠ 0 a dual functional on B takes τⁱb to the residue of b."
+    ],
+    [
+      "Replacing one identity column and using an everywhere-unimodular basis vector kills fractions whose coefficient is a multiple of a denominator entry, hence in the ideal.",
+      "Replacing one identity column and using an everywhere-unimodular basis vector kills a decomposable wedge scaled by a denominator entry times any scalar. Summing covers the denominator ideal."
+    ],
+    [
+      "subset-pair coordinates over the tensor algebra.",
+      "subset-pair coordinates over the tensor product A′ ⊗ₖ A."
+    ],
+    [
+      "Extends maps uniquely via the tensor algebra and basis images.",
+      "Extends maps uniquely via the tensor product of the two base algebras and the prescribed basis images."
+    ],
+    [
+      "Compatibility of first projection with scalar change proves naturality of lifts.",
+      "Compatibility of first projection with scalar change ensures base change takes a lift to a lift."
+    ],
+    [
+      "A coordinate nonzero at zero and injective lifts detect the scalar.",
+      "Injectivity keeps the composite applied to a coordinate nonzero as a function, allowing scalar cancellation."
+    ]
+  ]
+}

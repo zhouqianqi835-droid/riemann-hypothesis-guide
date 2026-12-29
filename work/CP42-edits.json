@@ -1,0 +1,130 @@
+{
+  "A": [
+    [
+      "Duality gives independence, the rank bound forces finite index and separatedness permits lifting surjectivity from the residue module.",
+      "Duality gives independence, so the rank bound makes the basis index set finite. Completeness of S and separation of M lift spanning from the residue module."
+    ],
+    [
+      "A finite simple extension has finite monoid algebra over the integers as a module, proving integrality of Teichmüller images.",
+      "The finite set k[x] makes its monoid algebra finitely generated over ℤ, proving integrality of Teichmüller images."
+    ],
+    [
+      "Openness and continuity supply a subgroup with small character variation and trivial inertia, where arithmetic Frobenius powers times inertia are dense.",
+      "On the preimage of an open subgroup, ν stays close to one and is trivial on inertia. Products of arithmetic Frobenius powers with inertia there are dense in that preimage."
+    ],
+    [
+      "Take a near-one root of the Frobenius character value of order the residue degree and enlarge coefficients.",
+      "For residue degree f choose a near one satisfying a^f = ν(φ) and enlarge coefficients."
+    ],
+    [
+      "The polynomial operator belongs to the local algebra and preserves Iwahori invariants by generation.",
+      "The polynomial operator belongs to the ambient local group algebra and preserves pro-p Iwahori invariants by generation."
+    ],
+    [
+      "An open subgroup acts there by a character and every standard-level stabilizer order divides m.",
+      "An open subgroup acts there by a character. The base parameter c, written m in this definition, is divisible by every standard-level stabilizer order and is independent of the auxiliary modulus ℓ^ν."
+    ],
+    [
+      "uniform trace convergence and finite family index or common jumps.",
+      "uniform trace convergence and either a finite set of stages I or common jumps across all stages and summands."
+    ],
+    [
+      "Base change of the principal ideal transfers completeness.",
+      "The image of the principal ideal identifies p-adic completeness of R as a ring with that of R as an S-module."
+    ],
+    [
+      "Matrix projections use semiprimeness and scalar projections use vanishing squares at identity.",
+      "For x satisfying xρ(g)x = 0, matrix projections vanish by semiprimeness. At g = 1 each scalar coordinate of x has square zero."
+    ],
+    [
+      "Replacing a column of identity by a vector with unit entry gives unit determinant, then a swap selects the requested column.",
+      "Replacing column j of the identity by v gives determinant v(j), chosen to be a unit. A swap selects the requested column."
+    ],
+    [
+      "All nonzero vectors are in one basis-vector orbit over a field",
+      "All nonzero vectors are in one basis-vector orbit over a finite field"
+    ],
+    [
+      "Restrict the right factor to a finite submodule containing the tensor data.",
+      "Lift the tensor to one whose right factor is a finitely generated submodule containing the data."
+    ],
+    [
+      "Solving both shifts makes the adjusted subsequence constant and the discarded terms vanish modulo each required power.",
+      "Solving both shifts makes the adjusted subsequence constant. The Cauchy condition gives f(n) ≡ f(2n) modulo the nth ideal power."
+    ],
+    [
+      "a finite image lattice",
+      "the finite free group-ring image lattice"
+    ],
+    [
+      "yielding total divisibility and a square divisible by each pair product.",
+      "yielding total divisibility. Thus xy divides x² or y²."
+    ]
+  ],
+  "B": [
+    [
+      "lifting and transfers to the base via its image ideal.",
+      "lifting. The p-adically complete algebra R stays complete as an S-module by mapping the principal ideal."
+    ],
+    [
+      "Replacing one identity column yields unit determinant. Swapping columns sends any chosen basis vector there. Over a field the nonzero orbit gives index |F|ⁿ−1.",
+      "Replacing column j of the identity by v gives determinant v(j), a unit. A column swap puts v at any chosen index. Over a finite field the nonzero orbit gives stabilizer index |F|^|n|−1."
+    ],
+    [
+      "Choose a root of the arithmetic Frobenius value of order equal to the residue degree, close to one. A finite coefficient ring contains its difference from one.",
+      "For residue degree f choose a near one satisfying a^f = ν(φ) for arithmetic Frobenius φ. The integers of a finite Galois extension contain 1−a."
+    ],
+    [
+      "Matrix projections of the joint span satisfy semiprimeness while the scalar coordinates have zero square at identity.",
+      "If xρ(g)x vanishes for every g, semiprimeness kills the matrix projections of x. Taking g=1 forces each scalar coordinate of x to have square zero."
+    ],
+    [
+      "and all standard stabilizer orders divide m.",
+      "and all standard stabilizer orders divide a base parameter m, later called c and independent of the auxiliary modulus ℓ^ν."
+    ],
+    [
+      "Projection to the base is onto with square-zero kernel, allowing lifts of points.",
+      "Projection k⊕M → k is onto with square-zero kernel. It sends extension-valued points to base points. The tangent polynomial requires its own lift witness."
+    ],
+    [
+      "Finite simple extensions give a finite monoid algebra mapping onto the needed Teichmüller values.",
+      "The finite monoid k[x] gives a monoid algebra finite as a ℤ-module whose basis elements map to Teichmüller lifts."
+    ],
+    [
+      "an open subgroup enforcing closeness and inertia triviality.",
+      "an open subgroup on whose preimage ν stays close to one and is trivial on inertia."
+    ],
+    [
+      "with Iwahori-fixed image",
+      "with pro-p Iwahori-fixed image"
+    ],
+    [
+      "gives locality and preservation of Iwahori invariants",
+      "gives membership in the ambient local group algebra and preservation of pro-p Iwahori invariants"
+    ],
+    [
+      "finite index set or shared jumps, and uniform weighted convergence.",
+      "a finite stage index set I or shared jumps, and uniform convergence of trace combinations."
+    ],
+    [
+      "use divisibility by μ for invertibility",
+      "use Eτ ∣ μ to obtain invertibility in Bmax"
+    ],
+    [
+      "Goodness uses full inertia triviality.",
+      "Goodness uses full inertia triviality off ℓ and crystalline admissibility above ℓ."
+    ],
+    [
+      "Bounded projector entries",
+      "The bounded coefficients z after common rescaling"
+    ],
+    [
+      "Jump compatibility and polynomial coefficient convergence are additional conditions.",
+      "Jump compatibility and uniform convergence of coefficient-weighted traces are additional conditions for the corresponding conclusions."
+    ],
+    [
+      "crystalline cocycles replace the local cohomology rank",
+      "the rank of crystalline cocycles stands in for that of H¹_f"
+    ]
+  ]
+}

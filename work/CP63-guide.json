@@ -1,0 +1,743 @@
+{
+  "overview": [
+    [
+      "What is the pair estimate estimating?",
+      "Recover the overlap",
+      "\\langle k_0 P',P\\rangle=v_J A",
+      "Each amplitude is a scaled overlap of two functions. One function has been translated by a lift of the reduction.",
+      "Is this already the pair bound?",
+      "The pair bound comes after squaring. This identity explains what gets squared.",
+      [
+        694,
+        654,
+        699
+      ],
+      [
+        947
+      ]
+    ],
+    [
+      "How do the two coordinate systems agree?",
+      "Match the finite frame",
+      "u\\,\\iota(u^{-1})Bq",
+      "A scalar and its partial inverse scale just the string. The remaining integral change is invisible at the level.",
+      "Does the scalar disappear altogether?",
+      "Its effect on conjugation cancels. The partial inverse still acts on source coordinates.",
+      [
+        694,
+        698
+      ],
+      [
+        948
+      ]
+    ],
+    [
+      "How many changes survive reduction?",
+      "Count the triangular choices",
+      "U_0=M^{f\\varrho(2k+2\\varrho+1)}",
+      "Free entries count the triangular part. The positive block supplies the second factor.",
+      "Why are conjugate places absent from the exponent?",
+      "The inverse adjoint already determines their entries.",
+      [
+        692,
+        698
+      ],
+      [
+        949
+      ]
+    ],
+    [
+      "Why does the class count contain a minus one?",
+      "Exclude the zero row",
+      "I=(N^k-1)^f",
+      "A row of an invertible matrix can be any nonzero vector. The exact index also determines the class count.",
+      "Why multiply the local indices?",
+      "The cosets in a product are independently specified at each place.",
+      [
+        690,
+        698,
+        692
+      ],
+      [
+        950
+      ]
+    ],
+    [
+      "What converts frame volumes into a moment?",
+      "Compare the masses",
+      "F_v=N^k\\prod_{j=k+1}^rs_j(v)",
+      "The product of frame factors compares two ranks while retaining the cost of the missing zero vectors.",
+      "Why keep a correction so close to one?",
+      "The final comparison allows only a relative excess of b⁻⁹.",
+      [
+        693,
+        698
+      ],
+      [
+        951
+      ]
+    ],
+    [
+      "Can the two moment comparisons hold together?",
+      "Fit both moment bounds",
+      "b^{11kf}\\le R\\le(M/b^6)^{kf}",
+      "The log estimate leaves room on both sides. This supplies the two moment fields in the admissibility instance.",
+      "Does admissibility choose a good reduction?",
+      "It includes surjectivity. The desired meeting and agreement conditions need additional arguments.",
+      [
+        673,
+        698
+      ],
+      [
+        952
+      ]
+    ],
+    [
+      "What is a coordinate of a source form?",
+      "Flatten the source table",
+      "\\dim V_{\\rm src}=Cd",
+      "Free class representatives allow arbitrary vectors as values. The change of weight coordinates turns those into the table.",
+      "Is this a claim about the target dimension?",
+      "Only the source is identified with the coordinate table.",
+      [
+        694,
+        698
+      ],
+      [
+        953
+      ]
+    ],
+    [
+      "Why impose a zero sum by taking differences?",
+      "Make cancellation explicit",
+      "\\ker\\sum_{j<m}T^j={\\rm im}(1-T)",
+      "A zero orbit sum is exactly a difference when T has finite order dividing m and m is invertible.",
+      "Why can the conditions be imposed together?",
+      "The translations commute, so the preimage construction respects earlier cancellations.",
+      [
+        691
+      ],
+      [
+        954
+      ]
+    ],
+    [
+      "How many manageable vectors survive?",
+      "Count the survivors",
+      "\\dim V_{\\rm ram}\\ge(1-f/(N-1))\\dim V_{\\rm src}",
+      "The fixed subspaces are small. Each subtraction costs at most four in the squared size bound.",
+      "Are all linear combinations short?",
+      "The result provides a spanning set of short vectors. Large scalar multiples can exceed the bound.",
+      [
+        691
+      ],
+      [
+        955
+      ]
+    ],
+    [
+      "How does one coordinate become a function?",
+      "Sum rational translates",
+      "P_a(x)=\\sum_{\\gamma\\in\\Gamma}B_a(\\gamma x)",
+      "The seed uses a finite coset and a real weight whose translates sum to one.",
+      "Is this the tail truncation from the error estimate?",
+      "The seed uses the full Bessel coordinate. The class weight distributes its copies.",
+      [
+        694
+      ],
+      [
+        956
+      ]
+    ],
+    [
+      "Why is the infinite sum legitimate?",
+      "Anchor at one passing term",
+      "\\sum_\\gamma\\lvert B_a(\\gamma x)\\rvert\\le K_a",
+      "Choosing one passing term reduces the others to a diagonal block with a known bound.",
+      "What if there is no first passing term?",
+      "If none passes, the entire sum vanishes. Otherwise any witness works.",
+      [
+        694
+      ],
+      [
+        957
+      ]
+    ],
+    [
+      "Where does the old amplitude reappear?",
+      "Unfold the pairing",
+      "\\langle k_0 P',P\\rangle=v_J A",
+      "The first seed selects the finite class. The second series then runs through exactly the rational motions of the desired block.",
+      "Which term is conjugated?",
+      "The translated form is in the first slot of the complex inner product.",
+      [
+        694
+      ],
+      [
+        958
+      ]
+    ],
+    [
+      "What function belongs inside the period?",
+      "Extend the source function",
+      "\\mathcal W(ua)=\\chi(u)\\mathcal W(a)",
+      "The degree-two term adds, making the phase multiplicative. The positive component carries the original source vector.",
+      "What fixes the extension uniquely?",
+      "For odd string length the transformation law and the values on the positive part determine it.",
+      [
+        695,
+        699
+      ],
+      [
+        959
+      ]
+    ],
+    [
+      "How can the Bessel coordinate become an integral?",
+      "Combine the local integrals",
+      "\\int\\overline{K(g_0^{-1}s^{-1}x)}\\,\\mathcal W_c(s)\\,ds",
+      "Products of local integrals turn into one real integral. Fixed scalars enter the functional.",
+      "Can the point depend on the test vector?",
+      "The existence quantifiers for the point and functional come before the inputs.",
+      [
+        697,
+        699
+      ],
+      [
+        960
+      ]
+    ],
+    [
+      "Why does the period have exactly these classes?",
+      "Count each class once",
+      "\\int_{[R]}F=v'\\sum_c\\int\\beta_c F_c",
+      "A finite coset singles out a class. The remaining ambiguity acts through the class unipotents.",
+      "Is the factor the ambient level volume?",
+      "The smaller group has its own measure normalization. The proof keeps both constants.",
+      [
+        696,
+        699
+      ],
+      [
+        961
+      ]
+    ],
+    [
+      "Why can the cutoff move between variables?",
+      "Move the cutoff",
+      "\\iint\\beta(x)F=\\iint\\beta(s)F",
+      "Diagonal invariance and the partition of unity allow the transfer after integration.",
+      "Do the two cutoffs agree pointwise?",
+      "Only their integrated contributions agree under the hypotheses.",
+      [
+        699
+      ],
+      [
+        962
+      ]
+    ],
+    [
+      "Why does agreement of integrals identify the map?",
+      "Identify the two maps",
+      "P_{\\rm period}=P_{\\rm series}\\circ{\\rm coords}",
+      "One choice of point and functional works for every input. This connects the period map to the amplitude calculation.",
+      "Does equality of the two maps prove spanning?",
+      "The image still needs a rank argument after the prescribed translates and projection.",
+      [
+        699,
+        698,
+        17
+      ],
+      [
+        963
+      ]
+    ]
+  ],
+  "links": {
+    "867": [
+      [
+        "Read the overlap",
+        694,
+        723,
+        753
+      ],
+      [
+        "See the square",
+        654,
+        606,
+        655
+      ],
+      [
+        "Preview the period map",
+        699,
+        695,
+        727
+      ]
+    ],
+    "868": [
+      [
+        "Read Fits",
+        694,
+        64,
+        89
+      ],
+      [
+        "Match the frame",
+        698,
+        58,
+        102
+      ],
+      [
+        "Transport reduction",
+        694,
+        210,
+        251
+      ]
+    ],
+    "869": [
+      [
+        "Lift a local choice",
+        692,
+        229,
+        279
+      ],
+      [
+        "Count free entries",
+        692,
+        318,
+        357
+      ],
+      [
+        "Identify the positive part",
+        692,
+        526,
+        535
+      ],
+      [
+        "Multiply the orders",
+        692,
+        573,
+        631
+      ],
+      [
+        "Lift an arbitrary reduction",
+        698,
+        591,
+        598
+      ]
+    ],
+    "870": [
+      [
+        "Count product cosets",
+        690,
+        12,
+        25
+      ],
+      [
+        "Fix a row",
+        698,
+        338,
+        378
+      ],
+      [
+        "Refine the level",
+        692,
+        537,
+        570
+      ],
+      [
+        "Recover the classes",
+        698,
+        384,
+        401
+      ]
+    ],
+    "871": [
+      [
+        "Define the factors",
+        693,
+        108,
+        130
+      ],
+      [
+        "Compare the products",
+        693,
+        239,
+        278
+      ],
+      [
+        "Recover the open cell identity",
+        693,
+        329,
+        354
+      ],
+      [
+        "Expand the main moment",
+        698,
+        435,
+        442
+      ],
+      [
+        "Bound both products",
+        698,
+        517,
+        558
+      ]
+    ],
+    "872": [
+      [
+        "Read the obligations",
+        673,
+        501,
+        535
+      ],
+      [
+        "Control the degree",
+        698,
+        278,
+        311
+      ],
+      [
+        "Cancel the class factor",
+        698,
+        604,
+        644
+      ],
+      [
+        "Compare the endpoints",
+        698,
+        692,
+        723
+      ],
+      [
+        "Assemble admissibility",
+        698,
+        741,
+        783
+      ]
+    ],
+    "873": [
+      [
+        "Match weight spaces",
+        694,
+        933,
+        967
+      ],
+      [
+        "Evaluate on representatives",
+        694,
+        982,
+        1027
+      ],
+      [
+        "Insert the central translation",
+        698,
+        116,
+        139
+      ]
+    ],
+    "874": [
+      [
+        "Prove both directions",
+        691,
+        449,
+        491
+      ],
+      [
+        "Check the order",
+        691,
+        681,
+        705
+      ],
+      [
+        "Identify the common image",
+        691,
+        723,
+        760
+      ]
+    ],
+    "875": [
+      [
+        "Read both size tests",
+        691,
+        155,
+        184
+      ],
+      [
+        "Control one class",
+        691,
+        339,
+        386
+      ],
+      [
+        "Bound the fixed space",
+        691,
+        857,
+        899
+      ],
+      [
+        "Count survivors",
+        691,
+        923,
+        956
+      ],
+      [
+        "Transport the spanning set",
+        691,
+        965,
+        1017
+      ]
+    ],
+    "876": [
+      [
+        "Define one seed",
+        694,
+        255,
+        285
+      ],
+      [
+        "Recover the full coordinate",
+        694,
+        307,
+        342
+      ],
+      [
+        "Inspect the class point",
+        694,
+        596,
+        618
+      ]
+    ],
+    "877": [
+      [
+        "Bound by one block",
+        694,
+        349,
+        387
+      ],
+      [
+        "Justify unfolding",
+        694,
+        388,
+        433
+      ],
+      [
+        "Reproduce the coordinate",
+        694,
+        471,
+        513
+      ],
+      [
+        "Construct the map",
+        694,
+        514,
+        571
+      ]
+    ],
+    "878": [
+      [
+        "Integrate over classes",
+        694,
+        619,
+        657
+      ],
+      [
+        "Recover the block condition",
+        694,
+        677,
+        709
+      ],
+      [
+        "Recognize the amplitude",
+        694,
+        711,
+        733
+      ],
+      [
+        "Compare the two series",
+        694,
+        734,
+        795
+      ]
+    ],
+    "879": [
+      [
+        "Extract degree two",
+        695,
+        153,
+        170
+      ],
+      [
+        "Check multiplicativity",
+        695,
+        220,
+        257
+      ],
+      [
+        "Define the source function",
+        695,
+        276,
+        310
+      ],
+      [
+        "Verify and recover it",
+        695,
+        362,
+        412
+      ],
+      [
+        "Match the phase",
+        699,
+        123,
+        169
+      ]
+    ],
+    "880": [
+      [
+        "Contract the product",
+        697,
+        49,
+        62
+      ],
+      [
+        "Identify the real group",
+        697,
+        218,
+        249
+      ],
+      [
+        "Track the degree",
+        697,
+        330,
+        372
+      ],
+      [
+        "Choose the functional",
+        697,
+        375,
+        425
+      ],
+      [
+        "Invert the variable",
+        699,
+        281,
+        302
+      ]
+    ],
+    "881": [
+      [
+        "Split real and finite parts",
+        696,
+        92,
+        128
+      ],
+      [
+        "Integrate a finite coset",
+        696,
+        130,
+        177
+      ],
+      [
+        "Check the class ambiguity",
+        699,
+        428,
+        482
+      ],
+      [
+        "Sum the weights",
+        699,
+        483,
+        542
+      ],
+      [
+        "Obtain the quotient formula",
+        699,
+        546,
+        601
+      ]
+    ],
+    "882": [
+      [
+        "Sum the translates",
+        699,
+        222,
+        233
+      ],
+      [
+        "Translate both variables",
+        699,
+        309,
+        335
+      ],
+      [
+        "Reproduce the test",
+        699,
+        336,
+        353
+      ],
+      [
+        "Reassemble the integral",
+        699,
+        654,
+        681
+      ]
+    ],
+    "883": [
+      [
+        "Check the quantifiers",
+        699,
+        620,
+        650
+      ],
+      [
+        "Absorb the volume ratio",
+        699,
+        665,
+        681
+      ],
+      [
+        "Test every target vector",
+        699,
+        695,
+        727
+      ],
+      [
+        "Fix the choices",
+        699,
+        730,
+        755
+      ],
+      [
+        "Locate the projected translate",
+        698,
+        125,
+        139
+      ],
+      [
+        "Return to the spanning calculation",
+        17,
+        158,
+        185
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    1,
+    2
+  ]
+}

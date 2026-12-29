@@ -1,0 +1,240 @@
+## Lib/CM/Integrality/Doubling.lean | 1–364
+
+- 1–31. Deduce the growth of the maximum norm of a doubled pair from analytic identities and two arithmetic conditions on a₁. The coordinates here are θ² and σ².
+- 32–63. The diagonal addition and shifted duplication formulas use t of order two and the normalization of ℘″. Doubling preserves Λ and has norm four.
+- 64–89. The value c₀ = (T_t σ)(0) is nonzero since t lies outside Λ. Undo the exponential twist for σ at z+t and use the sign of translation by 2t to obtain c₀ T_t θ = −σ.
+- 90–107. To pin down the fourth power of c₀, choose z=t/2. Neither z nor z+t nor z+2t belongs to Λ, by doubling and subtracting periods.
+- 108–129. Compare σ²=xθ² after translation, cancel the squared exponential, then cancel θ(z)² to get c₀⁴=x(z)x(z+t)=1.
+- 130–143. Apply θ addition at equal arguments off the poles. Substitute θ(0)=1 and xθ²=σ² to get θ(2z)=θ⁴−σ⁴, extended by continuity.
+- 144–167. Apply sigma duplication at z+t. Translation by 2t contributes a minus sign, and c₀⁴=1 leaves equal fourth powers of exponentials to cancel. Obtain σ(2z)=x′θ⁴ where x is regular.
+- 168–190. Squaring and substituting the differential equation for x gives θ²σ²(4θ⁴+a₁²θ²σ²+4σ⁴), an entire identity even across the excluded points.
+- 191–218. Write both squared identities as quartics B_c on pairs over a commutative ring. Scaling by a scales the jth iterate by a^(4^j).
+- 219–243. The forms and their iterates commute with ring maps. In a field B₀=0 forces w₁=±w₀. Then B₁=0 forces both zero since (8+c²)(8−c²)=64−c⁴ is assumed nonzero.
+- 244–267. A vanishing determinant makes the first pair a multiple of a nonzero second pair by division in either chart. Over the valuation ring reduction kills exactly the elements with norm below one.
+- 268–293. Lift pairs of maximum norm ≤1 coordinatewise. Their reduction is nonzero exactly at norm one.
+- 294–309. For integral c with unit c⁴−64 reduce B_c modulo the maximal ideal. A nonzero input stays nonzero by the common zero argument, giving norm preservation on the unit sphere.
+- 310–324. For a nonzero pair normalize by a coordinate of largest norm and use homogeneity to obtain ‖B_c(w)‖=‖w‖⁴. Zero is checked directly.
+- 325–349. With integral c and unit norm inputs, suppose the first iterate after j steps has norm one and vanishing first entry, and the second has vanishing second entry. A nonunit determinant would give proportional reductions.
+- 350–364. Proportionality persists under iteration. Both reduced entries of the first image would vanish, contradicting its norm. This criterion itself needs no unit discriminant or norm hypothesis on the second image.
+
+## Lib/CM/Integrality/TorsionValues.lean | 1–439
+
+- 1–25. Evaluate a degree n function by twisting before taking its value at zero. Integrality is measured after the chosen embedding into ℂ_p. The relevant generators have weights one, two and three.
+- 26–50. The goal concerns the largest of two norms and integrality at torsion points. Use good reduction and the doubling forms for prime d ≡ 7 mod 8.
+- 51–72. If a root g of g²+ug=v with integral u,v had norm above one, the ultrametric bound would give ‖g‖²≤‖g‖. Also a₁⁴ is the sum of a unit discriminant and 64, so a₁ is integral.
+- 73–103. A nonzero natural multiple in Λ witnesses torsion. Lattice points qualify and natural multiples preserve the witness. Define G[u] by twisted translation even outside torsion.
+- 104–127. Negation preserves the witness, addition uses a product of witnesses, and isogenies send torsion to torsion by the lattice inclusion alone.
+- 128–155. Write G[u]=G(u)exp(−π|u|²/(2A))ⁿ. Exponents add in products and scale under powers. G(u)=θ(u)ⁿc transfers without division, even at a zero.
+- 156–184. Pullback by an isogeny of degree N replaces degree n by nN and u by au in the target evaluation. Composing two translations contributes exp(−nπi Im(u v̄)/A).
+- 185–207. For torsion witnesses k,l this factor raised to 2kl is one. Its embedded norm is one, allowing translation of the condition that all twisted values have norm ≤1.
+- 208–234. Integral values persist under products, natural powers and pullbacks, tracking the corresponding degrees and using preservation of torsion.
+- 235–263. Translation by torsion preserves integrality. Define w(u)=(θ[u]²,σ[u]²) after embedding. The vanishing loci −t+Λ and Λ are disjoint so the pair never vanishes.
+- 264–283. Period translation contributes signs for θ and σ individually. Together with the norm-one translation factor this makes the norm of w on torsion invariant modulo Λ.
+- 284–309. The doubling isogeny has degree four. The exponential factors therefore match on each side of the duplication identities for θ and for σ².
+- 310–338. Apply the embedding and iterate B with c=ιₚ(a₁). The integral coefficient and unit discriminant give ‖w(2^j u)‖=‖w(u)‖^(4^j).
+- 339–359. For witness n≠0 two different powers of two coincide modulo n by finiteness. Their multiples of u differ by an integer multiple of nu, even when n is even.
+- 360–380. Two distinct powers of the positive norm agree so it equals one. Remove the squares by monotonicity on nonnegative numbers. Either entry can vanish.
+- 381–404. Both σ and θ have integral degree-one values. Multiply the entire cubic relation by the sixth power of the exponential factor to give a monic quadratic for G[u] where G extends yθ³.
+- 405–424. The linear coefficient ιₚ(a₁)θ[u]σ[u]² and right side σ[u]⁶+θ[u]⁴σ[u]² are integral after embedding. The root bound applies without dividing by two.
+- 425–439. Product and power rules give integral values for θ^a(σ²)^b G^c of degree a+2b+3c with unrestricted natural exponents.
+
+## Lib/CM/Integrality/IntegralSections.lean | 1–537
+
+- 1–28. Factor θ^m out of the section away from its zeros. The remaining polynomials in x, one multiplied by y, will be controlled at tᵢ=t/2^i for i positive.
+- 29–55. The setup permits arbitrary prime p and prime d ≡ 7 mod 8. Start interpolation in the subring of polynomials lifted from the valuation ring. It contains X and integral constants.
+- 56–69. Unit pairwise differences imply injectivity. Interpolate using degree plus one nodes. Each reciprocal difference and numerator is integral, so the sum lifts and every coefficient is integral.
+- 70–98. Periodicity and oddness of ℘′ give y(z)−y(−z)=x′(z). Induct over the complex span to construct P₀,P₁ supported where 2i≤m and 2i+3≤m respectively.
+- 99–114. Each spanning triple contributes to one polynomial according to the last exponent. To realize any x=c take a square root for the original cubic at c+℘(t) and translate its uniformizing point by −t.
+- 115–139. For even f subtract the values at z and −z and cancel θ^m to obtain x′P₁(x)=0. Multiply by x′ again. Surjectivity gives XP₁(X)(4X²+a₁²X+4)=0 identically so P₁ vanishes.
+- 140–158. Retain P₀ with its weight bound. The unused weight m−2i−3e is a valid θ exponent. Equality off the translate extends between entire functions.
+- 159–182. Convert θ^m y^e P(x) into the monomial sum over the support. For e=0 and twice the natural degree ≤m, one can sum over all i through floor(m/2).
+- 183–198. For e≤1 and integral coefficients this sum is an entire function in the span over the inverse image of the valuation ring. Each nonzero coefficient multiplies an allowed triple.
+- 199–218. Transfer the off-pole identity to Taylor series near zero by congruence and commuting evaluation with coefficient mapping. Twisted θ values are even.
+- 219–236. Where θ[u] is a unit, f(u)=θ(u)^m c and integral f[u] imply integral c. In this chart the pair’s second coordinate is its first times the embedded x(u).
+- 237–257. Exactly i doublings take tᵢ to t. More than i yield a period, supplying the torsion witness 2^(i+1).
+- 258–281. For 2^j v a period, compare w(tⱼ) and w(v) after j iterations. The first reaches a norm-one pair with first entry zero and the second has last entry zero, so their initial determinant is a unit.
+- 282–303. Compare tᵢ₊₁ with t₀. As θ[t₀]=0 the unit determinant forces θ[tᵢ₊₁] to be a unit since both remaining factors are integral.
+- 304–323. Compare tᵢ instead with the period 2t to get a unit σ[tᵢ] for every i including zero.
+- 324–343. Unit θ[u] excludes the translated lattice. At such torsion points use the integral sections σ² and G extending yθ³ to conclude that x and y are integral.
+- 344–362. For i<j divide the unit determinant for tⱼ₊₁ and tᵢ₊₁ by their unit first coordinates. The resulting difference of x values has norm one. Reverse the order by symmetry.
+- 363–387. Shifted duplication gives θ[tᵢ₊₁]⁴x′(tᵢ₊₁)=σ[tᵢ], making x′ a unit there. The integral x nodes and their unit differences already suffice for Lagrange interpolation.
+- 388–409. Write F=P₀(x)+yP₁(x). Whenever θ[u] is a unit at torsion, the integral degree m value of f=θ^m F gives integral F(u).
+- 410–427. At v=tᵢ₊₁ subtract F(−v) from F(v) and divide by unit x′(v) to recover integral P₁(x(v)). Subtract yP₁ to get P₀. Interpolate both without needing 2 to be invertible.
+- 428–450. Extend the two terms separately via integral monomial sums and use global equality to put f in their span.
+- 451–470. The even expansion records integral embedded coefficients of R, twice its natural degree ≤m, a global finite monomial sum and the Taylor identity θ^m R(x). It imposes no unit coefficient.
+- 471–490. Given membership, integral torsion values and evenness, take P₁=0 in the interpolation theorem. Bound the leading exponent separately from the zero polynomial, then extend the sum globally and transfer the local identity.
+- 491–509. Induct over any integral span of degree m monomials. Each generator contributes θ^m times x^b y^c, whose latter factor lies in the integral series ring generated by y.
+- 510–537. Addition and integral scaling preserve this factorization and analyticity. Apply the span result for general sections with integral values to obtain a factor in 𝒪[[y]], with no parity hypothesis.
+
+## Lib/CM/Integrality/IsogenyIntegrality.lean | 1–166
+
+- 1–31. An isogeny from Λ to Λ′ acts on embedded Taylor series by rescaling. The ring on the source is generated as integral power series in y_Λ.
+- 32–55. For prime d ≡ 7 mod 8 and a chosen place over p, pull back a section G of degree n with integral torsion values along an isogeny of degree N. Its degree nN expansion gives (θ_Λ^N)^n times a series in that ring.
+- 56–77. Specialize to θ on the target to get factor R₁. Plan to isolate y by applying the same result to the degree-three section extending yθ³.
+- 78–96. Use the monomial (0,0,1) for factor R₃. The analytic product identity transfers near zero. Both θ constants are one, forcing R₁(0)=1 and an inverse S inside the integral series ring.
+- 97–121. Cancel the nonzero θ_Λ^(3N) in the ambient series. The pulled back y is R₃ S³, hence integral in y_Λ. Pair this with the original θ statement.
+- 122–136. Lattice inclusion by a supplies some degree N. Bound the first coefficient of the pulled back y by one. Normalization makes this coefficient ιₚ(a), proving integrality of a.
+- 137–153. For a self-isogeny by δ̄ with δ≠0 and δv a period, cancel the nonzero area to see δ̄δ=N.
+- 154–166. Applying δ̄ to δv proves Nv is a period with N nonzero. Torsion translation followed by pullback preserves integral values. Separate membership of the composite as a section gives the factor θ^N times an integral series.
+
+## Lib/CM/GoodReduction.lean | 1–820
+
+- 1–28. For prime d ≡ 7 mod 8 identify CM lattices with scaled fractional ideals. The unit claim about a₁⁴−64 will follow by carrying three discriminants through the finite class group.
+- 29–57. The special point t has order two, ℘″(t)=2 and both ωt and ω̄t outside Λ, with ω=(1+√−d)/2. The literature comparison concerns the special case of this point.
+- 58–91. Regard Λ as an integer-ring submodule of ℂ. Multiply the span of u by the image of 𝔞 to form scaledIdeal, multiplicative in the pair and consisting of uy for y∈𝔞.
+- 92–111. The scaled integral basis is real-linearly independent. Otherwise write b₀=ab₁ with real a. The integer coordinates of ωb₁ would make ω real.
+- 112–129. For Re(a)=1/2, a/2 cannot preserve a lattice. Otherwise a/2 and a/2+1 would be endomorphisms with integral squared norms differing by 3/2.
+- 130–158. Reindex sums to obtain weights −2 and −4 for ℘ and g₂ under lattice scaling. Two proper subgroups cannot cover the lattice, so some l avoids both half-multiplier tests.
+- 159–182. A rank-two integral basis of any nonzero fractional ideal gives period pairs at all nonzero scales. Integer-ring stability and the tests ensure l/2 itself lies outside the original lattice.
+- 183–199. Take a fourth root c of 3℘(l/2)²−g₂/4. This is nonzero since the half-period gives a simple root of the Weierstrass cubic. Scaling by c gives the required normalized g₂ relation.
+- 200–226. Set t=cl/2 and choose a₁ as a square root of 12℘(t). All lattice conditions transfer under scaling. A principal ideal times the inverse of its generator fixes every submodule.
+- 227–246. Conversely expand ωω₂=mω₁+nω₂. Since ω is nonreal, the periods span ω₁ times the fractional ideal generated by 1 and m/(ω−n).
+- 247–265. A product with any nonzero fractional ideal again gives a CM lattice after scaling. Multiplication by u identifies 𝔞 additively with u𝔞.
+- 266–289. Use the basis 1,ω of the ring of integers and localize to ℚ. Divide a lattice basis by u, getting an ideal basis whose absolute determinant is the ideal norm.
+- 290–313. Compare squared areas in these coordinates. The imaginary determinant scales by |u|² and Im ω=√d/2, giving |u|²N(𝔞)√d/2.
+- 314–342. Define order two by excluding periods and requiring the double to be a period. Define s(u)=288℘(u)²/℘″(u)−64. It respects period shifts off poles, and ℘(u) solves the cubic at order two.
+- 343–362. For three order-two points summing to a period the first two have neither sum nor difference a period. Sigma addition precludes equal ℘ values, cyclically giving distinct roots.
+- 363–385. Subtract cubic equations and cancel differences. The roots eᵢ sum to zero and ℘″(u₁)=2(e₁−e₂)(e₁−e₃). Thus s₁=−16δ₁²/(δ₂δ₃) for cyclic differences δ₁=e₂−e₃ and successors.
+- 386–400. Substitute all three expressions and clear nonzero denominators. The sum is −48 and product −2¹².
+- 401–425. If c⁻¹Λ′ splits into Λ and Λ−u, pull the absolute fourth inverse-power sums back by scaling and by translation. Indicator functions of the disjoint cosets give the split with factor c⁻⁴.
+- 426–446. Away from poles this gives ℘″ on the target at cy as the scaled sum at y and u+y. At zero the Eisenstein sum gives g₂′=c⁻⁴(g₂+10℘″(u)).
+- 447–471. Apply the two-coset calculation with u=u₁. The point u₁+u₂ represents u₃ and cu₂ avoids target periods. Record root differences and second derivatives in cyclic order.
+- 472–494. Deduce ℘″ on the target at cu₂ equals 2(e₂−e₃)²/c⁴, and its ℘ value squared equals (2e₁)²/c⁴. Substituting gives s_Λ(u₁)s_Λ′(cu₂)=2¹².
+- 495–516. In ℂ_p an integral sum with product norm greater than one forces equal summand norms by the strict ultrametric rule. Their common square equals the product norm.
+- 517–541. Suppose ‖s(c)‖>1. An integral dual product bounds s′(gc), so s(gc)+s₀(gc) is integral. Their product −s(c) forces ‖s(gc)‖²=‖s(c)‖. Iteration to the order of g contradicts strict power growth.
+- 542–566. Normalization identifies s(t) with a₁⁴−64. The choices b=ω,ω̄ belong to the integer ring and 1−b swaps them.
+- 567–586. The three points bt,(1−b)t,t have order two and sum to 2t, giving the sum and product identities on each CM lattice.
+- 587–609. Introduce the ideal generated by 1 and b/2. If the target is c times its product with Λ then cz is a target period precisely when z=l+(b/2)m for periods l,m.
+- 610–621. The image of m/2 under b is either zero or bt modulo periods. Conversely use m=−2t or 0 to recover both cosets.
+- 622–640. Under this isogeny c(1−b)t_C is outside the target lattice, so the two possibilities for (1−b)ct_C leave only (1−b)t_D modulo that lattice.
+- 641–652. The source value at bt times the target value at (1−b)t equals 2¹². Cancel the nonzero target factor using its triple product to obtain s_D(bt)s_D(t)=−s_C(bt).
+- 653–674. Choose one scaled ideal datum in each ideal class, replacing the member in the given class with the specified C so the final norm estimate applies to it.
+- 675–699. If the target class is [𝔟] times the source class, then 𝔟𝔞/𝔞′ is principal. Absorb its generator into a complex scale to express the target as c𝔟Λ.
+- 700–719. Take g to be the class of the half ideal. The two degree-two isogeny identities now hold for arbitrary representatives in classes c and gc.
+- 720–750. Map to ℂ_p. Both −48 and 2¹² are integral even at p=2. The cycle argument bounds the discriminant at bt for either b using the sum, dual product and negative product identities.
+- 751–774. Subtract both bounded terms from −48 to bound s(t). To compute the product over classes choose b=ω and observe that every s(ωt) is nonzero by the dual product.
+- 775–803. Reindex the product by multiplication by g and cancel the s(ωt) factors. The product of distinguished discriminants is (−1)^h with h the class number. Integral factors of product norm one all have norm one, including the given a₁⁴−64.
+- 804–820. An integral linear combination of two elements with norms strictly below one again has norm below one by the ultrametric bound.
+
+## Lib/CM/Sigma/Basic.lean | 1–971
+
+- 1–32. Build normalized σ by choosing an odd theta function. The proof uses the degree-two space for addition and duplication, then modular forms to realize prescribed nonsingular lattice invariants.
+- 33–64. Recall the transformation law and semicharacter in Appell–Humbert data. This sigma normalization can differ from the classical one by an exponential quadratic.
+- 65–88. Equality off a translated lattice extends between entire functions by density. Define area A, H(l,z)=π l̄ z/A and IsIsogeny by lattice inclusion and aāA=NA′. The definition permits a=N=0.
+- 89–111. Independence of the periods gives positive area via a determinant. The even sign function equals one on twice the lattice and −1 elsewhere.
+- 112–136. The alternating form is E(u,v)=Im(ūv)/A. On the two periods it is ±1. Halving a period stays in the lattice exactly for two even integer coordinates.
+- 137–166. Verify Appell–Humbert data by reducing the semicharacter identity to the determinant of the coordinate pairs modulo two. Either orientation gives the same parity.
+- 167–185. For multiplication mapping lattices into each other, evaluate the target Riemann form on the images of a period basis. Its absolute integral value gives N. The form is positive.
+- 186–208. Express w through its pairings against both periods. For m nonzero every period a is m times a dual point for mH, using integrality for H.
+- 209–231. Conversely the two integral pairings of a dual point give integer coordinates for mx up to the orientation sign. Thus multiplication by m on the dual has image Λ.
+- 232–248. The imported dimension formula identifies the squared dimension with this index, m² by the rank-two lattice calculation. The space for mH and χ^m has dimension m for m>0.
+- 249–274. Define the extension of ℘f² at lattice points to be f′². For entire f vanishing there, isolate the double pole locally.
+- 275–295. The square of the analytic divided difference absorbs that pole. The remaining terms are analytic near each period and the ordinary product works on the open complement.
+- 296–319. A theta function vanishing at zero vanishes on all periods. Squaring its transformation law and using periodicity gives membership of the extension in degree two by density.
+- 320–338. If the extension were proportional to f² then f would vanish wherever ℘ differs from that scalar. Near zero the pole ensures enough such zeros for the identity theorem, contradicting f≠0.
+- 339–358. These independent functions belong to a two-dimensional space, so their span equals it.
+- 359–379. The imported existence of a degree-two section nonzero at any given point prevents f and the extension vanishing together. Hence every zero of f lies on Λ.
+- 380–405. At lattice points the extension equals f′², proving simplicity. Collect the span and zero results. Reflection preserves the theta space with sigma sign.
+- 406–421. At the half-period for l=mω₁+ω₂ the exponential for translation from −l/2 is one and the sign is −1, giving opposite values.
+- 422–446. Evenness would force zeros at two distinct half-periods. Shift by ω₂/2 to contradict the zero theorem at ω₁/2. Thus subtracting the reflection gives a nonzero odd function.
+- 447–470. Start with an imported nonzero section, subtract its reflection and divide by its nonzero derivative at zero. Choose the resulting function as σ.
+- 471–494. Record the period law, differentiability, oddness, σ(0)=0 and σ′(0)=1.
+- 495–516. The normalized derivative implies σ is nonzero as a function, so the simple lattice zero and degree-two spanning theorems apply.
+- 517–534. The shifted product σ(z+v)σ(z−v) has degree two since the v contributions in the transformation exponents cancel.
+- 535–558. Expand this product in the pair of degree-two generators. Evaluating at 0 gives a=−σ(v)² and at v gives b=−a℘(v) off Λ. Evaluation at u yields sigma addition.
+- 559–584. To realize a complex point of the cubic, use the section extending (℘−x)σ². A nowhere zero section would force vanishing Riemann form, contradicting positivity.
+- 585–605. Its zeros avoid the lattice by simplicity of σ, hence have ℘=x. The differential equation gives ℘′=±y and reflection corrects the sign. Register analyticity off Λ.
+- 606–624. Differentiate the addition formula in v at v=z off Λ. Only one term survives on each side, giving σ(2z)=−℘′(z)σ(z)⁴. Hence ℘′ vanishes there exactly at half-periods.
+- 625–651. Differentiate the cubic and cancel 2℘′ where possible. At zeros differentiate again, then differentiate duplication to prove ℘″≠0 from the simple zero at 2z. This proves ℘″=6℘²−g₂/2 throughout the complement.
+- 652–680. Define the formal Taylor coefficients as iterated derivatives divided by factorials. Map coefficients through a ring homomorphism for taylorVia and define the multivariable linear series.
+- 681–713. Define ω and the embedded quadratic integers. CMLattice requires order-two t, g₂=12℘(t)²−4 and a₁²=12℘(t). For d≠0 add integer-ring stability and exclude ωt and ω̄t from Λ.
+- 714–738. Define the twisted translation for degree m and the multiplier as sigma sign times the Riemann phase at t. Sections use the mth power of this multiplier. Normalize translated σ by its value at zero for θ.
+- 739–763. Put x=℘(z+t)−℘(t), y=(℘′(z+t)−a₁x)/2 and define G from σ,θ and their derivatives. The order of t gives y(0)=0.
+- 764–792. Relate area to |ω₂|² times the absolute imaginary part of the period ratio. Use the sixth Bernoulli number to evaluate ζ(6)=π⁶/945.
+- 793–814. Choose the sign of ω₁/ω₂ making τ lie in the upper half plane. Reindex the lattice by ω₂(mτ+n) with area |ω₂|² Im τ.
+- 815–837. Sum over integer pairs for Λ=a(ℤτ+ℤ). The imported primitive-pair identity gives G_k=2ζ(k)E_k/a^k for k≥3 and hence g₂=(2π/a)⁴E₄/12.
+- 838–861. Similarly g₃=(2π/a)⁶E₆/216. Thus g₂³−27g₃²=(2π/a)¹²Δ(τ) never vanishes by the modular discriminant theorem.
+- 862–880. Conversely given τ and w≠0, the periods 2πτ/w and 2π/w are independent by imaginary parts. Their invariants have the required fourth and sixth scalings.
+- 881–896. Suppose E₄³(a³−27b²)=(12a)³Δ and a³−27b²≠0. When E₄=0 one has a=0, b and E₆ nonzero. A sixth root matches g₃.
+- 897–917. Otherwise match g₂ by a fourth root. The relation determines g₃²=b². Multiplying the scale parameter by i flips the sixth power while preserving the fourth.
+- 918–936. A full-level weight-twelve form tending to one at infinity must vanish somewhere. Otherwise its reciprocal is a bounded-at-cusps holomorphic form of weight −12, forced to vanish identically.
+- 937–947. The q-expansion constant and cusp decay give E₄→1.
+- 948–971. Apply the zero theorem to E₄³−cΔ with c=(12a)³/(a³−27b²). Its zero gives the relation needed to construct a lattice with both prescribed invariants.
+
+## Lib/CM/Sigma/ThetaSections.lean | 1–938
+
+- 1–33. Work with the translated coordinates and the entire function G extending yθ³. Establish curve relations, pullback laws and a weighted spanning family for each section space.
+- 34–62. The normalization at t and σ′(0)=1 matter for the constants. CM conditions are vacuous when d=0. Basic identities precede the prime restriction.
+- 63–89. The shifted multiplier satisfies Appell–Humbert. Twisted translation of σ and a constant normalization give a degree-one entire θ with θ(0)=1 and zeros exactly at −t+Λ.
+- 90–112. At each zero differentiate the exponential times σ(z+t). Only the simple derivative term remains. Period twists act on θ by its multiplier.
+- 113–127. Characterize membership by differentiability everywhere and the degree n twisted translation law on periods, reversing the law using a nonvanishing exponential.
+- 128–159. Apply the semicharacter law at 2t and a period l to obtain χ(l)=−sigmaSign(2t+l). Thus the twist negates θ exactly when l/2≡t, using θ(0)=1 to exclude accidental sign equality.
+- 160–184. The sign at 2t is −1. Applying the period law to z−t and using odd σ makes the normalized θ even.
+- 185–204. Write θ²=θ(−z)θ(z) and use sigma addition at t,z. This gives (℘(z)−℘(t))σ² off Λ. Also ℘′(t)=0 determines g₃.
+- 205–225. The normalized g₂,g₃ yield discriminant a₁⁴−64. The coordinate x is periodic and even, with derivative 2y+a₁x.
+- 226–250. Use ℘″ and the two normalizations to get y′=1+3x²−a₁y. Expand the cubic around ℘(t) for x′²=x(4x²+a₁²x+4) off the poles.
+- 251–278. Replace x′ by 2y+a₁x to obtain y²+a₁xy=x³+x. Sigma addition at z+t,w gives θ(z+w)θ(z−w)=θ(z)²(θ(w)²−x(z)σ(w)²), extended in w by density.
+- 279–309. Both coordinates are analytic at zero and y′(0)=1. Consider P extending (℘−℘(t))σ² in degree two. Since 2t is a period, t belongs to the dual for 2H.
+- 310–329. Translate P by t to obtain c²xθ² for c=(T_t σ)(0)≠0. This translate stays in the two-dimensional space. Evaluating at zero eliminates its ℘σ² term, leaving Kσ²=xθ².
+- 330–346. The pole complement is open, allowing differentiation of that relation to express 2Kσσ′ through x,y,θ and θ′.
+- 347–363. Differentiate once more at zero. Because x,y,σ vanish and y′,σ′,θ equal one there, 2K=2. Hence σ²=xθ².
+- 364–388. Combine the two square identities to get x(z)x(z+t)=1 away from both exceptional sets. The derivative identity with K=1 gives G=yθ³ off the poles.
+- 389–410. Multiply the cubic by θ⁶ to get G²+a₁σ²θG=σ⁶+σ²θ⁴. Both sides are entire so equality holds even where θ vanishes.
+- 411–439. The area identity of an isogeny implies H′(au,av)=NH(u,v). Thus translating a pullback in degree nN is pulling back the target translation by au in degree n.
+- 440–462. For prime d ≡ 7 mod 8 and a=ω or ω̄, aā is even. If t+az/2 were a period for z∈Λ then (1−a)t would be one too. Thus χ(az)=1.
+- 463–483. At a half-period x, at least one of ax,a(x−t) is a period. Otherwise the Riemann phase at 2ax, 2at and 2a(x−t) would always be −1, contradicting multiplicativity.
+- 484–506. Decompose z=ωz+ω̄z. Both multipliers are one, so the semicharacter and alternating pairing give the canonical multiplier exp(πiE(ω̄z,z)).
+- 507–528. For l∈Λ, E(ω̄l,l)=|l|²√d/(2A) is an integer n. Translation by l multiplies θ by (−1)^n.
+- 529–549. The area identity converts the exponent n at l to Nn at al on the target. Therefore χ′(al)=χ(l)^N.
+- 550–570. Pass the period twist through the pullback and apply the multiplier law. The pullback of a degree k section belongs to degree kN.
+- 571–602. For the spanning argument rewrite the transformation factor in degree n as the nth power of the degree-one factor.
+- 603–632. At a zero of a section its derivative transforms by the same factor since the derivative-of-factor term vanishes. Define weight a+2b+3c and entire monomial θ^a(σ²)^b G^c.
+- 633–646. Off the poles this becomes θ^(a+2b+3c) x^b y^c by the two cleared coordinate identities.
+- 647–673. Periodicity of x,y gives the monomial’s required transformation off the poles, hence globally by density. Entire sections of degree zero are constant by the imported nonpositive form result.
+- 674–687. For a≠0 the composite (T_u θ)(az) still has simple zeros by the chain rule and the nonzero exponential factor.
+- 688–711. If entire f vanishes at all simple zeros of g, fill f/g there with f′/g′. Near each zero it is the quotient of divided differences with nonvanishing denominator.
+- 712–737. For f,g of degrees m+k,m and g a nontrivially rescaled twisted θ from possibly different data, apply that construction. Dividing the transformation factors leaves degree k.
+- 738–757. At zeros use the derivative transformation for both functions and elsewhere the value transformation. At −t the cubic gives G²=σ⁶≠0, so every monomial without θ is nonzero there.
+- 758–774. Select triples with c≤1 and weight exactly m. Multiplication by θ sends their complex span into the span for m+1 by increasing a.
+- 775–797. Induct on degree to prove spanning. Constants cover degree zero. Degree one follows from dimension one and θ(0)=1.
+- 798–819. For degree m+2 choose a monomial with a=0,c=m mod 2. Subtract a multiple to kill the value at −t and hence every θ zero. Divide by θ, use induction in degree m+1 and restore the removed term.
+- 820–842. For the self-isogeny by δ̄ and δu∈Λ, E(δ̄l,u)=E(l,δu) is integral. Thus the translation commutator phase is one.
+- 843–866. Commute translations after passing through the pullback. The multiplier law gives membership of (T_u θ)(δ̄z) in degree N. The last part treats translated coordinate identities as formal series.
+- 867–893. The mapped Taylor constant is ι(f(0)). In characteristic zero formal differentiation agrees with mapping the derivative series. Agreement off the translated lattice suffices for Taylor equality since zero has a neighborhood there.
+- 894–913. Apply local agreement to the monomial formula, and map the curve equation coefficientwise into the target field.
+- 914–938. In characteristic zero transfer x′=2y+a₁x by its function identity and y′=1+3x²−a₁y by agreement off poles, using formal Taylor calculus.
+
+## Lib/CM/ConjugateCurve.lean | 1–764
+
+- 1–29. Here σ is a field automorphism, distinct from the analytic sigma function. The conjugate curve has conjugate a₁. A formal theta quotient first tracks the mismatch of the two normalized series.
+- 30–68. Recall the three weighted generators and area condition. Transport uses uniformization and sections. Define Q=θ′/(σθ) formally, where θ′ denotes target theta.
+- 69–89. With conjugate a₁, compare x,y Taylor coefficients by induction, allowing an arbitrary series factor a. Constants vanish and the next coefficient comes from differentiation and division by n+1.
+- 90–108. The system for ax,ay involves weighted x,y and x² terms. Apply induction twice to transfer the two x factors and finish by taking a=1.
+- 109–122. A monomial of weight m acquires just Q^m since x and y already match and the mapped theta has invertible constant one.
+- 123–153. If target θ vanishes, pair that point with source t. The two G²=sigma⁶ identities imply r²=q⁶ for ratios of G and sigma. Then μ=r/q² supplies the correct nonzero factors μ² and μ³.
+- 154–179. Otherwise apply σ⁻¹ to target x,y. Their curve equation transforms to the source equation. Convert back to Weierstrass coordinates and realize them at some w outside the source lattice.
+- 180–209. Set u=w−t and use the nonzero ratio of theta values as μ. Clearing x,y gives the required values for weights two and three. Both cases leave a single matching point and factor.
+- 210–233. For each target z, the same u,μ work for all degrees. Induct over the monomial span to transport a source section to a section with series Q^m σf and value μ^m σ(f(u)).
+- 234–258. Carry differentiability through addition and scale by the conjugate scalar for the Taylor calculation. Now restrict to prime d ≡ 7 mod 8 and automorphisms over the quadratic field.
+- 259–286. For an isogeny by a of degree N transport the pulled back sigma square and theta at the distinguished target point, yielding sections A,B of degrees 2N,N. This needs conjugate a₁ values but allows auxiliary data with different d′.
+- 287–304. Cross-multiply A and B² against the theta square and sigma square at σ(a)z. Equal quotient powers in the Taylor series imply global equality. A(0)=0, B(0)=1 and vanishing of A at the new t implies a sends the old t to a period.
+- 305–335. At a period of the conjugate source, A vanishes and B does not, forcing σ(a) to map periods to periods. If σ(a) maps the distinguished point to a period, the target theta there is nonzero, forcing A to vanish there.
+- 336–368. The automorphism fixes quadratic integers. On any lattice realizing conjugate invariants, realize the conjugate half-period value with zero derivative and make an auxiliary normalized datum with d′=0.
+- 369–385. Conjugating integer-ring endomorphisms supplies lattice stability. The implication for distinguished points excludes the two prohibited images of t, upgrading the auxiliary datum to d.
+- 386–408. Injectivity preserves nonzero discriminant, so uniformization supplies a lattice with those invariants. Choose a conjugate CM datum and record its a₁.
+- 409–424. A section vanishing at every zero of a same-degree rescaled twisted theta is its constant multiple when the scale is nonzero. The quotient is a degree-zero section.
+- 425–448. Assume both isogenies have the same degree N and a≠0. The cross-product shows B vanishes at every zero of the new target theta evaluated at σ(a)z. Division and normalization at zero identify B exactly.
+- 449–465. Compare the two Taylor descriptions and cancel the conjugate theta with unit constant. Obtain Q_D(σ(a)z)=Q_C(z)^N. The complex modulus of ω exceeds one.
+- 466–489. For data of the same prime d apply this relation to the endomorphism ω fixed by σ. If Q≠1, factor Q−1=X^n W with W(0)≠0.
+- 490–517. A geometric sum and comparison at degree n give ω^n=N=ωω̄. Moduli force n=2, contradicting nonreal ω. Hence Q=1 and all monomial series, including theta, conjugate coefficientwise.
+- 518–540. Translation by 2u evaluated at −u gives θ(u) because the exponential cancels. If θ(u)=0 then 2u is a period with negative multiplier and the translate at zero is −1.
+- 541–569. If Nu and l are periods, adding 2Nl to the translating point u changes neither multiplier nor phase. Integrality of E(Nu,l) kills the latter.
+- 570–594. Apply this to sΩ and s′Ω when eΩ and msΩ are periods and (s′−s)/(2me) is integral. Also ns integral and v a period make (T_sv θ)(nz) a section of degree n².
+- 595–614. Given section transport at matched u,u′ with factor μ, precompose by a quadratic integer a of degree N. Entire functions are determined by Taylor series, so any matching series gives the factor μ^(mN) at au.
+- 615–643. For μ≠0 this transports vanishing. On the lattice 2n²w𝒪_K with n≠0, double the translated zero congruence and multiply by n to express any zero of (T_{s2n²w} θ)(nz) as (b−2ns)w for integral b.
+- 644–671. To fix a possible scalar c between transported translates, put p=n²sw. At the input −nsw compare the degree n² translated and plain theta functions with matching points on the other curve.
+- 672–694. The common transport factor and evaluation at −p give cθ(p)=θ(p). If this value vanishes then both translated constants at the origin are −1, again forcing c=1.
+- 695–721. For Λ=Ω𝒪_K and finite S⊂K choose a common nonzero integer denominator n and write Ω=2n²w. Transport by σ⁻¹ at w to obtain one matched w′ for all sections.
+- 722–737. Apply the sigma-square zero test to see v=2n²w′ is a target period. For each s transport the target translate at nz back to a source section g.
+- 738–749. Every zero of the source translate at nz has the integral-multiple form just proved. Use the theta zero correspondence at nbw, then transport at (b−2ns)w to show g vanishes there too.
+- 750–764. Division gives a constant multiple and the evaluation argument fixes the constant at one. Apply σ coefficientwise and cancel powers of n. The same v works throughout S, with no claim of one v for all of K.

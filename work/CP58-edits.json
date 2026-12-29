@@ -1,0 +1,90 @@
+{
+  "A": [
+    [
+      "The support condition holds in an open neighborhood",
+      "The off-T integrality condition holds in an open neighborhood"
+    ],
+    [
+      "Bound the inverse scaled frequency by",
+      "Bound the inverse scale ‖cᵥ/frameScaleSqᵥ‖⁻¹ by"
+    ],
+    [
+      "Conjugation invariance of ψf turns the conjugate summand into the negative phase",
+      "Conjugation invariance of ψf negates the argument for the conjugate summand and thus inverts its character value"
+    ],
+    [
+      "for every contributing pair. Target",
+      "for every pair in the block, even at zero amplitude. Target"
+    ],
+    [
+      "The ratio r(w)⁻¹u belongs to the class unipotent subgroup exactly for the projected class of u.",
+      "For h_c⁻¹u h_c integral off T, r(w)⁻¹u belongs to the class unipotent subgroup exactly when w represents the projection of h_c⁻¹u h_c."
+    ],
+    [
+      "The degree bound and rank ≥2(3ϱ+5) permit the ideal zeta estimate. Enlarge the residual integral after taking absolute values and apply the Gauss bound.",
+      "Degree and the half-power estimate bound ideal zeta by 1+b⁻⁶. Enlarge the residual integral after taking absolute values and use rank ≥2(3ϱ+5) for the Gauss bound."
+    ],
+    [
+      "A finite support union",
+      "A finite union of compact supports"
+    ]
+  ],
+  "B": [
+    [
+      "Equal labels force",
+      "For frequencies cleared by 𝔟, equal labels force"
+    ],
+    [
+      "At a T-integral diagonal argument",
+      "At a diagonal argument integral off T"
+    ],
+    [
+      "One-sided Poisson needs integrability, nonnegativity and lower semicontinuity only at V’s images.",
+      "One-sided Poisson requires integrable F with F≥0 everywhere. Lower semicontinuity is required only at V’s images."
+    ],
+    [
+      "T-integrality for A and inverses and M⁻¹",
+      "integrality outside T of A, its inverses and M⁻¹"
+    ],
+    [
+      "Conjugation invariance of ψf changes the star summand into the negative of the other in character value, proving trace triviality.",
+      "For a=−ϖ⁻¹ and zero extension y, conjugation invariance gives ψf(a star y)=ψf(−ay)=ψf(ay)⁻¹, proving trace triviality."
+    ],
+    [
+      "For open J the quotient",
+      "For open J in a second-countable group the quotient"
+    ],
+    [
+      "Later unfolding treats either side and uses a separate measure count for reduced images.",
+      "Later unfolding treats either side. A separate reduced-image count supplies the H measure identity in SiegelTopBound."
+    ],
+    [
+      "corrections on contributing pairs",
+      "corrections for every pair yielding termsOver membership, even at zero amplitude"
+    ],
+    [
+      "iff w is its projected coset",
+      "iff w is the coset of its projected class translate"
+    ],
+    [
+      "For intermediate Z choose a,b whose representative quotient matches k locally.",
+      "For intermediate Z assume a,b whose representative quotient matches projected k modulo level. Such a match requires projected k in Z."
+    ],
+    [
+      "At exponent 3ϱ+4 use degree and rank bounds for ideal zeta≤1+b⁻⁶ and the Gauss estimate after extending the norm integral.",
+      "At exponent 3ϱ+4 the degree and half-power bounds give ideal zeta≤1+b⁻⁶. After extending the norm integral the Gauss estimate uses rank ≥2(3ϱ+5)."
+    ],
+    [
+      "Congruent positions force equal pairs by rigidity.",
+      "For inverse translated positions, pos(x) pos(x′)⁻¹∈K(M) forces x=x′ by rigidity."
+    ],
+    [
+      "lifts in Z, integral translates, a witness i₀",
+      "projected lifts in Z, translates integral off T, a witness i₀"
+    ],
+    [
+      "Replace massRatio/D by the product of level measures and coset count.",
+      "Use the upper bound massRatio/D≤μ_H K(M)·μK(M)²·#Z.Cosets from the cover."
+    ]
+  ]
+}

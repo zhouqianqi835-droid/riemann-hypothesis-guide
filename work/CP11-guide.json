@@ -1,0 +1,603 @@
+{
+  "overview": [
+    [
+      "Why isn’t the chain volume just a product?",
+      "The arrows pass through larger spaces. Which directions reach the next arrow matters. A triangular comparison supplies one extra factor for each pair of stages.",
+      "\\frac{Z(\\vartheta)}{Z(1)}=\\left(N^{e/2}\\prod_{i<j}P_{ij}\\right)^d\\prod_j\\frac{Z_j(\\vartheta)}{Z_j(1)}",
+      "Z denotes squared volume. Chapter 7 needs the reciprocal.",
+      "Can equal gaps be counted just once?",
+      "With four stages there are three adjacent pairs, two pairs at distance two and one pair at distance three. Each pair represents a separate comparison.",
+      [
+        114,
+        113
+      ],
+      [
+        85,
+        86
+      ]
+    ],
+    [
+      "What does a descent measure?",
+      "Package the scalar theta kernels into one vector using the inverse Gram matrix. Pairing against that vector sends a measurement back to the input space.",
+      "\\mathcal D\\Xi=0\\iff\\forall y,\\ \\langle Ty,\\Xi\\rangle=0",
+      "This is the adjoint identity for the single lift.",
+      "Why every input?",
+      "The descent itself belongs to the input space. Testing against it forces its squared norm to vanish.",
+      [
+        119,
+        118,
+        121
+      ],
+      [
+        87
+      ]
+    ],
+    [
+      "When is projection safe at all embeddings?",
+      "The Hecke and projector conditions isolate a remainder that stays orthogonal at every embedding. This is where excluding false lifts matters.",
+      "y=z+x,\\qquad z\\in Z,\\quad x\\in\\ker E+\\operatorname{im}A_w",
+      "The ordinary projection returns z. Every conjugate pairing still sees zero cross term.",
+      "Does this pay the prime denominators too?",
+      "Regularity adds two separate arithmetic bounds. One clears the whole good-space projection. The other controls pairings on a character line.",
+      [
+        121,
+        120,
+        111
+      ],
+      [
+        88,
+        89
+      ]
+    ],
+    [
+      "What is common to all the stages?",
+      "Counting the invertible block and the free rows isolates a level factor c_Q. All relevant powers of the twist keep the same twist places.",
+      "T_j^*T_j=A_jc_QR_j",
+      "The fixed constant Aⱼ may depend on the stage. The operator Rⱼ can vary with the twist.",
+      "What certifies injectivity here?",
+      "The finite datum meets the hypotheses of a Rallis inner product theorem. The first-edge argument uses a related result with a different datum.",
+      [
+        118,
+        120
+      ],
+      [
+        90
+      ]
+    ],
+    [
+      "Why arrange a sequence into a triangle?",
+      "Keeping every consecutive interval of stages lets the proof compare appending the right block with removing the left one.",
+      "w_n\\,a\\delta=\\frac{w_{n+2}}{\\overline\\beta}\\,\\delta a",
+      "There is a square for each possible pair of endpoints.",
+      "Does the descent undo the last lift?",
+      "It removes the first block. At an empty interval the first-edge adjoint identifies the new starting vector for the shorter chain.",
+      [
+        116,
+        112,
+        117
+      ],
+      [
+        91
+      ]
+    ],
+    [
+      "Why do the two routes differ by a scalar?",
+      "Extend finite weights by averaging over a free block. A second comparison uses a Fourier transform to pass to the adjoints.",
+      "|c(\\vartheta)|^2=C\\,N(\\vartheta)^kF(\\vartheta)^2",
+      "The forward comparison retains a pair ratio. The adjoint comparison records F = 1.",
+      "Does F = 1 force the scalar to have size one?",
+      "The constant C and the power of the modulus remain. They must be handled before normalizing at the trivial twist.",
+      [
+        115,
+        112,
+        113
+      ],
+      [
+        92,
+        93
+      ]
+    ],
+    [
+      "When is it safe to cancel β?",
+      "Prove injectivity first by shortening a chain with zero output. Then a vanishing β would kill a nonzero input in the next row.",
+      "G_{i,n+1}=\\kappa\\beta\\,\\frac{w_0w_1w_n}{w_{n+1}}\\,G_{i+1,n}",
+      "The shorter Gram pairing uses a new first input x′.",
+      "What if the starting space is zero?",
+      "Both pairings vanish. The equality holds directly, so the proof never needs to cancel β there.",
+      [
+        117,
+        112
+      ],
+      [
+        94
+      ]
+    ],
+    [
+      "What happens to all those group orders?",
+      "The last level index contributes the reciprocal of the group-order factor in the weighted chain. The single lifts then account for the remaining Rallis determinants.",
+      "\\Theta^*\\Theta=c(\\vartheta)c_Q^mR_1\\cdots R_m",
+      "Taking a determinant raises a scalar to the target dimension d.",
+      "Do these operators act on the same forms?",
+      "The single lifts begin on separate spaces. A determinant comparison transfers their Rallis determinants to the common target before the cancellation.",
+      [
+        112,
+        114,
+        118
+      ],
+      [
+        95
+      ]
+    ],
+    [
+      "Can chapter 7 afford the pair factors?",
+      "Each pair brings t ratios. The small-ratio hypothesis covers each inverse. Coprimality pays for the modulus power, and the scalar costs at most db after taking determinants.",
+      "db+md(L/m-kD)=d(b+L-mkD)",
+      "This accounts for the full inverse volume ratio used in chapter 7.",
+      "What remains conditional?",
+      "We still need compatible twists satisfying the bounds, the auxiliary forms and the underlying comparison theorems. Defining a regular family does not construct one.",
+      [
+        113,
+        114,
+        120,
+        11
+      ],
+      [
+        96
+      ]
+    ]
+  ],
+  "links": {
+    "64": [
+      [
+        "What is being measured?",
+        114,
+        73,
+        109
+      ],
+      [
+        "Regroup equal gaps",
+        113,
+        270,
+        318
+      ],
+      [
+        "See the destination",
+        114,
+        410,
+        428
+      ]
+    ],
+    "65": [
+      [
+        "Build the vector kernel",
+        119,
+        63,
+        82
+      ],
+      [
+        "Pair it with a form",
+        119,
+        149,
+        173
+      ],
+      [
+        "Prescribe a point",
+        121,
+        74,
+        106
+      ],
+      [
+        "Evaluate on that class",
+        121,
+        207,
+        214
+      ],
+      [
+        "Move the point into the datum",
+        121,
+        277,
+        289
+      ],
+      [
+        "Move across the pairing",
+        118,
+        294,
+        325
+      ],
+      [
+        "Identify the adjoint",
+        118,
+        837,
+        865
+      ],
+      [
+        "Test every input",
+        118,
+        884,
+        892
+      ]
+    ],
+    "66": [
+      [
+        "Distinguish the two tests",
+        121,
+        373,
+        395
+      ],
+      [
+        "The conjugate parameter",
+        121,
+        336,
+        349
+      ],
+      [
+        "Stronger pairing clause",
+        121,
+        407,
+        421
+      ],
+      [
+        "Find the orthogonal complement",
+        121,
+        566,
+        583
+      ],
+      [
+        "Control every conjugate",
+        121,
+        585,
+        620
+      ],
+      [
+        "Two arithmetic requirements",
+        120,
+        164,
+        203
+      ],
+      [
+        "Definition of regularity",
+        120,
+        218,
+        231
+      ],
+      [
+        "Use the contraction in chapter 63",
+        111,
+        689,
+        715
+      ]
+    ],
+    "67": [
+      [
+        "Reduce the modulus",
+        118,
+        439,
+        451
+      ],
+      [
+        "Count allowed matrices",
+        118,
+        480,
+        495
+      ],
+      [
+        "Apply sharpness at this level",
+        118,
+        564,
+        606
+      ],
+      [
+        "Separate chosen and twist factors",
+        118,
+        613,
+        636
+      ],
+      [
+        "Prove injectivity",
+        118,
+        911,
+        929
+      ],
+      [
+        "Identify the Rallis operator",
+        118,
+        1011,
+        1022
+      ]
+    ],
+    "68": [
+      [
+        "Read the nodes as intervals",
+        112,
+        10,
+        26
+      ],
+      [
+        "Add the right block",
+        116,
+        221,
+        240
+      ],
+      [
+        "Remove or add the first block",
+        116,
+        562,
+        591
+      ],
+      [
+        "Sharpness of the point",
+        116,
+        355,
+        370
+      ],
+      [
+        "Injectivity at the first edge",
+        116,
+        441,
+        453
+      ],
+      [
+        "Build the first adjoint and repeat",
+        112,
+        590,
+        642
+      ],
+      [
+        "Four triangle conditions",
+        117,
+        153,
+        167
+      ]
+    ],
+    "69": [
+      [
+        "Define matching and extension",
+        115,
+        53,
+        80
+      ],
+      [
+        "Average the shears",
+        115,
+        179,
+        203
+      ],
+      [
+        "Trace the Fourier cancellation",
+        115,
+        388,
+        410
+      ],
+      [
+        "Locate the Gauss sum",
+        115,
+        423,
+        442
+      ],
+      [
+        "Invert its factor",
+        115,
+        467,
+        497
+      ],
+      [
+        "Test primitivity",
+        113,
+        325,
+        357
+      ],
+      [
+        "The forward square",
+        112,
+        194,
+        216
+      ],
+      [
+        "Reverse the pair",
+        112,
+        313,
+        332
+      ],
+      [
+        "Turn it back into an adjoint",
+        112,
+        534,
+        555
+      ],
+      [
+        "What the scalar records",
+        113,
+        130,
+        143
+      ],
+      [
+        "Compute the forward factor",
+        112,
+        219,
+        249
+      ],
+      [
+        "Rewrite the product",
+        113,
+        104,
+        117
+      ],
+      [
+        "Why the reversed product is empty",
+        112,
+        278,
+        301
+      ],
+      [
+        "Track the central shift",
+        112,
+        561,
+        578
+      ]
+    ],
+    "70": [
+      [
+        "Move the descent",
+        117,
+        194,
+        208
+      ],
+      [
+        "Shorten a zero chain",
+        117,
+        345,
+        362
+      ],
+      [
+        "Prove the scalar is nonzero",
+        117,
+        364,
+        388
+      ],
+      [
+        "Conjugate the first slot",
+        117,
+        406,
+        430
+      ],
+      [
+        "Count the new pairs",
+        117,
+        462,
+        476
+      ],
+      [
+        "Cancel the weights",
+        117,
+        477,
+        492
+      ]
+    ],
+    "71": [
+      [
+        "Weighted chain formula",
+        114,
+        158,
+        167
+      ],
+      [
+        "Identify the ordered product",
+        114,
+        173,
+        197
+      ],
+      [
+        "The final index",
+        112,
+        715,
+        735
+      ],
+      [
+        "Change inner products",
+        112,
+        767,
+        789
+      ],
+      [
+        "Cancel the group orders",
+        114,
+        212,
+        246
+      ],
+      [
+        "Handle the zero space",
+        114,
+        303,
+        336
+      ],
+      [
+        "Move determinants to one space",
+        114,
+        116,
+        137
+      ],
+      [
+        "Factor the determinant",
+        114,
+        352,
+        390
+      ],
+      [
+        "Divide by the untwisted value",
+        114,
+        396,
+        408
+      ]
+    ],
+    "72": [
+      [
+        "Expand the lower points",
+        113,
+        52,
+        60
+      ],
+      [
+        "Check the quotient character",
+        113,
+        271,
+        318
+      ],
+      [
+        "Bound the inverse and the unit power",
+        113,
+        222,
+        252
+      ],
+      [
+        "Count all pairs",
+        114,
+        430,
+        446
+      ],
+      [
+        "Invert the whole expression",
+        11,
+        154,
+        172
+      ],
+      [
+        "Add the allowances",
+        11,
+        180,
+        204
+      ],
+      [
+        "Return to the lower bound",
+        11,
+        208,
+        218
+      ],
+      [
+        "Choose the same family",
+        11,
+        138,
+        151
+      ],
+      [
+        "Absorb both errors",
+        11,
+        219,
+        249
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    3,
+    1,
+    3,
+    7,
+    2,
+    2,
+    2,
+    4,
+    5,
+    2,
+    5
+  ]
+}

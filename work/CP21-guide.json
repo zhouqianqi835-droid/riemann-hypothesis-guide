@@ -1,0 +1,764 @@
+{
+  "overview": [
+    [
+      "What did we actually integrate?",
+      "Build a table from a test",
+      "K_f(g,h)=\\theta(\\omega(g,h)f)",
+      "Integrating down the columns gives a lift.",
+      "What changes on the way back?",
+      "Integrating along rows gives the transpose. A complex inner product also needs conjugation.",
+      [
+        194,
+        196,
+        191,
+        203
+      ],
+      [
+        212
+      ]
+    ],
+    [
+      "Why does the inverse change sides?",
+      "Change coordinates at both ends",
+      "X'(gv)=hXv",
+      "The input must be moved back before applying X.",
+      "Why is the function rule reversed?",
+      "At rational points the new function reads the old value at the point it came from.",
+      [
+        194,
+        195,
+        196
+      ],
+      [
+        213
+      ]
+    ],
+    [
+      "How can a finite test change an infinite kernel?",
+      "Use a table of residues",
+      "\\Psi(X)\\mapsto c\\,\\Psi(l^{-1}Xk)",
+      "An unchanged matrix can still leave a character scalar.",
+      "Which condition fixes that?",
+      "The tame part outside the chosen places must be controlled in this level argument.",
+      [
+        194,
+        199,
+        200
+      ],
+      [
+        214,
+        215
+      ]
+    ],
+    [
+      "Why does the zero slice reach the lower floor?",
+      "Remove one plane",
+      "\\psi(0)\\rho(0)=I",
+      "At zero the shear disappears, leaving a smaller lift times a constant.",
+      "Why does the constant come outside?",
+      "It depends on the frame move and stays fixed as h varies.",
+      [
+        197,
+        178,
+        193,
+        183
+      ],
+      [
+        216
+      ]
+    ],
+    [
+      "When can two kernels be multiplied?",
+      "Join through a common source",
+      "B\\to A^-\\oplus C",
+      "Flip the incoming arrow before joining the two data.",
+      "Does every table factor?",
+      "A single product imposes rank at most one. Sums of products allow more general dependence.",
+      [
+        188,
+        199,
+        201
+      ],
+      [
+        217
+      ]
+    ],
+    [
+      "What does reversing an arrow cost?",
+      "Reverse a modular kernel",
+      "|C|^2 Q^{mn}=1",
+      "The table becomes a Fourier transform and the arguments acquire a translation.",
+      "Is this just a phase?",
+      "The coordinate comparison has unit magnitude. The unnormalized finite Fourier transform requires an additional scale.",
+      [
+        198,
+        188,
+        199,
+        112
+      ],
+      [
+        218
+      ]
+    ],
+    [
+      "Can a change of coefficients be pulled through?",
+      "Locate the nonzero hypothesis",
+      "L\\omega(g)=\\frac{\\sigma(\\Delta_g)}{\\Delta_g}\\omega(g)L",
+      "An extra argument excludes the zero map.",
+      "Where is injectivity used?",
+      "In the earlier jet application the nonzero vacuum cannot be sent to zero.",
+      [
+        202,
+        101
+      ],
+      [
+        219
+      ]
+    ],
+    [
+      "Why can the real and finite tests be checked separately?",
+      "Separate the two actions",
+      "I(v,f)\\mapsto I(\\Omega v,\\omega_f f)",
+      "The real type and the finite stabilizer need different checks.",
+      "How can the kernel inherit holomorphy?",
+      "Once other inputs are fixed it is one continuous linear reading of the moving real vector.",
+      [
+        196,
+        200
+      ],
+      [
+        220
+      ]
+    ],
+    [
+      "How is the real vector chosen?",
+      "Check existence before using a choice",
+      "(\\exists P,\\ J(P))\\Rightarrow J(\\varepsilon J)",
+      "Parameter matching warrants the chosen joint harmonic.",
+      "What if a name exists but no witness does?",
+      "Lean can still return a polynomial. There is then no conclusion that it satisfies the predicate.",
+      [
+        203,
+        179
+      ],
+      [
+        221,
+        222
+      ]
+    ],
+    [
+      "What does an edge guarantee?",
+      "Obtain the right output type",
+      "\\pi'(k)p\\Phi=pv",
+      "After projecting, one averaging formula recovers many test inputs.",
+      "Does one direction suffice?",
+      "The reverse statement uses the conjugated types in the opposite order.",
+      [
+        203,
+        116
+      ],
+      [
+        223
+      ]
+    ],
+    [
+      "Is a map into forms already the integral?",
+      "Justify the return to forms",
+      "ri=I\\quad\\not\\Rightarrow\\quad ir=I",
+      "An input must lie in the image before a left inverse recovers it there.",
+      "What does the proof supply?",
+      "Rapid decay for each source form and membership in the target space for its actual lift.",
+      [
+        203,
+        196,
+        118
+      ],
+      [
+        224
+      ]
+    ],
+    [
+      "Which operation is the adjoint?",
+      "Identify the adjoint",
+      "L^*x=\\overline{L^\\top(\\bar x)}",
+      "Use the swapped integral between two conjugations.",
+      "Where was this needed?",
+      "Chapters 65 and 69 use the adjoint and the more explicit reversal to track descent and chain norms.",
+      [
+        191,
+        203,
+        118,
+        112
+      ],
+      [
+        225,
+        226
+      ]
+    ]
+  ],
+  "links": {
+    "158": [
+      [
+        "Build the kernel",
+        194,
+        175,
+        188
+      ],
+      [
+        "Package the laws",
+        196,
+        616,
+        623
+      ],
+      [
+        "Define the integral",
+        191,
+        290,
+        299
+      ],
+      [
+        "Read the two directions",
+        203,
+        745,
+        751
+      ]
+    ],
+    "159": [
+      [
+        "Check the form on matrices",
+        194,
+        93,
+        127
+      ],
+      [
+        "Verify the group map",
+        195,
+        26,
+        51
+      ],
+      [
+        "Unpack paired indices",
+        196,
+        111,
+        144
+      ],
+      [
+        "Compute the determinant",
+        196,
+        182,
+        185
+      ],
+      [
+        "Move rational coordinates",
+        196,
+        215,
+        234
+      ],
+      [
+        "Compare left and right",
+        196,
+        267,
+        291
+      ]
+    ],
+    "160": [
+      [
+        "Restrict the modulus",
+        194,
+        207,
+        213
+      ],
+      [
+        "Lift the table",
+        194,
+        245,
+        281
+      ],
+      [
+        "Recover a point mass",
+        194,
+        656,
+        679
+      ],
+      [
+        "Move both finite inputs",
+        199,
+        135,
+        164
+      ],
+      [
+        "Read both translations",
+        199,
+        168,
+        195
+      ],
+      [
+        "Refine the modulus",
+        199,
+        480,
+        485
+      ],
+      [
+        "Keep the level",
+        200,
+        285,
+        331
+      ]
+    ],
+    "161": [
+      [
+        "Form the smaller space",
+        197,
+        79,
+        108
+      ],
+      [
+        "Compare the sum and integral",
+        197,
+        186,
+        216
+      ],
+      [
+        "Act on the zero term",
+        197,
+        294,
+        313
+      ],
+      [
+        "Compare the target side",
+        197,
+        337,
+        349
+      ],
+      [
+        "Track a general label",
+        197,
+        378,
+        405
+      ],
+      [
+        "Locate the rational series",
+        178,
+        193,
+        201
+      ],
+      [
+        "Inspect absolute integrability",
+        193,
+        67,
+        74
+      ],
+      [
+        "Freeze the phases",
+        193,
+        230,
+        265
+      ],
+      [
+        "Evaluate the zero slice",
+        183,
+        134,
+        152
+      ],
+      [
+        "Separate mean and integral",
+        183,
+        299,
+        308
+      ],
+      [
+        "Use the lower result",
+        183,
+        349,
+        362
+      ]
+    ],
+    "162": [
+      [
+        "Multiply block actions",
+        188,
+        344,
+        368
+      ],
+      [
+        "Combine target blocks",
+        199,
+        245,
+        269
+      ],
+      [
+        "Compare source blocks",
+        199,
+        290,
+        308
+      ],
+      [
+        "Join the arrows",
+        201,
+        66,
+        98
+      ],
+      [
+        "Account for the scalar",
+        201,
+        128,
+        143
+      ],
+      [
+        "Check compatibility",
+        201,
+        195,
+        206
+      ],
+      [
+        "Test injectivity",
+        201,
+        212,
+        237
+      ],
+      [
+        "Recover the range",
+        201,
+        244,
+        264
+      ]
+    ],
+    "163": [
+      [
+        "Write the coordinate reversal",
+        198,
+        75,
+        86
+      ],
+      [
+        "Check the adjoint",
+        198,
+        121,
+        134
+      ],
+      [
+        "Change characters",
+        198,
+        191,
+        199
+      ],
+      [
+        "Track a phase",
+        198,
+        258,
+        267
+      ],
+      [
+        "Move the finite test",
+        188,
+        204,
+        221
+      ],
+      [
+        "Apply that action",
+        198,
+        409,
+        421
+      ],
+      [
+        "Conjugate the first space",
+        199,
+        390,
+        402
+      ],
+      [
+        "Take the Fourier transform",
+        198,
+        470,
+        487
+      ],
+      [
+        "Combine both laws",
+        198,
+        539,
+        559
+      ],
+      [
+        "Return to the triangle",
+        112,
+        396,
+        414
+      ]
+    ],
+    "164": [
+      [
+        "Track the multiplier",
+        202,
+        57,
+        86
+      ],
+      [
+        "Check the assumptions",
+        202,
+        214,
+        222
+      ],
+      [
+        "Separate two factors",
+        202,
+        358,
+        373
+      ],
+      [
+        "Transport the action",
+        202,
+        377,
+        385
+      ],
+      [
+        "Locate the common scalar",
+        202,
+        391,
+        405
+      ],
+      [
+        "Where zero is excluded",
+        101,
+        259,
+        273
+      ]
+    ],
+    "165": [
+      [
+        "Read the real weights",
+        196,
+        525,
+        548
+      ],
+      [
+        "Separate the action",
+        196,
+        631,
+        673
+      ],
+      [
+        "Get some open level",
+        196,
+        679,
+        710
+      ],
+      [
+        "Quantify over readings",
+        200,
+        90,
+        110
+      ],
+      [
+        "Pass to a kernel",
+        200,
+        206,
+        221
+      ],
+      [
+        "Compare level N",
+        200,
+        320,
+        331
+      ]
+    ],
+    "166": [
+      [
+        "Count layers",
+        203,
+        75,
+        104
+      ],
+      [
+        "Check both fit conditions",
+        203,
+        148,
+        169
+      ],
+      [
+        "See the specific minors",
+        179,
+        871,
+        889
+      ],
+      [
+        "Read the choice definition",
+        203,
+        263,
+        277
+      ],
+      [
+        "Obtain a match",
+        203,
+        289,
+        302
+      ],
+      [
+        "Use existence",
+        203,
+        306,
+        316
+      ],
+      [
+        "Compare local choices",
+        203,
+        321,
+        335
+      ]
+    ],
+    "167": [
+      [
+        "List the half edge conditions",
+        203,
+        339,
+        367
+      ],
+      [
+        "Reverse both types",
+        203,
+        389,
+        393
+      ],
+      [
+        "Transfer a local projection",
+        203,
+        546,
+        577
+      ],
+      [
+        "Check nonvanishing",
+        203,
+        597,
+        621
+      ],
+      [
+        "Fix the lift",
+        203,
+        624,
+        658
+      ],
+      [
+        "Build the compact weight",
+        203,
+        659,
+        692
+      ],
+      [
+        "Use both directions",
+        203,
+        698,
+        740
+      ],
+      [
+        "Compare what injectivity needs",
+        116,
+        440,
+        453
+      ]
+    ],
+    "168": [
+      [
+        "Find the two left inverses",
+        203,
+        762,
+        774
+      ],
+      [
+        "Check the finite level",
+        196,
+        685,
+        701
+      ],
+      [
+        "Obtain both arrows",
+        203,
+        798,
+        821
+      ],
+      [
+        "Undo the inclusions",
+        203,
+        913,
+        928
+      ],
+      [
+        "Translate both inputs",
+        203,
+        930,
+        945
+      ],
+      [
+        "Use the arrow in descent",
+        118,
+        139,
+        155
+      ]
+    ],
+    "169": [
+      [
+        "Read the integral swap",
+        191,
+        523,
+        545
+      ],
+      [
+        "Conjugate the form",
+        203,
+        778,
+        788
+      ],
+      [
+        "Check the reverse type",
+        203,
+        830,
+        842
+      ],
+      [
+        "Prove the adjoint identity",
+        203,
+        947,
+        969
+      ],
+      [
+        "Return to normalized descent",
+        118,
+        314,
+        326
+      ],
+      [
+        "Return to the chain",
+        112,
+        522,
+        533
+      ],
+      [
+        "Specify one functional",
+        203,
+        844,
+        867
+      ],
+      [
+        "Build it on monomials",
+        203,
+        868,
+        908
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    0,
+    1,
+    3,
+    2,
+    1,
+    3,
+    3,
+    1,
+    1,
+    2,
+    3,
+    0,
+    2,
+    4
+  ]
+}

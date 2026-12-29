@@ -1,0 +1,370 @@
+## Lib/Adelic/Adeles/StrongApproximation.lean | 1–766
+
+- 1–35. Outline discrete rational matrices, character duality, density after varying a nonempty set of finite components, and a one-sided Fourier bound.
+- 36–70. Fix the CM unitary model and conjugating matrix. The Fourier application requires only lower semicontinuity at summands, with integrability and positivity.
+- 71–106. Evaluation at one finite place ensures nontriviality. Projection commutes with conjugation, so finite injectivity already detects rational points.
+- 107–140. Undo the conjugation continuously into discrete rational matrices. Every subgroup image inherits discreteness from Γ.
+- 141–175. Clearing denominators gives torsion values for ψf. Its open kernel gives continuity. Reducing modulo integral adeles writes each phase as a rational trace.
+- 176–206. Replace x by a rational representative modulo Ô. Density reduces annihilation tests to integers and the trace dual identifies the inverse different.
+- 207–232. All multiples integral forces membership in every zero neighborhood by division by N. Scale arbitrary multipliers by the nonzero discriminant in the different to prove separation.
+- 233–265. Trace invariance extends conjugation invariance by density. For totally complex E the squared embedding norms multiply to absolute norm, at least one for nonzero integers.
+- 266–295. Conjugate embeddings give twice the real part, cancelling the finite phase on E. Expand arbitrary archimedean data in the transported lattice basis.
+- 296–328. Testing the trace-dual basis extracts rational coordinates. Annihilation by E gives rational pairings modulo integers and then finite equality by density and separation.
+- 329–350. Full nondegeneracy follows by reducing to a rational adele and testing only multipliers with infinite part zero.
+- 351–385. Halving the sum with its conjugate preserves the character. Assemble continuity, periodicity, additivity and both kernel statements for scalar duality.
+- 386–420. For rectangular matrices the trace pairs opposite shapes. A single transposed entry tests rationality in one direction and zero in the other.
+- 421–455. Finite places surject onto primes. A rational frequency trivial on all S-supported shifts vanishes by nondegeneracy followed by evaluation at one member of S.
+- 456–483. Separate a missing point modulo the closed sum by a continuous function. Subtract its rational quotient mean. Translation symmetry leaves only frequency zero, also killed by centering.
+- 484–508. Fourier uniqueness contradicts separation. Taking all finite places and projecting away their contributions proves archimedean density.
+- 509–535. Approximate xY entrywise then multiply through by the continuous inverse matrix. The scalar idempotent commutes with this operation.
+- 536–571. Smoothing with a bounded quotient function yields a shifted character factor ψ(−ξx). Integrability of F and unit bounds justify Fubini.
+- 572–607. Domination gives periodic continuous smoothing. Nonnegative η bounds its coefficients by its mean J, giving absolute summability and inversion at zero under the finite Fourier bounds.
+- 608–630. For the reverse estimate on the smoothed integral require nonnegative F and a suitable representative wherever η survives. Transfer its positive mean to the quotient measure.
+- 631–665. Fold over the countable lattice. Translating T compensates the choice of lift and positivity allows discarding all other terms almost everywhere.
+- 666–695. Lower semicontinuity keeps the finite sum above any strict lower threshold locally. A quotient bump there has positive integral, which cancels between the bounds.
+- 696–728. Define the self-adjoint subgroup by annihilation after multiplication by M. Preimages of Ô give openness even for noninvertible M.
+- 729–766. For unit M the norm of the different times M remains invertible, giving a compact containing set for this closed subgroup. Normalize additive Haar at M=1.
+## Lib/General/Measure/HaarModulus.lean | 1–491
+
+- 1–35. Distinguish the Haar scaling character from its reciprocal genIndex. Compact openness supplies relative indices and the valuation pair permits diagonalization.
+- 36–70. Correct a nonunital map on units via 1+f(x−1), checking multiplication without commutativity. Reindex a basis drawn from a spanning set as invertible columns.
+- 71–105. A right translate bounds measure by inclusion. Stable lifts require both left and right preservation for a lift of each target element.
+- 106–132. Pull two translations through the measurable homomorphism using separate lifts. Bi-invariance handles the restricted domain and yields left invariance downstairs.
+- 133–165. Compare lintegrals for s-finite measures. Constant masses of right translates yield a scaled inverse measure identity without dividing by a possibly zero mass.
+- 166–190. Bundle proportionality and left invariance. Switch to continuous additive actions on locally compact Polish groups and a compact open lattice.
+- 191–211. Compare measures against the same intersection. Positive finite lattice mass allows cancellation, with index in the original lattice upstairs in the fraction.
+- 212–247. Transport scalar pushforwards through additive homeomorphisms by Haar uniqueness. Preimages under the action use the inverse, explaining the reciprocal scaling.
+- 248–280. Matrix actions are continuous. Extend reciprocal modulus from units as a multiplicative character vanishing on nonunits, then specialize the relative index formula.
+- 281–307. For an ambient unit belonging to O the scaled subgroup lies in O, deleting the denominator. Identify it inside O with the principal ideal.
+- 308–334. Integral invertibility gives determinant generating the unit ideal and stabilization of integral vectors. Each argument yields trivial scaling on its own space.
+- 335–371. Evaluate diagonal action on a normalized product box. Imported Smith factorization over a valuation pair removes two integral invertibles and reduces to diagonal units.
+- 372–405. Specify submodule index orientation. Lift entries to the subring before applying naturality of determinant and adjugate.
+- 406–431. For an adelic subring, positivity of the integral ambient unit's index converts its quotient cardinality into a lower bound of one.
+- 432–460. Star preserves both relative indices by transporting the pair of lattices. Nonunits contribute zero. Column lattices are matrix images already algebraically.
+- 461–491. Apply the GL modulus formula to integral vectors. For integral columns inclusion kills the reverse index, with invertibility required only in the ambient ring.
+## Lib/ClassField/Places/Ideles.lean | 1–434
+
+- 1–35. Outline the finite idele comparison with ideal classes. Local integer units impose valuation one, stronger than mere nonzero components.
+- 36–70. Map field units diagonally. The nonunital single-adele insertion needs the corrected units map so other components become one.
+- 71–105. Extend finite ideles by ones at infinity. Continuous evaluation splits local insertion. Valuation kernels define units away from S, everywhere for S empty.
+- 106–140. Enlarging S weakens conditions. Integral idele units supply compactness for empty S and openness for every S. Principal preimage gives S-units.
+- 141–175. Compactness covers the unit complement of a one-neighborhood by finitely many nonidentity component tests. Include every nonunit place when truncating a.
+- 176–205. The truncation ratio passes all tests, proving closed subgroup membership from single components. Open kernel alone forces eventual triviality on local integer units.
+- 206–240. Total positivity quantifies over real embeddings. Prime factorization makes all counts together injective on nonzero fractional ideals.
+- 241–276. Construct divisors by finite products with exponents minus valuation logarithms. Equality becomes comparison of inverse valuations, making multiplicativity coordinatewise.
+- 277–305. Express a principal fraction as quotient of ideals. Uniformizers give one prime with exponent one. Integral cutoff corresponds to nonnegative exponent and units form the kernel.
+- 306–335. Passing to classes enlarges the kernel by principal ideles. Class number powers land there. A factorization modulo off-S units recovers valuations away from S.
+- 336–372. Approximate representatives on forbidden R′ by field elements. Union all exceptional supports after division with R. Only classes in the image require correct representatives.
+- 373–396. Remove avoidance by taking R′ empty. To bound the index of open H begin with the finite sign group and its totally positive kernel.
+- 397–415. Compact units meet H joined with principals in finite index. Class group finiteness controls the rest, and multiplying the three nonzero indices concludes.
+- 416–434. Inject continuously into the product of totally disconnected completions. The compact open unit subgroup now supplies the nonarchimedean group structure.
+## Lib/Adelic/Adeles/IdeleModulus.lean | 1–599
+
+- 1–35. Outline product formula, reciprocal Haar pushforwards and preservation under finite adelic norms. Every infinite component here uses a complex coordinate.
+- 36–70. Define the real character by squared archimedean norms times the finite-place product, with the usual full interpretation for totally complex fields.
+- 71–109. Finite multiplicative support permits product splitting. Positivity follows from nonvanishing on units and continuity reduces near one to the infinite factors.
+- 110–146. Reindex finite places for the imported product formula. For CM fields star permutes finite factors and preserves infinite norms, so unitary implies modulus one by positivity.
+- 147–182. Relate strict smallness to integrality after division by a uniformizer. Local norms read valuation exponents in base q.
+- 183–211. Knowing the character on every uniformizer determines it by adjusting arbitrary x with powers. Patching larger valuations by idempotents proves the valuation pair condition.
+- 212–243. Restrict modulus via finite inclusion. Principal values are reciprocal absolute field norms and single insertions give local norms. Reduction surjects via integers.
+- 244–267. A localized uniformizer generates the kernel of reduction, hence index q. Set up the subgroup equating reciprocal modulus and index.
+- 268–298. Integral units make the equality subgroup open and closed. Single-component tests suffice. Separately compute the local index through the maximal ideal quotient.
+- 299–328. Apply the GL determinant theorem to finite adelic vectors. Split full vectors and restrict archimedean scalars to real numbers.
+- 329–354. Complex multiplication has real determinant squared norm. Combine this and finite pushforward under the splitting homeomorphism to recover reciprocal full modulus.
+- 355–384. Star commutes with determinant in the CM setting. Vectorization converts two-sided action on one-column matrices into a Kronecker product with right determinant exponent n.
+- 385–420. Treat zero separately to extend the principal index formula to all field elements. Natural numbers in CM fields give degree twice the infinite place count.
+- 421–453. A field basis yields finite freeness of adelic extension. Express algebra norm in continuous coordinates via multiplication determinant.
+- 454–481. Matching multiplication matrices extends field norm. Density gives the base power law and, for Galois extensions, the conjugate product formula.
+- 482–509. Define local norm by projection after insertion. Integer density preserves integrality. Off the underlying place multiply by an idempotent to force norm component one.
+- 510–547. Apply integrality to both y and its inverse for everywhere units. Compatible CM conjugations preserve norm by transport under ring equivalences.
+- 548–577. Raise to the nonzero class number to reduce modulus preservation to everywhere units and principal elements. Use transitivity of norms then injectivity on nonnegative powers.
+- 578–599. Localized insertions inherit normalized absolute value equality. Changing residue bases via q downstairs raised to f gives valuation exponent f.
+## Lib/General/NumberTheory/SUnitsAndClassNumber.lean | 1–280
+
+- 1–35. Distinguish principalizing an ideal power from controlling its generator at every embedding. Preview rank and explicit class count.
+- 36–65. Handle the zero ideal directly and annihilate nonzero classes by class number. For uniform archimedean growth require absolute ideal norm above one.
+- 66–92. Grow the principal norm beyond a scaled cone bound. Move the inverse into the fundamental cone by a unit, then adjust the generator by the inverse unit.
+- 93–121. Compute conjugation of the quadratic generator. For prime d congruent to seven modulo eight use the integer embedding and its star compatibility.
+- 122–148. Extend valuation data by zero. Principalize the idele up to everywhere units with one common class number power, realizing scaled exponents by S-units.
+- 149–175. The integer logarithm map on S-units has kernel the empty-set units. Prepare the equivalence of their integer ring with ordinary integers.
+- 176–201. Noetherianity gives finite generation. Containing a nonzero multiple of each vector gives full image rank, not necessarily surjectivity. Add the imported ordinary unit rank.
+- 202–236. All chosen absolute values below one force house below one, impossible for nonzero integers. Bound Minkowski factors by degree and factorial estimates.
+- 237–259. Replace square root discriminant by its absolute value and set B=2^n|d|. Parametrize classes by positive k≤B and one residue modulo k.
+- 260–280. Minkowski supplies the norm k and Dedekind generation a second generator. Changing its lift preserves the ideal. Sum k^n choices to obtain B^(n+1).
+## Lib/Adelic/Adeles/LocalFactors.lean | 1–470
+
+- 1–35. Outline idelic generation, unramified splitting values and local function spaces. Tameness includes a primitive residue character.
+- 36–70. Assume the specified splitting and root data where used. Construct an idele with prescribed negative multiplicity exponents for a nonzero ideal.
+- 71–107. Finite factor support keeps other components one. Prime powers identify contraction. Testing integrality against I reduces to its extended generator by map-comap adjunction.
+- 108–142. A nonzero element in the contraction allows imported extension and quotient bijectivity. Invert the quotient isomorphism to obtain reduction with kernel detected by division by t.
+- 143–175. For a supplied splitting character principal triviality is built in. Divide by a finite idele matching valuations to leave only archimedean phases.
+- 176–210. At one exceptional place the exponent is minus log valuation. Conjugate places give reciprocal values regardless of uniformizer choices. Coprimality excludes simultaneous maximal ideal membership.
+- 211–245. Under the CM and primitive 5040th root hypotheses transfer skew unit and trace relations into Ô, adjoining compact openness, valuation pair and norm minus one.
+- 246–276. Locally constant compactly supported functions supported in s form a submodule. A continuous left inverse yields a closed embedding for pullback and transports the support bound.
+- 277–303. Use compactness to make joint local constancy uniform on the support. Apply it to mixed compositions f_a after g_b with parameters in a common neighborhood.
+- 304–336. At any nonzero evaluation compare mixed parameters with the diagonal using left inversion. For compact parameter space the locally constant family has finite measurable fibers of values.
+- 337–368. Express the integral as their weighted sum so subspace membership requires no closure. SemilocalField asks for a normalized compact open subring and a topologically nilpotent ambient unit.
+- 369–403. Cut the inverse character off outside integral units. Tameness packages surjective reduction with kernel ϖO and primitive residue character agreeing on all O.
+- 404–432. Integral additive conductor means the annihilator of O is exactly O, plus continuity. Introduce a finite dependent product of completions.
+- 433–470. Product compactness, normalized volume and coordinatewise power limits give semilocal conditions. Assemble local idempotents and both multipliers pointwise. Integrality is coordinatewise.
+## Lib/ClassField/Local/ArtinMap.lean | 1–1115
+
+- 1–35. Separate local symbol construction from conditional global choice. Preview norm compatibility, tame inertia and residue generation.
+- 36–70. Recall the negative cyclic class convention, arithmetic power Frobenius, completion embeddings and decomposition subgroups.
+- 71–105. Conjugation moves localized ideles. Algebraic Hecke pairs use negative infinity exponents on every principal element. Quotient kernels contain the open intersection.
+- 106–137. Inclusion respects closures of commutators and defines artinAt. Global artinMap is an epsilon choice for a characterwise product.
+- 138–161. The product identity here depends explicitly on existence. Prepare the uniformizer statement for an abstract local symbol.
+- 162–184. Unramified characters equate the symbol with inverse arithmetic Frobenius modulo closed inertia image. Multiply the Frobenius lift by an inertia correction to obtain exact equality after abelianization.
+- 185–210. Fix the decomposition-field and completion settings. Multiplicative valuation exp(−n) encodes positive order n, with residue order w.q.
+- 211–238. A nonzero power map has invertible derivative at one. Subgroups containing all such powers are open, giving automatic continuity via finite-index character kernels.
+- 239–266. Define the union of inertia above S. Transfer the completion Artin identity on K-units to the decomposition field via equivariant embedding.
+- 267–298. Choose a common uniformizer. Order and residue degree factors are both one, so invariant transport and cocycle agreement identify the classes.
+- 299–325. Specify both local identities. Invert the invariant isomorphism and use duality to realize the negative cyclic pairing by a homomorphism.
+- 326–351. The witness validates the chosen local map on K-units. Character separation there and automatic continuity extend equality by density. State comparison of local norms.
+- 352–374. Evaluation after base change surjects via single adeles, giving a finite quotient realization of the completion. Localized multiplication fixes the kernel.
+- 375–400. Determinants split along this kernel and multiplication by y on the quotient. Begin restriction of a p-adic embedding to the lower field.
+- 401–434. Pull back the valuation ring via the completion map. Norm compatibility packages symbol transport and a converse with a character specifying the exact subgroup.
+- 435–465. Assume compatible embeddings in one p-adic closure and the field norm comparison. Plan to compare restriction and corestriction at a common invariant.
+- 466–490. The decomposition image U is open and fixes the upper completion. Write the cyclic class as a restricted invariant r and corestrict to get index times r.
+- 491–522. Ramification times residue degree equals that same index. Pullback through the range gives the upper cyclic class. Both symbol evaluations therefore yield the same negative invariant.
+- 523–560. Construct the common embeddings and local inclusion from the equivariant map on closures. Check the restricted place lies over the lower prime.
+- 561–589. Faithfulness identifies the constructed inclusion with ψ. For the converse use equality of the character kernel and image, then cyclic-class vanishing implies field norm membership.
+- 590–621. Package norm compatibility with default embedding choices. Test the closure of the local symbol image against annihilating characters via cyclic classes.
+- 622–646. Local nondegeneracy gives density only. Pull arithmetic Frobenius back through the completion embedding. Compare two uniformizers differing by a unit to place unit symbols in inertia.
+- 647–674. For inverse q^n-Frobenius data reduce the prescribed order problem to realizing the inertia correction gφ^n by a unit. The unit image is compact.
+- 675–700. Compare any character killing unit symbols to an unramified one matching φ. Factor each input into a unit and a uniformizer power and extend agreement by density.
+- 701–735. Specialize n=0 to inertia and n=1 to inverse Frobenius. The general existence statement here uses natural exponents.
+- 736–765. Conjugate the chosen prolongation to compute at arbitrary A. Self-norm is identity and norm compatibility transports symbols by conjugation, invisible in global abelianization.
+- 766–805. Evaluate global characters by restriction. For principal inputs the invariant class is minus the restricted global cyclic class. Injectivity detects triviality.
+- 806–840. Write residue size as n+1. Then n is a unit. Frobenius and inertia kill the mod n cyclotomic character and density gives triviality everywhere.
+- 841–875. Take Kummer cocycles of π and u. Their symmetric coefficient pairing gives antisymmetric cup classes, offsetting the inverse Frobenius sign.
+- 876–900. Invariant and coefficient injectivity identify cocycle evaluations. Compare the root ratios, dividing the Frobenius congruence by a unit root of u.
+- 901–930. Embed into the p-adic closure and use equivalent valuations. Adding the small tame discrepancy transfers congruences against field elements back to Ω.
+- 931–963. A tame generator must act primitively on a suitable uniformizer root for every admissible exponent. Seek one inertia element by compactness.
+- 964–996. For finitely many exponents use their product N. Inertia transitivity realizes a primitive Nth ratio, whose powers supply all prescribed orders. Intersect closed conditions.
+- 997–1024. Choose the generator. Restrict to monoid maps killing inertia near one and with a common inertia exponent of valuation one.
+- 1025–1058. Pass to decomposition inertia, where the restricted kernel is open. Imported tame inertia gives generation in the image and q-power conjugation for arithmetic Frobenius.
+- 1059–1085. A tame unit must represent the chosen generator after abelianization and generate residue units. Plan to detect its residue order via a primitive root ratio.
+- 1086–1115. Lift inertia by a unit and raise to its residue order. Tame congruence and injective reduction on prime-to-characteristic roots force divisibility by q−1, giving the full residue group.
+## Lib/ClassField/Global/ArtinMap.lean | 1–305
+
+- 1–35. Outline passage from local to global via discrete characters, plus a criterion for complete splitting in a Galois extension.
+- 36–66. Relate kernels to abelian lifts. Count places above v using the decomposition index relative to the subgroup fixing L.
+- 67–105. Tower ramification identifies this index with ef. Containment gives g=[L:K], forcing f=1. Transitivity and cardinality make the orbit map injective.
+- 106–135. Character values on the decomposition group are realized because each discrete fiber is open and meets the dense local symbol range.
+- 136–155. Unit symbol triviality detects inertia containment by the two directions of local unit realization.
+- 156–181. Match a chosen arithmetic Frobenius by an inverse symbol of some uniformizer. Cancelling the valuation with a power gives the logarithm coefficient, negative ordinary order.
+- 182–213. Near identity require everywhere units and finitely many extra open kernel conditions at ramified places. This neighborhood depends on χ.
+- 214–243. Almost all local character factors are trivial for fixed a and χ. Finite support validates bilinearity and duality gives the witness validating global choice.
+- 244–269. Neighborhood control yields continuity by testing each character. A single insertion recovers artinAt. State functoriality for compatible Galois actions.
+- 270–305. Faithfulness pins down restriction along j. The equalizer of both character maps is closed and contains every localized insertion by local norm compatibility.
+## Lib/ClassField/Global/AlbertBrauerHasseNoether.lean | 1–745
+
+- 1–35. Outline real place constraints, density comparison and the prime-degree norm theorem. The H² criterion includes vanishing over an open subgroup containing all complex conjugations.
+- 36–70. Recall the carry cocycle and finite idele conventions. Total positivity becomes vacuous when no real embedding exists.
+- 71–105. Complex conjugation restricts the chosen embedding to real values on K. Conversely extend a real embedding and compare with its conjugate. Faithfulness gives the involution identity.
+- 106–137. Intersect the stabilizer of a square root of positive x with ker(2χ). The symbol dies there. Reality of both square roots and involutivity include every conjugation.
+- 138–174. Exclude conjugations over totally complex fields. Each acts by inversion on roots of unity, giving −1 modulo N and then ℓ-adically.
+- 175–203. Expand the product of 1+c_i. Multiplication by ψ preserves it by the avoidance hypothesis. Character independence forces the empty subset's trivial term to reappear.
+- 204–233. For a quotient character the trivial case has mean one. Avoiding negative archimedean phases implies positivity, so the product trick applies.
+- 234–260. Obtain Hecke type with entries zero or one. Imported analytic density gives a nonpositive integer mean for nontrivial characters. Start an index comparison assuming finite index.
+- 261–288. Equal-norm primes above v number at most the degree. Their presence puts the uniformizer in W almost everywhere via a residue-degree-one norm and local units. Compare means by orthogonality.
+- 289–321. Positive index forces all natural deficits to vanish since their sum must be below one. This yields the upper bound by extension degree.
+- 322–352. Weight characters by the inverse target coset. Mean one contradicts eventual absence among prime norms. Package recurrence, finiteness and index bound as second inequality.
+- 353–390. Norms preserve principal ideles. Each component of an adelic norm is a limit of field norms using continuity and additive density.
+- 391–422. For the field cut out by χ, field norms kill the cyclic class. The open units projection transfers closure to the closed character kernel and finite product gives global triviality.
+- 423–453. Conversely a local kernel element is a local norm by the exact decomposition-image criterion. Begin an abstract relative index factorization through J.
+- 454–489. Modular law and the subgroup tower identify both index factors. Compare norm indices for finite S and its preimage T by Dirichlet ranks and Tate's formula.
+- 490–520. Off S unramifiedness identifies valuations. Galois conjugation preserves T-units. Divide invariant norm orders by degree and use principality away from S to descend divisors.
+- 521–554. Killing complex conjugations keeps real places real. In prime degree the number above v times the character image size is prime, forcing one factor to equal one.
+- 555–588. Define the tuple of local symbols valued in individual ranges. Single insertions realize every coordinate independently on ideles integral units away from S.
+- 589–625. Multiply local counts using the sum of fiber sizes. Enlarge S to include ramification, x's support and exceptions of norms of class representatives while achieving off-S principality.
+- 626–651. Join principals to the tuple kernel inside off-S units. Neighborhood control gives openness and representative decomposition puts all norms inside, so index is at most ℓ.
+- 652–676. Compare local and Tate counts. No infinite ramification cancels the extra powers, giving the tuple index as ℓ times the norm index. The subgroup tower yields an inequality.
+- 677–701. Norm inclusion and finite index force equality on S-units, hence x is a norm. State H² vanishing with all finite restrictions plus the stronger real-place condition.
+- 702–729. Restrict through the normal core and invoke prime-step reduction. Decomposition vanishing passes to intersections. Stability under conjugation keeps real conjugations in the core.
+- 730–745. For a normal prime-index subgroup choose χ with that kernel and express the class as a symbol. Local vanishing supplies the prime-degree norm criterion, killing the class.
+## Lib/ClassField/Global/ArtinReciprocity.lean | 1–563
+
+- 1–35. Situate finite idele reciprocity among local duality inequalities and analytic inputs. Overview includes results treated elsewhere.
+- 36–70. State conditional symbol vanishing and sign consequences. No real components occur in the Artin product, so signs require separate control.
+- 71–103. For inertia acting by exponent a on ζ, expand the ratio on (ζ−1)w geometrically. Each summand is one modulo the maximal ideal for unit w.
+- 104–136. Prime factorization leaves only sign for rational homomorphisms trivial on positive primes. Set up the odd-prime tame comparison with a character cutting out roots of unity.
+- 137–173. The tame ratio gives both the integer residue and cyclotomic exponent. Divisibility by q follows through the rational ideal norm. Common kernels identify evaluations.
+- 174–210. Choose ξ by cyclicity over ℚ. At q take a root of the correcting unit in the association between q and (ζ−1)^(q−1).
+- 211–235. Away from q the cyclotomic character kills inertia. For a rational prime only its own place and the conductor place can contribute.
+- 236–263. At q itself use the norm of ζ−1. Other primes give cancelling arithmetic and inverse Frobenius values. Odd q detects −1. Norm compatibility transports the sign test to K.
+- 264–294. Seek an auxiliary prime dividing the value of the cyclotomic polynomial of index ℓ(ℓ+1). The multiplicative order is the prime-to-p part of the index.
+- 295–319. Order below p rules out p dividing ℓ, so ℓ divides the order and p is odd. Apply this with a=q_v^(2m).
+- 320–346. Double the character to kill principal symbols by positivity of square norms. Frobenius retains an ℓ-factor in the scaled order. Local symbols have finite support.
+- 347–380. A gcd reduction shows the desired divisibility by ruling out coprime annihilators for each prime factor. State restrictions needed on an auxiliary character.
+- 381–409. Work over its kernel. Independence of prolongation for character ranges puts the chosen Frobenius value in the local image. The resulting local index kills the invariant, allowing ABHN.
+- 410–439. Injectivity of each invariant equates local evaluations of equal global classes. Define the subgroup satisfying reciprocity as intersection of evaluation kernels.
+- 440–474. Define bad subgroups via coprime torsion. Only finitely many nontrivial local orders occur and each is positive by torsion of ℚ/ℤ.
+- 475–503. An assumed finite index would contradict the auxiliary character lemma with multiplier n times that index. A finite union of these infinite-index subgroups cannot cover.
+- 504–525. Choose χ outside the union. Restriction vanishes, making the class a χ-symbol with identical local values and trivial product. A character killing conjugations can use its own kernel.
+- 526–563. Positive x gives trivial Artin image by separation. For χ nonzero on every conjugation subtract the mod-three character matching all involution values, leaving precisely the norm sign test.
+## Lib/ClassField/Global/NormTheorems.lean | 1–238
+
+- 1–35. State global surjectivity and cyclic norm consequences with total positivity. The kernel cutting out L acts over L in Ω.
+- 36–60. Join the Artin kernel to everywhere units. Positive reciprocity gives finite index, so the range is a finite union of compact translates.
+- 61–92. A character killing the closed range kills every local symbol. Its kernel contains every decomposition group, making all primes split in its fixed field.
+- 93–125. Constant degree-one count compared against mean one forces degree one, proving surjectivity. Pull a faithful cyclic character back along restriction.
+- 126–157. Embed a cyclic tower in Ω. Total positivity supplies the real subgroup condition and closure of norms gives finite restrictions, so ABHN kills the symbol.
+- 158–184. Surjectivity preserves index under pullback to both the idele group and Γ. Form the join of positive principals with norms for comparison.
+- 185–211. Near identity all local symbols vanish after χ. Local norm lifts are units by normalized norm equality, and compactness assembles their components in the closed unit norm image.
+- 212–238. Second inequality bounds the open join's index by the degree. Inclusion in the character kernel of precisely this index forces equality and gives the factorization.
+## Lib/ClassField/Global/Chebotarev.lean | 1–109
+
+- 1–35. Qualitative Chebotarev asks for a prime norm outside any finite exclusion and an upstairs valuation with every arithmetic Frobenius in the given open set.
+- 36–70. Fit gU inside W for U open normal. Over the fixed field of H generated by g and U, choose χ cutting out U by cyclicity and lift g by Artin surjectivity.
+- 71–90. Apply prime recurrence to the inverse idele coset, avoiding S and ramification modulo U. Prime norm forces degree one over the prime below.
+- 91–109. The inverse Frobenius normalization makes χσ equal χg. Hence σ lies in gU and every other lift at this valuation stays there by inertia.
+## Lib/ClassField/Global/ExistenceTheorem.lean | 1–1018
+
+- 1–35. Outline totally complex existence via Kummer theory when roots are fixed and cyclic descent otherwise. Separate character detection from universal factorization.
+- 36–70. Extend tower norm transitivity from the dense field. Define ideles satisfying nth-power conditions precisely at S and record the first-power case.
+- 71–104. Recover power index as coker/ker ratio times torsion cardinality when the ratio is nonzero. Set up the completion bound.
+- 105–135. Compare n with a uniformizer to the ideal multiplicity in equivalent valuations. Hence local residue quotient size is the norm of that prime-power factor.
+- 136–161. The local index formula gives n times this size times the root count, at most n again. Local insertion makes evaluation surjective for index pullback.
+- 162–187. Coprime prime parts multiply to a divisor of (n), yielding n^(2|S|+[K:ℚ]) globally. Next character annihilation even permits n=0.
+- 188–213. Vanishing at conjugations kills principals. At S decomposition values annihilated by n kill powers and elsewhere inertia triviality kills units.
+- 214–242. With generation by principals and off-S units, test a trivial-action cocycle against all additive ℚ/ℤ maps. Take n=1 and use Artin surjectivity to conclude zero.
+- 243–269. State the weighted Frobenius sum with injectively indexed places. Outside them use either trivial symbols or an unramified character and an inertia-fixed correcting root.
+- 270–298. Inertia invariance makes the order integral, so the corrected unit gives order divisible by n. Restrict the product formula to the selected places and negate the logarithmic sum.
+- 299–327. For x locally an nth power compare an arbitrary root with the completion root via p-adic embedding. A decomposition element fixing μ_n fixes their ratio.
+- 328–356. Assuming local-power descent for S-units, the subgroup index identity puts the product of S-unit power index and principal-augmented index inside the global power index as divisor.
+- 357–383. Total complexity doubles the archimedean count. Dirichlet rank and torsion divisibility bound the global power index by the square of the S-unit index, allowing cancellation.
+- 384–421. Under fixed μ_n choose Kummer cocycles on invariant units. A product of roots is a valid root of the product, giving additivity by primitive-root injectivity.
+- 422–455. Package the Kummer character. Its value vanishes precisely when the given element fixes the chosen root. Record additive kernel notation.
+- 456–483. Convert additive roots back to field powers. Inertia kills the Kummer character where both x and n are units by tame root fixation.
+- 484–511. A fixed root descends via invariant units and retains valuation one off S. Apply this to the chosen primitive nth root.
+- 512–540. Its order divides the S-unit torsion count. A vanishing Kummer character similarly descends a root of any S-unit.
+- 541–575. For S containing the primes of n and generating modulo principals, local powers kill decomposition values. Off S inertia vanishes and total complexity removes conjugations, so roots descend globally.
+- 576–604. Define G₀ by adjoining principals to off-S units locally nth powers on S. Its index is finite and bounded by the S-unit power index.
+- 605–636. Kummer characters kill G₀. Choosing representatives gives an injection from S-unit power classes by Artin surjectivity and root descent. Counting exhausts quotient characters, which separate classes.
+- 637–663. Package the additive root law with the annihilator result, reserving total complexity, finite generating S and coverage of primes above n for the latter.
+- 664–698. Enlarge S to include ramification and places above n. A principal-trivial idele character killed by n annihilates G₀ componentwise by closedness. Artin kernel elements lie there by Kummer detection.
+- 699–729. Kernel containment allows descent by global surjectivity. Openness from sigma compactness makes Artin a quotient map, giving continuity before precomposing with Γ's projection.
+- 730–754. For finite cyclic character quotient G/U, mod out by [G,U]. The image of U is central, forcing commutativity and placing every commutator in [G,U].
+- 755–782. Conjugation-invariant μ on U kills these mixed commutators. Closedness of U and continuity of μ extend the containment to the closure.
+- 783–805. Lift k by upstairs Artin surjectivity. Twist the self-algebra by g inverse so its norm transports the symbol to a conjugate and the tower norm stays unchanged.
+- 806–838. Induct on cyclotomic kernel index with fixed-root Kummer base. Separate a nontrivial cyclotomic image by χ and use the cyclic norm kernel theorem to split a into principal and norm.
+- 839–861. The proper subgroup ker χ lowers the cyclotomic index. Norm pullback preserves exponent and principal triviality, giving a continuous upstairs factor μ by induction.
+- 862–888. Norm compatibility places a representative of the upstairs symbol in the downstairs closed commutator subgroup. Conjugation invariance kills it. Begin the general T₁ target argument.
+- 889–919. Closedness of θ's kernel permits separation by an idele character whose finite kernel index supplies a nonzero exponent. Define locally constant m-torsion homomorphisms unramified off S.
+- 920–949. The principal-augmented Artin image index divides class number times power index. Adjoin all off-S units for the class group step and use relative index divisibility for the rest.
+- 950–980. For totally complex K and finite power index, decompose the resulting finite abelian quotient into cyclic factors of orders at least two.
+- 981–1018. Lift each coordinate generator twice to Γ. All additive ℚ/ℤ tests factor through the quotient, so the lifted powers annihilate values and vanishing on these points detects zero.
+## Lib/ClassField/Global/CMSplittingCharacters.lean | 1–919
+
+- 1–35. Outline fixed idele restriction, conditional existence of splitting characters, and consequences for Galois characters from U(1).
+- 36–70. Set L⁺ as real subfield and distinguish finite idele norm from inclusion. Existence needs extra hypotheses on CM units.
+- 71–104. By density the norm included back upstairs is z times its conjugate. The quadratic group has exactly identity and conjugation, giving a two-case induction.
+- 105–133. Descend both a fixed finite idele and its inverse as adeles and use injectivity to recover a unit. Choose a character cutting out L over L⁺.
+- 134–158. At a conjugation-fixed place triviality of all symbols below would imply complete splitting, contradicting the nonidentity automorphism fixing it.
+- 159–187. The CM type restricts bijectively to embeddings of the totally real field. Use density to prescribe signs on the real parts upstairs.
+- 188–216. Trace doubles each prescribed real part, yielding a nonzero real-subfield element. The cutting character cannot kill conjugations since L is totally complex.
+- 217–245. Identify the CM product with the norm by reindexing. Prescribe signs whose product matches quadratic triviality and choose a principal idele with those signs.
+- 246–274. Matching image status suffices since the kernel has index two. Absorb the totally positive correction into the principal factor. One negative sign handles the other coset.
+- 275–300. Descend invariant finite ideles then reinclude a principal times norm factorization. At the identity any sign pattern with product one is attainable.
+- 301–325. Conversely a real principal cancelling a finite norm descends by injectivity. Norm annihilation and the sign law force its embedding product positive.
+- 326–350. Define IsRealTimesNorm on full ideles and the ±1 test used only on fixed inputs. Invertibility excludes zero infinite components.
+- 351–385. A nontrivial local symbol downstairs gives a fixed idele supported at w. Galois transitivity and conjugation stability exclude other places over the same prime.
+- 386–413. A real-times-norm expression would force positive principal signs at infinity and a norm factor downstairs, contradicting the chosen symbol. Cancel a fixed norm to detect real principals.
+- 414–441. Splitting characters kill principal factors and conjugate products. For finite part one and real infinite coordinates, represent each phase by a sign.
+- 442–469. Nonvanishing permits the sign choice and the unit formula forces product one when υ is trivial. Prepare the converse factorization at infinity.
+- 470–501. Pick a compatible real principal and finite norm. The remaining archimedean ratios are positive, so their square roots complete an invertible adelic norm witness.
+- 502–538. Strip off the fixed finite part using its principal-times-norm decomposition. The remaining fixed idele has finite part one and trivial υ. Multiply the witnesses.
+- 539–562. On fixed ideles star inversion forces υ²=1. Both kernel directions identify υ with the quadratic sign test.
+- 563–589. At a fixed place the uniformizer value squares to one. A localized idele attaining −1 rules out +1 because its value is a power of this uniformizer value.
+- 590–620. Collect the four properties, distinguishing their derivation assuming a splitting character from the following existence proof under additional unit and root conditions.
+- 621–654. For y b b̄ with everywhere-unit finite part compare conjugate valuations to make ȳ/y integral. Unit archimedean norms imply finite order.
+- 655–682. Choose δ by hypothesis so a=yδ is real with unchanged embedding product. Express the fixed finite unit as a norm and cancel it to deduce positivity and phase one.
+- 683–713. Form the continuous phase character and the groups U of finite units and R of principals times conjugate products. Their intersection satisfies the extension criterion.
+- 714–735. Circle divisibility gives algebraic extension trivial on R. Agreement on open U ensures continuity. Principals and star products in R give the remaining properties.
+- 736–769. Define the identity or inverse-conjugate choice. Complex conjugation intertwines the two Galois actions and applying it twice returns g.
+- 770–803. Equivariance yields continuity and cyclotomic invariance. A twisted degree-one self-extension realizes star as norm, so Artin transports conjugation. Define conjugation of places by pullback.
+- 804–836. Transport the underlying prime and arithmetic Frobenius via equivariance. Apply the involutions twice for the inertia equivalence.
+- 837–865. The ℓ-adic cyclotomic character kills inertia away from ℓ. For U(1) characters lift g by Artin and observe x and inverse conjugate have equal ratios.
+- 866–893. Local density meets the open image of a constant fiber. The quotient of a single insertion by its conjugate is one off the conjugate closure of S, giving decomposition triviality.
+- 894–919. Lift inertia outside the conjugate closure of I by a local unit. Its ratio is everywhere a unit and one at I, satisfying the modulus condition.
+## Lib/General/NumberTheory/CMFields.lean | 1–212
+
+- 1–34. Preview two CM criteria and an adelic polynomial presentation. Distinguish irreducibility over the field from monicity used for the adelic basis.
+- 35–62. For each x a simultaneous conjugate y makes xy real and recovers absolute values by squares. Restriction of infinite places is bijective, forcing relative degree two.
+- 63–90. The power basis yields a number field. Each embedding sends the adjoined root to a root of the mapped polynomial, hence satisfies the common rational squared norm.
+- 91–114. Conjugate polynomial values by conjugating coefficients and substituting ν/root. Treat zero separately. Once CM, injectivity of canonical embedding gives the internal root identity.
+- 115–138. Evaluation commutes with mapping coefficients into finite adeles. Lift the monic power basis to prove surjectivity.
+- 139–156. Identify mapped P with the generator's minimal polynomial by monicity, divisibility and degree. Its multiples give exactly the evaluation kernel.
+- 157–175. Substituting any representative of the conjugate root after conjugating coefficients respects adelic evaluation, by polynomial induction.
+- 176–212. Package the four presentation properties with the CM structure and root norm for monic irreducible P satisfying the common bound as an equality.
+## Lib/General/NumberTheory/FrobeniusOrbits.lean | 1–269
+
+- 1–35. Separate general CM finiteness from absolute splitting under stronger root hypotheses. Preview Frobenius periods and multiplicities.
+- 36–70. Induct on a finite set for integer exponent sums, requiring nonzero base. A moved square root of −1 is negated and excludes characteristic two.
+- 71–105. Use two traces to parameterize the field by fixed-point pairs. Nonsquareness of −1 downstairs forces count 3 mod 4. A trace-one integer of even norm excludes fixed primes over two.
+- 106–132. Descend star to the residue field at a fixed prime. Reduction preserves the moved square root, giving square norm with the specified square-root congruence.
+- 133–155. Without extra roots choose an integer moved by star. Prime-sized residue fields are generated additively by one, so fixed primes of prime norm divide its nonzero difference.
+- 156–180. Primitive 5040th roots supply the required integers. Places above two split and fixed places have square norm, excluding every prime norm.
+- 181–209. Translate nonzero fixed powers to order conditions. For an irreducible polynomial the degree divides n exactly when the root is fixed after n Frobenius steps.
+- 210–235. Cancel simultaneous Frobenius applications by injectivity to get congruence of exponents. Distinct iterates below degree already reach the full root bound.
+- 236–269. For P^j concatenate j periods including multiplicity, starting with empty j=0. Extract each root as an iterate. Split a prime-modulus sum into zero and units.
+## Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean | 1–642
+
+- 1–35. Outline prime-degree base change data, local retractions and common group-ring representatives for commuting operators.
+- 36–70. IsStep assumes prime Galois degree, primitive roots downstairs and open principal-trivial μ. Its norm test evaluates μ on z times conjugate z.
+- 71–101. Also require a trace-one integer upstairs. Define compatible embedding choices, kernel after norm and matched places with trivial local μ and free action above each.
+- 102–137. Take places above the conjugate closure. Galois action at u maps the component at the pulled-back place via the induced completion map.
+- 138–168. Specialize the matching relation with the support idempotent and norm kernel. Continuous base change evaluates via the place below. Upstairs support sets are star-stable.
+- 169–195. Completion maps reflect integrality of both matrix and inverse. Base change preserves support. Equality after multiplying by an idempotent detects trivial components.
+- 196–219. Galois action fixes the support idempotent. Step assumptions give a clopen norm kernel and a nonidentity automorphism. Degree powers act trivially in a Galois extension.
+- 220–250. Left translation uses inverse multiplication. IsOperatorOf asks for a single group algebra element giving both right coset coefficients and the action on fixed vectors.
+- 251–276. Multiply the witness on the left by a finite coset sum. This simultaneously composes operators and translates functions, assuming level preservation.
+- 277–315. Local retraction specifies supported image, a left inverse and exact kernel. Hecke commutativity and product identities are imposed on fixed vectors.
+- 316–350. Combine local functions and spherical indices. Package fixed-space decomposition, action on complementary invariants, stability and commutation after restriction.
+- 351–375. The relation records product functions and allows local replacement by a known product or spherical translation under a support bound in C.
+- 376–412. Assume a retract, level cut out by local and complementary conditions, commuting local functions and maximal split places off S. Factor each level element into kernel and local pieces to identify fixed spaces.
+- 413–438. Disjoint supports preserve complementary invariants and commute with spherical action. Finite local sums and imported maximal-level stability keep the common fixed space.
+- 439–455. Pass the spherical operator through the finite local sum and handle the four pairs of indices. Local-local uses the assumption, spherical-spherical uses maximality.
+- 456–488. Strengthen the relation using one remaining operator s working simultaneously for every local index. This permits updating k without changing s.
+- 489–513. Start from the identity coset function. Representatives differ by L₀, leaving F_i pulled back on B∩C. Local products apply since s preserves level vectors.
+- 514–541. Absorb spherical action into s by commutation. Support inside C and trivial retraction value leave the outer function factors invariant. State split-place retractions.
+- 542–567. Uniqueness above w reduces the enlarged support to u and its conjugate. Unitarity ties their integrality and identity conditions. Disjoint support implies triviality.
+- 568–596. Choose Y outside both conjugate closures. Verify the complement description upstairs using avoidance of S by T and its conjugates.
+- 597–620. Partition the complement into disjoint parts. Idempotents multiply to zero and elements supported over T meet any prescribed level over Y.
+- 621–642. Add idempotents to obtain the complementary indicator. Maximality above T replaces K there by integral GL, yielding the two-part level intersection.
+## Lib/ClassField/Grunwald.lean | 1–936
+
+- 1–35. Outline interpolation of characters of prime exponent and its use after symmetrising to obtain one CM extension with prescribed local behavior.
+- 36–68. Separate lifting Weil data, requiring control of the relative different at fixed places, from constructing the extension for a nontrivial tame character at a split place.
+- 69–106. A pth root of a nonpower must move under the cyclotomic kernel. Otherwise it descends to the cyclotomic field and taking norms gives a pth power after raising to an exponent coprime to p.
+- 107–138. On an open U require agreement with the trivial character on principal elements in U. Extend by divisibility of ℚ/ℤ, get openness from U intersected with the original kernel and factor via Artin.
+- 139–168. Divisibility alone gives no exponent bound. Generation by principal ideles and units away from T, with pth powers in U, forces exponent dividing p. Transfer by Artin surjectivity.
+- 169–200. For totally complex E prescribe full characters on finite S and units where the norm is nonprime. Enlarge S to T and take finitely many T-unit representatives modulo pth powers.
+- 201–226. Choose roots for offending classes. Nonempty open sets moving those roots inside the cyclotomic kernel give auxiliary places of prime norm off T by Chebotarev. Impose local power conditions there.
+- 227–249. A principal idele in U comes from a T-unit. A class with nontrivial value would force its chosen root fixed at the auxiliary Frobenius by the local power condition, contradicting its selection.
+- 250–280. Verify U contains pth powers of units outside T and the required local insertions. Auxiliary norms being prime matters here. Define symmetrisation and the idele character of the original character.
+- 281–315. Conjugation compatibility of Artin turns the sum defining symmetrisation into a product of character values on an idele and its conjugate.
+- 316–352. The symmetrised kernel is stable under conjugation. Extend embeddings and compare conjugations. The discrepancy lies in the kernel since its conjugate is its inverse, giving one CM involution for all embeddings.
+- 353–378. Select an embedding or its conjugate for compatibility with the original CM type. Injectivity preserves the order of the primitive 5040th root.
+- 379–400. Inertia in the kernel gives ramification index one and excludes the prime from the relative different. Prepare to prove the integral trace hits one.
+- 401–434. A proper trace ideal would lie in a prime containing the trace of one, p. Above it, tracing the inverse prime gives integral elements by cancellation of the downstairs prime, contradicting avoidance of the different.
+- 435–469. Symmetrisation is killed by p. Nonvanishing forces its image to have order p inside the p-torsion of ℚ/ℤ. The kernel index computes the fixed field degree.
+- 470–496. Check the step conditions using openness and principal triviality. Evaluating at z times its conjugate brings in the symmetrised character and cyclic norm theorem. Supply the integral trace witness.
+- 497–525. Begin transport of Weil data, keeping track of the chosen embeddings in both CM types and their restriction along the tower.
+- 526–554. Identify the fiber over a chosen infinite place with embeddings extending its selected embedding. This gives precisely the factors in the norm product.
+- 555–582. Combine archimedean fiber products and the finite adelic norm. Pull the splitting character back and check principal elements, finite units and conjugation under this norm.
+- 583–611. Choose g generating the absolute different. The conductor equality and conjugation relation give integrality of g divided by its conjugate. Comparing at both conjugate places forces equality of multiplicities.
+- 612–630. Use transitivity of the different to compute its multiplicity upstairs when the relative different contributes zero.
+- 631–652. At a conjugation-fixed place self-duality expresses the valuation logarithm of j as the different multiplicity minus twice the logarithm for α, fixing its parity.
+- 653–679. Assume compatible CM types and exclusion of fixed primes from the relative different. For s formed from j and the different generator, the logarithms agree across conjugate pairs.
+- 680–705. The tower calculation and downstairs parity give even logarithms at fixed places. Elsewhere distribute the negative logarithm across the two places using complementary rounded halves, preserving finite support.
+- 706–733. Realize the assigned logarithms by inverse uniformizer powers. Transport positivity and integrality of j and the splitting and inert conditions. Summing the two halves supplies self-duality.
+- 734–765. Package the unique u above w under A. Split here means moved by conjugation, compatible with uniqueness. The original character is trivial at w and its symmetrisation realizes χ there.
+- 766–799. At w above p, p divides q so p and q−1 are coprime. Tameness and the exponent bound then kill units. Record the desired unit restrictions also at conjugation-fixed places.
+- 800–831. Interpolate the character evaluating χ at w after conjugating the idele. Its support is at the other split place. Local pth powers give openness. Include both places and all places above p.
+- 832–853. The primitive root assumption makes fixed places have nonprime norm, so interpolation controls their units. At a possible overlap with the supporting place only the case above p remains.
+- 854–883. Require nontrivial χ. The set of fixed places and places above p is conjugation-stable, so both factors kill local units there. Local reciprocity puts inertia in the symmetrised kernel.
+- 884–910. A nontrivial local value supplies a decomposition element outside the kernel, giving degree p. The number above w times the relative index is p and the index exceeds one, forcing uniqueness.
+- 911–936. Identify the unique place with the one below A. Fixedness would descend and contradict splitting. Exclude fixed primes from the relative different, lift Weil data and restate nontriviality by a witness.

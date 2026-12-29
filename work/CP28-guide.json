@@ -1,0 +1,475 @@
+{
+  "overview": [
+    [
+      "Which information survives a change of space?",
+      "Move an eigensystem",
+      "0\\ne z=\\sum_c E_cz",
+      "Take the same readings on the definite space and find one surviving label tuple.",
+      "Is there a preferred vector on the new space?",
+      "The dimension argument only gives existence. Select any nonzero good vector with those readings.",
+      [
+        262,
+        266
+      ],
+      [
+        327
+      ]
+    ],
+    [
+      "What does attached mean here?",
+      "Attach matrices",
+      "\\iota(p(w,1))\\to\\operatorname{tr}R(g)",
+      "Use the coefficient one below the leading term to recover a trace.",
+      "Which topology sees the limit?",
+      "The comparison already takes place in the ℓ-adic field. The field isomorphism is used on the entries.",
+      [
+        266
+      ],
+      [
+        328
+      ]
+    ],
+    [
+      "What do the labels control?",
+      "Read a local label",
+      "P(R(s))=0",
+      "At a chosen place away from ℓ a label restricts the possible inertia eigenvalues.",
+      "Must every possible root occur?",
+      "The annihilating equation alone leaves room for a smaller set of eigenvalues.",
+      [
+        263,
+        264
+      ],
+      [
+        329
+      ]
+    ],
+    [
+      "Why the proof needs a primitive label",
+      "Separate and combine",
+      "\\xi_a^{e}=y",
+      "Keep conjugates distinct for one family of powers, then use a different power to get a scalar.",
+      "Where does the second level prime matter?",
+      "One prime might equal ℓ. The proof can pick a primitive label at the other prime.",
+      [
+        263,
+        264,
+        265,
+        251
+      ],
+      [
+        330,
+        331
+      ]
+    ],
+    [
+      "Keep one normalisation across all places",
+      "Normalise once",
+      "T(g)=\\theta(g)R(g)",
+      "A single character adjusts the labels and the integer weights together.",
+      "Can both conjugate jumps be negative?",
+      "Their sum is twice the integer part of t/2 and hence nonnegative.",
+      [
+        264,
+        266,
+        263
+      ],
+      [
+        332
+      ]
+    ],
+    [
+      "Take just the linear term",
+      "Read the linear term",
+      "s_1=\\beta b_1+\\alpha\\sum_{i<t}q^i",
+      "Taking a derivative at zero turns a product into a sum of contributions.",
+      "Why does the nonzero vector matter?",
+      "If two scalars act equally on a nonzero vector they agree. On zero the comparison is automatic.",
+      [
+        266
+      ],
+      [
+        333,
+        334
+      ]
+    ],
+    [
+      "How can most Frobenius data suffice?",
+      "Reach every symmetry",
+      "\\operatorname{tr}U=\\psi\\operatorname{tr}T+\\sum_{i<t}C^i",
+      "Use one nontrivial filter of Frobenius data for both sides.",
+      "Does this choose a basis for the lift?",
+      "The conclusion is a trace equation at every group element. It supplies no explicit splitting map.",
+      [
+        263,
+        266
+      ],
+      [
+        335
+      ]
+    ],
+    [
+      "Which choice comes first?",
+      "Fix a finite family",
+      "\\forall (j,p)\\ \\exists T_{j,p}\\ \\forall\\vartheta",
+      "Choose a representation for each index and reading before selecting the twist.",
+      "What is still missing?",
+      "The second family, a common twist and the required length bounds are separate arguments.",
+      [
+        263,
+        266
+      ],
+      [
+        336
+      ]
+    ]
+  ],
+  "links": {
+    "249": [
+      [
+        "Transfer absence",
+        262,
+        396,
+        402
+      ],
+      [
+        "Preview occurrence on Wₘ",
+        "New/Congruences/FitTwistsExist",
+        339,
+        354
+      ],
+      [
+        "Choose a nonzero vector",
+        266,
+        480,
+        491
+      ],
+      [
+        "Find a surviving tuple",
+        266,
+        492,
+        508
+      ],
+      [
+        "Transport Hecke readings",
+        266,
+        509,
+        520
+      ],
+      [
+        "Check each component",
+        266,
+        523,
+        546
+      ]
+    ],
+    "250": [
+      [
+        "Specify inverse Frobenius",
+        "Lib/GaloisRep/Main/Defs",
+        194,
+        204
+      ],
+      [
+        "Inspect attachment",
+        "Lib/GaloisRep/Main/AttachedRepresentations",
+        58,
+        75
+      ],
+      [
+        "Locate the imported theorem",
+        "Lib/GaloisRep/Main/AllRanks",
+        465,
+        477
+      ],
+      [
+        "Obtain the representation",
+        266,
+        512,
+        522
+      ],
+      [
+        "Compare first coefficients",
+        266,
+        547,
+        555
+      ]
+    ],
+    "251": [
+      [
+        "Read the type conditions",
+        263,
+        630,
+        638
+      ],
+      [
+        "Encode the roots",
+        "Lib/GaloisRep/LocalGlobal/LabelCompatibility",
+        103,
+        107
+      ],
+      [
+        "Inspect both local clauses",
+        "Lib/GaloisRep/Main/LocalConditions",
+        108,
+        112
+      ],
+      [
+        "Define conjugate duality",
+        263,
+        290,
+        300
+      ],
+      [
+        "Pass to conjugate data",
+        264,
+        347,
+        368
+      ],
+      [
+        "Transfer the jumps",
+        264,
+        461,
+        484
+      ],
+      [
+        "Split the places",
+        264,
+        641,
+        700
+      ]
+    ],
+    "252": [
+      [
+        "Require valid scaled labels",
+        263,
+        576,
+        602
+      ],
+      [
+        "Apply the tuple conditions",
+        264,
+        81,
+        113
+      ],
+      [
+        "Control both determinants",
+        265,
+        284,
+        323
+      ],
+      [
+        "Compare the common powers",
+        265,
+        330,
+        344
+      ],
+      [
+        "Keep the label primitive",
+        265,
+        362,
+        397
+      ],
+      [
+        "Revisit distinct powers",
+        251,
+        561,
+        598
+      ],
+      [
+        "Find an eigenvalue",
+        265,
+        468,
+        502
+      ],
+      [
+        "Use the tame pair",
+        265,
+        510,
+        532
+      ],
+      [
+        "Choose away from ℓ",
+        265,
+        548,
+        582
+      ],
+      [
+        "Get the second scalar",
+        265,
+        583,
+        610
+      ]
+    ],
+    "253": [
+      [
+        "Track a character twist",
+        264,
+        562,
+        594
+      ],
+      [
+        "Fix the integer shift",
+        266,
+        268,
+        290
+      ],
+      [
+        "Identify the adjusted jumps",
+        266,
+        443,
+        458
+      ],
+      [
+        "Check the two ranges",
+        266,
+        73,
+        105
+      ],
+      [
+        "Count small jumps",
+        266,
+        123,
+        143
+      ],
+      [
+        "Pair conjugate jumps",
+        266,
+        149,
+        175
+      ],
+      [
+        "Read all the conditions",
+        263,
+        420,
+        461
+      ]
+    ],
+    "254": [
+      [
+        "Extract the linear term",
+        266,
+        246,
+        254
+      ],
+      [
+        "Compare both evaluations",
+        266,
+        301,
+        320
+      ],
+      [
+        "Check both constants",
+        266,
+        321,
+        326
+      ],
+      [
+        "Separate the characters",
+        266,
+        362,
+        380
+      ]
+    ],
+    "255": [
+      [
+        "Evaluate inverse cyclotomic",
+        263,
+        117,
+        134
+      ],
+      [
+        "Read the normalisation",
+        263,
+        530,
+        566
+      ],
+      [
+        "State the Frobenius equality",
+        266,
+        340,
+        360
+      ],
+      [
+        "Inspect the filter",
+        "Lib/GaloisRep/Main/Defs",
+        206,
+        234
+      ],
+      [
+        "Check nontriviality",
+        "Lib/GaloisRep/Main/Defs",
+        300,
+        318
+      ],
+      [
+        "Take the three limits",
+        266,
+        408,
+        435
+      ],
+      [
+        "Check the trace definition",
+        263,
+        609,
+        614
+      ]
+    ],
+    "256": [
+      [
+        "Quantify the lifts",
+        263,
+        616,
+        628
+      ],
+      [
+        "Choose T before the twist",
+        266,
+        391,
+        409
+      ],
+      [
+        "Read the final theorem",
+        266,
+        480,
+        490
+      ],
+      [
+        "Inspect a twisted lattice",
+        263,
+        313,
+        338
+      ],
+      [
+        "Check the length requirement",
+        263,
+        360,
+        399
+      ],
+      [
+        "Preview the finite choice",
+        "New/Congruences/FitTwistsExist",
+        482,
+        496
+      ],
+      [
+        "Preview the denominator step",
+        "New/Congruences/FitTwistsExist",
+        415,
+        434
+      ]
+    ]
+  },
+  "labParagraphs": [
+    3,
+    3,
+    2,
+    3,
+    5,
+    3,
+    3,
+    4,
+    5,
+    1
+  ]
+}

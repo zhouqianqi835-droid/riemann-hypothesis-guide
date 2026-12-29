@@ -1,0 +1,820 @@
+{
+  "overview": [
+    [
+      "What would pay for the projection?",
+      "Follow the cost",
+      "A y=dP_Zy",
+      "An integral operator can clear a projected coordinate.",
+      "Why track a determinant?",
+      "The multiplier can vary across directions. Their product measures the total cost.",
+      [
+        276,
+        322,
+        320
+      ],
+      [
+        379
+      ]
+    ],
+    [
+      "Which information survives a change of lattice?",
+      "Transfer a condition",
+      "QP=1",
+      "A left inverse preserves enough information to descend a killing equation.",
+      "Can it preserve every multiplicity?",
+      "An extra direction can repeat a weight. The jump clause adds a right inverse.",
+      [
+        308,
+        312
+      ],
+      [
+        380
+      ]
+    ],
+    [
+      "Why does a list of relations produce a lattice?",
+      "Build the graph",
+      "U(g)\\mapsto c(g)",
+      "Consistent linear readings give a graph inside a lattice.",
+      "Why add deep multiples?",
+      "They provide a scaled identity whose coboundary realizes the scaled cocycle.",
+      [
+        309,
+        313
+      ],
+      [
+        381
+      ]
+    ],
+    [
+      "How many wrong local readings can survive?",
+      "Count failed tests",
+      "k\\,\\mathrm{rank}(Z_f)",
+      "The dual defect limits how many readings can miss the local relations.",
+      "Is every modular solution lifted?",
+      "Only the inclusion of actual reductions in the solution space is used.",
+      [
+        309,
+        313,
+        310
+      ],
+      [
+        382
+      ]
+    ],
+    [
+      "Why is a jump reflected across minus one half?",
+      "Reflect the jumps",
+      "u\\mapsto -u-1",
+      "The shift in the dual changes which boundary value is negative.",
+      "Where is sparseness used?",
+      "Along short runs of powers, the local labels cannot visit three designated b-places.",
+      [
+        309,
+        311,
+        310
+      ],
+      [
+        383
+      ]
+    ],
+    [
+      "Why do many characters cost so little together?",
+      "Sum local costs",
+      "d_v B(r'+t'/t)",
+      "All characters together have a bounded share of the cost.",
+      "Are the conditions independent?",
+      "They may overlap. The map into the list of individual failures gives an upper bound.",
+      [
+        311,
+        320
+      ],
+      [
+        384
+      ]
+    ],
+    [
+      "Killing a group and counting its size",
+      "Detect a cocycle",
+      "m=v_\\ell(X)+1",
+      "An annihilator and a bound on detecting points answer different questions.",
+      "Why the extra one?",
+      "A failure of detection would force one power of the prime beyond the valuation of X.",
+      [
+        314
+      ],
+      [
+        385
+      ]
+    ],
+    [
+      "Can a single integer cover every prime?",
+      "Cover every prime",
+      "s\\,v_O(Y)=v_O(Y^s)",
+      "A bound per reading plus a bound on their number controls length.",
+      "Does the name shaOdd imply a comparison theorem?",
+      "The result is for the defined cocycles. The file explicitly limits its claim.",
+      [
+        315
+      ],
+      [
+        386
+      ]
+    ],
+    [
+      "How does agreement become a zero test?",
+      "Test agreement",
+      "(z+z\\circ c)(g)=0",
+      "Inverse conjugation turns agreement into a vanishing test.",
+      "Can we divide the sum by two?",
+      "At the prime two that could erase information. The kernel estimate retains a factor of four.",
+      [
+        316
+      ],
+      [
+        387
+      ]
+    ],
+    [
+      "How do lengths turn into determinants?",
+      "Turn tests into rows",
+      "\\tau-1-X_j H_j(\\varphi)(\\varphi-1)",
+      "The rows encode relations before individual blocks are evaluated.",
+      "Why a sum of determinants?",
+      "A Fitting ideal admits combinations of minors, which can realize more targets than a single minor.",
+      [
+        317
+      ],
+      [
+        388
+      ]
+    ],
+    [
+      "Why does a determinant annihilate a relation?",
+      "Act on the right",
+      "By\\equiv B_1 y\\rho_0",
+      "An adjugate argument converts tied rows into a polynomial identity.",
+      "Why specify the side?",
+      "The right action commutes with the left coefficients. Two left actions can interfere.",
+      [
+        318
+      ],
+      [
+        389
+      ]
+    ],
+    [
+      "One multiplier for every determinant",
+      "Glue the matrices",
+      "(1-k)B_0+kM_i",
+      "The same matrix can read different rows on different summands.",
+      "When is a correction invisible?",
+      "After multiplication by the earlier variables, every monomial in it has a repeated variable.",
+      [
+        317,
+        319
+      ],
+      [
+        390
+      ]
+    ],
+    [
+      "Where does the price of the coefficient come from?",
+      "Price one coefficient",
+      "v_\\ell(d)+2v_\\ell(N)",
+      "Both local and global costs are measured in one coefficient ring.",
+      "Why choose the distinguished lattice separately?",
+      "The chosen system needs a particular Selmer estimate on top of the lattice conditions.",
+      [
+        320,
+        319,
+        321
+      ],
+      [
+        391
+      ]
+    ],
+    [
+      "How can finitely many tests handle every g?",
+      "Select weak systems",
+      "D=\\prod_k(a_k-\\delta_{g_k})",
+      "Each failing system contributes its own witness.",
+      "Must there be one common witness?",
+      "No. A product can vanish using a different factor for each system.",
+      [
+        322
+      ],
+      [
+        392
+      ]
+    ],
+    [
+      "Is the choice of precision circular?",
+      "Choose precision",
+      "2n!(A N^2)^{|J|+1}\\mid\\ell^{\\nu+1}",
+      "The number of places is fixed before their precision.",
+      "What can vary with precision?",
+      "The places and the polynomials can vary while the index set and type assignment stay fixed.",
+      [
+        322
+      ],
+      [
+        393
+      ]
+    ],
+    [
+      "Which part of the input may we replace?",
+      "Exclude false lifts",
+      "U\\cap (U\\cap\\ker H)^\\perp",
+      "Orthogonality removes the competing systems left by the weak test.",
+      "Do the two type components agree everywhere?",
+      "Only their values under the required tests need agree.",
+      [
+        322
+      ],
+      [
+        394
+      ]
+    ],
+    [
+      "Why does one operator work for a whole basis?",
+      "Choose one map",
+      "|\\mu_i|_\\ell\\ge|G_i(i)|_\\ell",
+      "An integral combination must avoid cancellation in all coordinates.",
+      "Why can we combine the maps?",
+      "The lattice is closed under integral combinations and the maps are diagonal in the same basis.",
+      [
+        322
+      ],
+      [
+        395
+      ]
+    ],
+    [
+      "What does the bound actually buy?",
+      "Return to the projection",
+      "|\\det\\Lambda|_\\ell\\ge\\ell^{-m r'\\beta_\\ell}",
+      "The norm lower bound prevents clearing by collapsing a direction.",
+      "Why multiply once more by N?",
+      "The inner product includes automorphism denominators. The final scaling pays for those too.",
+      [
+        320,
+        322,
+        276
+      ],
+      [
+        396
+      ]
+    ]
+  ],
+  "links": {
+    "299": [
+      [
+        "See the earlier application",
+        276,
+        415,
+        434
+      ],
+      [
+        "Inspect the target",
+        322,
+        1246,
+        1258
+      ],
+      [
+        "Trace the costs",
+        320,
+        124,
+        144
+      ]
+    ],
+    "300": [
+      [
+        "Define the tests",
+        308,
+        85,
+        143
+      ],
+      [
+        "Compare the three clauses",
+        308,
+        507,
+        527
+      ],
+      [
+        "Embed a lattice",
+        312,
+        87,
+        156
+      ],
+      [
+        "Read the jumps",
+        312,
+        203,
+        262
+      ]
+    ],
+    "301": [
+      [
+        "Check relations",
+        309,
+        359,
+        382
+      ],
+      [
+        "Enlarge the graph",
+        309,
+        385,
+        437
+      ],
+      [
+        "Use its columns",
+        313,
+        192,
+        231
+      ]
+    ],
+    "302": [
+      [
+        "Define colength",
+        309,
+        511,
+        545
+      ],
+      [
+        "Compare by duality",
+        313,
+        112,
+        182
+      ],
+      [
+        "Check the inclusion",
+        313,
+        245,
+        272
+      ],
+      [
+        "Count generators",
+        310,
+        76,
+        92
+      ],
+      [
+        "Bound layers",
+        310,
+        135,
+        174
+      ]
+    ],
+    "303": [
+      [
+        "Inspect the weights",
+        309,
+        85,
+        126
+      ],
+      [
+        "Exclude the middle place",
+        309,
+        252,
+        289
+      ],
+      [
+        "Reflect both windows",
+        311,
+        57,
+        98
+      ],
+      [
+        "Construct the labels",
+        311,
+        217,
+        287
+      ],
+      [
+        "Separate loss cases",
+        310,
+        571,
+        619
+      ],
+      [
+        "Inspect the tame case",
+        311,
+        487,
+        536
+      ]
+    ],
+    "304": [
+      [
+        "Compare the two rates",
+        311,
+        647,
+        667
+      ],
+      [
+        "Sum the defects",
+        320,
+        673,
+        692
+      ],
+      [
+        "Count embeddings",
+        320,
+        717,
+        759
+      ],
+      [
+        "Choose one class",
+        320,
+        770,
+        825
+      ]
+    ],
+    "305": [
+      [
+        "Localize reciprocity",
+        314,
+        281,
+        307
+      ],
+      [
+        "Use the modular law",
+        314,
+        430,
+        459
+      ],
+      [
+        "Kill a component",
+        314,
+        676,
+        711
+      ],
+      [
+        "Descend in subsets",
+        314,
+        1035,
+        1072
+      ],
+      [
+        "Reach a contradiction",
+        314,
+        1104,
+        1164
+      ]
+    ],
+    "306": [
+      [
+        "Check the stated scope",
+        315,
+        12,
+        24
+      ],
+      [
+        "Handle exponent zero",
+        315,
+        317,
+        347
+      ],
+      [
+        "Pass through characters",
+        315,
+        414,
+        438
+      ],
+      [
+        "Compare the two sizes",
+        315,
+        571,
+        612
+      ],
+      [
+        "Build a single integer",
+        315,
+        645,
+        676
+      ]
+    ],
+    "307": [
+      [
+        "Take the even sum",
+        316,
+        62,
+        120
+      ],
+      [
+        "Check local vanishing",
+        316,
+        122,
+        162
+      ],
+      [
+        "Bound the kernel",
+        316,
+        166,
+        216
+      ],
+      [
+        "Apply the triangle",
+        316,
+        232,
+        296
+      ]
+    ],
+    "308": [
+      [
+        "Specify the ideal",
+        317,
+        171,
+        186
+      ],
+      [
+        "Find main rows",
+        317,
+        539,
+        560
+      ],
+      [
+        "Recover a character cocycle",
+        317,
+        564,
+        604
+      ],
+      [
+        "List the determinant requirements",
+        317,
+        811,
+        846
+      ],
+      [
+        "Assemble rows",
+        317,
+        933,
+        991
+      ]
+    ],
+    "309": [
+      [
+        "Flatten the blocks",
+        318,
+        39,
+        83
+      ],
+      [
+        "Use the adjugate",
+        318,
+        91,
+        118
+      ],
+      [
+        "Check the order",
+        318,
+        155,
+        206
+      ],
+      [
+        "Build the polynomial",
+        318,
+        216,
+        257
+      ],
+      [
+        "Form the trace multiplier",
+        318,
+        480,
+        548
+      ]
+    ],
+    "310": [
+      [
+        "Check the corrections",
+        317,
+        839,
+        846
+      ],
+      [
+        "Combine the rows",
+        319,
+        218,
+        269
+      ],
+      [
+        "State the shared bound",
+        319,
+        551,
+        595
+      ],
+      [
+        "Read the coefficient",
+        319,
+        622,
+        661
+      ],
+      [
+        "Add the valuations",
+        319,
+        662,
+        679
+      ]
+    ],
+    "311": [
+      [
+        "Choose block lattices",
+        320,
+        402,
+        458
+      ],
+      [
+        "Inspect the error",
+        320,
+        99,
+        130
+      ],
+      [
+        "Compare divisible coefficients",
+        319,
+        470,
+        495
+      ],
+      [
+        "Use the Selmer estimate",
+        321,
+        214,
+        263
+      ],
+      [
+        "Match the simultaneous hypotheses",
+        321,
+        289,
+        353
+      ]
+    ],
+    "312": [
+      [
+        "Define a weak lift",
+        322,
+        146,
+        172
+      ],
+      [
+        "Choose one witness each",
+        322,
+        391,
+        445
+      ],
+      [
+        "Construct the filter",
+        322,
+        567,
+        583
+      ]
+    ],
+    "313": [
+      [
+        "Arrange the chains",
+        322,
+        217,
+        255
+      ],
+      [
+        "Check the quantifiers",
+        322,
+        297,
+        338
+      ],
+      [
+        "Fix the precision",
+        322,
+        584,
+        597
+      ],
+      [
+        "Use the common multiplier",
+        322,
+        611,
+        640
+      ]
+    ],
+    "314": [
+      [
+        "Find a common Hecke test",
+        322,
+        648,
+        679
+      ],
+      [
+        "Test orthogonality",
+        322,
+        692,
+        737
+      ],
+      [
+        "Check stability",
+        322,
+        857,
+        909
+      ],
+      [
+        "Specialize to weak systems",
+        322,
+        911,
+        936
+      ],
+      [
+        "Pass both conditions",
+        322,
+        1090,
+        1108
+      ]
+    ],
+    "315": [
+      [
+        "Specify a generator",
+        322,
+        742,
+        770
+      ],
+      [
+        "Build one map",
+        322,
+        1030,
+        1089
+      ],
+      [
+        "Preserve eigenspaces",
+        322,
+        1114,
+        1143
+      ],
+      [
+        "Combine the diagonal maps",
+        322,
+        1156,
+        1215
+      ]
+    ],
+    "316": [
+      [
+        "Read the allowance",
+        320,
+        124,
+        144
+      ],
+      [
+        "Multiply the eigenvalues",
+        322,
+        1219,
+        1244
+      ],
+      [
+        "Check both integrality conclusions",
+        322,
+        1246,
+        1305
+      ],
+      [
+        "Finish the theorem",
+        322,
+        1321,
+        1331
+      ],
+      [
+        "Apply it to the range",
+        276,
+        415,
+        434
+      ],
+      [
+        "Apply it to the line",
+        276,
+        436,
+        464
+      ],
+      [
+        "Compare the uses",
+        276,
+        500,
+        512
+      ]
+    ]
+  },
+  "labParagraphs": [
+    0,
+    2,
+    1,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    1,
+    3,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1
+  ]
+}

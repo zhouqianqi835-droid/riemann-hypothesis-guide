@@ -1,0 +1,82 @@
+{
+  "A": [
+    [
+      "The Boolean switch adds Q to Mᶜ.",
+      "The Boolean switch multiplies Mᶜ by Q when enabled."
+    ],
+    [
+      "preserves every previously protected column.",
+      "preserves columns vanishing on the pivot and all target rows, including the newly inserted row."
+    ],
+    [
+      "Unitarity enters the conversion to and from eigenvectors.",
+      "Unitarity supplies the pairing that turns an eigenvector into an exponent. The reverse step uses a surviving functional on a finite-dimensional stable space."
+    ],
+    [
+      "The kernel hypothesis says its permutation average vanishes at the inverse cycle.",
+      "The test at the inverse cycle says the I₁ mean of y translated by the forward cycle vanishes."
+    ],
+    [
+      "The existence theorem requires only a specified algebra map φ.",
+      "For finite fields with [L:k]=m, a specified k′-algebra map φ suffices without algebraic closure of K."
+    ],
+    [
+      "Monicity gives finite K[X]/q.",
+      "Monicity makes K[X]/(q) finite-dimensional over K."
+    ],
+    [
+      "complex coefficients span all class functions.",
+      "characters span all class functions over ℂ."
+    ],
+    [
+      "whose commuting automorphisms are trivial.",
+      "whose algebra automorphisms are trivial because σ is surjective."
+    ]
+  ],
+  "B": [
+    [
+      "Diagonal conjugation contracts each surviving entry under the block condition and fixes diagonal entries, preserving all three membership tests.",
+      "Under the block condition diagonal conjugation never increases entry valuations and fixes the diagonal. Equal valuations of two torus coordinates permit equality."
+    ],
+    [
+      "The forward dominant diagonal contracts the upper part.",
+      "Forward conjugation by the dominant diagonal keeps the upper part in pro-p level."
+    ],
+    [
+      "The step has gap one and contracts lower integral transvections into strictly small ones, supplying fixation for quadratic_relation.",
+      "The step w has gap one. Moving a lower shear past diag(w) to the right changes its integral parameter c to ϖc, supplying fixation for quadratic_relation."
+    ],
+    [
+      "Monovary and injectivity force strict block order to agree with e.",
+      "Monovary and injectivity give b j < b i → e j < e i, allowing ties within blocks."
+    ],
+    [
+      "QuadraticRelation and LiftingGreenCharacters feed reordering and construction. Only the latter invokes unitarity and finite cyclic fixed spaces.",
+      "Sorting an existing exponent uses the quadratic relation. The construction from a type also assumes unitarity and finite-dimensional cyclic fixed space. The determinant argument uses LiftingGreenCharacters."
+    ],
+    [
+      "To enumerate automorphisms, express each Frobenius image of the original root through one representative followed by extension Frobenius conjugacy.",
+      "To enumerate automorphisms, raise each root x^(|k|^u) to the power |k′|^v to reach a representative x^(|k|^(a j))."
+    ],
+    [
+      "Monicity makes the quotient finite",
+      "Monicity makes the quotient finite-dimensional over K"
+    ],
+    [
+      "Both signs of a transvection parameter are integral.",
+      "If a transvection parameter lies in R, its negative also lies in R."
+    ],
+    [
+      "The adjusted translate y is fixed and its inverse-cycle test vanishes.",
+      "The adjusted translate y is fixed. The inverse-cycle test averages the forward cycle applied to y and gives zero."
+    ],
+    [
+      "finite cyclic fixed space",
+      "finite-dimensional cyclic fixed space"
+    ],
+    [
+      "finite fixed spaces for every cyclic representation",
+      "finite-dimensional fixed spaces in every cyclic subrepresentation"
+    ]
+  ]
+}

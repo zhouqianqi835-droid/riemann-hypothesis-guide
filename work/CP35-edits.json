@@ -1,0 +1,90 @@
+{
+  "A": [
+    [
+      "For a surjective f and nonunit v∣x−1",
+      "For n≠0, a surjective f and nonunit v∣x−1"
+    ],
+    [
+      "V(v)−V(1)+1 gives a unit lift normalized at one.",
+      "V(v)−V(1)+1 is a unit series mapping to v under θ∘ev and equals the constant series one when v=1."
+    ],
+    [
+      "Weierstrass remainders give finite ℤp ranges and hence algebraicity",
+      "Weierstrass remainders give ranges finitely generated over ℤp and hence algebraicity"
+    ],
+    [
+      "extend the congruence by clopen balls to Cp",
+      "extend the congruence by clopen balls to y∈Cp with ‖y‖≤1"
+    ],
+    [
+      "φ projects to identity and commutes with FrobGroup.",
+      "φ projects to 1 in Γ, acts by Frobenius on the Witt factor and commutes with FrobGroup."
+    ],
+    [
+      "Specialize Witt solvability to φ−ξⁿ.",
+      "For each n and x∈Ainf solve φc−ξⁿc=x in Ainf."
+    ],
+    [
+      "No pₐ divides δ since θ(zτ)≠0.",
+      "If pₐ∣δ then pₐ∣φ^aδ, contradicting θφ^(−a)(φ^aδ)=θ(zτ)≠0."
+    ],
+    [
+      "τ and p are units at θ",
+      "τ and p have nonzero θ-images in Cp"
+    ],
+    [
+      "using v_p((n+1)!)≤n+1 to control Nat subtraction",
+      "using v_p(n!)≤n and v_p((n+1)!)≤n+1 to control Nat subtraction"
+    ],
+    [
+      "every nonzero integer divides a power of any nonunit",
+      "every nonzero element of OC divides a power of any nonunit there"
+    ],
+    [
+      "with a unit pivot",
+      "with a pivot equal to one"
+    ],
+    [
+      "A difference in smallPart",
+      "A Frobenius difference φx−x in smallPart"
+    ],
+    [
+      "If VM reduces to a natural scalar, its columns generate the image of M inside the span.",
+      "If VM reduces to a natural scalar matrix, the columns of M qualify and their S-span contains every Mx."
+    ]
+  ],
+  "B": [
+    [
+      "Nonzero θτ rules out p dividing τ.",
+      "If p divided τ, reduction would give ε^(1/p)=1, contradicting θτ≠0."
+    ],
+    [
+      "and specializes to 1.",
+      "and evaluates to v under θ∘ev. It equals the constant series 1 when v=1."
+    ],
+    [
+      "The Teichmüller coordinate gives δ ∣ φᵃδ and evaluation after φ⁻ᵃ excludes pₐ ∣ δ.",
+      "Since δ ∣ φᵃδ, pₐ ∣ δ would force θφ⁻ᵃ(φᵃδ)=0, contradicting θτ·θz ≠ 0."
+    ],
+    [
+      "hence in ℕ by the p-adic norm.",
+      "hence in ℕ by the p-adic norm, contradicting the choice of m. Total divisibility gives θP′(z) ∣ pᵐ."
+    ],
+    [
+      "Solve φ−ξⁿ by Witt lifting.",
+      "For every n and x∈Ainf, Artin–Schreier–Witt lifting solves φc−ξⁿc=x in Ainf."
+    ],
+    [
+      "extend its congruence to Cₚ by closedness.",
+      "extend its congruence to the closed unit ball of Cₚ by closedness."
+    ],
+    [
+      "Strip the prime-to-p part from n. Given v∣x−1",
+      "For n ≠ 0 strip the prime-to-p part from n. Given a nonunit v∣x−1"
+    ],
+    [
+      "Hence [ε]ⁿ−1 divides τE times p^vₚ(n)+βz for some β.",
+      "Hence [ε]ⁿ−1 divides τE(p^vₚ(n)+βz) for n ≠ 0 and some β."
+    ]
+  ]
+}

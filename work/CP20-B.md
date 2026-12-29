@@ -1,0 +1,358 @@
+## Lib/General/Combinatorics.lean | 1–416
+
+- 1–13. Introduce subspace counting, finite fibres and Schur evaluation on unordered roots.
+- 14–33. Preview two determinant identities and a vanishing criterion for bounded degree tests.
+- 34–54. Define Pₘ as the first m factors 1−qˡX. Each d-plane contributes (−X)ᵈ q^(d choose 2).
+- 55–74. Given H covered by W, adjoining any v in U outside H to U∩H recovers U by modularity and adds one dimension.
+- 75–87. For fixed v in W outside H this gives inverse maps between U containing v and subspaces of H.
+- 88–107. Prove the subspace sum formula by induction up a saturated chain. At zero only the constant term remains.
+- 108–118. For U crossing H count qᵈ(q−1) outside vectors by subtraction, d = dim(U∩H).
+- 119–129. Pascal’s rule lets each such vector contribute −X/(q−1) times the intersection coefficient.
+- 130–143. Reverse the pair sum, using the fixed-vector bijection and separating subspaces inside H.
+- 144–155. Counting W outside H supplies the last factor 1−q^dim(H) X of P.
+- 156–175. Regroup G/D on each nonempty preimage. Cancel the fibre size to recover F, then use the zero total.
+- 176–192. Treat exponents as alternant indices, with arbitrary tuples and commutative coefficient rings.
+- 193–204. Define genericSchur by the determinant of monomial remainders modulo the universal monic. Evaluate variables at lower coefficients.
+- 205–213. Mapping the roots commutes with evaluation since polynomial coefficients and products commute with the map.
+- 214–228. Specialize the monic via its classification to the nodal product. Identify this substitution with rootCoeffEval.
+- 229–245. At each node remainders agree with the powers. Matrix multiplication by Vandermonde evaluates them, giving the determinant identity without division.
+- 246–264. Interpolate powers below a at distinct field elements and substitute an arbitrary polynomial.
+- 265–283. Seek a weighted sum after scaling one root by X. Multiply by the cancellable constant Vandermonde and lift the determinant identity.
+- 284–299. Interpolation changes one Vandermonde row. Repeated rows contribute zero, so the surviving weight converts each term into an alternant.
+- 300–312. For each permutation, moving the row runs through the columns once. Sum its gained powers X^(l j).
+- 313–328. Express doubled embeddings as linear forms in integral basis coordinates to test algebraic independence.
+- 329–339. A relation vanishes on all natural coordinate tuples after substitution, hence identically by infinite-grid evaluation.
+- 340–348. Recover arbitrary complex inputs by expanding half their values in the embedded basis.
+- 349–364. Assume a linear form kills all products with independent parameters. Target coefficient tests up to degree card ι separately per σ.
+- 365–378. Use Vieta at one to expand in signed elementary functions, choosing one index for each parameter pair.
+- 379–389. Distinct exponent assignments give independent evaluated monomials, so every product coefficient is killed.
+- 390–399. Products of spans lie in the kernel. The zeroth elementary function supplies one for padding.
+- 400–416. Reverse the coefficient indices, bound each monomial’s factor count by total degree and multiply the resulting span memberships.
+
+## Lib/Weil/Unramified/HeckeGL.lean | 1–662
+
+- 1–15. Set K = GLₙ(O). For the basic coset require g and ϖg⁻¹ integral and determinant order j.
+- 16–40. Review K-fixed Hecke sums with volume one, principal levels and block embeddings.
+- 41–64. For K g use the kernel on residue columns. Smaller multiplicative valuations mean higher divisibility.
+- 65–88. Supply compactness instances and define localCongruence m with exponent m+1.
+- 89–106. Test each entry of g−1 and express the level as an open ball via a nonzero uniformizer power.
+- 107–120. At m=0 reduction is identity precisely by the strict valuation bound below one.
+- 121–134. Exponentially shrinking balls eventually fit every basic neighbourhood, hence the congruence groups do too.
+- 135–154. To lift by q-powers with q in the prime, factor x^q−1. Induction controls x−1.
+- 155–163. Each geometric summand reduces to identity, so their sum reduces to qI = 0.
+- 164–179. Define residueOrZero outside the integral ring by zero. Take the kernel after entrywise application.
+- 180–200. Vanishing means valuation different from one. For integral matrices calculate the product inside the ring before reducing.
+- 201–224. Rank-nullity gives kernel dimension. Transitivity on projective points computes the coordinate-line stabilizer index.
+- 225–245. Put ϖ on coordinates s and ones elsewhere. Determinant order and reduction nullity both equal #s.
+- 246–265. Package the diagonal facts. Multiplication on either side by K preserves bounds and determinant order.
+- 266–283. From integral zg⁻¹ recover integral z by multiplication and see ker ḡ inside ker z̄.
+- 284–303. Conversely y = ϖg⁻¹ is integral and its reduced columns lie in ker ḡ. Thus zy reduces to zero and division by ϖ is allowed.
+- 304–322. Test gg′⁻¹ and its inverse. Both integral exactly when the two residue kernels coincide.
+- 323–340. Extend an isomorphism from U onto the given kernel to ambient space and lift the automorphism using reduction surjectivity.
+- 341–354. Identify U with the inverse image by dimension. Right multiplication by the lift produces that kernel.
+- 355–375. Choose dim U coordinate positions and move the diagonal kernel to U, preserving double coset membership.
+- 376–396. Select basicCosetRep and expose both specifications separately and together.
+- 397–413. Compare g with the chosen representative for its kernel. The quotient has unit determinant, forcing nullity j.
+- 414–429. For two members, adjust on the right to match kernels then on the left via K. This proves the single double coset description.
+- 430–443. Bound j by n, provide finite subspaces and verify transpose invariance.
+- 444–463. Empty support or a single double coset gives a Hecke function. The inverted indicator is right K-invariant.
+- 464–481. On K-fixed x parameterize inverse cosets γ_U⁻¹K using the kernel criterion.
+- 482–494. Check injectivity and cover the support by taking each inverse’s residue kernel.
+- 495–505. Apply the representative sum lemma. The inverted indicator equals one at every chosen representative.
+- 506–524. For the ordinary operator twist the representation by inverse transpose, an involution preserving K.
+- 525–537. Transpose leaves the indicator unchanged. Transport the inverse sum to obtain π(γ_Uᵀ)x.
+- 538–556. For n=i+j scalar multiplication by ϖ exchanges integrality tests and shifts determinant order to relate inverse i to j.
+- 557–578. Check right invariance and identify the translated j-indicator with the inverse i-indicator.
+- 579–587. Move translation out as the representation of ϖ⁻¹ and undo it to give heckeGL_dual.
+- 588–604. T₀ fixes x since the only subspace is zero and its transposed representative belongs to K.
+- 605–629. For standard-level points check entry divisibility of g−1 only at places containing a. Integrality handles the rest.
+- 630–643. Support avoiding divisors of a on both conjugate sides forces identity there and thus principal level.
+- 644–662. Compare entries to commute adjoining an identity block and relabelling with finite adelic embedding.
+
+## Lib/Weil/Unramified/SplitHecke.lean | 1–527
+
+- 1–14. Introduce spherical vectors for a split pair of places over a CM field.
+- 15–31. Preview inverse cosets, joint eigenvectors and polynomial normalization.
+- 32–48. Recall subgroup support, levels and sums over gK.
+- 49–68. Define the maximal compact at the pair and act through the split GL embedding.
+- 69–86. Describe the indicator and fixed space. Conjugation preserves splitness and pair support.
+- 87–104. Level away from the pair implies sphericality. At split w test this by local integral GL.
+- 105–123. Semilinear intertwiners respect the indicator sum. Elements trivial on the pair commute with each supported action.
+- 124–140. Transport T at the conjugate place by embedding then evaluating at w. Check right invariance and finite support.
+- 141–157. Equal supported images give surjectivity. Compare compact membership and identify both actions by their w-component.
+- 158–172. Inverse after transport is conjugate transpose, preserving double coset conditions. Apply the change of group lemma on spherical vectors.
+- 173–181. GL duality now identifies uniformizer times the conjugate operator of degree i with degree n−i.
+- 182–203. Remove the local integral component of g. It fixes both the spherical input and output, and the remaining action commutes.
+- 204–221. Apply the invariant-pairing adjoint identity. Semilinearity fixes indicator values, leaving the conjugate-place operator.
+- 222–233. Commutation preserves a character level contained in standard level on initially spherical vectors.
+- 234–246. Extract the inverse indicator’s Hecke property from the adjoint theorem with zero pairing.
+- 247–259. Split commutation into three cases. For identical places use local spherical commutativity.
+- 260–273. For conjugate places rewrite by the inverse indicator, preserving sphericality. For distinct pairs supports commute.
+- 274–285. For commuting adjoints and an anisotropic form prove a generalized adjoint eigenvector gives an ordinary eigenvector.
+- 286–296. Apply induction to the shifted adjoint image. The shifted direct image then pairs with itself to zero.
+- 297–309. Require a unitary representation, a conjugation-stable split set and a stable finite-dimensional spherical space.
+- 310–323. If the joint eigenvector span is proper, use commuting conjugate operators to find a generalized space escaping it.
+- 324–338. Restrict both operators and the form. Positivity, adjointness and commutation give ordinary eigenvalues conjugate to the generalized ones.
+- 339–359. Restate the spanning result for a predicate with eigenvalues indexed by subtype and degree.
+- 360–380. Define evaluation with weights (−X)ⁱq^(i choose 2) through rank inclusive. Specialize to split operators.
+- 381–403. HasHeckePolynomial includes sphericality and scalar action for all parameters. Zero vectors are allowed.
+- 404–424. Sum individual eigenrelations and preserve the resulting property under scalar multiplication.
+- 425–442. Equivariant semilinear maps change X to σX. Invariant adjoints also move to the conjugate place.
+- 443–456. For vector polynomial division by Q with constant one, test by linear functionals to get scalar polynomial identities.
+- 457–471. Invert Q formally, extract coefficient r and use separation by linear forms.
+- 472–486. To recover operators inside N, evaluate at −U and pass to the quotient by N.
+- 487–503. Dual tests force coefficients zero. Cancel nonzero q-powers in range and use empty cosets above rank.
+- 504–527. Operators acting by a common scalar on the p-family form such an N. Choose one scalar per degree valid for all members.
+
+## Lib/Weil/DualPair/FiniteAction.lean | 1–527
+
+- 1–21. Preview supported and integral actions, direct sums, negation and change of point.
+- 22–39. Recall the pair character a(det h)/b(det g), multipliers, vacuum and box products.
+- 40–64. Fix a conjugate-disjoint naming set for Schrödinger operators on Hom.
+- 65–79. Conjugate cut determinants invert under star. The inverse Hom action on matrices is h⁻¹xg.
+- 80–96. Local Kronecker entries show pair support and integrality pass to the Hom action.
+- 97–108. Embed norm-one finite scalars centrally.
+- 109–125. Split the determinant of a supported point into two disjoint parts to obtain x/star x with x cut to A.
+- 126–143. Compare adelic matrices. Scalar pair (ν,ν′) acts on Hom by ν′/ν.
+- 144–163. To compute the left finite multiplier, send a saturating element for g⁻¹ through tensoring with identity.
+- 164–172. Preserve saturation, recognize the transpose and raise the determinant to the target rank.
+- 173–185. Integral supported pairs act on projected data by just the pair character since ω fixes them.
+- 186–195. Local integrality of the Hom action suffices for preserving projected data by commutation.
+- 196–211. For supported pairs state the transformed name Ψ(h⁻¹xg) and scalar, retaining the same underlying datum.
+- 212–224. Kronecker determinants give det(h)ⁿ/det(g)ⁿ′. Base change and the conjugated adelic character give the space-character ratio and square-root norms.
+- 225–229. Insert the supported ω-action formula and identify the inverse substitution.
+- 230–247. For an integral local action the box stays fixed. Commuting its projection moves both the name and underlying vector.
+- 248–265. Apply this to a standard-level pair, absorbing its scalar into the transformed datum.
+- 266–286. Introduce products on sums and an antilinear coordinate change for negation.
+- 287–295. Rationality on Hom means rational matrix entries after multiplication by the target point and inverse source point.
+- 296–314. Distribute product indices across sums in the target and source. Verify the resulting signs separately.
+- 315–333. A block-diagonal target point induces one on Hom, so theta factors on product data.
+- 334–340. For a source sum use its prescribed block matrix for the same factorization.
+- 341–356. Split the source determinant and ω-action, distributing the product character across the two factors.
+- 357–377. Repeat with a relabelled target block action, deriving determinant splitting from the given matrix equality.
+- 378–395. Build negSource using inverse norm-minus-one scaling at finite places and identity at infinity. Verify real conjugation and vacuum.
+- 396–412. The finite map conjugates the additive pairing and preserves the lattice. Negation leaves the finite group matrix unchanged.
+- 413–429. For equal matrices with opposite signs reduce to literal negation. Separate the splitting character into infinite determinants and a finite factor.
+- 430–446. Complementary minors and the finite multiplier law account for the conjugated multiplier. Determinants survive negation.
+- 447–466. For Hom, signs negate while matrices agree. Apply the coordinate-change rule for ω with its computed ratio.
+- 467–473. Conjugation inverts character values. Absorb the determinant ratio by twisting each inverse character by υ to its rank.
+- 474–492. Match rational vectors under the change to obtain a single modulus-one phase giving conjugate theta for every datum.
+- 493–509. Moving both points moves Hom by their onHom image, by Kronecker multiplication.
+- 510–527. Apply theta_move and compose the actions. Left translation of both arguments costs b(det γ)/a(det γ′).
+
+## Lib/Weil/Unramified/HeckeTransfer.lean | 1–729
+
+- 1–15. Trace transfer at split w to kernels of an integral matrix and its transpose on the vacuum.
+- 16–44. Preview extensions to pairings and lifts. Recall Weil data, splitting character and split embedding.
+- 45–59. Define frobValue in rank N as spaceChar at ϖ times (√q)ᴺ, including the υ⁻ᴺ twist.
+- 60–84. Fix conventions for Hecke weights, local projections and group ranks.
+- 85–97. On a single local idele an unramified character contributes the uniformizer value to the order.
+- 98–112. Group all subspaces by dimension, using the rank bound and residue cardinality.
+- 113–125. State the ordinary and conjugate polynomial expansions on spherical vectors.
+- 126–136. Substitute transpose representatives at w and inverse representatives at its conjugate in every degree.
+- 137–154. Character values have modulus one. Unramified base change is trivial on determinants of the supported maximal compact.
+- 155–164. Split the first k factors of Pₖ₊ₗ, shifting the remaining argument by qᵏ.
+- 165–183. For each representative γ_U, integrality of yγ_U⁻¹ requires integral y and U inside its reduction kernel and these suffice.
+- 184–195. Absorb c^dim U into X. Sum by q-binomial with length width minus rank, or obtain zero off the integral set.
+- 196–205. Translate singleton box membership to valuation tests on local matrix entries.
+- 206–221. Use unramified base change and υ, with idele norm q⁻ⁱ, to identify the normalized factor as frobValueⁱ.
+- 222–236. For the target transposed representative predict a name testing xᵀγ_U⁻¹ with α^dim U, α from a in source rank.
+- 237–251. Transposition keeps determinant order. Transpose the translated box test to move the inverse to the right.
+- 252–260. Rewrite the projected datum as the box operator and apply the supported action, inserting the computed scalar.
+- 261–275. For the inverse source representative predict the test xγ_U⁻¹ with β^dim U, β from b in target rank.
+- 276–293. Read the right product locally, use the box identity and simplify the inverse determinant in the denominator.
+- 294–305. Combine both weighted sums as data depending only on residual rank inside the box.
+- 306–319. Define segmentDatum of length d−rank and specify (d,c) as (m,α) and (n,β).
+- 320–333. Localize the matrix and express the weighted integrality lemma as a piecewise formula.
+- 334–347. Identify residueDatum pointwise. Linearity sums the names, using equality of ranks under transpose.
+- 348–365. Extract the target formula with length m−rank at αX.
+- 366–382. Extract the inverse source formula with length n−rank at βX.
+- 383–404. Restrict pairWeil to each finite factor by inserting identities in the other positions.
+- 405–421. With m=n+k, split w, both base changes unramified there and projected f, state target at X/α against conjugate source at qᵏX/β.
+- 422–433. Integral supported pairs fix f by character triviality. Introduce the common rank-dependent datum.
+- 434–452. Substitute both sums. Rank at most n makes the length difference exactly k. Cancel nonzero α,β and split off Pₖ(X).
+- 453–470. For an equivariant linear map at f, seek the unscaled target polynomial with Pₖ(αX) and source argument qᵏαX/β.
+- 471–488. Transfer sphericality and each representative action separately through the map. Replace X by αX in the vacuum formula.
+- 489–507. For a bilinear pairing assume the translates of f are available in its domain and simultaneous source action cancels.
+- 508–520. Extend the pairing linearly from M. At f this gives equivariance for inverse precomposition and target postcomposition.
+- 521–528. Apply linear transfer to the operator B f and evaluate sphericality at v.
+- 529–540. The evaluation adjoint changes the source place back to w. Evaluation commutes with the target polynomial.
+- 541–563. For the swapped lift assume vacuum and both unramified conditions at star w, rapid input spherical at w. Use α and β at star w.
+- 564–578. Work in rapid functions and verify equivariance of the operator-valued lift by right translation.
+- 579–589. Transfer at star w and identify pair support. Obtain spherical output and commute polynomial action with inclusion.
+- 590–607. Move the input polynomial onto the operator by evaluation adjointness. Apply transfer, then evaluate the resulting output action at w.
+- 608–631. Substitute a spherical input eigenrelation into pairing transfer. The eigenvalue becomes Pₖ(αX)p(qᵏαX/β).
+- 632–654. The arrow hypothesis gives equivariance for formLift on the full domain. Apply the pairing result.
+- 655–672. For determinant-character vectors use unramified base change to obtain sphericality and set c to its uniformizer value.
+- 673–683. Compute each transposed representative’s scalar as c^dim U from its determinant order.
+- 684–700. Absorb the scalar into cX and use q-binomial on the full space.
+- 701–711. For vectors fixed by the entire finite group specialize to trivial character to obtain Pₙ.
+- 712–729. A point supplies nonemptiness. Multiply the bounded supremum by nonnegative l and bound each shifted value by that supremum. Strict dominance over the absolute sum excludes a positive supremum.
+
+## Lib/Weil/DualPair/ShortIsotropicVectors.lean | 1–598
+
+- 1–16. Plan cusp decay by comparing theta with an adelic mean that support will kill.
+- 17–37. Preview short isotropic vectors and mean estimates. Recall the point and lattice setup.
+- 38–59. Express rational matrix c at g in coordinates g⁻¹x⁻¹c.
+- 60–74. To keep a nonzero matrix nonzero after finite multiplication, map to a nontrivial ring where M has a left inverse.
+- 75–89. Cancel the outer invertible factors and the lifted M, then use injectivity from the field.
+- 90–103. For the opposite product compose the ring map with star and take conjugate transposes.
+- 104–115. Height above two puts twice the positive first minimum below one. It cannot still bound every nonzero length from below.
+- 116–124. Length below one forces isotropy by the lattice pairing bound. Package the vector as one column of length at most 2/height.
+- 125–133. Rational translation leaves the evaluation at zero unchanged.
+- 134–149. A functional invariant under an adelic submodule kills named data whose support avoids its orthogonal. Reduce to local coset indicators.
+- 150–159. At a support point choose a nonzero pairing. Self-duality gives a multiple with nontrivial character there.
+- 160–166. Cut the finite multiple above the conjugate set and realize it as an adelic scalar times the witness, preserving invariance.
+- 167–181. Local constancy makes a small coset indicator an eigenvector. Invariance and eigenvalue different from one force zero.
+- 182–191. Define shiftMatrix for z ↦ XzYᴴε via Kronecker coordinates.
+- 192–204. Assume invariance for these shifts and a nonzero finite XᴴyY on the support.
+- 205–216. An entry with nonzero value pairs y against a shift column. Apply the submodule criterion to the range.
+- 217–240. Define adelic span and its additive subgroup of rational vectors.
+- 241–254. For finitely generated Z identify its adelic points with combinations of the same generators, by two inclusions.
+- 255–269. Reduce c/M into a bounded fundamental domain, then multiply back. The new coefficient is M times a bounded, finite-integral adele modulo E.
+- 270–290. Package combination as a continuous additive surjection from adelic coordinates.
+- 291–299. Rational coefficients produce rational points by linearity.
+- 300–315. Choose finite generators. The compact coordinate quotient maps continuously onto the subspace quotient.
+- 316–322. Define subspaceMean by Haar probability on that quotient.
+- 323–338. Compute a continuous periodic mean upstairs by the surjective combination map, without requiring independent generators.
+- 339–358. Extend vanishing of the hermitian pairing by double span induction. On isotropic points the Heisenberg cocycle disappears.
+- 359–371. Rational invariance now gives periodicity of the continuous translated functional.
+- 372–387. Integrate the family of bounded functionals strongly, using integrability after evaluation on each datum.
+- 388–402. The resulting mean is invariant under all adelic shifts in the span by translation invariance of quotient measure.
+- 403–419. Local constancy on the finite datum gives an integer M shrinking the scaled compact lattice into a fixing neighbourhood.
+- 420–425. Undo the finite vector normalization. All integral finite shifts multiplied by M fix f₀.
+- 426–441. Seek a rational correction so the pulled-back shift on integrated data becomes a real translation bounded by Cδ.
+- 442–454. Choose M and a fundamental-domain radius independent of the point and short generators. Reduce each coefficient separately.
+- 455–462. The corrected pullback equals M times a combination u integral at finite places.
+- 463–476. Bound each archimedean coordinate of u by #ι Rδ. Converting to real coordinates costs M times the inverse scale norm.
+- 477–485. Discard the fixing finite action. Move shifts past ω g by applying g⁻¹ to their vectors.
+- 486–505. Assume a uniform difference bound implies the same value bound. Seek δˡ savings for data with finite l-th Fock moment.
+- 506–518. Import the Fock estimate and compose with the integration map at fixed finite datum.
+- 519–527. Replace each adelic shift by a small real one using rational invariance, covariance and isotropy.
+- 528–535. Apply the moment estimate. Finiteness permits conversion to real norms, then bound the composition norm.
+- 536–556. For a rationally invariant Λ and its mean Λ₀ seek the same savings on their difference with only the original operator norm.
+- 557–570. Shifts are isometries after moving across ω. The mean norm is bounded by the original, the difference by twice it.
+- 571–581. Adelic invariance of Λ₀ gives rational invariance of the difference. Express this difference as its averaged differences.
+- 582–598. Apply the probability mean bound then the differencing lemma, absorbing the factor two into C.
+
+## Lib/Weil/DualPair/ThetaLiftConvergence.lean | 1–553
+
+- 1–15. Plan reduction for polynomial kernel growth, followed by rapid-input integration and duality.
+- 16–40. Contrast rapid bounds for all powers with moderate growth for some power. Recall automorphy conditions.
+- 41–60. Set up a theta kernel on Banach data.
+- 61–70. Continuous individual orbits are bounded on compact sets. Uniform boundedness controls the operator norms there.
+- 71–89. For one height reduction step collect vectors shorter than one. Their pairings vanish by the product length test.
+- 90–99. Dilate their span by two at every infinite place. Distance at most one from identity bounds the operator norm by two.
+- 100–112. Moving by the inverse real point preserves finite lattice membership and reduces no length by more than a factor two.
+- 113–124. For the short columns compute new coordinates explicitly to see exact doubling.
+- 125–142. Thus the new minimum is at least min(2λ,1/2), so height is at most max(H/2,2).
+- 143–155. Seek reduction into a compact set using rational translation and a list of real factors of norm at most two.
+- 156–166. For height at most 2^(k+1) induct on k. Mahler compactness handles the empty list at k=0.
+- 167–180. Append the first reducing factor after the recursive list. Choose k with 2ᵏ≤H<2^(k+1) to bound product norm and list length.
+- 181–197. For fixed first group element choose 2ᵃ dominating operator norms on the compact remainder and elementary real factors.
+- 198–215. Multiply bounds by reverse list induction. For some rational translate of g obtain norm at most 2ᵃHᵃ.
+- 216–229. State a real pair Weil bound with vacuum norm and exponent the rank product.
+- 230–240. Character phases disappear. Bound the product of local multiplier minors via Hom operator norms.
+- 241–255. Allow compact adelic factors before arbitrary real points in the pair Weil action.
+- 256–274. Use compact boundedness, remove character phases and finite multiplier, then apply the same local minor estimates.
+- 275–295. Define lift as the quotient integral of theta times y. Convergence requires a separate proof.
+- 296–309. ModerateWeight packages a continuous moderate factor and continuous comparison map with controlled height.
+- 310–329. Move right translation to the datum. Define the swapped kernel by exchanging pair arguments.
+- 330–345. Rational left invariance follows from kernel invariance. An open finite stabilizer of the datum supplies automorphic level.
+- 346–360. Choose one exponent for both reductions by intersecting eventual bounds for K and its swap.
+- 361–374. Rational translation preserves scalar theta. Multiply the two reduced operator bounds and specialize to fixed h for moderate growth.
+- 375–395. Lift has rational left invariance. Translate the integration variable for automorphic y to show simultaneous equivariance.
+- 396–407. A source action on the datum moves to inverse right translation on y.
+- 408–425. Use the rapid bound at the kernel exponent to absorb source height, leaving target height power times datum norm.
+- 426–432. Continuity and rapid times moderate growth yield integrability for rapid automorphic y.
+- 433–444. Use integrable addition in each argument and scalar linearity to package liftBilin on rapid functions.
+- 445–452. Strong integration gives continuous linear dependence on the datum at fixed output.
+- 453–465. Evaluate at identity on the translated datum. Orbit continuity gives continuity of the lift.
+- 466–480. Finite quotient volume and the uniform integrand estimate give a moderate output bound.
+- 481–496. Pair with a second rapid function. Its conjugate absorbs moderate growth, allowing addition inside Petersson integration.
+- 497–513. For a moderate comparison weight obtain rapid decay after multiplication by F. Use its bound at the kernel exponent.
+- 514–520. Compare heights to get a constant majorant for the continuous product integrand on the finite product measure.
+- 521–533. Specialize to weight one and the identity map for two rapid inputs.
+- 534–538. Fubini swaps integrations, giving transposition of the two lifts.
+- 539–553. Apply transposition to conjugate input. The Petersson adjoint is the conjugate of the swapped lift of the conjugate.
+
+## Lib/Weil/DualPair/KernelDecay.lean | 1–592
+
+- 1–16. Build short shifts from rational rank-one maps to prove support-dependent kernel decay.
+- 17–39. Surjectivity gives decay on T, injectivity on S. Recall modular lifting, height bounds and coordinate conventions.
+- 40–68. Place the argument in the unitary pair setting with Weil data.
+- 69–90. Define rankOneMaps and require short columns, product bound t and a zero Gram matrix on at least one side.
+- 91–102. IsShortPair also requires rational shift invariance plus either support nonorthogonality or zero mean for all data.
+- 103–118. Moving a space gives precisely the corresponding coordinate matrix columns.
+- 119–134. Express adelic span elements as g times the coordinate matrix applied to coefficients. Cancel g with its inverse.
+- 135–149. Use unitarity to move g across the standard form and rewrite the rational source row in moved coordinates.
+- 150–156. Kronecker multiplication now identifies rank-one coordinates with shiftMatrix.
+- 157–175. Compute a rank-one column entry as target times conjugated source with a sign. Integral factors give integral entries.
+- 176–196. Bound each place’s source squared length by its global total, then sum the products to get length at most xy.
+- 197–215. The Hom Gram matrix factors as a tensor of Gram matrices up to adjoints and transpose. Either zero factor gives isotropic span.
+- 216–230. With invertible d, multiplying by d⁻¹ shows the span contains every z cᴴJ.
+- 231–243. Every span element has this form even without invertibility, giving rational invariance by the short-pair assumption.
+- 244–263. Seek a bound uniform over short pairs gaining |t|ˡ at the cost of the l-th Fock moment.
+- 264–276. Use the mean-difference estimate for the named finite datum. Put the pair character into the functional Λ.
+- 277–286. Check length, isotropy and rational invariance. Obtain the bounded average Λ₀.
+- 287–296. On the translated test, the invariant average vanishes by support after moving shifts through ω, or by the given zero mean.
+- 297–301. Remove the vanished term from the difference estimate.
+- 302–322. With growth exponent A assume short pairs of size Zρ(2/H) only above height two. Target decay order N with moment N+A.
+- 323–335. Combine the short-pair constant times |Z|^(N+A) with the integration norm. Bound the translated functional by |Y|(ρH)ᴬ.
+- 336–346. At H>2 apply the gain of order N+A and factor out the absolute Z-power.
+- 347–358. For H≤2 the moment dominates the unweighted norm and 2ρ/H≥1. The plain operator bound suffices.
+- 359–363. Multiply by Hᴺ. The height factors cancel and the other height costs ρ^(N+2A).
+- 364–379. Right invertibility after a ring map suffices for target decay on vacuum-based data.
+- 380–393. Combine moderate growth with a short source basis and, at large target height, a short isotropic target column.
+- 394–406. Invertibility of the moved basis and the support right inverse keep the finite pairing nonzero. Theta supplies rational invariance.
+- 407–411. Apply the general bound with H the target height, moment N+A and source exponent N+2A.
+- 412–427. Left invertibility instead gives source decay, with a power of target height allowed.
+- 428–441. Use swapped moderate growth, a short target basis and a short isotropic source column.
+- 442–461. The left inverse protects the nonzero source vector. Assemble the reversed pair and apply the same exponent calculation.
+- 462–482. Factor residue reduction at a divisor of the modulus through the residue ring and check agreement on completed integers.
+- 483–499. On nonzero lifted support extract integral entries and a modular left inverse in the prescribed arrangement.
+- 500–509. Lift inverse entries locally. The product reducing to identity is a unit, providing a correction.
+- 510–517. At w the cutting idempotent is one. The corrected inverse is integral and proves primitivity.
+- 518–534. Bound direct-sum height by product height and expand modular data over single-matrix indicators.
+- 535–550. For a modulus with a dividing place and left-invertible support seek arbitrary source decay with finite moment and polynomial target cost.
+- 551–561. Choose one such place. Primitivity supplies the local left inverse needed for injective decay.
+- 562–577. For right-invertible support state the corresponding bound in target height.
+- 578–592. Reverse the matrix index order to get a left inverse of the transpose at one dividing place and invoke surjective decay.
+
+## Lib/Weil/DualPair/ThetaIntegrals.lean | 1–500
+
+- 1–15. Study rational-matrix terms for a split source and integration in the target variable.
+- 16–32. Separate absolute summability, uniform target bounds, integrability and action laws.
+- 33–46. Recall the data space, pair twist and operations naming real and finite components.
+- 47–64. Fix an isotropic splitting and complement. Each term uses the slice where the first frame maps to x.
+- 65–75. Define thetaTerm by theta on that slice. HasIntegrableTerms asks for a finite integral of the weighted absolute sum.
+- 76–91. Translating h and x together by rational γ preserves the term. Move γ⁻¹ onto γx by the Levi formula and use rational theta invariance.
+- 92–106. At fixed g reduce h rationally into a compact factor and real factors, with exponent given by rank product times number of infinite places.
+- 107–117. Bound each real component by height. Conclude a polynomial operator norm bound at the chosen translate.
+- 118–135. For arbitrary data seek a moderate bound on the absolute sum. Choose the translated datum and a uniform slice estimate.
+- 136–146. Invertible left multiplication gives injective reindexing. Bound theta by its norm and enlarge to all rational slices.
+- 147–152. Use the reduced operator norm to finish the polynomial estimate.
+- 153–166. A rational shift killing D.k leaves the slice index unchanged and shifts the complement by a rational vector.
+- 167–173. The trace phase is rational and its character trivial. Evaluation at the shifted rational point equals evaluation at zero.
+- 174–186. Maps built from scaled (k | i) rows kill k by the two Gram identities, so the preceding invariance applies.
+- 187–204. Clear all finite denominators with a common nonzero integer and take the maximum archimedean column length.
+- 205–220. A right inverse on the restricted product protects the pairing with a nonzero target column. Integer scaling is a finite adelic unit.
+- 221–239. To bound the absolute sum uniformly, require all moments and right invertibility on the moved (k | i) frame throughout support.
+- 240–251. Choose phases converting terms into norms, clear frame denominators and fix the named vacuum datum.
+- 252–263. Apply the general decay estimate at N=0 and ρ=1. It gives a uniform constant over admissible functionals.
+- 264–271. For each finite subset form a functional of phased slices, choosing phases at the specific datum and point.
+- 272–283. For arbitrary test data bound this functional by the moderate absolute sum. Each slice has the required rational invariance.
+- 284–299. At large height pair a short target isotropic column with the scaled frame. Restricted support supplies nonorthogonality.
+- 300–305. On the chosen datum the phased value is the finite absolute sum. Its uniform bound passes to the full nonnegative series.
+- 306–329. Under the same support and moment hypotheses the bounded unweighted series has finite integral because quotient measure is finite.
+- 330–353. Turn to the whole theta integral and data read through a semilocal ring map.
+- 354–372. Evaluation gives the local matrix directly. Evaluating conjugate transpose recovers the inverse by unitarity.
+- 373–388. Pull local test functions back through ReadsAt. The section lifts compact support and the idempotent identity ensures dependence only on A.
+- 389–400. Define thetaLarge using the tame character’s ramified places and the same inverse rank twist on both sides.
+- 401–406. IsTargetBounded requires a single polynomial bound in source height uniform over target points and both characters.
+- 407–421. Extend integration from the subspace of integrable functions to a linear functional on all functions, then compose with kernel evaluation.
+- 422–431. Agreement with thetaIntegral follows for bounded data by continuity and finite measure. Nonempty ramified places give a nontrivial product.
+- 432–451. Standard-level pairs act on local data by φ(h⁻¹xg) in read coordinates and the determinant character ratio.
+- 452–464. View thetaIntegral as a swapped lift of one. Equivariance translates the source argument and leaves the integrated target action invisible.
+- 465–481. On compact source sets dominate by a constant to get continuity. Rational invariance passes through integration.
+- 482–500. With nontrivial reading ring and all moments finite, right-invertible support gives the bound by surjective decay at order zero. Character phases preserve norms.

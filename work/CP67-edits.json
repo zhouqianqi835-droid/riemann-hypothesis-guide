@@ -1,0 +1,70 @@
+{
+  "A": [
+    [
+      "At a nonunit a nonzero annihilator yields a rank-one stabilizer with nontrivial determinant character, forcing vanishing.",
+      "At a nonunit a nonzero annihilator gives a rank-one update of the identity that fixes the argument and has nontrivial determinant character. This forces vanishing for any additive character."
+    ],
+    [
+      "multiplicities bounded by available columns",
+      "multiplicities vanishing at minor sizes above the available column count"
+    ],
+    [
+      "Hermitian symmetry identifies the real coefficient up to the nonzero vector norm. The inclusion indicator gives sharp data at the required level, so convolution vanishing follows by cancelling that norm.",
+      "Hermitian symmetry, holomorphy and dominance identify the real coefficient as the minor product times the nonzero Fock self-pairing. Sharpness of the inclusion indicator gives convolution vanishing after cancelling this scalar."
+    ],
+    [
+      "Translate one component by a conjugated integer. A nonzero autocorrelation",
+      "For self-adjoint b translate one component by a conjugated integral adele. A nonzero autocorrelation"
+    ],
+    [
+      "Unit modulus and the kernel volume-index identity bound it by the two product volumes.",
+      "Unit modulus bounds it by vol(Kⁿ ∩ L) times vol(L) for L = Ôⁿ. The conductor index evaluates the first volume."
+    ],
+    [
+      "For a supported unitary point takes a saturating matrix and matching idele c, identifying the multiplier with chiFin c by valuation agreement.",
+      "Given a supported unitary point, a saturating matrix and an idele c equal to one outside the conjugate closure, matching determinant valuations identify the multiplier with chiFin c. The tame part must be trivial on the closure."
+    ]
+  ],
+  "B": [
+    [
+      "The finite nonidentity support is conjugation stable",
+      "The set of finite places where g is nonidentity is conjugation stable"
+    ],
+    [
+      "For rank at least twice μ+1, sort",
+      "For rank at least 2(μ+1) and idealZeta(Ô, μ) ≤ 2, sort"
+    ],
+    [
+      "Left multiplication reindexes a determinant-equivariant sum.",
+      "For primitive multiplicative χ and arbitrary additive ψ, left multiplication reindexes a determinant-equivariant sum."
+    ],
+    [
+      "Inversion at minus identity evaluates the product with the conjugate Gauss sum.",
+      "With ψ now primitive, inversion at minus identity evaluates the product with the conjugate Gauss sum."
+    ],
+    [
+      "For a supported γ with saturating denominator y, choose c matching determinant valuations and trivial outside the conjugate closure.",
+      "For supported γ with saturating denominator y, assume ψ trivial on the conjugate closure and an idele c matching determinant valuations everywhere and equal to one outside that closure."
+    ],
+    [
+      "the first rows recover identity",
+      "the rows selected by the first copy of the embedding recover identity"
+    ],
+    [
+      "multiplicities bounded in size by the number of available columns",
+      "multiplicities vanishing for minor sizes above the number of available columns"
+    ],
+    [
+      "vanishing of oversized multiplicities for either sign",
+      "zero multiplicity for oversized minors of either sign"
+    ],
+    [
+      "cancel the nonzero Fock norm.",
+      "cancel the nonzero Fock self-pairing."
+    ],
+    [
+      "Triviality of the character and reduction show the principal-level factor fixes the datum.",
+      "Triviality of the determinant character on this subgroup and identity reduction show the principal-level factor fixes the datum."
+    ]
+  ]
+}

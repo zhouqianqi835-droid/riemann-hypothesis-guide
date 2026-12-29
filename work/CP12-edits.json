@@ -1,0 +1,54 @@
+{
+  "A": [
+    [
+      "The product of local operator norms bounds its action, giving a column bound f times this product independent of the right factor.",
+      "For every right factor k, the same column length is bounded by f times the product of local operator norms, which may vary with k."
+    ],
+    [
+      "Strictly increasing ranks exclude intermediate heights, giving the lift condition.",
+      "No path rank lies strictly between successive ranks. The prescribed multiplicities therefore vanish at all intervening heights, giving the lift condition."
+    ],
+    [
+      "Families in level along both columns fix every reduced matrix, and the product of their determinant character ratios is one.",
+      "Families in level along both columns fix each matrix after reduction to its triangle ring, and the product of their determinant character ratios is one."
+    ],
+    [
+      "Choose representatives containing 1, restrict to those meeting level and select witnesses, including x as a witness for 1.",
+      "Choose representatives containing 1 and select witnesses on those meeting the level. Separately, x shows that 1 belongs to this support."
+    ],
+    [
+      "Multiplying by a real-place function gives product integrability",
+      "Multiplying by an integrable real-place function gives product integrability"
+    ],
+    [
+      "Pull node levels back to the finite group.",
+      "Pull node levels back to the finite adelic group."
+    ],
+    [
+      "The enlarged first-column forms are fixed by the deep principal level.",
+      "gridLevelForms selects the enlarged first-column forms fixed by the deep principal level."
+    ],
+    [
+      "at each modulus place",
+      "at each prime of Q"
+    ]
+  ],
+  "B": [
+    [
+      "Choose one witness each, x at the identity, and take Euclidean coordinates of their last columns.",
+      "Choose a witness k for each retained representative. Separately x proves the identity belongs to this set. Take Euclidean coordinates of the last columns."
+    ],
+    [
+      "Surjective reduction preserves the mean, since it reflects matrix units by determinants.",
+      "Surjectivity gives equal fibers and preserves means of pulled-back functions. Locality makes the pulled-back invertibility indicator the actual one by the determinant test."
+    ],
+    [
+      "These suffice for smooth rational invariance of their paired function.",
+      "The proof also needs the block map and equivariance of the branching pairing."
+    ],
+    [
+      "at level a, d",
+      "at level a≠0, all |a|≥R≥0, d"
+    ]
+  ]
+}

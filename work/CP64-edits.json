@@ -1,0 +1,50 @@
+{
+  "A": [
+    [
+      "For odd string length mix the final X vector with the middle divided by ππ̄ and scale the string by u.",
+      "For odd length replace the last X vector y by y/π̄ + uz/(ππ̄) with middle vector z and scale the string by u."
+    ],
+    [
+      "Testing this adele and its conjugate transfers simultaneous residue conditions to S with complementary factors p and N+1−p.",
+      "Testing this adele and its conjugate recovers the pole class on S. In the P model the factors p and N+1−p scale P∩S and P∖S respectively."
+    ],
+    [
+      "Its translation invariance singles out the moved vacuum line.",
+      "Within the finite part, invariance under the quotient lattice singles out the moved vacuum line."
+    ],
+    [
+      "Combine the two nonzero scalars for the representative sum.",
+      "The nonzero vacuum image forces the first scalar nonzero. Multiply by the nonzero representative-sum scalar."
+    ],
+    [
+      "Reduction preserves its prescribed last column and row, giving y under both left and right actions on the last basis vector.",
+      "For unit last entry the same reduced matrix A has last column and row prescribed by y, giving Ae=y and eᵀA=yᵀ."
+    ],
+    [
+      "Weak data allow N denominators for translations, use ordinary joint invariance and conditional exp(x^60) size.",
+      "Weak translations may have N denominators and need no Mq support. Coefficients stay integral away from q, with conditional exp(x^60) size and joint invariance of the plain sum."
+    ]
+  ],
+  "B": [
+    [
+      "For f equal-size fields and ε ≤ 1 take all allowed tuples and remove those lying in the product of nonprimitive sets. Every survivor is good.",
+      "Allowed tuples outside the product of nonprimitive sets are good. The full nonprimitive product includes possibly forbidden monics and bounds the removed count above."
+    ],
+    [
+      "Compare Y parameter p with X at p+1. Only divisible tail positions leave twice the kept count after subtracting one, exactly the standard block shift.",
+      "Compare Y parameter p with X at p+1. Their doubled difference is one plus twice the kept count, while the doubled rank blocks differ by just one."
+    ],
+    [
+      "The weighted automorphic character also has norm one above l. Every embedding picks a place where the determinant is a unit, making the product trivial.",
+      "For each embedding the weighted character value has ℓ-adic norm one. Its norm formula multiplies powers of unit determinant norms at the induced places."
+    ],
+    [
+      "Glue termwise. Chain data vanish in translation coordinates outside Mq, have coefficients integral away from q, require conjugate size ≤ M^(3fmnₘ²) for empty Q and impose glued invariance.",
+      "Glue termwise. Translations with nonzero coefficient vanish away from Mq. Coefficients are integral away from q with conjugate size ≤ M^(3fmnₘ²) for empty Q. Require glued invariance."
+    ],
+    [
+      "Normalize liftY by the standard-level index.",
+      "Multiply formLift by the standard-level index of the source level to define liftY."
+    ]
+  ]
+}

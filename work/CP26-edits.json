@@ -1,0 +1,42 @@
+{
+  "A": [
+    [
+      "The box is the product of these closed neighborhoods across infinite places and an open finite subgroup, hence measurable.",
+      "The box uses closed norm bounds at infinite places and an open subgroup J of the finite adelic group, hence is measurable. The norm bounds give neighborhoods for positive radius."
+    ],
+    [
+      "preserves pairings of orthogonal vectors when applied to one argument",
+      "preserves pairings when both vectors are orthogonal to X and the dilation acts on one argument"
+    ],
+    [
+      "changes by a bounded increment under right action",
+      "changes in absolute value by at most the norm product N(b) under right multiplication by b"
+    ],
+    [
+      "over the finite quotient.",
+      "over the quotient of finite measure."
+    ],
+    [
+      "right U(1) cosets for the identity matrix form",
+      "right cosets of the rank-n unitary group for the identity matrix form over finite adeles"
+    ]
+  ],
+  "B": [
+    [
+      "and finite subgroup J",
+      "and a subgroup J of the finite adelic group"
+    ],
+    [
+      "finite frames modulo right U(1)",
+      "finite frames modulo the right action of the finite adelic unitary group of the n×n identity form"
+    ],
+    [
+      "dominate weights ≤N(y)N(u)",
+      "dominate measurable real weights a with |a(x,y,u)|≤N(y)N(u)"
+    ],
+    [
+      "f the number of places",
+      "f the number of infinite places"
+    ]
+  ]
+}

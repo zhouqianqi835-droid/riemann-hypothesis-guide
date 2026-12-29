@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Cite this guide for its explanations. For the mathematical work, cite the readable edition linked in the README."
+title: "How could volume rule out a zero? An interactive reading guide to the Lean GRH project"
+type: software
+authors:
+  - name: "zhouqianqi835-droid"
+    website: "https://github.com/zhouqianqi835-droid"
+repository-code: "https://github.com/zhouqianqi835-droid/riemann-hypothesis-guide"
+url: "https://github.com/zhouqianqi835-droid/riemann-hypothesis-guide"
+abstract: "An AI-assisted reading guide to the readable edition of grh-lean. Includes source-linked commentary, examples and standalone checks."
+references:
+  - type: software
+    title: "The Generalized Riemann Hypothesis for Dirichlet L-functions, in Lean 4 (readable edition)"
+    authors:
+      - family-names: "Alpöge"
+        given-names: "Levent"
+      - name: "Claude"
+    repository-code: "https://github.com/lsernau/grh-lean"
+    url: "https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207/grh"
+    commit: "72fead102f663d5c7a407964a13dc0cf9d977207"
+    license: Apache-2.0

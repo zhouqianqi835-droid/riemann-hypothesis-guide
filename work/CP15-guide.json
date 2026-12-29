@@ -1,0 +1,504 @@
+{
+  "overview": [
+    [
+      "What forces a self-dual lattice?",
+      "Chapter 92 relied on a reduction to special frequencies. Choose a surviving witness of smallest denominator index. The two opposite lines constrain where its averages can be nonzero.",
+      "C=\\delta^{-1}\\gamma^*T\\gamma,\\quad C^{-1}e_i\\in\\mathcal O^b",
+      "A column of the inverse becomes a period after rescaling.",
+      "Why control the two opposite lines?",
+      "The support on one side produces periods on the other. A period is a difference of points of that second support, which forces integrality.",
+      [
+        144,
+        142
+      ],
+      [
+        131
+      ]
+    ],
+    [
+      "Why does a line survive the average?",
+      "On the large side of chapter 96, averaging retains isotropic vectors. The standard test eliminates zero. Organizing the survivors by their lines introduces a scale.",
+      "N^{r+1}N^{-n/2}=N^{e+1}",
+      "The measure and the kernel both contribute.",
+      "Is an isotropic vector necessarily zero?",
+      "The form of a hyperbolic plane takes the value zero on two entire lines. Try counting the surviving points.",
+      [
+        145,
+        148,
+        150
+      ],
+      [
+        132
+      ]
+    ],
+    [
+      "Where does the reflection come from?",
+      "Compute the same sum in two coordinate models, then invert the conjugate of the scale. The factor from Poisson summation supplies the one in 1−x.",
+      "N^{1-x}S_+=N^{-x}S_-",
+      "Both line values at the origin must be checked before deleting them.",
+      "Does this assume a functional equation for L?",
+      "This reflection comes from the line terms before any L-function has been extracted.",
+      [
+        150,
+        148,
+        146
+      ],
+      [
+        133,
+        134
+      ]
+    ],
+    [
+      "Where did half a power go?",
+      "A determinant test leaves a finite character average. Its magnitude cancels half a power of the product Q of residue field sizes.",
+      "Q^x |G|=Q^{x-1/2}",
+      "The two sides have the same Gauss factor.",
+      "Can the finite scale be zero?",
+      "The local test needs two units. At zero the test fails on both sides.",
+      [
+        149,
+        146,
+        148
+      ],
+      [
+        135,
+        136
+      ]
+    ],
+    [
+      "What happens between the outer ranges?",
+      "Separate the finite and infinite integrals. The two formulas control opposite ends of a Mellin integral. Those bounds surround every real argument.",
+      "R=|s|+2,\\qquad 1-R<s<R",
+      "A Mellin theorem gives real analyticity inside each interval.",
+      "Why is x = 1 special?",
+      "The finite integral was evaluated only above one. The product identity at one comes by continuity.",
+      [
+        151,
+        152,
+        146,
+        148
+      ],
+      [
+        137
+      ]
+    ],
+    [
+      "Do we need negative L-values to remove a plane?",
+      "For the comparison in chapter 96 we may choose the lower cone test. Pick the side that evaluates L at a positive integer.",
+      "x=\\max(e+1,-e),\\qquad |\\gamma|^2 L_*(e)=C^2 L_*(e+1)",
+      "This is the exact scalar relation needed during descent.",
+      "Why does chapter 97 still need continuation?",
+      "Its upper vector realizes prescribed lower values on one particular side. Switching sides loses that guarantee.",
+      [
+        148,
+        146,
+        141
+      ],
+      [
+        138
+      ]
+    ],
+    [
+      "What makes division safe?",
+      "Apply the formula to a plane on each side. A polynomial cancels the angular oscillation and both residual spaces have rank zero.",
+      "(a/|a|)^{2m}\\bar a^{2m}=|a|^{2m}",
+      "What remains is a positive integral and a nonzero volume.",
+      "How far does this work?",
+      "The radial density near zero requires x+m positive at every place. Equality can give a divergent logarithm.",
+      [
+        153,
+        147,
+        152
+      ],
+      [
+        139,
+        140
+      ]
+    ],
+    [
+      "How much nonvanishing does this give?",
+      "Divide by the controlled factor and reflect the nonpositive integers into the known region. This supplies the cancellation in chapter 97.",
+      "j\\in\\mathbb Z,\\quad j>-k\\ \\Longrightarrow\\ \\Lambda(j)\\ne0",
+      "The result is for this partial Hecke L-function.",
+      "Why can’t the same split handle every real point?",
+      "Between zero and one both a point and its reflection remain in the gap. Try a symmetric polynomial with two roots there.",
+      [
+        147,
+        146,
+        143
+      ],
+      [
+        141,
+        142
+      ]
+    ]
+  ],
+  "links": {
+    "98": [
+      [
+        "Measure the denominator",
+        144,
+        282,
+        299
+      ],
+      [
+        "Obtain integrality from the level",
+        144,
+        415,
+        435
+      ],
+      [
+        "Straighten a witness",
+        144,
+        632,
+        663
+      ],
+      [
+        "Use minimality twice",
+        144,
+        683,
+        707
+      ],
+      [
+        "Turn support into periods",
+        144,
+        724,
+        743
+      ],
+      [
+        "Test inverse columns",
+        144,
+        769,
+        797
+      ],
+      [
+        "Finish at the minimum",
+        144,
+        827,
+        858
+      ],
+      [
+        "Glue the two local tests",
+        142,
+        802,
+        838
+      ]
+    ],
+    "99": [
+      [
+        "Average the phase",
+        145,
+        69,
+        110
+      ],
+      [
+        "Separate the zero term",
+        145,
+        138,
+        158
+      ],
+      [
+        "Exclude the zero slice",
+        148,
+        140,
+        159
+      ],
+      [
+        "Scale the scalar measure",
+        144,
+        73,
+        89
+      ],
+      [
+        "Count both exponents",
+        145,
+        328,
+        350
+      ],
+      [
+        "Unfold the orbit of lines",
+        145,
+        664,
+        686
+      ],
+      [
+        "Read the net exponent",
+        148,
+        244,
+        261
+      ]
+    ],
+    "100": [
+      [
+        "Compare both definitions",
+        150,
+        92,
+        96
+      ],
+      [
+        "One common theta value",
+        150,
+        260,
+        273
+      ],
+      [
+        "Remove the two zero terms",
+        148,
+        280,
+        297
+      ],
+      [
+        "Invert the conjugate scale",
+        146,
+        240,
+        259
+      ],
+      [
+        "Read off the power 1−x",
+        148,
+        319,
+        342
+      ]
+    ],
+    "101": [
+      [
+        "Return to the stacked determinant",
+        149,
+        147,
+        173
+      ],
+      [
+        "Separate triangular blocks",
+        149,
+        347,
+        384
+      ],
+      [
+        "Check the two unit tests",
+        149,
+        431,
+        456
+      ],
+      [
+        "Isolate the last integral",
+        149,
+        473,
+        496
+      ],
+      [
+        "Translate the finite scale",
+        146,
+        133,
+        159
+      ],
+      [
+        "Identify the finite integral",
+        146,
+        211,
+        226
+      ],
+      [
+        "Cancel half a power",
+        148,
+        779,
+        789
+      ]
+    ],
+    "102": [
+      [
+        "Pass to logarithmic radii",
+        151,
+        47,
+        65
+      ],
+      [
+        "See both cones",
+        152,
+        59,
+        73
+      ],
+      [
+        "Bound the moments",
+        152,
+        172,
+        193
+      ],
+      [
+        "Recover a Schwartz vector",
+        152,
+        231,
+        252
+      ],
+      [
+        "Unfold the discrete subgroup",
+        146,
+        334,
+        346
+      ],
+      [
+        "Separate the two factors",
+        148,
+        570,
+        600
+      ],
+      [
+        "Control both ends",
+        148,
+        656,
+        678
+      ],
+      [
+        "Reach one by continuity",
+        148,
+        607,
+        630
+      ],
+      [
+        "Assemble the theorem",
+        148,
+        745,
+        762
+      ]
+    ],
+    "103": [
+      [
+        "Compare the two branches",
+        148,
+        826,
+        851
+      ],
+      [
+        "Ordinary cone",
+        148,
+        853,
+        871
+      ],
+      [
+        "Dual cone",
+        148,
+        873,
+        893
+      ],
+      [
+        "Read the positive-side premise",
+        146,
+        63,
+        76
+      ],
+      [
+        "Imported nonvanishing at one",
+        "Lib/ClassField/Avatar/HeckeBaseChange",
+        117,
+        123
+      ],
+      [
+        "Check the reciprocal recursion",
+        146,
+        113,
+        125
+      ],
+      [
+        "Apply both size equations",
+        141,
+        562,
+        614
+      ]
+    ],
+    "104": [
+      [
+        "Build the polynomial",
+        153,
+        250,
+        259
+      ],
+      [
+        "Check compact invariance",
+        153,
+        269,
+        287
+      ],
+      [
+        "Evaluate the line in both models",
+        153,
+        344,
+        364
+      ],
+      [
+        "Multiply the phases",
+        153,
+        393,
+        415
+      ],
+      [
+        "Read the positive integral",
+        147,
+        88,
+        112
+      ],
+      [
+        "Check positivity and analyticity",
+        147,
+        120,
+        152
+      ],
+      [
+        "Find the volume",
+        147,
+        320,
+        342
+      ]
+    ],
+    "105": [
+      [
+        "Put both evaluations together",
+        147,
+        290,
+        317
+      ],
+      [
+        "Check the reflected interval",
+        147,
+        368,
+        391
+      ],
+      [
+        "Prove the denominator nonzero",
+        147,
+        392,
+        410
+      ],
+      [
+        "Compare magnitudes",
+        147,
+        411,
+        419
+      ],
+      [
+        "Split the integers",
+        147,
+        421,
+        440
+      ],
+      [
+        "Return to the descent",
+        143,
+        97,
+        139
+      ]
+    ]
+  },
+  "labParagraphs": [
+    2,
+    2,
+    2,
+    4,
+    1,
+    3,
+    6,
+    4,
+    2,
+    4,
+    3,
+    3
+  ]
+}

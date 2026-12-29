@@ -1,0 +1,938 @@
+{
+  "overview": [
+    [
+      "How many extra cocycles can pass every test?",
+      "Count the excess",
+      "[A+S:A]=[S:S\\cap A]",
+      "Each extra coset must fit within the index on the dual side.",
+      "What if all dual tests are present?",
+      "The index is one, forcing S inside A.",
+      [
+        374,
+        313
+      ],
+      [
+        437
+      ]
+    ],
+    [
+      "Why count six when there are only two classes?",
+      "Records and classes",
+      "6/3=2",
+      "Changing the origin identifies some distinct displacement records.",
+      "Where did the factor three go?",
+      "Each parity class contains three possible values at s.",
+      [
+        356
+      ],
+      [
+        438
+      ]
+    ],
+    [
+      "Which symmetries are local?",
+      "Choose a place",
+      "[E:K]=gef",
+      "The symmetries preserving one valuation form its decomposition group.",
+      "Why do field degrees occur in group counts?",
+      "An open subgroup fixes a finite extension whose degree is its index.",
+      [
+        355,
+        357,
+        359
+      ],
+      [
+        439
+      ]
+    ],
+    [
+      "What can the residue field see?",
+      "What inertia hides",
+      "\\varphi(\\zeta)=\\zeta^q",
+      "Reduction distinguishes roots of order prime to the residue characteristic.",
+      "Does inertia fix a root of a uniformizer?",
+      "It may move the root while fixing all the possible ratios between its conjugates in the tame case.",
+      [
+        358,
+        361,
+        371
+      ],
+      [
+        440
+      ]
+    ],
+    [
+      "Why does the exponent know the field degree?",
+      "Count the digits",
+      "|\\mathcal O_k/(p)|=p^d",
+      "The quotient by p has e layers, with p to the power f possibilities in each.",
+      "When is a single residue digit enough?",
+      "When e is one, p itself generates the maximal ideal.",
+      [
+        362,
+        361,
+        374
+      ],
+      [
+        441
+      ]
+    ],
+    [
+      "Can we prescribe a fraction at Frobenius?",
+      "Choose a fraction",
+      "N=q^m-1",
+      "Use a finite action whose Frobenius order allows the prescribed fraction.",
+      "Why use roots of this order?",
+      "Returning after j steps forces m to divide j.",
+      [
+        360,
+        361
+      ],
+      [
+        442
+      ]
+    ],
+    [
+      "How does a proof on a subgroup come back?",
+      "Return from U",
+      "\\operatorname{cor}\\operatorname{res}=h",
+      "Summing constant functions over the cosets explains the factor h.",
+      "Can a nonzero class disappear?",
+      "Yes, if multiplication by h kills it. Coprimality rules this out on the relevant torsion.",
+      [
+        363,
+        328
+      ],
+      [
+        443
+      ]
+    ],
+    [
+      "Where does the minus sign come from?",
+      "Track the carry",
+      "[z]=-[c\\,w]",
+      "An explicit coboundary accounts for the sign of the cyclic symbol.",
+      "Why can the order of a zero pairing be reversed?",
+      "Swapping the two degree-one inputs changes the class by a sign, which preserves zero.",
+      [
+        356,
+        364
+      ],
+      [
+        444
+      ]
+    ],
+    [
+      "When is a cyclic symbol zero?",
+      "From carries to norms",
+      "N(y)=\\prod_\\sigma\\sigma(y)",
+      "Vanishing asks whether one product of conjugates equals w.",
+      "Which extension supplies the norm?",
+      "The fixed field of the kernel of the chosen character.",
+      [
+        364
+      ],
+      [
+        445
+      ]
+    ],
+    [
+      "How do we count on an infinite field?",
+      "Balance two counts",
+      "h^{l-1}I(B)=I(C)^l",
+      "Kernel and cokernel sizes record the effects of taking powers.",
+      "Can an infinite group have a finite ratio?",
+      "Multiplication by n on the integers has one kernel element and n cosets.",
+      [
+        365
+      ],
+      [
+        446
+      ]
+    ],
+    [
+      "Where do the two powers of n come from?",
+      "Count Kummer records",
+      "n^2|\\mathcal O_k/(n)|",
+      "One factor comes from valuation and another from roots of unity.",
+      "What changes for n = p?",
+      "The residue term contributes another d powers of p when the local degree is d.",
+      [
+        366
+      ],
+      [
+        447
+      ]
+    ],
+    [
+      "Why can we measure a pairing by a fraction?",
+      "Measure the pairing",
+      "\\operatorname{res} b(r)=b_{\\rm up}(efr)",
+      "The degree multiplies the invariant under restriction.",
+      "How does 1/h help?",
+      "It supplies h distinct classes that vanish after restriction to a subgroup of index h.",
+      [
+        367
+      ],
+      [
+        448
+      ]
+    ],
+    [
+      "Can we simplify a nontrivial action?",
+      "Peel off fixed vectors",
+      "p\\nmid[\\Gamma:U]",
+      "A Sylow subgroup makes the action manageable while preserving a way back.",
+      "Why must a nonzero fixed vector exist?",
+      "The number fixed is a multiple of p and already includes zero.",
+      [
+        368,
+        369
+      ],
+      [
+        449
+      ]
+    ],
+    [
+      "What is the ceiling for an orthogonal pair?",
+      "Bound the product",
+      "|X||W|\\le|M|^{2+d}",
+      "Pair the two parts crosswise because duality reverses arrows.",
+      "Does every orthogonal pair reach the ceiling?",
+      "No. Both subgroups can be small. We still need a pair large enough to attain it.",
+      [
+        369
+      ],
+      [
+        450
+      ]
+    ],
+    [
+      "What makes a record crystalline?",
+      "An origin in Bmax",
+      "1\\otimes c(g)=gy-y",
+      "A single period vector explains every displacement.",
+      "Is continuity built into that equation?",
+      "No. The crossed law and continuity after finite reduction are proved separately.",
+      [
+        370,
+        373,
+        374
+      ],
+      [
+        451
+      ]
+    ],
+    [
+      "Which way do the weights run?",
+      "Read the convention",
+      "u_j=\\lambda_j+N-j",
+      "An embedding choice determines which reflected list to use.",
+      "Why are the predicted jumps distinct?",
+      "The staircase strictly decreases even when two adjacent weights coincide.",
+      [
+        372
+      ],
+      [
+        452
+      ]
+    ],
+    [
+      "What survives reduction modulo a power of p?",
+      "Know the kernel",
+      "|A|=p^{m\\,\\mathrm{rank}\\,Z_f}",
+      "Division of a period witness proves saturation.",
+      "Why does pointwise divisibility suffice?",
+      "The divided witness proves the whole divided function remains crystalline.",
+      [
+        373
+      ],
+      [
+        453
+      ]
+    ],
+    [
+      "Why does only a negative jump add to the rank?",
+      "Count negative jumps",
+      "\\operatorname{rank}Z_f=r+d\\,a",
+      "Only a positive filtration threshold leaves a free constant to count.",
+      "What happens to a jump at zero?",
+      "It contributes no extra constant and may still allow invariant vectors.",
+      [
+        373
+      ],
+      [
+        454
+      ]
+    ],
+    [
+      "Why is the product independent of the jumps?",
+      "Match the exponents",
+      "j\\longleftrightarrow-1-j",
+      "The negative counts on the two sides add to the lattice rank.",
+      "Does attaining the numerical product prove orthogonality?",
+      "No. The zero pairing requires a separate argument.",
+      [
+        374
+      ],
+      [
+        455
+      ]
+    ],
+    [
+      "Can we change the jumps and keep the finite problem?",
+      "Change the lifts",
+      "t\\,c(g)=gy-y",
+      "Opposite twists preserve the finite actions and make orthogonality provable over U.",
+      "Why forbid a zero jump too?",
+      "A fixed vector could supply a kernel for the map from origins to coboundaries.",
+      [
+        373,
+        374
+      ],
+      [
+        456
+      ]
+    ],
+    [
+      "How does maximality upstairs give divisibility downstairs?",
+      "Descend the bound",
+      "|Y^\\perp|\\,|Y|\\mid N",
+      "The kernel of the pairing explains the possible variation in the product.",
+      "Why is this stronger than an inequality?",
+      "Each step uses a subgroup inclusion, giving an integer factor by Lagrange’s theorem.",
+      [
+        369,
+        374
+      ],
+      [
+        457
+      ]
+    ],
+    [
+      "Which tests can we actually count?",
+      "Return to the excess",
+      "[S:S\\cap A]\\mid[Z':Z'\\cap H]",
+      "Intersect before reducing. Cancel the same positive count on both sides.",
+      "Is the lift required to be a cocycle?",
+      "Only the reduced record must be a continuous cocycle. One function lift must pass every test in H.",
+      [
+        374,
+        313
+      ],
+      [
+        458
+      ]
+    ]
+  ],
+  "links": {
+    "357": [
+      [
+        "Read the target divisibility",
+        374,
+        780,
+        802
+      ],
+      [
+        "See who uses it",
+        313,
+        153,
+        176
+      ]
+    ],
+    "358": [
+      [
+        "Read the crossed law and quotient",
+        356,
+        67,
+        104
+      ],
+      [
+        "Compare maps on cocycles",
+        356,
+        653,
+        721
+      ]
+    ],
+    "359": [
+      [
+        "Read the local assumptions",
+        355,
+        68,
+        99
+      ],
+      [
+        "Pass to fixed fields",
+        357,
+        198,
+        228
+      ],
+      [
+        "Check open subgroups",
+        357,
+        251,
+        269
+      ],
+      [
+        "Locate the prime",
+        359,
+        75,
+        93
+      ],
+      [
+        "See the degree factors",
+        359,
+        609,
+        628
+      ]
+    ],
+    "360": [
+      [
+        "Compare reduced roots",
+        358,
+        114,
+        147
+      ],
+      [
+        "See the Frobenius action",
+        358,
+        210,
+        229
+      ],
+      [
+        "Check density",
+        361,
+        101,
+        110
+      ],
+      [
+        "Move a root by inertia",
+        371,
+        179,
+        193
+      ],
+      [
+        "Read the conjugation rule",
+        371,
+        316,
+        327
+      ],
+      [
+        "Contrast the p-power case",
+        371,
+        447,
+        470
+      ]
+    ],
+    "361": [
+      [
+        "Identify the local group",
+        362,
+        134,
+        152
+      ],
+      [
+        "Check residue and uniformizer",
+        362,
+        587,
+        606
+      ],
+      [
+        "See how valuations change",
+        361,
+        422,
+        445
+      ],
+      [
+        "Locate the exponent",
+        374,
+        664,
+        670
+      ]
+    ],
+    "362": [
+      [
+        "Extend a character",
+        360,
+        105,
+        116
+      ],
+      [
+        "Count finite characters",
+        360,
+        167,
+        179
+      ],
+      [
+        "Construct the unramified character",
+        361,
+        650,
+        687
+      ]
+    ],
+    "363": [
+      [
+        "Recover the origin",
+        363,
+        152,
+        175
+      ],
+      [
+        "Sum the constant function",
+        363,
+        206,
+        223
+      ],
+      [
+        "Read the vanishing test",
+        363,
+        257,
+        260
+      ],
+      [
+        "Unpack the two conditions",
+        363,
+        306,
+        313
+      ],
+      [
+        "Recall the earlier descent",
+        328,
+        250,
+        273
+      ]
+    ],
+    "364": [
+      [
+        "Define the carry",
+        356,
+        177,
+        212
+      ],
+      [
+        "Check the identity",
+        356,
+        226,
+        258
+      ],
+      [
+        "Swap the cup factors",
+        364,
+        213,
+        260
+      ],
+      [
+        "Expand the coboundary",
+        364,
+        356,
+        380
+      ]
+    ],
+    "365": [
+      [
+        "Find Hilbert 90",
+        364,
+        384,
+        418
+      ],
+      [
+        "Check both symbol statements",
+        364,
+        675,
+        695
+      ],
+      [
+        "Identify the norm",
+        364,
+        705,
+        739
+      ],
+      [
+        "Follow the translated carries",
+        364,
+        638,
+        669
+      ]
+    ],
+    "366": [
+      [
+        "Read the rational definition",
+        365,
+        47,
+        60
+      ],
+      [
+        "Follow the cancellation",
+        365,
+        324,
+        374
+      ],
+      [
+        "Pass to norms",
+        365,
+        387,
+        406
+      ],
+      [
+        "Identify the kernel for subgroups",
+        365,
+        426,
+        464
+      ]
+    ],
+    "367": [
+      [
+        "Count the local contribution",
+        366,
+        155,
+        170
+      ],
+      [
+        "Trace the exact sequence",
+        366,
+        288,
+        320
+      ],
+      [
+        "Prove general finiteness",
+        366,
+        349,
+        364
+      ]
+    ],
+    "368": [
+      [
+        "Normalize on a uniformizer",
+        367,
+        155,
+        176
+      ],
+      [
+        "Multiply by the degree",
+        367,
+        273,
+        304
+      ],
+      [
+        "See why every class occurs",
+        367,
+        310,
+        351
+      ],
+      [
+        "Generate the split classes",
+        367,
+        109,
+        151
+      ]
+    ],
+    "369": [
+      [
+        "Read the induction",
+        368,
+        164,
+        190
+      ],
+      [
+        "Take the Sylow preimage",
+        368,
+        211,
+        224
+      ],
+      [
+        "Distinguish the separate theorem",
+        368,
+        584,
+        601
+      ],
+      [
+        "Check the actual call",
+        369,
+        228,
+        239
+      ]
+    ],
+    "370": [
+      [
+        "Detect characters by symbols",
+        369,
+        144,
+        163
+      ],
+      [
+        "Test each coordinate",
+        369,
+        183,
+        210
+      ],
+      [
+        "Count the base case",
+        369,
+        219,
+        250
+      ],
+      [
+        "Pair the images and preimages",
+        369,
+        254,
+        298
+      ],
+      [
+        "Read the bound",
+        369,
+        304,
+        312
+      ]
+    ],
+    "371": [
+      [
+        "Compare the definitions",
+        370,
+        95,
+        118
+      ],
+      [
+        "Inspect the near-one filter",
+        370,
+        150,
+        172
+      ],
+      [
+        "Recover the crossed law",
+        373,
+        90,
+        114
+      ],
+      [
+        "Unpack the class of lattices",
+        374,
+        119,
+        143
+      ]
+    ],
+    "372": [
+      [
+        "Read the global polynomial test",
+        372,
+        67,
+        89
+      ],
+      [
+        "Translate the zero-based index",
+        372,
+        107,
+        116
+      ],
+      [
+        "Check distinctness",
+        372,
+        161,
+        171
+      ],
+      [
+        "Read the quantifiers",
+        372,
+        205,
+        219
+      ],
+      [
+        "See the density step",
+        372,
+        295,
+        310
+      ]
+    ],
+    "373": [
+      [
+        "Divide a witness",
+        373,
+        115,
+        129
+      ],
+      [
+        "Get small near one",
+        373,
+        311,
+        330
+      ],
+      [
+        "Compute the kernel",
+        373,
+        433,
+        472
+      ],
+      [
+        "Sum the witnesses",
+        373,
+        475,
+        516
+      ]
+    ],
+    "374": [
+      [
+        "Set up both counts",
+        373,
+        701,
+        722
+      ],
+      [
+        "Clear a common denominator",
+        373,
+        740,
+        774
+      ],
+      [
+        "Cancel a finite kernel",
+        373,
+        775,
+        795
+      ],
+      [
+        "Check finite generation",
+        373,
+        583,
+        600
+      ]
+    ],
+    "375": [
+      [
+        "Check the reflection",
+        374,
+        278,
+        281
+      ],
+      [
+        "Count both lists",
+        374,
+        448,
+        483
+      ],
+      [
+        "Reduce the dual",
+        374,
+        492,
+        511
+      ],
+      [
+        "Multiply the image sizes",
+        374,
+        644,
+        661
+      ]
+    ],
+    "376": [
+      [
+        "Turn a multiple into a coboundary",
+        373,
+        804,
+        844
+      ],
+      [
+        "Choose opposite twists",
+        374,
+        573,
+        614
+      ],
+      [
+        "Divide using roots",
+        374,
+        615,
+        643
+      ],
+      [
+        "Attain the bound over U",
+        374,
+        729,
+        768
+      ]
+    ],
+    "377": [
+      [
+        "Force maximality upstairs",
+        369,
+        320,
+        350
+      ],
+      [
+        "Descend both inclusions",
+        369,
+        351,
+        371
+      ],
+      [
+        "Recompute downstairs",
+        374,
+        754,
+        779
+      ],
+      [
+        "Restrict the annihilator",
+        369,
+        92,
+        139
+      ]
+    ],
+    "378": [
+      [
+        "Read the group of tests",
+        374,
+        177,
+        193
+      ],
+      [
+        "Check the lift quantifiers",
+        374,
+        558,
+        565
+      ],
+      [
+        "Intersect and flip",
+        374,
+        803,
+        828
+      ],
+      [
+        "Follow the cancellation",
+        374,
+        829,
+        851
+      ],
+      [
+        "Return to the projection",
+        313,
+        153,
+        176
+      ],
+      [
+        "Recover the length bound",
+        313,
+        244,
+        272
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3,
+    2,
+    3
+  ]
+}

@@ -1,0 +1,281 @@
+## Lib/Weil/Fock/Basic.lean | 1–932
+
+- 1–67. Outline the real Fock construction, polynomial vectors and splitting identities. Import the general Weil and integration results.
+- 68–101. Expand the skew exponent to check additivity and unit modulus. Take the half-Gaussian and conjugate precisely the positive coordinates in ζ.
+- 102–132. The ordered pair A,B is X,∂ on plus and −∂,X on minus. Sum matrix entries against AB and define the separate Heisenberg derivative.
+- 133–181. Check the Hermitian idempotent P and express the sign matrix as P−(1−P) by the two unit cases.
+- 182–214. Identify the negative minor with det(P+(1−P)u). Bound its conjugate by the minor estimate, raising the exponent by ‖u‖≥1 only in nonempty dimension.
+- 215–249. Compare exponents to combine translation and phase into two Gaussians times exp(ζ(y)*ζ(x)).
+- 250–273. The imported accretive Gaussian integral is nonzero at I/4. Completing a real square bounds exponential growth times the vacuum by this wider Gaussian times exp(C²).
+- 274–299. Swap c and ζ₀ according to sign in p,q. Translating by conjugate q leaves the unit determinant Gaussian integral with constant exp(c·ζ₀).
+- 300–341. Rearrange the phases, use the kernel identity twice and reproduce the exponential of a negative linear form. Cancellation gives the twisted vacuum law.
+- 342–373. ζ preserves norms. Bound monomials by exp(‖l‖) raised to the sum of variable degrees, with coefficient norm sum as prefactor.
+- 374–411. A sign-preserving sum equivalence splits both exponents. The unitary action is matrix multiplication.
+- 412–441. Compute three block determinants by triangularity and Schur complements. Use inverse minors and unit determinant modulus to obtain the multiplier product.
+- 442–468. Set k=gh and J=diag(h,k). The double Gaussian matrix has Hermitian sum J*J plus a positive semidefinite repeated identity block.
+- 469–488. Expand the three factors for that matrix. The difference vanishes by both sign-unitarity equations, giving the required determinant.
+- 489–506. Use the nonzero Gaussian integral to justify Fubini after the orthogonal sum identification and match the exponents.
+- 507–533. Package the multiplier action via form invariance, Haar transformation and the preceding cocycle identity.
+- 534–562. Specialize the L¹ reproducing model, two representations, vacuum and bounded inner form conjugate-linear in the first entry.
+- 563–601. For holomorphic parameter families with homogeneous degrees one and two, use compact uniform control on the unit ball and an integrable Gaussian at x/2.
+- 602–631. Scale (1,x) into that ball. Control the combined exponent by 1+k‖x‖−|x|²/8 and invoke differentiation under the integral.
+- 632–660. Evaluate the Heisenberg derivative by signs. Seek membership and the derivative simultaneously for a polynomial whose vector already belongs.
+- 661–696. Extend the translated formula in complex time using an extra homogenizing variable. Reproduction and integral differentiability supply a real derivative in the model.
+- 697–721. Evaluate it continuously at w and compare with the product rule for the line derivative of P and the exponential to identify the vector.
+- 722–748. Induct from constants and sums. For multiplication by Xᵢ combine derivative directions built from 1 and i with coefficients 1/2 and i/2 to cancel the partials.
+- 749–785. Register the vector and derivative formulas. Evaluate at ζ(x), use involutivity and cancel the nowhere zero Gaussian for injectivity.
+- 786–827. Introduce the two-factor product and show currying carries normalized volume to the product measure.
+- 828–852. Use finite-product integration for membership, reproduction and a multilinear norm bound of one.
+- 853–865. Products rename variables into disjoint blocks and inner forms factor by integration.
+- 866–893. Reindex a block diagonal matrix, applying the ring homomorphism to each form equation to obtain blockU.
+- 894–911. The negative minor factors. Expand the integrated action, curry and compare phases and block matrix entries for equivariance.
+- 912–932. Split evaluation and Gaussian sums along the signed equivalence to multiply the renamed two-factor polynomials.
+
+## Lib/Weil/Fock/WeightedNorms.lean | 1–608
+
+- 1–60. Introduce moment growth and approximation in the reproducing model. Superpositions of translated vacua are central.
+- 61–85. Use extended nonnegative integrals in the sup norm. Moment zero is the model norm and scalars contribute their modulus.
+- 86–110. Translate the integration variable, discard the phase and bound the weight by a product. Schwartz means every moment is finite.
+- 111–129. Insert the translated vacuum bound for a bounded functional under its integral expression without a moment finiteness premise.
+- 130–156. Exponential bounds absorb polynomial growth and the Nth weight under the Gaussian, in particular for the vacuum.
+- 157–185. Evaluate integrable families using continuous evaluation and measurable translation to zero. Triangle inequality and Tonelli control moments, with zero integral in the undefined case.
+- 186–210. Integrated moment zero ensures Bochner integrability given measurability. Bound weighted families v(y)F(y) via a growth estimate for F.
+- 211–225. A Gaussian absorbs (1+‖u‖)ᴺ at cost exp(N²) by comparison of the two norms.
+- 226–258. Complete squares on coordinate moduli to bound the two Gaussians times exp of the absolute pairing. Transfer the w weight to y by triangle inequality.
+- 259–280. Form finite rank operators indexed by words, using inner products with the associated monomial and reciprocal factorial weights.
+- 281–313. Pair with translated vacua for evaluation. The word sum gives a power of ζ(y)*ζ(w), leaving precisely the exponential tail.
+- 314–335. Dominate the partial series by exp of the modulus and trade m extra powers for decay in w.
+- 336–354. Choose one polynomial sequence independent of N from the partial operators applied to v.
+- 355–379. Bound the error moment by the product integral of weighted kernel differences using the moment integral inequality.
+- 380–399. Choose m with integrable inverse weight. Finiteness at m+N gives the other factor, so dominated convergence and the exponential series finish.
+- 400–429. Use the induced sup operator norm and expand realWeil as a weighted integral of vacuum translations.
+- 430–450. Apply the translation bound at uy and the integrated moment inequalities. Keep both multiplier modulus and vacuum moment.
+- 451–487. Commuting the two Heisenberg translations introduces exp(rκ) with κ the full skew pairing.
+- 488–503. Collinear translations have trivial phase. Differentiate at zero adding κP, then translate the result to arbitrary time.
+- 504–527. Induct on the exponent under uniform control by all short differences. Start by isometry and combine previous constants for P and its raised and lowered forms.
+- 528–539. For 0≤t≤1, remove the phase along the segment and pay at most 2ᴺ from the shifted weight.
+- 540–555. Expand κ and the polynomial derivative coordinatewise. Coefficients cost t(1+‖z‖), doubled for the skew difference.
+- 556–576. Sum the three estimates at each index and use the segment derivative bound to gain a power of t and the weight.
+- 577–608. Specialize to the vacuum for t<1. For t≥1 use the operator norm, then superpose to bound any vector by its moment.
+
+## Lib/DiscreteSeries/Theta/FockDualPair.lean | 1–722
+
+- 1–62. Set up the oscillator, doubled HC parameters and Fischer pairing. The gap concerns opposite signs as well as parity and distinctness.
+- 63–102. Check like operators commute by separating indices. Leibniz gives [Bᵢ,Aⱼ]=δᵢⱼ for either sign.
+- 103–130. A variable sign is σ times the row and column signs. The standard data store γ′+#R as column shift.
+- 131–158. Swapping exchanges shifts and coordinates and negates σ. The double swap is the original data.
+- 159–175. Vacuum weight subtracts the number of negative variables from the shift. Subtract that weight from the lowest type, and center doubled entries by −2γ+#C.
+- 176–194. Normal order both AB products, cancel fourth order terms and keep the matrix unit bracket.
+- 195–213. Reversing signs yields BA with minus for equal signs. Define row units using σ only for unlike rows plus a diagonal scalar.
+- 214–233. Sum the commutator over both column indices. Only equal columns contribute.
+- 234–268. The sign multiplier composes along triples by cases and the diagonal scalars are central. Split the two index equalities for the bracket.
+- 269–303. Prove the single matrix identity and use matrix induction in both arguments to lift row units to a Lie action.
+- 304–325. Expand that action. Filter on negative first variable for the Laplacian, and on a specified second sign for polarisation.
+- 326–342. A matched pair has opposite centers and signed row center strictly above the absolute size difference. Individual mixed partials vanishing is stronger than filtered sums vanishing.
+- 343–372. Pre-joint requires nonzero, both Laplacian systems, row lowest highest type and column compact primitivity. Joint highest has both specified weights and termwise conditions.
+- 373–411. The swapped index sign is negative. Combine the glOp reversal and swapped σ to give the negative BA column sum with its shift.
+- 412–440. IsMatch adds both cubic gaps and allows unmatched centers only strictly inside the respective signed size differences. IsJointHarmonic includes this match and both lowest weights.
+- 441–480. Negating both the center and the variable sign preserves the strict test under swap. Exchange gap and coverage clauses.
+- 481–505. Exchange highest and termwise hypotheses and simplify the double swap for joint harmonics.
+- 506–527. At equal row sign the minus variables reverse polarisation and supply a negative diagonal correction, yielding the vacuum shift.
+- 528–555. Conjugate coefficients in the first slot of the Fischer pairing. Imported positivity and symmetry give the inner product with X adjoint to ∂.
+- 556–579. Use integer degree bounds on support, compare with a natural cutoff for finiteness, and track multiplication and derivative by one step.
+- 580–602. The AB degree increment is bounded by ηᵢ−ηⱼ. In the bounded-degree perpendicular, membership in the original subspace gives zero by self-pairing.
+- 603–628. For opposite rows, Q equal to the Laplacian of P lies in degree j−2. The reverse gl terms applied to Q have degree at most j.
+- 629–652. Lower degrees lie in G. Reverse-unit stability puts the sum there. Adjointness handles selected terms and the rest are in degree j−4, so orthogonality forces the square norm of Q to vanish.
+- 653–675. Derive the compact commutation law for Laplacians from the canonical relations.
+- 676–692. Induct on l b−l a. Raised terms have smaller difference while the diagonal shifts by eₐ−e_b, so the assumed vanishing for highest outputs suffices.
+- 693–722. Compact units preserve degree and transpose under Fischer adjunction. Transfer the submodule mapping condition in reverse on bounded perpendiculars.
+
+## Lib/Weil/Fock/PolynomialVectors.lean | 1–467
+
+- 1–33. Import the dual pair algebra, matrix calculus and moment estimates for the infinitesimal action.
+- 34–55. A sesquilinear form moving X to ∂ across either slot is fixed by its vacuum value. Prove vanishing first against one and then by induction on the second polynomial.
+- 56–83. The conjugate multiplier normalizes the vacuum at zero. Hence the coefficient is the inverse negative minor.
+- 84–107. Intertwine a Heisenberg translation through the Weil operator and use its inverse as adjoint. Differentiate to transfer a coordinate derivative to a negative column direction.
+- 108–126. Separating complex and conjugate coefficients converts raising on the right to lowering on the left with factors uᵢⱼεᵢ.
+- 127–153. The other component moves εⱼ times lowering to raising with conjugated matrix entries.
+- 154–165. At the identity choose the corresponding relation by sign to obtain X adjoint to ∂.
+- 166–182. Induct on the first polynomial, starting from vacuum evaluation and moving each variable to a derivative in both forms.
+- 183–199. The monomial pairing reads off a coefficient times the product of factorials. This is an inner-form calculation independent of the L¹ norm.
+- 200–223. All translated vacua have finite moments. Apply simultaneous approximation at moment zero, then kill the quotient by the closed polynomial range via hom_ext.
+- 224–249. Differentiate the projected determinant at identity to get the negative-block trace.
+- 250–266. Differentiate sign unitarity to derive the entrywise skew relation.
+- 267–292. Use two independent matrix arguments for the inverse and its adjoint in the holomorphic integral. Check homogeneity and specialization at identity.
+- 293–310. Restrict scalars and compose with the real curve and conjugate determinant. Evaluate AB on one at zero via minus the negative projection.
+- 311–340. Differentiate the raising relation termwise. At identity the matrix factor collapses the coefficient derivative sum to the j term.
+- 341–369. Similarly differentiate the conjugated entries in the lowering formula, retaining the sign on the left.
+- 370–400. Take the linear derivative D from differentiability and pair its discrepancy from the quadratic action against each polynomial vector.
+- 401–413. The derivative of the inverse minor and the quadratic vacuum coefficient both give minus the negative-block trace.
+- 414–431. Use signed adjunction at identity and the canonical relations to compute the two quadratic commutators.
+- 432–445. The derivative terms involving Y cancel the commutators using skew-adjointness for lowering.
+- 446–467. Resolve signs to obtain both X transfers for the discrepancy. Sesquilinear induction, density, continuity and definiteness identify D.
+
+## Lib/Weil/Fock/OscillatorPair.lean | 1–609
+
+- 1–68. Outline the harmonic coefficient and oscillator package for an L¹ model with a separate Hermitian form.
+- 69–98. The complex linear part C retains the positive block and conjugates the negative one. Compute its determinant by triangularity.
+- 99–113. The cocycle excludes a zero multiplier. Use the complementary minor identity to invert C.
+- 114–139. Commute partials through homogeneous components and preserve the forbidden second derivatives. Euler reconstruction gives induction with restricted multiplication by X.
+- 140–166. In the two transfer relations opposite-sign terms vanish by the label restriction on the matrix or the vanishing derivative on Q.
+- 167–181. Choose lowering or minus raising for the right derivative. The surviving left variables carry conjugate C entries.
+- 182–202. Express the equations for the sign and label block of j as rows of C* acting on coefficients with a left variable.
+- 203–217. Inverse block triangularity eliminates other indices when solving for that variable.
+- 218–238. For left vacuum and harmonic P, start harmonic induction with the reciprocal negative minor coefficient.
+- 239–252. Move u across as its inverse preserving labels. Both the transformed coefficient and the ordinary pairing vanish at the multiplication step by differentiating one.
+- 253–280. Induct on Q simultaneously for all harmonic P, using the vacuum case as base.
+- 281–296. Derivatives preserve harmonicity, so the variable transfer and X adjunction implement substitution by C⁻¹ in Q.
+- 297–326. Use pairHom(g,h)=h⊗g⁻ᵀ for left and inverse right multiplication.
+- 327–347. Factor through two contractive star algebra maps, using the opposite algebra for transpose and equality of inverse norms.
+- 348–365. Define the determinant twist of a pullback, recalling the model operator bound with vacuum norm and multiplier.
+- 366–394. For a continuous, linearly norm-bounded homomorphism the determinant contributes modulus one. Check strong continuity, invariant form, positivity and polynomial growth.
+- 395–423. With the specified signed exponential formula the two signs cancel in differentiation. The twist adds γ tr Y by product rule.
+- 424–440. For positive definite z the determinant twist is trivial. Require positivity of its image too, label preservation and a nonzero harmonic polynomial.
+- 441–453. Compress the image and its conjugate to see C≥0. Factor C⁻¹=bb* and undo successive substitutions to show substitution by b* preserves nonvanishing.
+- 454–465. Move b across the Fischer pairing. The resulting self-pairing and the inverse negative determinant are strictly positive.
+- 466–499. An oscillator representation includes growth, invariant form, polynomial derivative and positivity on termwise harmonics. A pair adds a swapped representation and commutation.
+- 500–520. Expand derivatives of Kronecker units as gl sums on columns or rows.
+- 521–550. Left multiplication differentiates via Y⊗1 with trace shift γ. The image of positive z preserves column labels and remains positive.
+- 551–576. Right multiplication differentiates via −1⊗Yᵀ. Reordering BA contributes one per row to the diagonal, accounting for the stored γ′+#R.
+- 577–583. For this factor use row labels and positivity of inverse transpose.
+- 584–599. The two inclusions commute in the product, hence also after applying the Weil operator and scalar twists.
+- 600–609. Reindex g⊗1 as equal diagonal blocks to factor arbitrary principal minors by column.
+
+## Lib/DiscreteSeries/Theta/BlockRule.lean | 1–452
+
+- 1–38. Compare doubled integer parameters by shifted entries. The statements here concern those parameters.
+- 39–51. Define [d] by d−1−2b for b<d, its translate by 2e and the character-corrected shift.
+- 52–77. Require both cubic gaps, the union rule in either rank order and signs equal above zero, reversed below.
+- 78–97. Solve for b by division by two using parity and strict absolute bound. Both images have cardinality d by injectivity.
+- 98–108. Reverse the block by b↦d−1−b when negating its center.
+- 109–117. Split the four sign combinations to turn the signed threshold into an absolute bound and sign implications.
+- 118–135. For larger b and smaller a the union has full cardinality using both injectivities. Hence a is disjoint from the block.
+- 136–153. Common entries are outside and parity excludes equality at d in modulus. Apply the sign clauses and unpack the union in both directions.
+- 154–172. Conversely row coverage plus parity gives containment in the union. Injectivity of b and a cardinal upper bound for the union yield equality.
+- 173–181. For any shared entry use column coverage and injectivity of b to recover the same row, hence both sign implications.
+- 182–196. Shift preserves injectivity and the larger side has shifted parity d−1.
+- 197–214. For standard shifts γ,−γ′+#rows the column parameter −l has center minus its shifted entry. Matching centers thus tests equality of shifted entries.
+- 215–240. Expand full matching, using gap invariance under negation and absolute value of the negated shift.
+- 241–262. Standard matching is symmetric after exchanging parameters and moving the negation. Symmetry of the block rule exchanges the two rank implications.
+- 263–273. At n≤n′ the column interior alternative is impossible because its right side is nonpositive.
+- 274–300. Write n′=n+d and apply the integer union lemmas in both directions. Equal ranks have an empty block for the reverse implication.
+- 301–310. Use the two symmetries to remove the rank ordering.
+- 311–338. Negate both parameter vectors and just the first sign family. Replace shifts by rank minus shift, negate the images, preserve the block and interchange the sign tests.
+- 339–348. Apply negation and symmetry twice to reverse both sign families while fixing entries.
+- 349–366. Cross-add twice the shift increments to the parameters. Check the gaps separately and cancel the increments in shifted entries.
+- 367–375. Smaller-side entries are matched and cannot have shifted value zero by strictness.
+- 376–408. Translate by 2e to the stated offsets. Nonvanishing makes differing signs equivalent to lying below 2e. Reverse the image equality at equal ranks.
+- 409–427. For shifts using floor half-ranks the offsets are the rank residues modulo two.
+- 428–452. Ceiling half-ranks produce the negatives of these residues with the same center threshold.
+
+## Lib/DiscreteSeries/Theta/FockJointHarmonics.lean | 1–669
+
+- 1–65. Goal is proportionality with only one prescribed weight. Recall the weaker pre-joint hypotheses and record the two integer unit values.
+- 66–88. Twice the relative weight is the center plus the row signed order sum minus the sum of variable signs. Expand the rho counts and count negatives twice.
+- 89–103. The cubic gap dominates the large-gap threshold up to the variable count by #ι=#R·#C and expansion.
+- 104–113. Gap injectivity on the other side makes a partner unique for each matched index.
+- 114–141. Compare column and row sums via a sum over pairs. Matched fibers have one term and interior fibers none, with required inequalities for free entries.
+- 142–159. For a fixed match, compare the row and column corrections. Other matched terms agree by reversed centers and free terms vanish by strict separation.
+- 160–170. Apply sum comparison in both signs. Combining the equality with the two doubled formulas gives opposite relative weights.
+- 171–189. Use a weaker gap of #R and write signed center plus rank difference as 2v+1. Distinctness bounds the rows in the interval 0 through v(r).
+- 190–205. Add two on that interval to the row comparison terms. Gap controls free rows, matched signs control paired terms and column terms are nonpositive.
+- 206–212. The count yields twice the signed relative weight at least −1. Integrality forces nonnegativity.
+- 213–231. Compact raising gives equality of the two oppositely oriented polarisations by the absence of the diagonal term.
+- 232–254. Form N by pairing opposite-column second derivatives in two rows. Swapping the columns preserves it and reverses the sign index.
+- 255–264. Adjoin both variable multiplications to see the polarisation inner product equals N. Different column signs prevent extra derivative terms.
+- 265–275. Order trichotomy and injectivity give nonnegativity on equal-sign rows by polarisation equality off diagonal and sums of squares on diagonal.
+- 276–300. Summing over equal-sign rows produces minus a swapped Laplacian in the second slot. Its vanishing forces each nonnegative N to vanish.
+- 301–317. Equal and orthogonal raising components are zero individually, with the order reversed for the negative sign.
+- 318–335. The two diagonal polarisations differ by the nonnegative signed relative weight k times P.
+- 336–354. The unwanted component has square norm plus k times a sum of derivative squares equal to zero. Kill the component first, then all derivatives even if k=0.
+- 355–371. Collect the signed raising and diagonal statements with their distinct hypotheses.
+- 372–395. For opposite rows, each selected gl term is a negative mixed partial. Pass from joint highest with lowest row weight to pre-joint by forgetting the column eigenvalues.
+- 396–412. A nonzero difference P−cQ of pre-joint vectors retains the equations by linearity.
+- 413–437. The matching point is a zero-one matrix. An eigendirection requires a linear vector field acting by a scalar with exactly one nonzero coefficient at that point.
+- 438–456. By polynomial induction translation commutes with partials and its constant term is evaluation.
+- 457–485. If nonzero F vanishes at x, translate and choose a least-degree supported term t+eᵢ. The derivative has nonzero t coefficient while lower coefficients of the translation vanish.
+- 486–505. Degree-preserving X∂ contributes nothing there. A field isolating i would give a nonzero t coefficient from its sole constant multiplier, impossible in the eigen-equation.
+- 506–525. If −s times the center fails the signed rank threshold, r has a partner d of the required sign block. Compare signed column parameters.
+- 526–537. Equality forces d=c, one order yields a raising direction, and in the other c is farther out and must have a partner above r in signed order.
+- 538–552. A row polarisation eigen-equation isolates the given derivative because the receiving row has a unique matched column.
+- 553–567. The column analogue uses uniqueness of a matched row in the receiving column.
+- 568–592. Assume pre-joint evaluation zero and take the active variable without an eigendirection. The signed relative weight lemma supplies diagonal purity.
+- 593–611. The four cases contradict activity by purity or produce the missing direction via a diagonal, swapped raising, or row raising polarisation. Swapping negates s.
+- 612–628. Normalize by the ratio of evaluations. The difference vanishes at the matching point, so cannot be nonzero and pre-joint.
+- 629–647. For termwise harmonics with row lowest highest type and column primitivity, treat zero directly and otherwise use pre-joint proportionality.
+- 648–669. Exchange actions for column weight and row primitivity. The uniqueness proof itself constructs no harmonic.
+
+## Lib/DiscreteSeries/Theta/CasimirComparison.lean | 1–451
+
+- 1–45. Compare oscillator Casimirs after removing the centers, distinguishing an operator identity from equality of the corrected scalar values.
+- 46–55. Induct on d for the square sum of the progression 2k−c multiplied by three.
+- 56–74. Distinctness, parity and the strict bound fill the entire centered progression by cardinality. Transport the square sum through its image.
+- 75–95. Count smaller and larger entries for 2ρ. Its strict order, parity and bound give the same square sum.
+- 96–114. Reverse pairs to cancel each symmetric root relation. Twice the lowest weight sum equals the sum of doubled entries.
+- 115–138. Expand centered squares and replace the two sums to obtain the corrected scalar Casimir with ρ contribution n(n²−1)/12.
+- 139–170. For n rows and m≤n columns every column has an opposite row center. Centering is injective on either side so the row choices are injective.
+- 171–192. Subtract paired squares and count n−m remaining rows. The complement cannot match and satisfies the progression bound and parity.
+- 193–206. Use swap and negate the equality for the other rank order, retaining signed d=n−m.
+- 207–224. In an arbitrary complex algebra the diagonal scalar addition contributes twice the scalar times the trace plus n times its square.
+- 225–249. Move one lowering factor past a raising factor. The contraction contributes nD₂ and the m/2 diagonal gives mD₂+nm²/4, leaving the quartic term.
+- 250–271. Define the centered Casimir by diagonal subtraction and apply the expansion on a weight vector with the full Casimir at constant sign one.
+- 272–300. Set center γ−m/2 and write quadratic and quartic operators with row-column indices.
+- 301–315. Transport mixed and lowering commutations to these indices.
+- 316–329. Interchange the two lowering factors and swap sums of pairs to obtain the same quartic operator in column order.
+- 330–339. The sign multipliers on opposite units cancel because the global sign squares to one.
+- 340–355. Removing the row center leaves the signed raise-lower sum with m/2 on the diagonal.
+- 356–373. Reorder the swapped action using the mixed commutator. The negative transposed sum has n/2 inside its overall minus.
+- 374–389. Cancel signs and normal order to get D₄+(n+m)D₂+nm²/4 on rows.
+- 390–410. Exchange index order on columns, obtaining the same two nonscalar terms with constant n²m/4.
+- 411–417. Subtract to see the column centered operator equals the row one plus nm(n−m)/4, independently of matching.
+- 418–430. The doubled centered square sum is four times the undoubled sum.
+- 431–451. For matching, divide the unmatched square identity by twelve and cancel cubic terms to obtain exactly that same additive correction for scalar values.
+
+## Lib/DiscreteSeries/Theta/LocalCorrespondence.lean | 1–804
+
+- 1–60. Outline the construction, Howe argument and analytic conclusions for a large-gap matched pair. KernelFixes supplies external representation results.
+- 61–85. Plan to repeat matches by absolute relative weight across levels and sign quadrants.
+- 86–102. Expand a derivation on a finite product by cons induction, updating one factor at a time.
+- 103–124. Replacing one determinant column by a combination leaves its diagonal coefficient. Sum these traces over the product using Leibniz.
+- 125–146. A layering requires distinct rows per layer, compatible column signs across shared rows, outward closure and the vacuum plus signed multiplicity weight.
+- 147–169. Realize polarisation as a derivation. On transposed minors a row replacement is a column operation with one coefficient determined by the common column sign.
+- 170–179. If the destination row is absent, closure excludes an eligible source. Apply the trace rule in both cases.
+- 180–210. The diagonal count difference plus the vacuum weight gives ν.
+- 211–226. For compact raising both counts vanish. Opposite columns cannot both occur at one row, so a derivative vanishes and gives swapped termwise harmonicity.
+- 227–251. Both layerings ensure each minor is an injectively renamed generic determinant. The product is nonzero and transposition supplies both highest and harmonic conclusions.
+- 252–262. Substitute an already specified product into this joint highest result.
+- 263–286. A free row has both signed relative weights nonnegative and hence zero. Every nonzero one therefore has a match of the indicated variable sign.
+- 287–311. Lowest-type dominance on same-sign rows gives outward monotonicity in the signed direction. The outer match keeps the column sign and reaches at least the same height.
+- 312–341. A layer consists of variables above a level in one permuted sign pair. Recover both coordinates and the common column sign.
+- 342–364. Prescribe height as absolute relative weight for a match and zero elsewhere, so any layer member is matched.
+- 365–375. Partner uniqueness fixes the variable across layers at a given row, giving injectivity and sign compatibility.
+- 376–384. The outer partner lemma supplies the required member of the very same layer.
+- 385–399. For fixed row, its occurrences map injectively to levels below the absolute relative weight. Their level and underlying variable determine the sign pair.
+- 400–413. Realize each such level at the unique partner and assign the sign of the relative weight. This gives precisely the lowest weight after adding vacuum.
+- 414–447. Swapped matched weights are opposite and therefore define the same heights. Exchange sign labels and apply the two-layer product theorem for existence.
+- 448–482. For opposite rows the selected terms are mixed derivatives. Vanishing of either family of relevant first derivatives suffices by commutation.
+- 483–499. Ordered row entries have ordered centers. Splitting on matching at a and its sign gives one of the two signed bounds, also in the free case.
+- 500–509. Orthogonal splitting in bounded degree gives a nonzero perpendicular if G misses that degree.
+- 510–523. Use the highest row weight, column Laplacians and signed weight estimate for absence of the opposite variables.
+- 524–550. Howe’s criterion requires column stability, Φ membership, all row derivatives of off-cone highest inputs, compact lowering images and diagonal errors.
+- 551–558. Induct through integer degree bounds, empty below zero. In a missed degree choose a nonzero column highest vector in the perpendicular by compact stability.
+- 559–570. Transfer row diagonals and compact lowering by adjunction. The diagonal defect and raised vector must vanish, giving row highest of the lowest weight.
+- 571–578. Degree induction and column stability kill the column Laplacians. For rows reduce to a Laplacian with highest output.
+- 579–590. In the cone test against −l to order the entries, then use purity. Outside the cone apply the derivative hypothesis in the Fischer step.
+- 591–596. Pre-joint uniqueness puts this perpendicular vector in G as a multiple of Φ, contradicting nonvanishing.
+- 597–620. Set up projection by the row kernel for a commuting oscillator pair.
+- 621–634. With both dimensions nonempty exchange the representations, using the double swap and symmetric commutation.
+- 635–647. Large-gap kernel integrability licenses commuting a continuous map through integration, then commute the two actions pointwise.
+- 648–658. Apply the continuous projection to the column derivative to get a derived action along projected polynomials.
+- 659–669. Imported integrated positivity uses the row large gap, representation and derivative, row highest condition and the positive definite coefficient bound from nonzero termwise harmonicity.
+- 670–686. Fixing needs a column weight f integrable after multiplication by the matrix norm to #I and reproducing the column kernel by left convolution.
+- 687–697. The imported row kernel Casimir equation passes through projection. Remove the row center, then use the equal operator and parameter corrections.
+- 698–705. Restore the column center using the column weight. Apply integratedRep_fix_of_isKHighest with the projected derived action, swapped gap and reproduction.
+- 706–722. Differentiate the projected orbit of an off-cone highest vector, identically zero by the external cone theorem. Complexify unitary directions to all matrices.
+- 723–744. For exact recovery let G be the preimage under projection of the range of smearing projected Φ by column bumps evaluated at the identity.
+- 745–755. Import integration by parts with the generator for −l. Its highest equations supply dual row constraints.
+- 756–764. Identify smearing with the integrated column action weighted by α(g⁻¹). Howe’s criterion on the algebraic preimage will provide an actual bump.
+- 765–781. Differentiate the same orbit as a smear and as a projected vector, then complexify. The bump derivative witnesses column stability.
+- 782–788. A reproducing inverse-argument bump from the large-gap theorem fixes projected Φ by the preceding rigidity result.
+- 789–797. Off-cone derivatives project to zero. Compact lowerings move by parts to raising operators for −l, also yielding the zero bump.
+- 798–804. The integration-by-parts minus cancels the negated diagonal weight. Thus diagonal errors also admit zero, finishing the criterion.

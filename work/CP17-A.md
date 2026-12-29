@@ -1,0 +1,354 @@
+## New/Determinant/Exchange/ExplicitMatching.lean | 1–939
+
+- 1–18. The imports link polarisation, the abstract partner identity and the one-exchange kernels. The real step must transfer agreement on translates to explicit determinant products.
+- 19–39. The overview distinguishes the possibly zero class coefficient from the nonzero integral coefficient. Matching concerns specified inverse rows and direct columns over the whole residue ring.
+- 40–55. The conductor and incomplete L-values enter through the imported exchange identity. The literature discussion separates this global comparison from determinant harmonics.
+- 56–76. The plan uses a circle to discard variables, unitary averaging on a square block and irreducibility to extend the frame calculation. Introduce the finite index types.
+- 77–96. Split b into p positive and l negative indices, n into m positive and l negative indices. Embed k by adjoining identity and reindexing. Taking inverses commutes with this map.
+- 97–119. The embedded matrix commutes with the signs. Reindex the principal minors and evaluate the full and empty pieces of the two blocks to get det k and 1.
+- 120–140. Counting negative indices after reindexing gives l. Continuity follows on matrix entries. Multiply the negative minor to natural power |ιτ|+n−2l by the positive paired determinants, with truncated subtraction.
+- 141–158. Scaling all parameters scales each p-row determinant by wᵖ. Embed the stacked polynomial in positive columns and then apply the linear Fock vector map.
+- 159–179. Expand weighted substitution into finite sums to get differentiability after a linear form. The integer twist l−|ιτ| targets cancellation of the definite-group action.
+- 180–199. For inputs with η multiplied by the inverse transpose of k, compute the Weil action via the embedded principal minors. It gives two-sided substitution with u and k⁻¹ and inverse powers of det u.
+- 200–218. Identify the inverse matrices and use the stacked substitution law. Nonzero u determinants cancel. On the matched side the same inverse determinant factor of k accompanies ηkᵀ.
+- 219–234. Expand the Weil substitution and determinants. Negative variables are fixed. Compare each positive entry by commuting the two summations for η(kᵀy) and (ηkᵀ)y.
+- 235–250. Select the p identity rows as standard frame. The circle has diagonal z⁻² on p and z⁻¹ on a, hence determinant z raised to −(2p+a).
+- 251–264. Exhibit the stacked matrix as lower block triangular with leading identity, leaving the minor on the a columns. Seal finite summation for the averaging lemma.
+- 265–288. The mean concerns arbitrary Fock y and all continuous U(a)-invariant functionals. One κ must work simultaneously after weighting the orbit by z raised to −a∑|ιτ|.
+- 289–305. Write the compensating scalar as a product of determinants, identify Ω with the orbit, and regard the mean as a function on the subtype of invariant forms.
+- 306–321. Membership in the closed line of evaluations extends by continuity from dense polynomial vectors. Kill all but the designated a columns, then obtain κ by the imported unitary averaging lemma.
+- 322–336. In the orbit formula vacuum scalars cancel. Diagonal entries give weight zero on retained variables and one elsewhere. Complex differentiability turns the circle mean into evaluation at zero.
+- 337–355. Compose column renaming with Fock evaluation and ℓ. Invariance and nonzero determinants supply the translation formula needed by the averaging lemma. The surviving determinant powers are precisely standard stacks.
+- 356–375. At a fixed evaluation point transpose the column factorisation lemma, map evaluation through the determinant and undo the reindexing. Y and the multiplier d work for every top frame, with no division by d.
+- 376–393. Both parameter-dependent polynomials must use the same finitely supported coefficients for translates of the standard frame. Nonempty a provides strict room in m.
+- 394–413. Apply paired determinant irreducibility uniformly over coefficient algebras. At complex points factor out ∏dτ^|ιτ| to recover stacks. For matched polynomials use formal variables and distribute the fixed negative factor.
+- 414–433. Choose Q₀ first and κ after v, before either functional. The indexed continuous forms absorb translation on the first group and ignore the second.
+- 434–454. Agreement is required whenever a translate of Q₀ is a polynomial vector. Take the standard matched polynomial as Q₀ and the weighted circle mean for κ.
+- 455–469. For a unitary translate ξ, the frame picks only z⁻² rows under the transposed product. Apply the assumed agreement to the determinant-scaled matched polynomial.
+- 470–488. Move k⁻¹ through the stacked law and use the mean with the rescaled functional at k. Homogeneity, the torus determinant and nonzero det k cancel all factors, leaving a constant integral.
+- 489–507. Push the common finite expansion through both linear maps and apply the unitary identity termwise. The global section adds CM and Weil data.
+- 508–529. The constant function has rapid decay on the definite group. Compose the continuous lift functional with integration against the fixed finite Schrödinger datum to recover the theta integral in w.
+- 530–546. For the other integral assume nonempty modulus support and matched data. Every matrix in the nonzero column support has a left inverse given by inverse first rows.
+- 547–563. Rapid decay yields integrability for each polynomial, permitting addition under the integral. Scalar multiplication is direct. The next reduction uses inverse-character matching and the tame weight.
+- 564–582. State the integral as a class sum at standard level with automorphism weights. Name the polynomial and kernel and extract the archimedean weight from tameness.
+- 583–605. The stacked law at k=1 removes real dependence. On finite level the tame determinant factor cancels the inverse-row transformation. Rational invariance and continuity now give the quotient class formula.
+- 606–621. The transfer assumes an equality at every group point for a single pair v,Q₀. It will retain c on the integral side and multiply the class side by a scalar depending on v.
+- 622–640. Quantify c′ before modulus, character, matched functions and c. After the assumed exchange it works for every η and g, with common negative signs and nonempty a.
+- 641–658. Obtain the archimedean transfer, then the two integral functionals using tameness and support. Translating the real datum in the first integral amounts to right multiplication in its external argument.
+- 659–672. Apply transfer against c times the second form. Moving a polynomial translate back to g(y,1) permits the all-points hypothesis. Replace the first integral by the definite class sum.
+- 673–686. Impose a=b+2d and n=2l+2s₀ with s₀ positive. The size involves the d² norm power and squared incomplete L-values for the inverse shifted character.
+- 687–704. The standard twists leave α on the finite class determinant and the ratio α(det g)/α(det x) in the integral. Choose the positive scale and class factor before the tame character.
+- 705–721. The integral coefficient has explicitly nonzero squared norm and works for all η, g and inverse-matched functions. No such nonvanishing clause covers the class factor.
+- 722–740. Count negative signs and deduce nonempty a. Apply imported exchange to Q₀ using weight |ιτ|+s₀ and finite Fock moments. Invert α and shift by υ^s₀ to get the required tame data.
+- 741–756. For γ=υˡα verify the weight, identify the rank twist via n/2=s₀+l and split space characters using n=b+a. This specializes the exchange to the needed seed equality.
+- 757–770. Twist the definite kernel on finite points and both characters of the complementary kernel. Move the constant external character into the integral and invoke transfer.
+- 771–787. The divided version permits a free β and a shifted weight for α. The size now uses the reciprocal L-product with character α⁻¹υ^(b+d), with possibly zero numerator.
+- 788–807. The existential real scale has no positivity claim. The new scalar precedes η, the matched pair, β and g. The complementary characters occur in order α/β and α.
+- 808–825. From n≥2l+2 recover s₀=b+d−l positive. Factor α=υˡα₀, lower the weight without changing the tame part and simplify the inverse shifted character.
+- 826–842. The nonzero size forces c₀≠0. Take c′/c₀ and compute its squared norm. Twisting exposes the same inverse β(det g) on both sides and leaves the standard α₀ factors.
+- 843–856. Pull the common scalar outside the class sum and integral. Insert the preceding exchange, cancel c₀ alone and introduce the rank-zero specialization.
+- 857–876. For empty b identify χ of the reindexed determinant and constant one with block data for χ⁻¹ via the empty determinant. All signs on the zero space agree.
+- 877–895. The double quotient has a unique class with a single automorphism, giving volume one. Both p and l are empty by their maps into b, so every matched determinant is one.
+- 896–915. In rank zero the first argument and action on the Hom space are trivial. The vacuum evaluates to one at the sole lattice vector, leaving exactly α(det g).
+- 916–939. Empty l makes the standard twist trivial. With constant matched polynomial and trivial x the integrand is one, so the earlier volume calculation evaluates the integral.
+
+## New/OneLift/ComparisonOperator/ExchangeData.lean | 1–821
+
+- 1–17. From holomorphic data, character lifts and row objects, prepare three exchanges around the chosen prime generator ϖ. A general tame character need not be a twist.
+- 18–35. The dictionary pairs spaces, characters and index types. Carrier lift, coefficient class sum and choice integral each use different pairs of spaces.
+- 36–53. The overview distinguishes exact ramification from weight data and states the monomial-vector goal. Record modulus restrictions, lift weight, rank parameters and reduced half gap.
+- 54–72. Untwisted descent supplies the diagram counts. The promised separation and height applications of these objects belong to other files.
+- 73–93. For the ideal of ϖ, translate divisibility into integral adelic divisibility and then reduction at valuation-one places. Chosen places are distinct and reduction detects prime membership, giving the product.
+- 94–114. Stack constant rows over variables at τ and select columns before taking the determinant. The unit modulus is the whole ring and avoids conjugate prime divisors.
+- 115–136. The carrier lifts one from negative Iₘ to signature (2m,m) with negative minor powers 2m and characters υᵐ,1. The coefficients instead use a definite class sum with polynomial one and character c.
+- 137–157. Introduce the definite factors and the untwisted modulus by suppressing the extra place set in the twist construction.
+- 158–179. Raising the principal ideal gives the ideal of ϖᶜ. Positivity gives m≠0. Define carrier and flat ranks 3m and 6m+1, the second factor and its classes at level ϖ².
+- 180–198. Invert basis numbering with an endpoint clamp. A row choice contains a flat class and Δ′ lists per place, each of length 2m. Transpose a chosen short basis, with no distinctness required of the lists.
+- 199–216. Multiply chiM raised to j by ϑ to form χ′. The power and product weight laws give weight zero and the prescribed local product. Split the padding into two blocks.
+- 217–237. The first factor joins W rows, padding and flat rows. Negative selectors use padding first, then W. Positive selectors for h use W starting at h until its positive rank, then padding.
+- 238–251. Use the descent pair for the trivial character. The determinant indices count each short positive column by height and reserve Δ′ additional slots for maximal height.
+- 252–272. The fixed polynomial combines negative powers |DetIndex|+|FirstFactorIndex|+m with positive minors counted by short columns. Set the first exponent j+⌊(t+k−1)/2⌋ and a twist-independent carrier character.
+- 273–290. Multiply χ₀ by the prescribed integer power of υ. Substituting κⱼ=κ₀+jΔ proves the carrier weight with trivial tame part. The first factor character shifts the actual lift by the first exponent.
+- 291–306. A choice adds a rectangular matrix modulo ϖ² to the flat class and row selections. It determines the trace character and the flat determinant inputs for an integral against the carrier.
+- 307–323. In choiceFn insert g, identity on the padding and the chosen flat representative into the second group. Multiply the renamed padded and flat polynomials and integrate over the signed carrier quotient.
+- 324–341. To count determinants shift the target parameter by the clamped index. Identify the two endpoints and each short column count with a successive difference, including the zero-height case.
+- 342–360. Count the disjoint union as the short sum plus Δ′. Cast to integers, telescope, and use the half-exponent identity and reduced gap to obtain |DetIndex|+firstFactorCharExp=κⱼ.
+- 361–378. Define n*=2ft³. Imported size bounds give its positivity, 300n*+t≤r⁸ and 2r≤b.
+- 379–396. Simplify the vacuum term by sign. A positive staircase entry subtracts its containing minor count from the shift. A negative one adds both the target rank and its count.
+- 397–418. Order positives by −1 minus numbering and negatives by numbering. Use the lowest K-type of the negated parameter for conjugates and a negative-only staircase with shift j−⌊m/2⌋ for the kernel.
+- 419–440. The kernel is constant on positive vectors. On negative ones add the second rank and the open-interval column sum. Record 6r≤nₘ and k>100m+9 from size bounds.
+- 441–461. With t=5r count first-factor indices as r+9m+1 using j≤m. Comparing their rank plus m to the first exponent bounds twice the padded negative exponent by 5b.
+- 462–479. The conjugate weight is to split into the first rank’s positive diagram with shift κⱼ minus the first exponent and the kernel weight with the negative diagram.
+- 480–502. Use the imported parameter fit to express the weight at total rank 6r. On positives all counts beyond the first rank vanish, so extending the smaller sum preserves it and the shifts combine.
+- 503–514. On negatives the second rank is t−9m−1. Extend its sum by zeros and use that the two ranks add to 6r while the first diagram contributes no negative counts.
+- 515–535. Unpack the split by sign. Positives subtract their containing positive columns from the combined shift. Negatives exceed the kernel weight by the first shift plus first rank.
+- 536–548. For each negative index the height m−j lies in the required open interval. Its count alone is at least 300n* by the gap bound and all remaining terms are nonnegative.
+- 549–561. Bound the doubled parameter by twice the next lift weight at m+1. The lowest K-type estimate adds at most the rank, giving absolute bound 5b.
+- 562–577. Prove kernel dominance within each sign. Positive entries coincide, while increasing negative numbering shrinks the interval of nonnegative summands.
+- 578–598. For the conjugate weight the positive numbering runs in reverse and the staircase sum is subtracted. Negative entries inherit kernel dominance by their common offset.
+- 599–615. Cast the single-column lower bound into integers to obtain the kernel gap. The conjugate difference can only enlarge this separation.
+- 616–631. Nonnegative positive-column sums and the extra negative rank preserve 300n*. Distinct basis numbers and the two disjoint ranges of orderW prove injectivity and positive-first order.
+- 632–649. Within one sign earlier in order means larger original basis number, hence smaller doubled parameter by paramW_lt_iff. Turn to the modulus and its place set.
+- 650–664. Powers of ϖ remain nonzero. For nonzero c the level-place formula identifies the support with chosen places union Q even for a tame character.
+- 665–680. To conclude exact tameness require a twist and ψ nontrivial precisely at chosen places. Supply nonempty support, the given weight and the residue character built from their product.
+- 681–699. Norm restrictions exclude chosen places from Q, so cancellation cannot occur. For χ′ invoke exact support of chiM’s local j-th power using the lift-index bounds, then apply the general result.
+- 700–717. Switch from local characters to the separate integral-vector construction for lifts from U(1) to definite groups.
+- 718–738. Take a preimage of a semi-invariant monomial under toPoly. Pair it with each basis element to equate hook-scaled coordinates with factorial-weighted coefficients, then cancel the nonzero factorials.
+- 739–758. A transpose substitution fixing the monomial moves across the Fock pairing. Expand the other substitution by the Schur matrix and cancel factorials to obtain a fixed coefficient vector.
+- 759–779. With prescribed degree at every place and embedded rows, seek one integer vector giving the factorial-scaled renamed monomial and fixed over all characteristic-zero fields by matrices with those identity columns.
+- 780–793. Move the exponent to the selected rows and column zero via injections, preserving products. Choose its coefficients in the integral minor basis and reduce semi-invariance to Borel evaluation.
+- 794–809. The degree hypothesis identifies the diagram character with powers of the first diagonal entries. Expand Borel substitution, then use injective renaming, real integer coefficients and the one-row hook factorial formula.
+- 810–821. The stipulated columns make transpose substitution fix the monomial. Coefficient extraction commutes with base change. The determinant twist vanishes, so Schur invariance gives Weyl invariance.
+
+## New/OneLift/ComparisonOperator/DeterminantProducts.lean | 1–173
+
+- 1–20. Two-sided substitution acts by cᵀ on rows and gᵀ on columns. The two targets are covariance of stacked determinants and a Schur relation for first-column coordinates.
+- 21–41. For fixed Z seek a single matrix Y and scalar working for every companion X. The column order is fixed by the equivalence e.
+- 42–63. Clear the designated columns of ZᴴV with invertible V. Its first block U₁ gives U₁ᴴZ=0. The triangular determinant gives Y=U₁ᴴ and multiplier det(U₂ᴴZ)/conj(det V), potentially zero.
+- 64–85. Define substitution entrywise by double sums. inFirstCols makes the remaining variables coefficients. Form the stacked product over places and their individual determinant labels.
+- 86–104. Start with constant rows already multiplied by gᵀ. For one stack express the substituted matrix by left multiplication by diag(1,c)ᵀ and right multiplication by the reordered gᵀ.
+- 105–125. Verify the two row blocks separately, multiply determinants and collect the repeated det c det g factors. Define coordinates by pairing with a basis minor product and dividing by the hook number.
+- 126–142. Assume the full substitution with identity on the first columns sends F′ to sF. The conclusion applies the smaller substitution to a Schur row combination of F′ coordinates.
+- 143–159. Check the substitution splits on generators into a coefficient map and transposed row substitution. The coefficient map fixes the basis through the pairing. Expand ordinary row action by Schur coefficients.
+- 160–173. Apply the full identity, move the transpose across the Fock pairing and distribute the Schur expansion. Commute scalars and the hook normalization through the finite sum.
+
+## New/OneLift/ComparisonOperator/GluedLattices.lean | 1–855
+
+- 1–19. The lift imposes a single inclusion condition modulo ϖ. The product imposes two conditions modulo ϖ² at chosen places, with an additional matrix s on the first factor.
+- 20–35. The proposed lattice combines shared inclusion columns, first-block vectors killed by s modulo ϖ and second-block multiples of ϖ. Work with integral ϖγ⁻¹ and sum over near-identity translates.
+- 36–53. A descent pair supplies distinct chosen and twist places, diagrams, numbering and characters. Distinguish the optional Q factor and the imported supported GL lift.
+- 54–73. Set up residue computations and abbreviate the square chosen modulus by dropping Q.
+- 74–90. Check block integrality and reduction after reindexing entry by entry. The full ideal ϖ²Q lies inside ϖ² by ideal multiplication.
+- 91–107. Positive exponents preserve the set of chosen prime divisors. Define the quotient map dropping Q. The lift modulo the chosen square has the corresponding restricted support.
+- 108–124. The apartness hypotheses exclude a twist place and its conjugate from the chosen list by injectivity and conjugate separation. Thus a chosen-supported point is identity at twist places.
+- 125–142. A divided splitting identifies the two blocks, factors the original embedding through the first and marks directions for division. Require each diagram to have no relevant columns reaching its smaller target rank.
+- 143–157. Define the idele and integral representative from the first chosen modulus. The generator specification makes its component one outside chosen places.
+- 158–175. Reduction to zero at exponent c is equivalent to integrality after division by ϖᶜ. Prime multiplicities scale by c since the chosen ideal is nonzero, giving equal local valuations for the two generators.
+- 176–194. Denote the generator class modulo ϖ² by genResidue. After forgetting Q, equality to an inclusion after multiplying both sides by ϖ tests the original matrix at every chosen residue field.
+- 195–211. Lift the deviation from inclusion entrywise. Chinese remaindering at distinct primes detects zero modulo ϖ. Both this condition and vanishing after scaling modulo ϖ² test integrality of the deviation divided by ϖ.
+- 212–225. Expand the inclusion entries at each chosen place. Equality of reductions is exactly strict valuation below one for every deviation entry, completing the equivalence.
+- 226–245. Two kernel packages will distinguish negative polynomial coordinates for the second factor from a positive class sum for the first. Letters use the given signs and numbering.
+- 246–265. kernelVector conjugates each basis kernel with negative letters. The fixing level requires identity columns off e modulo ϖ²Q and preservation of w after reducing further to ϖ².
+- 266–283. The first kernel uses a positive letter polynomial depending on h. Its finite datum imposes the w equation and evaluates the tame determinant character on e rows. Sum at the fixing level.
+- 284–302. Define a divided lattice by a supported finite unitary point with integral ϖγ⁻¹. Unitarity links the opposite lattice containment to the conjugate places.
+- 303–318. Reduce the scaled inverse modulo ϖ². The finite Weil scalar uses the determinant on chosen places only, evaluated under the space character and divided by the r-th power of the square-root idele norm.
+- 319–338. To conjugate a level-ϖ² element, divide its deviation by ϖ². Apply this also to the inverse, remove one factor and take adjoints to get divisibility by conjugate ϖ.
+- 339–357. Combine the divisibilities locally, since at least one generator is one at each place. Taking an adjoint supplies integrality of conjugate ϖ times γ.
+- 358–375. Expand γ⁻¹(j−1)γ divided by ϖ as sums of products of three integral factors. This gives integral conjugation and reduction to identity at each chosen place via the first modulus.
+- 376–396. Given CG=ϖI, cut the invertible adelic C to chosen places. Disjoint idempotents make the cut matrix commute with its adjoint, yielding a unitary point by multiplying by the inverse adjoint.
+- 397–418. Compute ϖγ⁻¹ as G on chosen places, ϖCᴴ on conjugates and scalar identity elsewhere. The entries are integral, support is correct and only chosen components affect the target reduction.
+- 419–436. Stack s above ϖI, combining a fine s congruence with an ordinary coarse congruence. The resulting row-fixing level lies in the level reducing to identity at all chosen places.
+- 437–450. Project the row stabilizer equation onto the lower block and apply the scaled inclusion criterion with identity embedding. Compatibility of GL and residue reduction supplies the level witness.
+- 451–469. Define Γ as the stabilizer of ϖI inside GL modulo ϖ². Unpacking the action gives exactly ϖA=ϖI.
+- 470–485. Lift a member of Γ and reduce first at the full modulus then at the chosen square. Its stabilizer equation gives identity at every chosen residue field.
+- 486–502. Block normalization fixes the second block to the inclusion z and the first block after applying the stack. Gluing asks for a unique correcting right translate and a separate column condition.
+- 503–521. Record existence and uniqueness on the scaled inverse congruence, the converse for any normalized translate and a first-block change of basis annihilating scaled columns outside dividedEmb.
+- 522–542. For any complex weight c the congruence indicator equals the sum of translated block indicators. A true condition leaves one summand by uniqueness. A false one rules out all via the converse.
+- 543–560. Compose the Cartan product with the form supported at the block point times γ. To produce congruence inverses, consider perturbations Y killed by ϖ.
+- 561–578. Lift Y entrywise. Each lift is divisible by ϖ, so pairwise products vanish modulo its square and Y²=0. Thus 1−Y is a unit fixing ϖI. Use its inverse in Γ.
+- 579–596. Define the upper triangular glue matrix with coupling −Dιₑι_zᵀ and lower diagonal ϖ on z, one elsewhere. D must impose the same equations as the stack.
+- 597–617. The normalization criterion adds exact identity on the z rows to the glue matrix equation. Split the latter into a first-block relation with these rows and a diagonal second-block condition.
+- 618–636. Expand both blocks. With z rows already fixed, the diagonal equation forces the remaining rows to vanish. Substitute the identity rows into the first relation and use equivalence of D and the stack in both directions.
+- 637–652. Allow different row and column permutations of G. The row permutation must send second-block z positions to the original inclusion, while the column permutation is the splitting.
+- 653–676. Reindex the product sum and inclusion entries to transfer the congruence to G. Multiplication by Y in Γ fixes every ϖB, and invertibility lets one cancel Y on the right.
+- 677–696. Combine the glue hypotheses for xY. Normalization should force the z rows of x to be exactly Y⁻¹ and retain the original scaled inverse congruence for x.
+- 697–716. Convert the z-row condition by invertibility, then use normalization, reindexing and right cancellation. Seek a square divisor D of ϖI generating the same row conditions as the rectangular stack.
+- 717–733. Lift s over integral adeles and take Hermite form of the stack. The bottom block yields BD=ϖI. Reduce the two identities from the change of basis and its inverse for both left multiples.
+- 734–749. Clear columns of s outside dividedEmb by invertible K over the residue ring. The upper rows now vanish there and another ϖ kills the lower ϖK rows.
+- 750–764. Extend B to a block upper triangular left factor of the glue matrix with coupling ιₑι_zᵀ and the complementary diagonal, one on z and ϖ elsewhere.
+- 765–780. On z the original diagonal is ϖ. This and BD=ϖI cancel the upper-right block. The lower diagonal product is ϖI by testing membership in the marked range.
+- 781–797. For arbitrary s assemble the gluing argument. It must give both unique translation and a basis change on first-block columns. Start with the Hermite divisor and its two factorizations.
+- 798–814. Each factorization yields one direction of row equivalence. Extend the map from z positions to original inclusion positions by a permutation. Reindex complementary matrices oppositely to obtain the divided point.
+- 815–831. Apply the normalized-translate equivalence, immediately proving the converse. On a valid input the selected lower rows of the glue equation show ϖ times their deviation from identity vanishes.
+- 832–847. The nilpotent perturbation lemma provides their inverse Y and injectivity of inversion proves uniqueness. Transfer column clearing through D as a left multiple of the stack and use the first glue columns (D,0).
+- 848–855. Close the construction and namespaces. The existence theorem selects some suitable lattice for each s, without a canonical choice.
+
+## New/OneLift/ComparisonOperator/OneExchange.lean | 1–566
+
+- 1–21. The goal is to confine the twist to an equal-rank pair after splitting the external space. A row stabilizer will permit rewriting the remaining finite datum as a product.
+- 22–39. The two integral results assume a matched exchange and eventually sum over classes of the equal-rank factor. The overview fixes the finite-point and Fock conventions.
+- 40–58. Exact tameness includes nonempty support. The imported lift of a residue unit is integral and supported at the modulus and conjugate places.
+- 59–76. Begin with matrices over two commutative rings. Fixing the complementary projection under left multiplication expresses identity columns outside the embedding e.
+- 77–96. Intersect this stabilizer with the pullback of the right stabilizer of w via the opposite group. columnDatum tests the reduced row equation before evaluating χ on the selected minor.
+- 97–114. Given left H-invariance of F, compare the restricted twisted datum with a column factor times F. Identity columns off e imply z=1+uιₑᵀ by multiplying the projection equation out.
+- 115–128. The selected columns are ιₑ+u. The determinant identity for 1+AB identifies their selected minor with det z. Both row equations reduce to wφ(u)=0 since ιₑᵀ has a right inverse.
+- 129–146. For an H member use invariance under its inverse. If both equations hold outside H the determinant is a nonunit and χ vanishes. Failure of the column condition rules out membership directly.
+- 147–162. Return to kernels on hermitian spaces, with standard class sums on the definite side and polynomial Fock data.
+- 163–177. For nonempty modulus support and left-invertible matrices wherever the datum is nonzero, use the imported decay estimate with finite polynomial Fock moment for each height power.
+- 178–191. An invertible top square block supplies a left inverse by appending zeros to its inverse. Introduce right GL-invariance of the residual datum for matching.
+- 192–211. Compare with the imported inverse-character block pair. On units remove the negative inverse factor by right invariance. Off units both expressions vanish by the determinant character.
+- 212–228. Assume a single matched exchange at a block group point, with the polynomial entirely on W′. The kernel family K on the class side is a parameter.
+- 229–241. The identity uses the combined character ββ′. Its consequence separates a determinant kernel with β from a residual kernel with β′ and includes integrability of their product.
+- 242–254. Factor the matched column kernel by the direct-sum rule. Nonzero χ forces top-block invertibility, giving rapid decay and integrability. Apply the assumed exchange to the explicit matched pair.
+- 255–274. In the summed version assume the weighted class sum of equal-rank kernels equals F after multiplication by c₀. Retain right GL-invariance of Ψ′.
+- 275–293. Require the same c for all h′ and matched pairs. Apply the pointwise exchange at each h′ to obtain integrability and the inner class equality.
+- 294–307. Expand F times the residual kernel as a finite class sum. Integrability of each weighted summand permits exchange with the integral. Collect cc₀ termwise without division.
+- 308–325. To average right translates assume F rapidly decreasing, automorphic and full level, β′ of trivial tame part and a finer ideal mapping to the original residue ring.
+- 326–342. Check continuity, left rational invariance and rapid decay by moderate growth of theta. The lifted residue matrix contributes character one since local determinants are units. Full level leaves F fixed.
+- 343–358. Quotient translation gives integrability and equal integrals of all translates. Pull the refined datum back and integrate the finite sum, giving the size of GL as multiplier. Introduce the class-sum tower.
+- 359–373. With the specified invariances and coset sum, compute the full-level class integral as repeated copies of the lower-level integral. Coset count cancels the subgroup index.
+- 374–391. Define signed row substitution with cᵀ in positive columns and d in negative ones. For the inverse rational unitary element the expected scalar uses negative sign count minus weight.
+- 392–410. Identify the real matrix and its inverse via CM embeddings of δ⁻¹ and δ. Apply the block diagonal Weil formula.
+- 411–433. Simplify full and empty principal minors to get the scalar and expand identity entries for substitution. The finite rational translate of a kernel should carry exactly this change of polynomial.
+- 434–448. Multiply by the rational inverse to cancel the finite translation. The remaining real component splits off on the right, using left rational invariance of the theta kernel.
+- 449–465. Move that component onto the Fock datum by the integrated Weil law. Insert the substitution formula and extract the scalar by linearity. Real fixedness will give rational finite invariance.
+- 466–487. Extract the weight from tameness. Fixedness at the real inverse implies cQ=P by injectivity of polynomial vectors. Kernel linearity absorbs c and cancels the rational change.
+- 488–505. The row-level comparison requires a tame character, real fixed vector and left H-invariant F. It relates the full twisted datum to a product cut down to identity columns off e.
+- 506–523. At the subgroup level use columnDatum on the chosen columns and F on the other block. Name H, full Φ and restricted Φ₀ to prepare the coset sum.
+- 524–541. Finite right translation becomes inverse left multiplication of the datum with a determinant twist. Φ is fixed by cancellation on units and zero off units. The earlier product lemma identifies Φ₀ as a restriction.
+- 542–554. Translating Φ₀ shifts the second-block membership test to a coset. Each invertible second block lies in one coset and all other blocks give zero. This recovers Φ and full-level invariance.
+- 555–566. Membership is unchanged by H, giving subgroup-level invariance. Kernel linearity lifts the coset sum. Apply the tower identity with rational invariance from real fixedness.
+
+## New/OneLift/ComparisonOperator/LineCoordinates.lean | 1–764
+
+- 1–17. Separate the positive Wⱼ columns X from added variables z. The determinant product in X should encode a Weyl vector ζ(z) used in a definite theta series.
+- 18–39. The overview distinguishes weight, squared norm, homogeneous degree and a common integer denominator. The short and maximal columns come from the untwisted positive diagram.
+- 40–57. Define the bound existentially by a vector with the stated polynomial and Gram squared norm at most b.
+- 58–72. Positivity of the actual squared norm implies b≥0. At zero weight evaluation at zero has kernel one and squared norm one.
+- 73–90. Graded multiplication of semi-invariants gives a vector for the product at the sum weight. Apply norm submultiplicativity and monotonicity with nonnegative bounds.
+- 91–112. Induct over finite products using one and multiplication. Conditional bounds still demand a vector unconditionally. Its actual norm square supplies a bound that can be compared under the condition.
+- 113–134. Choose such unconditional bounds for every factor, multiply and compare when the hypothesis holds. For one column of height h below rank, expanding the highest polynomial leaves one leading determinant.
+- 135–153. Assume a function admits expansion by h-row minors times its values at unit columns. Seek a single-column vector with squared norm exactly the sum of squares of those values.
+- 154–169. Construct arrays of unit columns padded by zeros. Their evaluation vectors give the selected minors by the kernel formula. Sum them with the prescribed coefficients to recover the function.
+- 170–183. Pair the resulting vector with each unit evaluation to recover its coefficient. The arrays are real, so conjugating the expansion only conjugates coefficients. The Gram expression becomes a sum of squared moduli.
+- 184–201. Apply this recipe to a determinant with first columns (0,X) and remaining columns Z. The target norm bound depends only on the product of squared column lengths of Z.
+- 202–223. Embed X via the identity columns on the lower rows. Expand the determinant along these columns, apply the single-column result, then use the imported squared complementary-minor estimate.
+- 224–243. Return to the data of a fixed lift and tame character. The series will combine kernels of standard definite spaces with class sums.
+- 244–260. Expose the class representative, row selections and choice matrix as projections. Added indices comprise positive padding, flat rows and a final carrier-sized block.
+- 261–275. Reassociate and commute sums to regroup the space. Separately choose a bijection by cardinality to order determinant columns, using r+j=r₊+m.
+- 276–289. For short columns select identity rows beginning at h, switching to positive padding at the cutoff. For maximal columns embed the chosen complex rows of Y only in the flat block.
+- 290–307. Define ζ as the first-column coordinates of the full stack in weight μ⁺. Its entries are polynomials on added columns. forgetTwist reduces from ϖ²Q to ϖ².
+- 308–320. Require positive padding and flat columns to equal specified identity columns at the full modulus. For the remaining block reduce to ϖ² and sum the trace character over right GL translates.
+- 321–343. Υ multiplies a negative-padding kernel with an inclusion indicator by a class sum over the carrier-sized definite group. Weight each term by carrierCoeff at χ′ and evaluate the added kernel with short-row ζ and both characters ν″.
+- 344–360. Fix the first-factor row and added-column conventions for the coordinate estimates. Each stack has 2m constant rows.
+- 361–381. The maximal height r₊ lies below the first rank, has multiplicity Δ′ and is followed by zero counts. Append that height to the short sum and extend by zeros up to the first rank.
+- 382–401. Compare the determinant count to κⱼ via the exponent identity. Use j≤m and the base weight estimate to get natB+offWeight+(m+1)Δ. Bundle count and bound.
+- 402–418. For remaining positive width at most j, count at most 12m+1 remaining columns and exactly r+11m+1 rows in Z.
+- 419–437. Each entry bounded by M⁴ gives squared column length at most M⁹ by the size estimate. Multiply and use M⁹≥1. Small specialization requires bounds after φ on both embedded Y entries and z values.
+- 438–457. For each determinant index use its actual height h as a single-column weight. After specialization the intended conditional bound is (M⁹)^(12m+1).
+- 458–471. The descent formulas give h≤r₊, remaining width ≤j and h below first rank. Split off h columns and build Z by setting the other positive variables to zero.
+- 472–489. Compare evaluated determinants by multiplying the cleared stack by a determinant-one lower triangular shear whose bottom-left block holds the removed entries. Split cases by index kind and row block.
+- 490–504. Upper rows vanish on the first h columns. Each removed column is restored by one unit row. Maximal height leaves none to restore. Apply the earlier vector construction to the cleared determinant.
+- 505–525. Entries of Z come from zero, one, embedded Y or z, giving the conditional norm bound. For the product the exponent multiplies by the total determinant count.
+- 526–546. Multiply the individual conditional estimates over places and labels. Sum the singleton weights by height, using Δ′ at maximal height to recover μ⁺, and collect the powers.
+- 547–563. Given a vector realizing the specialized polynomial, commute evaluation and φ through the Fock pairing. The hook-normalized coordinates then recover that vector.
+- 564–575. Obtain such a vector unconditionally from the product estimate and substitute its recovered coordinates into toPoly.
+- 576–590. Apply the same identification to the norm estimate. The two families of M⁴ bounds supply its smallness hypothesis.
+- 591–607. Bundle the polynomial identity with the conditional norm bound. The polynomial equality remains available even if the smallness test fails.
+- 608–627. Pass from pointwise identities to the formal polynomial over the remaining variables. Compare each coefficient at all complex z using the identity ring map and functoriality of toPoly.
+- 628–647. For nonzero scalar c the Schur matrix of cI is scalar of exponent ∑hκ. Compare it with the scaling of a full determinant, which uses the whole first rank N.
+- 648–661. Combine the substitution laws and count identity. Split ∑Nκ into ∑hκ and ∑(N−h)κ because h<N. Cancel the nonzero Schur scalar to obtain homogeneity in added variables.
+- 662–684. For any subring containing all embedded Y entries, prove membership in the iterated polynomial image by products and determinants. Lift constants twice, first variables directly and added variables as coefficients.
+- 685–705. Package nonzero scalar homogeneity and membership over every such subring. Seek a degree and positive clearing integer independent of the row choice, Y and coordinate.
+- 706–719. Choose d=∑(N−h)κ and H as the complementary hook number. At heights of nonzero multiplicity the complementary height is at most 10m+1. Sum against multiplicities for the degree bound.
+- 720–732. Extend the box count to include the endpoint and reverse the sum to bound complementary boxes by d. The hook estimate gives H≤(d^d)³. Integer scaling commutes with variable scaling.
+- 733–744. Lift the determinant product over the subring and use integral recovery of minor-basis coefficients. At this stage the lifted coordinates are the Gram matrix times ζ.
+- 745–764. Apply the dual hook lemma to the lifted minor combination, obtaining a vector over the subring after multiplying by H. Map back and use injectivity of toPoly to identify each entry with H times its desired coordinate.
+
+## New/OneLift/ComparisonOperator/FirstFactors.lean | 1–771
+
+- 1–19. The first factors arise by conjugating a common nonzero multiple of Υ. The file separates the determinant variables and estimates three definite kernels inside a double class sum.
+- 20–39. The multiplier is independent of choice, tame character and point for fixed j. Recall the Gram norm, the first-factor blocks and the added coordinates.
+- 40–60. The later exchange will compare a twisted form with a function independent of the twist. This file targets integrality away from normQ and size only when Q is empty.
+- 61–78. After renaming columns by f and g, express the stack as a sum of positive unit-vector letter polynomials times the corresponding renamed ζ coordinates.
+- 79–99. Factor renaming through inFirstCols. Each positive number picks one W index and added variables pass into coefficients. Expand toPoly and letterPoly into Gram sums and swap summations.
+- 100–117. Prepare to apply imported definite-kernel scales. The Weyl gauge uses the lattice at h and the chosen p-adic embedding.
+- 118–130. Show normQ·Mᶜ belongs to the full modulus. The factorization of M places it in the chosen product, and each residue norm belongs to its corresponding twist prime.
+- 131–149. Multiplying Y by Bᵀ changes the constant rows by the transposed block action. Check the four column blocks for unit rows and for rows supported on the flat block, where only B acts.
+- 150–167. The numerical estimate combines two class counts, a squared stabilizer clearing factor, three kernel costs, a residue GL count and a bound for Hζ. It bounds the squared result.
+- 168–190. Bound classes by exponentials and GL by matrix count using the residue-ring estimate. Insert H≤n^(3n) and n≤M. Logarithms convert all factors to the displayed scale inequality, discharged by the data bounds.
+- 191–207. Rational equivariance compares Y′ and Y when all rows transform by the prescribed transposed block. It concerns conjugated vector kernels, with inverse rational action on the first-factor target.
+- 208–228. Record ν″’s weight and the matrices of γ′⁻¹, Γ and the extension diag(1,Γ) at the chosen complex embeddings.
+- 229–247. Apply the row hypothesis and stacked determinant covariance to the full product. Introduce linear forms at translated and original finite points to compare their mixed coordinates.
+- 248–266. Rational kernel translation and first-column covariance leave determinant powers, canceled using |DetIndex|+firstFactorCharExp=κⱼ. Compatibility of conjugation with embeddings identifies the action on conjugate vectors with the conjugated Schur action.
+- 267–277. Rewrite the coordinate relations as one matrix-vector equality by linearity. Pull H out of each kernel and commute scalar multiplication through the matrix action.
+- 278–301. If γ moves the flat class into integral points above p, write γYᵀ=(γg)(g⁻¹Yᵀ). The short basis makes the second factor integral. Apply the adelic extension of the embedding and transpose back.
+- 302–321. Assume a coordinatewise estimate at integral group points and integral embedded Y under the conjugated p-adic place. Seek a lattice gauge bound for arbitrary h and the short basis.
+- 322–338. Weak approximation separately moves the flat point, carrier-sized point and h into integral points. Assemble the first two moves as Γ and transform the short rows by the flat transpose.
+- 339–351. The row law gives equivariance and the short-row lemma gives integrality at every conjugate embedding. Transport the gauge to γ′h, where the coordinatewise hypothesis applies.
+- 352–369. The added datum is either zero or a finite sum of additive character values. Each has p-adic norm one after mapping, so the sum is integral away from any specified n.
+- 370–392. After any complex automorphism triangle inequality bounds the added datum by the residue GL order. Bound all five ranks by Δ using 40k≤Δ and their cardinality formulas.
+- 393–414. At small z, all conjugates of the chosen short basis satisfy M⁴ by the short-basis estimate and size assumptions. Apply the coordinate squared norm bound.
+- 415–437. Extract H² and enlarge the determinant count to q since M⁹≥1. Formulate a duality argument turning scalar bounds on homogeneous test polynomials into a vector norm estimate.
+- 438–452. Pair with any functional of norm at most one. Its linear combination remains homogeneous and its evaluations obey the tested bound by duality. Apply the scalar estimate. Introduce the two class denominators.
+- 453–474. Bound the two ranks to obtain divisibility of every relevant stabilizer order by chosenGroupOrder. Apply the gauge class estimate first inside and then outside, using one factor for each sum.
+- 475–496. For archimedean size assume the per-term vector norm bound, degree constraints and complementary denominator estimate. The goal controls all terms after both weighted sums and stabilizer clearing.
+- 497–509. Twice use the class-sum triangle bound, paying the two class counts. Square and include the scalar, then invoke the earlier numerical estimate.
+- 510–526. IsIntegralAndSmall requires gauge ≤1 at all primes coprime to normQ, plus a bound for each conjugate squared norm if Q is empty. The first definite kernel uses χ′ and unit data.
+- 527–546. Move both finite points to integral ones. Weight zero and constant polynomial keep this kernel unchanged. Apply its scale with q=1, hence no excluded prime.
+- 547–563. The second definite kernel has first character one, arbitrary prescribed second weight and constant polynomial. Assume qM² in the modulus, datum integral away from q and p coprime to q.
+- 564–586. Move only h into integral points and apply the scale by rational invariance in that variable. The series expansion will replace the negative kernel by a conjugated positive one with a norm-one phase.
+- 587–600. Select the phase before all scalar choices and twists. The new indicator is conjugated after norm-minus-one scaling and b′ is ν″⁻¹ times υ to the first rank. Define the two scalar kernels.
+- 601–618. The scaled conjugate series is a double class sum of conjugated products using Hζ in the third kernel. Obtain the phase from the imported negative-space conjugation identity.
+- 619–638. Simplify the inverse twist and transformed indicator to identify conjugate k₁ with the negative kernel times scalars. Expand carrierCoeff and move constants through both class sums.
+- 639–650. Coordinate evaluation commutes with class summation. Collect the square of chosenGroupOrder, conjugate the sums and move integer H into the polynomial coordinates.
+- 651–668. For fixed j seek one nonzero normalization before i, ϑ and h. Bound the total determinant count by q using the per-place estimate.
+- 669–685. Select degree n and denominator H, deduce n≤M, and get nonzero kernel scales at degrees 0, 0 and n. Their product with phase, H and the two class factors is nonzero.
+- 686–701. Only now introduce choices and tame data. Compute the two weights, check the modified indicator is integral and place normQ·M² in the modulus.
+- 702–720. Define k₀, k₁ and the polynomial functional θ. Substitute the double sum and split the desired statement into gauge and conditional size estimates.
+- 721–739. Clear the two class denominators. Use the conjugated embedding for k₀ and the third kernel, the original one for k₁. Homogeneity and coefficient lifting of Hζ meet the scale hypotheses after the integral move. Multiply the bounds.
+- 740–754. Empty Q gives normQ=1 and the required modulus estimate. Apply the rank bounds and kernel estimates to k₀ and conjugate k₁, composing automorphisms in the indicated order.
+- 755–771. Use the GL count and Hζ estimate on small points. Duality reduces the vector to a homogeneous scalar test for the third scale. Multiply all three bounds and apply the double class estimate.
+
+## New/OneLift/ComparisonOperator/ThreeExchanges.lean | 1–1026
+
+- 1–19. The first two exchanges produce a fixed carrier from twisted equal-rank kernels. The third relates a twisted double class sum to the twist-independent choice function, with a scalar size governed by three Hecke products.
+- 20–35. Γⱼ is the product before any normalization by its trivial-twist value. The overview separates the carrier identity, its analytic properties and the theta-series rewrite.
+- 36–55. Recall the large local order of the fixed character, good forms and the sign and holomorphy conventions. The literature comparison concerns the carrier and its nonvanishing.
+- 56–78. The first step treats a square determinant kernel of even rank 2e. The critical-pair package requires support within the chosen places and 1≤z≤t, with negative weight between z and 4b.
+- 79–103. Set z₊=m, z₋=m/2 and z*=7(m/2)+k/2. From k≤r and r+6≤t get k+6≤t. Use the m and k bounds for membership in the interval.
+- 104–119. The half gap forces κⱼ≥k+t+1 for every natural j. On lift indices use positivity of b and the stronger 2b estimate for κⱼ≤4b.
+- 120–133. The lift-index bound gives room for j+⌊(t−11m−1)/2⌋ plus z* inside κⱼ. Off chosen places every integer power of the local character stays trivial.
+- 134–150. For none use the untwisted lift character shifted by that exponent n, with tame part ωʲ and negative weight κⱼ−n. Signs label the earlier exchanges in order minus then plus.
+- 151–173. Check the subtraction is exact and meets both critical bounds. For sign s use υ^(−zₛ)χ^(sj) of negative weight zₛ, with local power trivial off level and zₛ bounded via κⱼ.
+- 174–187. Multiply the three real lValueProd factors over chosen places union Q, viewed in ℂ. Invert the character after multiplying by ϑ to exponent s, taking exponent +1 for none.
+- 188–206. Set up the first two exchanges with positive m. Evenness enters their ranks, while conjugation of the kernel sum itself requires only positivity.
+- 207–226. For m even, a tame character of weight −k and determinant data yield a scaled definite class sum identically one. The squared scaling factor uses the reciprocal product at m/2.
+- 227–239. Apply explicit matching with zero complementary space, no negative signs and d=m/2. The polynomial index is Fin(kτ). Use the matched determinant and one with β=α.
+- 240–257. Empty constant rows reduce stacks to determinant powers. Untwist the complementary kernel into the rank-zero integral one. Next convert this identity from the positive group to the negative one.
+- 258–276. Take the unit phase from kernel conjugation. Conjugate the assumed class identity at the opposite-sign point. Scaling the finite argument contributes χ(normNegOne)^(−m), pulled out by kernel linearity.
+- 277–295. State the carrier identity with coefficients at c and determinant kernel twisted by υᵐ,c. The two size factors use c⁻¹υᵐ at m and cυ^(m/2) at m/2.
+- 296–310. First use exponent zero in the square identity. For the second use W=Iₘ⊕S, complement negative Iₘ, definite rank 3m, d=m and empty determinant labels. Select the two scales before tameness data.
+- 311–324. Apply the first to c⁻¹ and the second to cυᵐ. Multiply γ₂ by conjugate γ₁ and the phase divided by χ(normNegOne)ᵐ. Finite order gives unit modulus for the latter character, so squared norms multiply.
+- 325–339. Split the kernel on Iₘ⊕S by the left sum rule. Sum the second exchange with residual datum one against the conjugated constant identity. The matched polynomial has negative exponent 2m. Commute class sums.
+- 340–355. Split the two kernel factors and simplify common c(det x), constant finite data and the vacuum. The inner sum becomes carrierCoeff and the remaining integral is the carrier lift.
+- 356–373. For positive even m and one tame weight-zero witness seek rapid decay at every principal level and holomorphy in a positive-first order.
+- 374–394. Use the carrier identity to express the function as a finite linear combination of square determinant kernels, absorbing the multiplier and rational class weights into coefficients.
+- 395–408. Tameness cancels the level character against the determinant datum, giving full level. Nonzero χ forces invertibility for rapid decay. Add continuity and rational invariance and restrict to each principal level.
+- 409–423. Give positives negative labels and negatives nonnegative ones. Zeroth powers of minors place the vacuum in holomorphic data of weight (0,3m). Apply theta holomorphy and finite-sum closure.
+- 424–437. For the polynomial of negative determinants raised to 2m consider a different statement, constancy of its Fock matrix coefficient under the compact negative source with zero twists.
+- 438–454. Expand the determinant to prove support in variables of positive product sign. Linear substitution on the negative block multiplies the polynomial by the product of determinant powers 2m.
+- 455–466. The coefficient formula introduces a holomorphic minor factor of weight 3m and its conjugate. Unitary determinants make their product one, recovering the self-pairing.
+- 467–482. Prove carrier nonvanishing for all positive m, including odd m. The minor product gives a nonzero vector with constant coefficient. The negative definite real group is compact.
+- 483–499. Assuming zero lift, the sharp finite vacuum at the unit modulus lets imported reproduction force zero real convolution. At identity the constant nonzero self-pairing times nonzero mass contradicts this.
+- 500–517. In the third exchange W=I₃ₘ⊕W′. The character ν″/χ′ is independent of the twist. Later unfolding allows any rows w generating the chosen Λ, including Λ stacked over ϖI.
+- 518–536. Match the inverse carrier character divided by χ′ and shifted by 3m+z* to ϑ⁻¹ divided by the main critical character. Pass to additive notation and compare exponents.
+- 537–551. Direct inversion gives χ′⁻¹υᵐ as ϑ⁻¹ divided by the plus character and χ′υ^(m/2) as ϑ divided by the minus character. The twist directions differ.
+- 552–566. Form W′ by padding Wⱼ with negative j and positive 3m−j and adjoining flat rank 6m+1. The enlarged point acts by g and the flat class representative with identity between them.
+- 567–583. List positive W rows and added indices before the m negative selectors. Injectivity by distinct basis numbers and the equal cardinalities produce signOrder.
+- 584–603. Verify signs separately for positive W, each added summand and the negative selectors. Define the invariant trace datum by summing right translates after reduction to ϖ².
+- 604–620. Right multiplication modulo ϖ²Q permutes the summation group by left multiplication with its reduction. Define the full residue character from the tame part of χ′.
+- 621–637. The third kernel pairs W with definite V″, uses χ′ times carrierChar and ν″, and places the short-row stacked polynomial into positive columns. Its points include both class variables.
+- 638–656. The double sum weights the inner determinant-and-invariant-trace kernel by carrierCoeff. Compare character exponents to show ν″υᵐ=χ′ carrierChar.
+- 657–672. The determinant count changes the combined weight to m−|DetIndex|. Multiply exact tameness of χ′ by the carrier character with trivial tame part, retaining the same residue character.
+- 673–692. For constant rows the matched polynomial uses only W′. Its negative and short positive minors lie on padded Wⱼ. Maximal columns give the flat determinants formed from short rows.
+- 693–706. Expand products by label type and commute renaming with determinants. Arithmetic matches the negative exponent. Repeating each short minor recovers its power, and matrix entry sums identify the flat factors.
+- 707–721. The carrier integral with the invariant datum modulo ϖ²Q should equal the GL order over ϖ² times the original choice integral. The multiplier counts all translates, with no averaging division yet.
+- 722–740. Obtain rapid decay and level at one using χ′ as tame witness. Identify the principal level at one with full level and apply the translate integral lemma with carrierChar of trivial tame part.
+- 741–755. The conclusion chooses a fixed C and a scalar function c of the twist, before any i or g. Its squared norm is C/Γⱼ and c times the double sum is choiceFn. No nonzero condition is stated.
+- 756–770. Check rank V″=3m+2z* and the dimension threshold. Instantiate explicit exchange with signOrder and posEquiv. Choose its constants and those of the carrier identity, supplying the two tame witnesses.
+- 771–780. With N the GL order at ϖ² use c₃c₁₂/N and fixed scale C₃C₁₂/N². Expand the product, identify its support and use the three character equalities to match the denominators.
+- 781–791. Cancel only nonzero N. Rewrite the multiple of choiceFn as the carrier integral and apply the summed exchange via carrier identity and right invariance. The matched polynomial and twist identities supply the final specialization.
+- 792–805. Define the product datum by the column factor on Wⱼ, times invariantTraceChar on the first block when the complementary columns of the square block are identity, zero otherwise.
+- 806–822. At fixed h sum this kernel over carrier-sized classes against carrierCoeff. The intended single Wⱼ kernel uses a positive letter polynomial of Υ, absorbing all other summands into its coordinates.
+- 823–841. Expand Υ in unit coordinates and use kernel linearity. Commute the finite sums, combine kernels by the left sum rule and rewrite the first character using ν″υᵐ.
+- 842–862. Reindex W as Wⱼ, negative j and added space. Check signs and forms blockwise. Split m into m−j and j for the characters. Expand the projection and indicator equations to compare the finite data.
+- 863–885. Apply the renamed stack expansion for the polynomial comparison and check adelic matrices entrywise. For the next level change assume u w=Λ, so stabilizing w will stabilize Λ as well.
+- 886–907. Move the stabilizer matrix cyclically through the trace and use the row factorization to show left invariance. Apply the row-level class formula with combined tameness and real fixedness from the stacked law at identity.
+- 908–924. Substitute the row-level identity in the double sum, push coefficients inside and swap class sums. Collapse the inner product-datum sum to obtain kernelClassSum at w with Υ.
+- 925–948. For a good form at every level divisible by ϖ, extract chosen-level invariance and use the cusp property of its type for rapid decay. Restrict to the smaller principal subgroup.
+- 949–963. Positive-letter polynomials should be holomorphic of weight u−u° for orderW, with twists given by the negative sign count and the first-factor weight.
+- 964–982. Use the untwisted parameter fit and gap for injectivity. Cancel the second staircase and reduce to the highest vector using positive-first order, parameter monotonicity, numbering and vanishing tall columns.
+- 983–996. Verify equivariance by the real action on letters, conjugation and transposition. Specialize the third exchange to the trivial twist and take w=Λ with u=1 to express choiceFn as a multiple of that class sum.
+- 997–1009. Expand the finite sum at trivial twist. Multiplication by a good form gives rapid decay and level ϖ² since the ideal is principal and the tame part is trivial outside its places.
+- 1010–1026. The same finite expansion and the positive-letter lemma give holomorphy of choiceFn at weight u−u°. This conclusion concerns the function itself, while the preceding rapid-decay result concerns its product with a good form.

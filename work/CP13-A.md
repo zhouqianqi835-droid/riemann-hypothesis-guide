@@ -1,0 +1,203 @@
+## New/Determinant/Exchange/TheoremForPartners.lean | 1–1109
+
+- 1–25. The proposed comparison for complementary ranks first uses matched functions on local fields, then removes a character dependence via an equal rank ratio and reaches residue data.
+- 26–60. Review the two readings at split primes, the last rows of an inverse versus first columns, and L_*(e) with conductor exponent e². The literature comparison concerns the norm of a scalar whose phase remains unspecified.
+- 61–99. After descent and extension from standard matrices the smaller pair must reverse order. Adjoint coordinates conjugate and transpose with an integral unit of norm −1, giving a map on real vectors.
+- 100–131. The coordinate swap preserves the supremum norm and the vacuum change preserves measure, so all moments survive. Negation identifies rational subgroups for the opposite space.
+- 132–160. Scalar right multiplication in the matching rule gives Ψ(X)=χ(ε)^b Ψ(εX) for b columns. Seek one unit phase independent of the matched pair.
+- 161–190. Read the norm −1 unit at ramified places for ε. Apply the scaling rule to transposed conjugate components and use the flip of the Schrödinger operator at disjoint sets of places.
+- 191–219. For rank twist γ of ν⁻¹ the desired comparison multiplies thetaSmall by γ(det g). Compose the imported kernel flip and the datum flip, retaining modulus one.
+- 220–233. Pull quotient integration back along negation. Even rank makes the character quotient exactly the required determinant factor.
+- 234–260. Assume equality for each integral standard matrix. An imported equivariant linear map on the column data realizes the difference of the two theta functions.
+- 261–273. A primitive matrix from the identity supplies a standard column generator in its stable kernel. Generation with multiplicity one gives both Schwartz–Bruhat membership and equality for every matched locally constant Ψ.
+- 274–300. With the sign balance for the opposite partner, extend the smaller real vector as a zero slice on H⊕W. Import the comparison at the top after adding b more planes.
+- 301–308. Check the sign count, compose the two zero slices, and invoke removal of b+1 planes to get the standard comparison downstairs.
+- 309–338. For complementary ranks and additive negative counts, choose C and v before the tame character. Its c obeys C|c|²=L_*(rank V−rank W/2) times the ratio on H⊕W. The ratio could still vanish for arbitrary z.
+- 339–365. Flip U to meet the descent signs, extend to matched pairs and absorb the unit phase. The shared determinant factor turns thetaLarge into the desired left integral and thetaSmall into the reversed right integral.
+- 366–399. For positive definite J of rank 2k plan to exclude total vanishing by descent, compare the two orders of integration, then add planes to propagate a fixed nonzero ratio.
+- 400–431. Assume equal rank vanishing for every Schwartz vector. To force vanishing in a larger sum with translation on the other block, contract that block against a theta functional.
+- 432–455. Split coherent state coordinates and bound the functional by its operator norm times the vacuum norm. The remaining translated state costs polynomial growth, absorbed by the input moments to yield a Schwartz integral.
+- 456–476. A coherent state factors as a box product. Evaluate the two theta functionals on it, then pass the continuous second functional through the integrable expansion to apply the zero hypothesis.
+- 477–508. The moment estimate for real Weil operators implies Schwartz preservation. State large-pair vanishing for Y=H⊕J under universal ratio vanishing.
+- 509–535. Constancy in g and positivity of the denominator give vanishing on Y. Apply the previous contraction to transformed slices. The imported period comparison with period zero forces scalar zero on standard data upstairs.
+- 536–564. Assuming k≤μ, descend this vanishing through 2k+1 planes by the imported theorem. At (J,0) the standard value at zero is one, forcing the nonzero quotient volume to vanish.
+- 565–589. Constant functions are rapid here for positive definite J. The kernel integral swap compares both constant means and cancellation of the common nonzero J volume gives b=ca.
+- 590–617. Apply exchange for (J,J,0) to get fixed B and Schwartz y. The positive index k gives B|c₁|²=L_*(k)r for the input ratio r.
+- 618–631. Use matched determinant data with the empty block, evaluate the source-zero kernel and cancel γ(det g)≠0 to obtain target integral c₁ vol(0).
+- 632–658. For (J,0,J) reuse y. The new vector on (J,0) supplies ξ before varying the character, with index −k in the scalar relation.
+- 659–679. The standard column function is locally constant and matched. The empty row function reads one at zero, giving vol(0)ξ=c₂ times the source integral.
+- 680–707. Apply both identities to one datum. Swapping integrals and cancelling vol(0)≠0 gives ξ=c₂c₁ without dividing by either scalar.
+- 708–735. Positivity permits cancellation of reciprocal L products, giving r²=BC|ξ|². For nonempty characters choose one with a witnessing vector and use r≥0 to recover equality for every character. Otherwise use the vacuum and constant one.
+- 736–764. For an adapted plane extension from rank 2d, import the constant term formula and a Schwartz vector with cone giving the original integrals. The proposed ratio multiplier is a positive square.
+- 765–785. The enlarged equal rank integral is constant so averaging it along the radical reads its value. Substitute the cone, identify empty extra rows with determinant data and cancel the nonzero successor L factor.
+- 786–804. Moving to a space with identical signs translates the evaluation and introduces only a circle scalar. Constancy on the adapted model removes the translation in the ratio.
+- 805–827. Induct on q negative signs with rank 2k+2q and k≤μ. At q=0 all signs are positive, so transfer the first nonzero ratio from the standard model.
+- 828–845. Choose a standard model with one fewer plane and an adapted enlargement with the desired signs. Multiply the previous nonzero constant by the positive plane multiplier, then transfer.
+- 846–875. Even total rank and injectivity of base change convert the inverse base change condition on two space characters to αα′=rankTwist(ν⁻¹).
+- 876–910. For the exact ramification set of the modulus take a continuous section of evaluation. The kernel inclusion makes reduction factor through a map π from semilocal integers.
+- 911–932. Residue compatibility reflects units, reduction gives surjectivity, and reindexing the residue character product agrees with the semilocal character on units.
+- 933–962. Compare both lifts entrywise, distinguishing integral matrices from the zero extension. The continuous section pulls back local constancy. Reduction preserves matching and the two adelic data for arbitrary real parts.
+- 963–993. With difference 2e, additive signs and 2q+2≤n≤2μ+2q, choose x and the size coefficient before the modulus. For a tame character one nonzero c works on every matched pair.
+- 994–1017. Set k=n/2−q for the nonzero ratio C₀. Apply the core comparison with constant C, propose C₀/C, then construct a split tame character, including nonempty ramification and positive weight.
+- 1018–1039. For each such character C|c|²=L_*(e)C₀≠0 proves both required nonvanishings before simplifying the quotient. Lift the matched pair and substitute into the core comparison.
+- 1040–1069. The final theorem asks for a positive size coefficient and allows every compatible pair of splitting characters after choosing c.
+- 1070–1089. A nonpositive coefficient contradicts nonzero c for any tame instance, so one suffices in that vacuous case. Otherwise retain the coefficient and write α′=γα⁻¹.
+- 1090–1109. Apply the twist law on opposite sides of the two kernels. The same inverse α(det g) factor passes through each integral with c unchanged.
+
+## New/Determinant/Exchange/OneSquare.lean | 1–1042
+
+- 1–24. Read the comparison on U₁⊕U₂ as a relation between two paths. Each residue matrix gives a point datum. The factor κ/c may vanish.
+- 25–58. Edges specify weights, types and polynomial data for lifting forms. The seesaw comparison concerns matched sums through intermediate spaces A and A′.
+- 59–85. An integral lift of g acts inversely on the target to strip gx and directly on the source to strip yg. The resulting scalar is the inverse determinant character of the other member.
+- 86–107. Matched support places nonzero row data on x with xᵀ left invertible and nonzero column data on left invertible y.
+- 108–144. The inverse of rankTwist(ν⁻¹) retains χ while changing weight. To integrate a finite weighted sum over three groups it suffices to have integrability and integral formulas at nonzero coefficients.
+- 145–171. Assume a continuous kernel with one moment controlling polynomial growth in the sum group uniformly over the third group. Take rapid decay bounds at the same exponent.
+- 172–187. Split the height bound, drop a circle factor in norm and absorb both powers. Boundedness and continuity give integrability for the finite product measure.
+- 188–215. Polynomial vectors approximate a Schwartz vector in every moment. Coordinatewise Lipschitz bounds suffice for convergence in the product. The span of one function ρ is closed even if ρ=0, so the limiting multiple requires no division.
+- 216–245. Factor an indicator by column blocks. With b₂ν₀=b₁ the kernel twist cancels the external ν₀(det g₂) and gives the two kernels for the path through A.
+- 246–267. Row blocks give the other product for A′. Here b₁ν₀=b₂ on this pair since the summed group occurs in the opposite argument.
+- 268–298. Define the two integrands with a common multiplier f₁f₂ν₀(det g₂). The upper integrand preserves addition and differences of real data.
+- 299–335. For nonempty modulus support and onto x, apply imported right inverse decay with exponent zero to the kernel. Finite moments then suffice for upper integrability.
+- 336–359. Reverse the norm difference, subtract integrals and use the bound on the difference vector. The Lipschitz constant includes total product volume.
+- 360–380. On the lower side use left invertibility of y for the decay estimate, again at exponent zero, and integrate for Schwartz data.
+- 381–410. With integrability given and polynomial data separated by columns, reorder integration and factor over U₁ and U₂. The result pairs ordinary lifts over A.
+- 411–442. With the other character relation and polynomial data separated by rows, the same reordering gives the integral of two transposed lifts over A′.
+- 443–465. At fixed g expand each residue datum in point indicators. Pull the common factors through the inner integrals to express the exchange in weighted sums.
+- 466–493. For the two upper edges and one arbitrary Schwartz vector seek κ shared across all indices, onto matrices and pairs of test forms, multiplying the pairing with the composite.
+- 494–511. Package all tests as one index type and the pairing over A as one function on it. Edge cusp hypotheses give the rapid decay needed for polynomial integrability.
+- 512–529. Decompose polynomials additively into separated products. Imported real convolution formulas for the edges and the averaged pairing give one scalar for each product. Add using integrability.
+- 530–539. Moment continuity and closed span give κ on all tests simultaneously. Transpose the second lift in the pairing.
+- 540–566. For gx translate the intermediate lifted form by the inverse finite lift of g. The first column block gives the inverse a₁ factor, with χ(det g) the product of inverse characters.
+- 567–577. Translation through the transposed second edge contributes the inverse a₂ factor. Combine them by linearity to prove left equivariance.
+- 578–603. For yg on the lower path translate the transposed lift by the finite lift itself. The row blocks transform by right multiplication with g.
+- 604–616. Apply both right action formulas, now first on the swapped arrow. The product of inverse primed characters yields the same χ(det g).
+- 617–637. Swap the second arrow in the product of transposed lifts over A′ to express the pairing on U₂ with the lower composite.
+- 638–671. On nonzero Ψ′ support, left invertibility and polynomial moments justify integration. Sum the resulting lower path pairings by the weighted integral lemma.
+- 672–702. A nonzero norm square implies a nonzero scalar. IsSquare collects sign balance, rank difference 2t, weight interval, tameness and four edges including two conjugate types.
+- 703–718. Require four products of space characters to equal the inverse base change of ν, one along each pairing of complementary ranks.
+- 719–739. Match the last rows of k⁻¹ to first columns of k with determinant weight. The predicted factor involves t partial L-values and conductor exponent t².
+- 740–764. Write Θ for ordinary then transposed through A and Θ′ for transposed then ordinary through A′. The goal is a matched sum identity of linear maps with common C>0 and κ, and c varying by index.
+- 765–784. Even total rank converts the character equations to rank twists. The shared quotient ν₀=b₁/b₂ obeys b₂ν₀=b₁ and b₁′ν₀=b₂′. Tameness gives nonempty places.
+- 785–806. Exchange the primed polynomial product for a Schwartz w. Obtain κ for w and c≠0 for each index. Test the maps by inner products using conjugate rapid forms.
+- 807–831. Expand the exchange at the sum group. The support conditions justify integration on both sides, yielding κ times upper pairings and the lower pairings respectively.
+- 832–846. Integrate to get κ times the weighted upper pairing equal to c times the weighted lower one. Divide only by c to conclude the lower map is κ/c times the upper.
+- 847–874. Restate the four corners, with unprimed index set n for A′ and primed n′ for A, the edge orientations and the four character compatibilities.
+- 875–902. Combine determinant equivariance on individual matrix inputs with proportionality on matched weighted sums under one IsSquare hypothesis.
+- 903–922. The scalar is shared by all matched functions at each index. Equivariance applies even before restricting matrices to matched support.
+- 923–942. Use even rank to recover tameness of each inverse product at some weight. Invoke both equivariance results and the weighted comparison.
+- 943–964. Specialize to two families indexed by finite types with opposite Boolean edge choices. Evaluating each map at a form and applying a functional should give SquareLaw.
+- 965–996. Assume the product rule for all complementary ranks and four edge families. Both composites use type !d at their ends. The conclusion retains c≠0 and its norm equation without a separate positivity clause for C.
+- 997–1024. Convert the character rule in either order by commutativity and populate IsSquare using the conjugate edge versions on the b family.
+- 1025–1042. Deduce c≠0 from its norm, then evaluate both equivariances and the sum identity through a linear functional to give all three clauses.
+
+## New/Determinant/AuxiliaryForms/Turns.lean | 1–1002
+
+- 1–24. A turn replaces two sides of a square. Vertical edges carry the twist and the first grid uses conjugate forms. Path data and proportionality move in opposite directions.
+- 25–59. Admissibility combines starting levels with a diagonal block condition. Path data require character covariance, split injections vertically and a root count. The diagonal adds a line at the second kept node's edges.
+- 60–96. A Corner records the low and high nodes and their extensions by T, the two kept nodes and the reindexings. T can be empty or represent the line.
+- 97–122. Insert the two old or two new edges beside a fixed set w. Use the inverse product of old characters. The kept nodes differ and preserved edges avoid the removed nodes and cannot end at added ones.
+- 123–138. Require an old vertical edge with nonvertical successor there, equal opposite characters, block action at the added node and freedom to replace the family at the removed pair by k and k⊕1.
+- 139–168. Stack old row blocks in y and set aside column v. Join new column blocks in x and set aside row v′. Tuple updates reverse these readings.
+- 169–192. Sum ψ(tr(v′v)) times the old datum over v without normalization. Match this transform at x. Reindex the second group action to form a block matrix on the sum.
+- 193–222. Read the inserted column and row directly. Endpoint exclusions separate all four changed edges from w.
+- 223–250. Updates preserve the entries on w. Distinct kept nodes prevent one update from overwriting the other, giving the block and whole matrix readbacks.
+- 251–267. Decompose a sum over old supported tuples into a preserved tuple, y and v. Split rows then reindex the second edge into columns.
+- 268–289. For the new sum use the order preserved tuple, v′, x by reindexing and splitting the second edge into rows.
+- 290–316. Old path dependence implies the column transform sees only preserved entries besides its arguments. State its action under an admissible family and independent k at the removed node.
+- 317–340. Extend k admissibly, retaining all w endpoints. Expand the old character product and compare the moved blocks entrywise for y and v.
+- 341–369. Reindex v by the inverse second group element so the trace stays unchanged. Nonzero transform implies some nonzero old term. Its vertical inverses survive, including the first block of an inverse for (y₂,v).
+- 370–390. The fixed added line makes v′ transform on the right alone. The new x transforms by the inverse high element on the left and the sum group on the right.
+- 391–407. One vertical block suffices to complete the old y to first columns over the residue ring. Apply the action with the identity family and variable k for matching covariance.
+- 408–431. Translate the moved match by the sum group. The Fourier action with k=1 supplies the factor made of kept determinants and the preserved edge product.
+- 432–447. Uniqueness identifies the translated match. Left equivariance at the high node and opposite character equalities produce the new path transformation law.
+- 448–478. A nonzero turned value provides an invertible γ realizing x as last inverse rows and a nonzero Fourier value at its first columns, so the old support result applies.
+- 479–496. Complementary blocks transfer left inverses from old vertical rows to opposite new columns. A zero block extends the inverse past the extra row.
+- 497–516. Zero costs no roots. Otherwise determinant and additive character factors have finite order. Summing over v multiplies the bound N by the cardinality of the column matrix space.
+- 517–548. Assemble the new path datum using dependence on w and the two new edges. Tuple readback gives matching with the transformed old function separately for each preserved tuple and row.
+- 549–571. Formulate a sum comparison for a common scalar C. A family of square laws may be selected using the preserved tuple and new row.
+- 572–594. Updating either side leaves the selected family unchanged for fixed row. Reorder sums to expose the Fourier transform, apply the matched law row by row and recover the new tuple sum.
+- 595–629. turnRatio(i,j) uses the product of untwisted characters at i+1 and j+1 with twist power j+1 through t. Verify the square's critical pair weight range from lift bounds.
+- 630–658. The sum of tame exponents lies in the chosen ramification range. Record ramified ratio membership, equality of opposite rank sums and multiplicativity of residue characters.
+- 659–672. Exactly one edge contributes a twist. The product of old edge characters reads the pair's tame part times the twist's at power a+1 for true or b+1 for false.
+- 673–694. Complementary ranks total an even number. Their oppositely rounded halves add correctly, so the grid character product is the rank twist of the twisted pair character.
+- 695–708. Each kept rank is bounded by twice n(m) and n(m)≤halfGap, while each lift weight is at least halfGap. These give the required upper rank inequality.
+- 709–739. Seek a common κ and indexing equivalence with a unit denominator c(ϑ) for the two composites on forms. The tame character supplied to exchange is the inverse twisted pair.
+- 740–760. Check sign addition, rank difference 2t, excess of positives and the rank twist rule. The denominator corresponds to turnRatio(b,a) on true and turnRatio(a,b) on false.
+- 761–784. Apply OneSquare to four grid edge families and the ramified pair. Package c as a unit and invoke the imported conversion of its squared norm to absolute value up to a constant and modulus norm power.
+- 785–814. TransfersPeriods gives new data at bound kN and pulls back proportionality to Ξ as proportionality to Ξ/c. The proportionality factor may depend on the real point. Identity uses unit costs.
+- 815–833. Enlarge a bound by monotonicity. Compose transfers by producing the data in order and applying proportionality in reverse, multiplying both costs and denominators.
+- 834–870. Off diagonal use T empty and identical extended nodes. For a<b<m the low node avoids starts and the diagonal, so a single update there preserves admissibility.
+- 871–886. Isolate the prefix q, suffix r and opposite half as w. Replacing down then right with right then down changes only the two specified edges in one half.
+- 887–918. For a fixed twist require the functional at the diagonal to depend only on w. Compare the two path sums using the local matched functions and a common square law.
+- 919–937. Select the input by q and compose the functional with r. Both use preserved edges. There is one empty row, so the square sum is precisely the path comparison.
+- 938–964. Choose κ, σ and c before the path. Check the preserved edges by their coordinate bounds and obtain the turn conditions in each twist.
+- 965–983. Choose matched new data with trivial additive character. One empty column leaves the root bound unchanged. Apply the form comparison to functionals depending on the opposite half.
+- 984–1002. Insert the opposite form in the appropriate slot of the diagonal period. Old period equals κ/c times new. A new proportionality coefficient β gives κβ for Ξ/c even if κ vanishes.
+
+## New/Determinant/AuxiliaryForms/DiagonalTurns.lean | 1–672
+
+- 1–37. A diagonal turn changes both halves and shifts the meeting point by one. Two seesaws put a kernel reversal and a square comparison between path periods. The squared norm convention allows a fixed power of the twist modulus norm.
+- 38–61. Choose the supplied equivalence identifying the true grid at (j,j+1) with the false grid at (j+1,j), including signs and the reindexed space.
+- 62–92. The inverse reindexing on groups is continuous and preserves height. Pull back moderate weights along it with height comparison factor one.
+- 93–126. The column weight is a kernel from the signed line (−1)^j to the common space S, using the trivial line character, horizontal grid character and flipScalar^j.
+- 127–159. The row weight reverses direction to the line of sign (−1)^(j+1), with vertical grid character, upsilonU1 and the next flipScalar power. Both weights use the same comparison map.
+- 160–184. Define the six-node corner with Unit as its extra dimension. Continue both prefixes down to j or right to j+1 on the diagonal.
+- 185–215. Split the edge sets into common prefixes and changed edges. The column period pairs the true prefix with the false prefix moved by transposed then ordinary lifts and translated at infinity.
+- 216–236. The row period uses ordinary then transposed lifts and the row weight. The two descriptions of S yield identical grid characters because ranks agree.
+- 237–262. For the old true edge state the factorization of a kernel with separated polynomial and indicator into column weight and false edge kernel after reindexing.
+- 263–289. Odd t gives equal rounded half ranks for the horizontal character. Factor point masses by columns, compose polynomial renamings and invoke the sum and reindex formulas.
+- 290–314. On the new edge multiply the row weight by the false kernel to obtain the true kernel with target extended by the next line.
+- 315–341. The vertical half rank now increases by one, contributing upsilonU1. Reindex and split point data into rows for the target sum formula.
+- 342–373. For the old path assume proportionality at every translated column test and polynomial. The two column blocks cover the variables, so separated products span. Their factorization supplies the imported seesaw.
+- 374–395. In the other direction assume proportionality on the new path. For fixed row polynomial p combine every edge polynomial A with p by renaming and multiplication. The row factorization supplies the seesaw giving proportional row tests.
+- 396–423. Expand kernels into point masses. Seek a twist-independent polynomial map τ and twist-dependent ψ and unit c_line with |c_line|² times the number of columns equal to one.
+- 424–444. Opposite line signs and successive scalar powers allow the imported line flip. Fourier transformation of a point mass produces ψ(tr(v′v)) for each row.
+- 445–463. Prefix rectangle bounds exclude the removed nodes and prevent endings at the new ones. Verify vertical orientation, opposite edge characters and prescribed block action at the new diagonal.
+- 464–483. Update both old nodes by k and k⊕1 without disturbing starting levels or the other diagonal relations. The resulting corner uses the false grid square character.
+- 484–512. The rank bound controls column cardinality by vectorCountBound. Formulate the same line reversal after pairing with the two forms.
+- 513–525. Integrability for each moderate weight times forms allows the finite row sum through the integral, using the identical comparison maps.
+- 526–552. Assume line reversal with factor c and square exchange with factor C on every form and functional for the false grid square.
+- 553–573. Require matching against the column Fourier transform at each row. The selected form and functional use the two prefixes and the row kernel, so their tuple dependence is confined to preserved edges.
+- 574–585. Apply the corner sum law and substitute the paired line reversal. Column period equals c times C times row period.
+- 586–603. Choose the square unit c and line unit c_line before the prefixes. The transfer denominator is c/c_line. The inverse line scalar contributes a cardinality power in squared norm.
+- 604–621. Produce matching data at the enlarged bound. New proportionality gives row coefficient β at τp. The column coefficient for Ξ/(c/c_line) is κβ, which suffices for old proportionality by seesaw.
+- 622–644. Separate i<j, equality and i>j for false, diagonal and true turns. The true case swaps coordinates. Enlarge both off-diagonal costs from one to vectorCountBound.
+- 645–672. Choose a unit per square and multiply the absolute value relations. Imported turn induction adds one fresh square per step, composing transfers from identity to all m² squares with bound vectorCountBound^(m²).
+
+## New/Determinant/AuxiliaryForms/SpanningForms.lean | 1–796
+
+- 1–20. Bound denominators away from primes dividing the twist norm and bound conjugates at trivial twist. The grid modulus uses the chosen places to power natB and the extra twist places.
+- 21–49. Plan to turn the finite period back into a chain pairing and test values by delta forms. Distinguish the level on the true starting space, the final Y level and the two versions of the lift chain.
+- 50–79. lastPathBound multiplies the initial edge matrix count bound to power 2m by the vector count bound to power m². A common edge denominator d pays for the standard datum and the diagram boxes.
+- 80–103. For p coprime to normQ, rank and box bounds give divisibility into d. Apply the imported standard datum and raises estimates to see that each scaled edge contracts the gauge.
+- 104–124. The generator of the modulus divides normQ M^natB by reduction. Using integrality of q₁α and α⁻¹ shows normQ M^natB q₁ times the flip scalar is integral.
+- 125–155. For a determinant exponent l, use the integral adele or its conjugate according to sign. Since normQ is a p-adic unit, (M^natB q₁)^(m|l|) suffices for the inverse determinant power.
+- 156–180. Branching equivariance supplies exponents L at the infinite places bounded by the box and determinant estimates. Choose the product of the preceding factors over these places to clear the pairing.
+- 181–201. Its logarithm is at most x^98 b². The two gauge hypotheses at g and diag(g,u^m) put every translated coordinate in the valuation ring.
+- 202–216. The integer branching matrix pairs translated vectors integrally. Equivariance inserts the product of determinant characters. The chosen factors control its inverse place by place.
+- 217–248. For outer level fixed inputs with initial gauges at most one take N equal to the pairing denominator times d^(2m). Bound log N by x^99 b² independently of the twist, prime and path datum.
+- 249–271. Supply the last path recursion with the property that d^j times the reached vector has gauge at most one. The edge bound advances it and the pairing bound closes it. The preimage of the valuation ring under multiplication by N is additive.
+- 272–285. At trivial twist the principal level of M^natB lies in each last path level. The imported class estimate gives a common upper bound G=exp(x^99 b²).
+- 286–318. Each edge indicator has size one in the imported Schur jet estimate. Bound each row length by the number of boxes and use both rank bounds for a factor G in the conjugate norm.
+- 319–348. For starting squared norm bounds B(z) and a fixed automorphism use G^j√B(z) as the bound on reached norms. The one-edge result supplies the induction step.
+- 349–372. Apply the branching estimate with C=(H^H)^3 for H=natB r⁴. The finite expansion multiplies its term budget L by class numbers at m true nodes and m+1 false nodes.
+- 373–385. The bound on L, the trivial modulus size, 2m+1 class bounds, 2m operator bounds and C fit in exp(x^200 b²). The triangle inequality leaves a further factor √B(false)√B(true).
+- 386–408. Seek last path data and one onto restriction r with index times the first chain pairing equal to a common scalar times lastPathPeriod divided by the product denominator c.
+- 409–425. Carry the first datum forward and last proportionality backward. The triangle GL cardinality is the level index and nonzero. Cancel that index and combine proportionality factors without requiring them nonzero.
+- 426–449. Choose an integer duality matrix using compatibility of the two Harish-Chandra parameters on Y_m. Record its highest vector normalization and the dual hook number.
+- 450–477. The hook and the two exponential bounds fit in exp(x^201 b²). An integer left multiplier gives hook times identity. Testing each row recovers integral coordinates by cancelling a nonzero complex hook, even when it is divisible by p.
+- 478–504. For an automorphism σ represent the functional of σζ by a Gram vector w of the same norm. Test with σ⁻¹w to deduce squared norm ≤K² from all dual estimates, including the zero case.
+- 505–529. Define the delta at x with dual vector v at levelY and transport back to the false starting form by the algebraic equivalence.
+- 530–550. Reduction at each level place factors through the grid modulus, giving the false level inclusion. The true level lies inside the principal grid level. Both forms therefore satisfy the outer hypotheses.
+- 551–584. The lift chain is fixed by levelY. Imported orthogonality converts the delta pairing to a class integral divided by the weight dimension and level index.
+- 585–604. Delta support and invariance of the pairing give the value at x in the class sum. Check right invariance of each factor to replace the integral by this sum.
+- 605–627. For x integral above p and integer w the delta has gauge at most one everywhere. Trivial class automorphisms at this small level give the conjugate squared norm bound by that of v.
+- 628–656. Substitute delta evaluation into the transferred identity. Multiply the lift by c(ϑ)/c(1) and absorb dimension and 1/c(1) into one β independent of twist, point, input and test.
+- 657–681. Seek one nonzero scale s on the onto restriction. Require p-integrality of normalized lifts for every allowed twist and a squared norm multiplier exp(2x^201 b²) for trivial twist.
+- 682–700. With common denominator N and hook H choose s=HN/β and ε=1 if β≠0. If β=0 take s=1 and ε=0. All scaled pairings equal HεN times the last period.
+- 701–711. For integral points above p, integer tests give integral N times the period by the two starting gauges. Apply hook recovery and the criterion reducing gauges to integral points.
+- 712–737. At trivial twist c(1)/c(1)=1. Bound the conjugate period using the delta norm, absorb H, N and ε, then apply dual norm recovery and square the resulting bound.
+- 738–764. The imported short spanning result uses trivial class automorphisms, the conductor condition and diagram and rank bounds. Transfer through the algebraic equivalence to the true starting level with squared bound exp(x^99 b²).
+- 765–780. The desired spanning subset on Y₀ has one common function c, integrality of normalized lifts away from normQ and squared norm at most exp(x^202 b²) for every conjugate of the trivial lift.
+- 781–796. For each short φ, s times rφ satisfies these requirements after adding the exponents. Remove s inside the complex span using s≠0 and use surjectivity. Passage to target forms is left to LongForms.
+

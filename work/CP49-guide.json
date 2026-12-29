@@ -1,0 +1,560 @@
+{
+  "overview": [
+    [
+      "Why must one vector work for many maps?",
+      "Keep the vector fixed",
+      "\\exists v,\\Theta\\quad\\forall u",
+      "The quantifiers determine whether terms can be combined.",
+      "Does this prove a nonzero vector exists?",
+      "Only a nonzero reading forces that conclusion. A zero input already shows the issue.",
+      [
+        465,
+        545
+      ],
+      [
+        702
+      ]
+    ],
+    [
+      "Why does a bound of three stop halfway through degree one?",
+      "Count the two tests separately",
+      "r=3\\Rightarrow f_1\\text{ injective}",
+      "An odd bound leaves the next surjectivity test open.",
+      "Does three certify three degrees?",
+      "It certifies one full degree and injectivity in the next.",
+      [
+        538
+      ],
+      [
+        703
+      ]
+    ],
+    [
+      "When can the extra ideal disappear?",
+      "Recover the missing factor",
+      "gf=\\tau I,\\quad fg=\\tau I",
+      "An inverse up to a scalar becomes an inverse where that scalar is a unit.",
+      "Would nonzero suffice over a ring?",
+      "Multiplication by 2 on the integers is injective and misses 1.",
+      [
+        541
+      ],
+      [
+        704
+      ]
+    ],
+    [
+      "Where do vectors and test classes meet?",
+      "Build the period map",
+      "J_W u^*=u^*J_Y",
+      "A vector can be moved before or after comparison.",
+      "Why check a commuting square as well as invertibility?",
+      "Unrelated bijections on Y and W could assign inconsistent values to the same pullback.",
+      [
+        542,
+        545
+      ],
+      [
+        705
+      ]
+    ],
+    [
+      "What can you see when a square is zero?",
+      "Retain a first order direction",
+      "B_{S,M}=B\\times_T(T\\oplus M)",
+      "Both readings have the same ordinary point.",
+      "Does every square-zero extension have a chosen ring section?",
+      "No such choice is required. Lifting the scalar field is a more limited task.",
+      [
+        540,
+        543
+      ],
+      [
+        706
+      ]
+    ],
+    [
+      "Why does consuming a direction raise a degree?",
+      "Turn a chain rule into an extension",
+      "q\\longmapsto q+h",
+      "An exterior degree is consumed while a cohomological degree is gained.",
+      "What does the off-diagonal entry do?",
+      "It records the contribution carried across the two components during composition.",
+      [
+        539,
+        543
+      ],
+      [
+        707
+      ]
+    ],
+    [
+      "Why is there a binomial coefficient and a sign?",
+      "Track both degrees in the product",
+      "(-1)^{(a+h)(l-h)}",
+      "A sign changes when both factors of the exponent are odd.",
+      "Why does the first degree include h?",
+      "Its h contractions have already added h to the starting cohomological degree.",
+      [
+        539,
+        543
+      ],
+      [
+        708
+      ]
+    ],
+    [
+      "Why can the extra directions be forgotten?",
+      "Recover a class on tests",
+      "\\mathrm{res}(\\xi)=\\lambda_h(x)",
+      "Existence and detection use opposite halves of bijectivity.",
+      "Are all point lifts equal?",
+      "The universal point records every choice by a map of pairs. Uniqueness concerns the map for prescribed data.",
+      [
+        543
+      ],
+      [
+        709
+      ]
+    ],
+    [
+      "Why does weight h use a negative exponent?",
+      "Read the old coordinate in the twist",
+      "\\chi(g^{-1})^h=\\chi(g)^{-h}",
+      "The change of coordinates is reversed before taking the power.",
+      "Why does a congruence suffice?",
+      "The squared displacement vanishes in the ring in which the coordinates are compared.",
+      [
+        544,
+        545
+      ],
+      [
+        710
+      ]
+    ],
+    [
+      "Where is the vector chosen just once?",
+      "Pull the weight back to a vector",
+      "J_Y(gv)=J_Y(\\chi(g)^{-h}v)",
+      "One injection detects an equality on tests. A second detects it on vectors.",
+      "Which maps need inverses?",
+      "The construction inverts J on Y and B on W. On W it only applies J forward.",
+      [
+        545,
+        465
+      ],
+      [
+        711
+      ]
+    ],
+    [
+      "How can a whole tower of roots count as a line?",
+      "Keep the action on the roots",
+      "r(1/n)^n=v",
+      "The projection is tested on cohomology with the action included.",
+      "Does a line mean a unique root?",
+      "It means the projection gives the required cohomology isomorphism.",
+      [
+        546
+      ],
+      [
+        712
+      ]
+    ],
+    [
+      "Why may the period have to grow?",
+      "Enlarge the allowed period",
+      "m\\rightsquigarrow pm",
+      "The drift over one cycle vanishes after p cycles.",
+      "Where is characteristic p used?",
+      "It kills p copies of the same cycle sum.",
+      [
+        546
+      ],
+      [
+        713
+      ]
+    ],
+    [
+      "How do divided powers replace the periodic sum?",
+      "Invert the corrected difference",
+      "(1-pW)^{-1}=\\sum_{i\\ge0}(pW)^i",
+      "The small error is inverted before q is made a unit.",
+      "Why is an onto difference insufficient?",
+      "It could leave extra fixed elements. The decomposition and injectivity exclude them.",
+      [
+        547
+      ],
+      [
+        714
+      ]
+    ]
+  ],
+  "links": {
+    "622": [
+      [
+        "Find the annihilation hypothesis",
+        465,
+        436,
+        463
+      ],
+      [
+        "Check the order of choices",
+        545,
+        265,
+        288
+      ],
+      [
+        "See the sum use one vector",
+        465,
+        464,
+        473
+      ]
+    ],
+    "623": [
+      [
+        "Decode the two inequalities",
+        538,
+        138,
+        156
+      ],
+      [
+        "Correct a candidate lift",
+        538,
+        250,
+        272
+      ],
+      [
+        "Compare the four and five lemmas",
+        538,
+        291,
+        326
+      ]
+    ],
+    "624": [
+      [
+        "Check the ring pair",
+        541,
+        123,
+        144
+      ],
+      [
+        "Find the scalar and reduction",
+        541,
+        227,
+        263
+      ],
+      [
+        "Lift and remove the ideal",
+        541,
+        315,
+        361
+      ],
+      [
+        "Locate the flat base change",
+        541,
+        395,
+        424
+      ]
+    ],
+    "625": [
+      [
+        "Follow a pure tensor",
+        542,
+        140,
+        161
+      ],
+      [
+        "Separate the two comparisons",
+        542,
+        235,
+        268
+      ],
+      [
+        "Assemble the map",
+        542,
+        290,
+        321
+      ],
+      [
+        "Check the three guarantees",
+        545,
+        102,
+        137
+      ],
+      [
+        "Find the period map construction",
+        545,
+        171,
+        198
+      ]
+    ],
+    "626": [
+      [
+        "Square the kernel and lift scalars",
+        540,
+        135,
+        175
+      ],
+      [
+        "Multiply a lift by μ",
+        540,
+        367,
+        403
+      ],
+      [
+        "Prove exactness",
+        540,
+        415,
+        464
+      ],
+      [
+        "Combine the two readings",
+        543,
+        136,
+        167
+      ]
+    ],
+    "627": [
+      [
+        "Build the triangular action",
+        539,
+        194,
+        239
+      ],
+      [
+        "Read contraction on a wedge",
+        539,
+        307,
+        353
+      ],
+      [
+        "Check composition and powers",
+        543,
+        253,
+        281
+      ],
+      [
+        "Find λ in the source",
+        543,
+        383,
+        406
+      ]
+    ],
+    "628": [
+      [
+        "Check the graded sign",
+        539,
+        112,
+        150
+      ],
+      [
+        "See scaling",
+        543,
+        458,
+        474
+      ],
+      [
+        "Distribute contractions",
+        543,
+        592,
+        623
+      ],
+      [
+        "Read the product formula",
+        543,
+        637,
+        657
+      ]
+    ],
+    "629": [
+      [
+        "Separate the two uses of restriction",
+        543,
+        676,
+        710
+      ],
+      [
+        "Choose the images of basis directions",
+        543,
+        716,
+        740
+      ],
+      [
+        "Cover by charts",
+        543,
+        780,
+        811
+      ],
+      [
+        "Read off the unique map",
+        543,
+        812,
+        852
+      ]
+    ],
+    "630": [
+      [
+        "See why the inverse appears",
+        544,
+        55,
+        106
+      ],
+      [
+        "Move the twist past the powers",
+        544,
+        134,
+        160
+      ],
+      [
+        "Check the fixed field and scalar",
+        544,
+        175,
+        198
+      ],
+      [
+        "Use injectivity on pairs",
+        545,
+        337,
+        355
+      ]
+    ],
+    "631": [
+      [
+        "Match the comparison targets",
+        545,
+        289,
+        318
+      ],
+      [
+        "Choose v and cancel twice",
+        545,
+        327,
+        364
+      ],
+      [
+        "Commute with every pullback",
+        545,
+        365,
+        375
+      ],
+      [
+        "Return to the operator sum",
+        465,
+        450,
+        473
+      ]
+    ],
+    "632": [
+      [
+        "Read the definition of a line",
+        546,
+        107,
+        131
+      ],
+      [
+        "Find the two tests on the action",
+        546,
+        224,
+        252
+      ],
+      [
+        "Decode a compatible root system",
+        546,
+        343,
+        370
+      ],
+      [
+        "Follow the root orbit",
+        546,
+        705,
+        726
+      ],
+      [
+        "Read the line conclusion",
+        546,
+        742,
+        757
+      ]
+    ],
+    "633": [
+      [
+        "Check which periods are allowed",
+        546,
+        414,
+        445
+      ],
+      [
+        "Build the split difference sequence",
+        546,
+        448,
+        489
+      ],
+      [
+        "Apply it to roots",
+        546,
+        745,
+        776
+      ],
+      [
+        "Identify the shift",
+        546,
+        802,
+        837
+      ]
+    ],
+    "634": [
+      [
+        "Adjoin the divided powers",
+        547,
+        210,
+        241
+      ],
+      [
+        "Change the basis",
+        547,
+        294,
+        322
+      ],
+      [
+        "Invert the error and check fixed points",
+        547,
+        406,
+        442
+      ],
+      [
+        "Extend the scalars",
+        547,
+        450,
+        472
+      ],
+      [
+        "Find the translation and divisibility",
+        547,
+        492,
+        523
+      ],
+      [
+        "Check both basis identities",
+        547,
+        529,
+        583
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+  ]
+}

@@ -1,0 +1,1528 @@
+{
+  "overview": [
+    [
+      "What would make the cross terms affordable?",
+      "One pair, two estimates",
+      "(d\\eta)^2\\le G_1G_2",
+      "We need a lower bound on the two denominators and an upper bound on how often each size of lattice occurs.",
+      "Why count with weights?",
+      "A large discriminant will make a pair cheap. Counting every pair at the highest possible price loses that information.",
+      [
+        680,
+        670,
+        654,
+        688
+      ],
+      [
+        917
+      ]
+    ],
+    [
+      "What does the same block force?",
+      "Recover the congruence",
+      "g_2g_1^{-1}=1+MW",
+      "The difference from the identity is divisible by the full level in the lattice coordinates.",
+      "Can we subtract the two raw rational matrices and read off their residues?",
+      "First use the two class representatives to express both motions in the same integral coordinates.",
+      [
+        673,
+        674,
+        687
+      ],
+      [
+        918
+      ]
+    ],
+    [
+      "Why can the finite test use rational motions?",
+      "Keep the phase fixed",
+      "\\bar u s=s\\bar v\\Rightarrow\\chi(u)=\\chi(v)",
+      "The approximation chooses a rational motion with the required congruence and the same character value.",
+      "Does merely getting close make two complex phases equal?",
+      "The level condition makes the relevant character exactly constant under these permitted changes.",
+      [
+        673,
+        674
+      ],
+      [
+        919
+      ]
+    ],
+    [
+      "How does nearness become a finite list?",
+      "Box the frame products",
+      "\\#S\\le(1+2R)^{2fm}",
+      "An integral tuple with bounded images at every place has only finitely many possibilities.",
+      "Does a bounded set in one complex embedding suffice?",
+      "The spacing argument uses every embedding. A small image can have large conjugates.",
+      [
+        675,
+        677
+      ],
+      [
+        920
+      ]
+    ],
+    [
+      "Why can a difference of squares never be negative?",
+      "Read the discriminant",
+      "\\Delta_v=N\\|u_v\\|^2",
+      "A column of the adjugate turns a difference of squares into a squared length.",
+      "Is zero discriminant the same as a singular Z?",
+      "Singularity implies zero discriminant. Even with invertible Z the positive component of the chosen vector may vanish.",
+      [
+        673,
+        677,
+        678
+      ],
+      [
+        921
+      ]
+    ],
+    [
+      "How can a relation be a single function?",
+      "Turn a link into a map",
+      "\\|a\\|^2+N|\\mu|^2=\\|b\\|^2+N|\\lambda|^2",
+      "Crossing the two negative coordinates produces a positive norm on each side.",
+      "Why does uniqueness also give existence for every input?",
+      "Injectivity alone would be insufficient. The link and the input space both have dimension k+1.",
+      [
+        678
+      ],
+      [
+        922
+      ]
+    ],
+    [
+      "Why are there two different coranks?",
+      "Separate two losses",
+      "\\ell\\le h+1",
+      "Two links can be equal while their common positive space still loses one dimension.",
+      "If h=0, must ℓ=0?",
+      "An equal top-cell pair has one positive direction missing. An equal lower-cell pair keeps them all.",
+      [
+        677,
+        680,
+        686,
+        687,
+        664
+      ],
+      [
+        923
+      ]
+    ],
+    [
+      "What disappears on passing to a quotient?",
+      "Remove shared directions",
+      "I=A\\cap\\gamma A",
+      "After removing I, the first isotropic columns and the negative vector form a basis on each side.",
+      "Can we simply delete the same coordinates in both frames?",
+      "The shared directions may be combinations. The proof checks independence after projection and proves that the retained columns span modulo I.",
+      [
+        689,
+        665
+      ],
+      [
+        924
+      ]
+    ],
+    [
+      "Which lattice belongs to a pair?",
+      "Impose both lift tests",
+      "L_{12}=\\Lambda_W\\cap L_1\\cap L_2",
+      "Fix the shared space first. Then impose the two arithmetic conditions on its vectors.",
+      "Why keep the two one-sided lattices?",
+      "Each gives a bound from one motion. We later pay an index to pass from it to their intersection.",
+      [
+        680,
+        671,
+        686,
+        687
+      ],
+      [
+        925
+      ]
+    ],
+    [
+      "Why take a square root of the Gram determinant?",
+      "Measure the index",
+      "d(L')=[L:L']\\,d(L)",
+      "The Gram determinant sees the basis change twice. The discriminant counts its size once.",
+      "What if a rank is specified incorrectly?",
+      "The definition returns zero in the fallback case. A rank witness is needed before taking reciprocals or inferring positivity.",
+      [
+        679
+      ],
+      [
+        926
+      ]
+    ],
+    [
+      "How can short vectors encode a large subspace?",
+      "Count by the missing directions",
+      "T=\\ker X^*",
+      "A space missing ℓ dimensions can be described by ℓ independent normal vectors.",
+      "Does a bound on the product bound each vector equally?",
+      "It allows different lengths. The weighted sum factors because the bound is multiplicative.",
+      [
+        676
+      ],
+      [
+        927
+      ]
+    ],
+    [
+      "What remains after the span is fixed?",
+      "Sum over indices",
+      "d(L)=a\\,t",
+      "Finite-index choices contribute a separate convergent sum over the index t.",
+      "Can a projection and its kernel determine a sublattice?",
+      "Their relative placement can vary. The proof counts the extra choices before splitting the weighted sum.",
+      [
+        679,
+        684
+      ],
+      [
+        928
+      ]
+    ],
+    [
+      "Where does the missing factor of N come from?",
+      "Test a row modulo π",
+      "\\#\\text{positions}\\le t(N^f)^\\ell",
+      "As the class varies, a distinguished row has to vanish on the lattice modulo π.",
+      "Does every row occur as a class?",
+      "The proof bounds the number of eligible positions from above. It needs a separate lower bound for all positions in the average.",
+      [
+        673,
+        684
+      ],
+      [
+        929
+      ]
+    ],
+    [
+      "How do the two lattice sums fit together?",
+      "Balance the exponents",
+      "a\\,t\\le H=b^{n^3f}",
+      "A bounded discriminant lets us strengthen both inverse powers at a fixed cost.",
+      "Is the upper bound on d being assumed for every lattice?",
+      "This sum is restricted to bounded discriminant. Chapter 862 shows that every pair being counted qualifies.",
+      [
+        684
+      ],
+      [
+        930
+      ]
+    ],
+    [
+      "How can a lattice distinguish frames?",
+      "Fix a lattice and a label",
+      "L\\subseteq L_\\gamma",
+      "The lattice forces many frame pairings to agree after suitable moves.",
+      "Why fix a subgroup position as well as a class?",
+      "Chapter 835 identifies a residue from its coset and its position together. Omitting the second datum would merge different terms.",
+      [
+        665,
+        668,
+        683,
+        671
+      ],
+      [
+        931
+      ]
+    ],
+    [
+      "Which residues have to be recorded?",
+      "Count in three rounds",
+      "(d(L)^2)^\\varrho",
+      "Match the lift pairings, then the positive coordinates, then the isotropic rows. Each step reduces the remaining freedom.",
+      "Why does the second count depend on ℓ rather than k?",
+      "Once pairings with the rank k−ℓ lattice agree, differences lie in its ℓ-dimensional orthogonal complement.",
+      [
+        683
+      ],
+      [
+        932
+      ]
+    ],
+    [
+      "Why can two frame counts cost just one τ?",
+      "Bound each pair list",
+      "E=2000n^6(\\ell+1)f",
+      "At a fixed lattice and position, allowing all ordered pairs costs at most τ under the corank cap.",
+      "Does taking the square count exactly the admissible pairs?",
+      "It includes combinations with incompatible classes or residues. The nonnegative sum permits that enlargement.",
+      [
+        683,
+        688,
+        677
+      ],
+      [
+        933
+      ]
+    ],
+    [
+      "How do we lift a whole link?",
+      "Choose orthogonal lifts",
+      "U\\mapsto(0\\mid V)",
+      "The kernel gives enough freedom to normalize the missing coordinates without changing the link.",
+      "Is a lift unique?",
+      "Adding a common isotropic vector leaves its link image unchanged. The proof uses this freedom to impose duality conditions.",
+      [
+        678,
+        681
+      ],
+      [
+        934
+      ]
+    ],
+    [
+      "Why add N to two diagonal entries?",
+      "Border the Gram matrix",
+      "|\\mathrm{Nm}\\det C|=|\\mathrm{Nm}\\,\\delta_*|^2",
+      "Cancelling the two negative self-pairings exposes a matrix with only cross blocks.",
+      "Is adding N a change of basis?",
+      "It changes a Gram matrix. The bordered determinant calculation tracks this update explicitly.",
+      [
+        681,
+        682,
+        665
+      ],
+      [
+        935
+      ]
+    ],
+    [
+      "Which indices control a lifted lattice?",
+      "Enforce the level",
+      "T^2\\,Q\\le (M^{2if}g/N^f)^2",
+      "Row indices account for the minor gauge. The torsion index remains available for the second term of a pair.",
+      "Why keep a factor that makes the bound stronger?",
+      "When the second lift condition is imposed, a finite index may enlarge the discriminant. This is the factor that will cover it.",
+      [
+        681,
+        682
+      ],
+      [
+        936
+      ]
+    ],
+    [
+      "When do the two z tests become independent?",
+      "Measure the two tests",
+      "z^+,\\ U_\\gamma^{-1}z^+",
+      "The determinant of the two tests detects the top cell and brings back the discriminant term of the maximum.",
+      "Does every meeting prime always give an extra factor?",
+      "The proof uses the meeting factor only where both independent tests survive on the common space.",
+      [
+        685,
+        686
+      ],
+      [
+        937
+      ]
+    ],
+    [
+      "How much of a link is shared?",
+      "Split into three spaces",
+      "(T\\,d(C)\\,X)^2 Q_{\\rm out}\\le G^2",
+      "Each motion supplies a one-sided lattice bound and a determinant for its unshared directions.",
+      "Can we split the integral lattice by projecting any basis?",
+      "Projection need not preserve integrality. The proof permits adding combinations of the shared columns to the other columns.",
+      [
+        686
+      ],
+      [
+        938
+      ]
+    ],
+    [
+      "Why must different links cost a power of M?",
+      "Pair the complements",
+      "Q_1Q_2\\ge(M/2)^{4hf}",
+      "The mixed determinant is nonzero. Matching reductions force divisibility, while a positive norm bounds its size.",
+      "Can we take a determinant before checking its kernel?",
+      "A zero determinant would satisfy every divisibility test. The complement argument rules out precisely that case.",
+      [
+        678,
+        686,
+        687
+      ],
+      [
+        939
+      ]
+    ],
+    [
+      "What does the second lift condition cost?",
+      "Pay the opposite index",
+      "[C_1:L_{12}]\\mid T_2",
+      "The cost of imposing the second test divides the torsion index of the second motion.",
+      "Why divisibility instead of equality?",
+      "Some possible obstruction classes may never occur. The image detected by the first lattice can be smaller.",
+      [
+        687
+      ],
+      [
+        940
+      ]
+    ],
+    [
+      "Why do the torsion indices switch sides?",
+      "Obtain the pair inequality",
+      "\\eta=X(M/2)^{hf}",
+      "An index from the first motion covers the loss of adding the first test to the second lattice, and conversely.",
+      "Do we multiply two unrelated savings in every case?",
+      "If h is positive then X must be one here. When X exceeds one the links coincide, so h is zero.",
+      [
+        687
+      ],
+      [
+        941
+      ]
+    ],
+    [
+      "Are any pairs outside the counting range?",
+      "Close the two restrictions",
+      "b^{18hf}d\\le b^{n^3f}",
+      "A lower bound from the level and an upper bound from the box force a cap on the number of missing directions.",
+      "Is it valid to cancel d when bounding h?",
+      "The proof first establishes d≥1. A positive number below one could hide growth in h.",
+      [
+        677,
+        687,
+        654
+      ],
+      [
+        942
+      ]
+    ],
+    [
+      "How much total weight can one corank carry?",
+      "Recover the pair scale",
+      "\\sum_{\\ell\\ {\\rm fixed}}d^{-k}\\le n_p\\tau^{\\ell+2}",
+      "The two representatives share one position label. Its multiplicity occurs only once.",
+      "Why not pay once per possible right class?",
+      "The frame set in chapter 851 already ranged over right classes. Its Cartesian square includes the shared right class of every pair.",
+      [
+        688,
+        677,
+        654
+      ],
+      [
+        943
+      ]
+    ],
+    [
+      "Where do the six powers of τ come from?",
+      "Combine count and price",
+      "\\tau^{\\ell+6}D/\\eta^k",
+      "Four powers come from the two orbit allowances and two more from the weighted count beyond the corank cost.",
+      "Must every pair use the same gain?",
+      "The witnesses may depend on the pair. The resulting upper bound B has to work uniformly.",
+      [
+        654
+      ],
+      [
+        944
+      ]
+    ],
+    [
+      "Why can equal links still be an error term?",
+      "Bound the other pairs",
+      "B=D_{\\rm id}/\\tau^{10}",
+      "Equal lower links have no level saving. Their smaller second moment is just enough.",
+      "If both terms have zero discriminant, do their links have to agree?",
+      "No. Different links still use the level saving. Equal lower links require a separate calculation.",
+      [
+        654,
+        687,
+        673
+      ],
+      [
+        945
+      ]
+    ],
+    [
+      "Where does the meeting norm finally pay off?",
+      "Return to the second moment",
+      "(b^{2f}/z)^kD_{\\rm main}",
+      "A lower bound z on the product of meeting norms becomes a k-th power saving in the retained family.",
+      "Is this always smaller than the main second moment?",
+      "Only if z exceeds b²ᶠ. The later application needs an appropriate meeting threshold or another estimate.",
+      [
+        687,
+        654
+      ],
+      [
+        946
+      ]
+    ]
+  ],
+  "links": {
+    "837": [
+      [
+        "Identify the pair and gauge",
+        680,
+        65,
+        103
+      ],
+      [
+        "Recall the allowance",
+        670,
+        47,
+        60
+      ],
+      [
+        "See where the gain enters",
+        654,
+        153,
+        206
+      ],
+      [
+        "Preview the weighted count",
+        688,
+        182,
+        211
+      ]
+    ],
+    "838": [
+      [
+        "Read the level and form",
+        673,
+        161,
+        169
+      ],
+      [
+        "Put a term in a block",
+        673,
+        373,
+        391
+      ],
+      [
+        "Restore the conjugate place",
+        674,
+        487,
+        538
+      ],
+      [
+        "Prove the equivalence",
+        674,
+        597,
+        629
+      ],
+      [
+        "Use the quotient",
+        687,
+        629,
+        649
+      ]
+    ],
+    "839": [
+      [
+        "State agreement",
+        673,
+        737,
+        747
+      ],
+      [
+        "Test integrality",
+        674,
+        572,
+        596
+      ],
+      [
+        "Check density",
+        674,
+        702,
+        733
+      ],
+      [
+        "Preserve the phase",
+        674,
+        775,
+        802
+      ],
+      [
+        "Compare the waves",
+        674,
+        818,
+        830
+      ],
+      [
+        "Choose the rational lift",
+        674,
+        860,
+        875
+      ]
+    ],
+    "840": [
+      [
+        "Choose representatives measurably",
+        675,
+        40,
+        76
+      ],
+      [
+        "Pack integral tuples",
+        675,
+        77,
+        104
+      ],
+      [
+        "Bound the residue domain",
+        675,
+        145,
+        181
+      ],
+      [
+        "Define the box",
+        675,
+        200,
+        224
+      ],
+      [
+        "Bound the frame",
+        675,
+        272,
+        333
+      ],
+      [
+        "Bound entries and minors",
+        677,
+        541,
+        582
+      ],
+      [
+        "Check integrality",
+        677,
+        618,
+        626
+      ]
+    ],
+    "841": [
+      [
+        "Read the definition",
+        673,
+        269,
+        277
+      ],
+      [
+        "Isolate the positive part",
+        677,
+        245,
+        265
+      ],
+      [
+        "Check the sign",
+        677,
+        302,
+        344
+      ],
+      [
+        "Handle both determinant cases",
+        678,
+        862,
+        915
+      ],
+      [
+        "Express the intersection",
+        678,
+        917,
+        937
+      ]
+    ],
+    "842": [
+      [
+        "Describe the relation",
+        678,
+        79,
+        119
+      ],
+      [
+        "Cross the coordinates",
+        678,
+        393,
+        425
+      ],
+      [
+        "Check positivity",
+        678,
+        494,
+        529
+      ],
+      [
+        "Count dimensions",
+        678,
+        584,
+        632
+      ],
+      [
+        "Obtain an isometry",
+        678,
+        638,
+        683
+      ],
+      [
+        "Compare two graphs",
+        678,
+        735,
+        752
+      ]
+    ],
+    "843": [
+      [
+        "Identify the common space",
+        677,
+        58,
+        68
+      ],
+      [
+        "Define the corank",
+        680,
+        55,
+        72
+      ],
+      [
+        "Count the coordinate tests",
+        686,
+        492,
+        529
+      ],
+      [
+        "Compare the two losses",
+        687,
+        50,
+        99
+      ],
+      [
+        "Check the identical case",
+        664,
+        466,
+        486
+      ]
+    ],
+    "844": [
+      [
+        "State the quotient test",
+        689,
+        54,
+        87
+      ],
+      [
+        "Check the kernel",
+        689,
+        92,
+        147
+      ],
+      [
+        "Recover the missing directions",
+        689,
+        152,
+        191
+      ],
+      [
+        "Obtain both bases",
+        689,
+        193,
+        244
+      ],
+      [
+        "Check the pairing determinant",
+        665,
+        735,
+        738
+      ]
+    ],
+    "845": [
+      [
+        "Read all three intersections",
+        680,
+        40,
+        66
+      ],
+      [
+        "Express an orthogonal lift",
+        671,
+        356,
+        379
+      ],
+      [
+        "Express membership by products",
+        686,
+        318,
+        333
+      ],
+      [
+        "Follow a corrected vector",
+        687,
+        629,
+        651
+      ],
+      [
+        "Rejoin the one-sided tests",
+        687,
+        702,
+        711
+      ]
+    ],
+    "846": [
+      [
+        "Inspect the fallback",
+        679,
+        293,
+        309
+      ],
+      [
+        "Compare two bases",
+        679,
+        324,
+        363
+      ],
+      [
+        "Prove positivity",
+        679,
+        367,
+        396
+      ],
+      [
+        "Change a finite index",
+        679,
+        501,
+        538
+      ],
+      [
+        "Restrict to a subspace",
+        679,
+        606,
+        647
+      ]
+    ],
+    "847": [
+      [
+        "Compare orthogonal complements",
+        676,
+        322,
+        372
+      ],
+      [
+        "Select short normals",
+        676,
+        495,
+        529
+      ],
+      [
+        "Apply the determinant identity",
+        676,
+        530,
+        581
+      ],
+      [
+        "Invert the length estimate",
+        676,
+        590,
+        622
+      ],
+      [
+        "Sum over tuples",
+        676,
+        630,
+        681
+      ]
+    ],
+    "848": [
+      [
+        "Project and count lifts",
+        679,
+        83,
+        120
+      ],
+      [
+        "Iterate the product bound",
+        679,
+        124,
+        193
+      ],
+      [
+        "Identify the finite index",
+        679,
+        659,
+        702
+      ],
+      [
+        "Sum the inverse indices",
+        679,
+        710,
+        734
+      ],
+      [
+        "Apply the degree hypothesis",
+        684,
+        570,
+        586
+      ]
+    ],
+    "849": [
+      [
+        "Locate the special basis",
+        673,
+        165,
+        169
+      ],
+      [
+        "Compare inverse rows",
+        684,
+        88,
+        129
+      ],
+      [
+        "Transfer a class",
+        684,
+        147,
+        204
+      ],
+      [
+        "Bound the possible values",
+        684,
+        319,
+        372
+      ],
+      [
+        "Count positions",
+        684,
+        373,
+        442
+      ],
+      [
+        "Check the assumed index",
+        673,
+        521,
+        527
+      ]
+    ],
+    "850": [
+      [
+        "Clear the denominators",
+        684,
+        452,
+        467
+      ],
+      [
+        "Sum over positions",
+        684,
+        516,
+        565
+      ],
+      [
+        "Multiply the two bounds",
+        684,
+        597,
+        657
+      ],
+      [
+        "Inspect the scale estimates",
+        684,
+        688,
+        769
+      ],
+      [
+        "Average over classes",
+        684,
+        774,
+        826
+      ]
+    ],
+    "851": [
+      [
+        "Recover the position",
+        665,
+        458,
+        466
+      ],
+      [
+        "Use separation",
+        668,
+        116,
+        145
+      ],
+      [
+        "Define the frame set",
+        683,
+        108,
+        155
+      ],
+      [
+        "Lift a basis",
+        671,
+        356,
+        398
+      ],
+      [
+        "Group by rank and products",
+        683,
+        528,
+        567
+      ]
+    ],
+    "852": [
+      [
+        "Count lift residues",
+        683,
+        435,
+        479
+      ],
+      [
+        "Pass to the complement",
+        683,
+        360,
+        421
+      ],
+      [
+        "Match the positive part",
+        683,
+        337,
+        359
+      ],
+      [
+        "Compare the final rows",
+        683,
+        275,
+        330
+      ],
+      [
+        "Bound the shared records",
+        683,
+        178,
+        226
+      ]
+    ],
+    "853": [
+      [
+        "Combine the factors",
+        683,
+        485,
+        523
+      ],
+      [
+        "Bound every frame set",
+        683,
+        528,
+        580
+      ],
+      [
+        "Apply to a single position",
+        683,
+        585,
+        606
+      ],
+      [
+        "Double the exponent",
+        688,
+        52,
+        62
+      ],
+      [
+        "Enlarge to a square",
+        688,
+        130,
+        174
+      ],
+      [
+        "Check the scale",
+        677,
+        484,
+        496
+      ]
+    ],
+    "854": [
+      [
+        "Project a vector",
+        678,
+        446,
+        480
+      ],
+      [
+        "Identify the kernel",
+        678,
+        703,
+        733
+      ],
+      [
+        "Read the lift conditions",
+        681,
+        55,
+        74
+      ],
+      [
+        "Find dual columns",
+        681,
+        78,
+        99
+      ],
+      [
+        "Correct the lifts",
+        681,
+        100,
+        165
+      ]
+    ],
+    "855": [
+      [
+        "Calculate the added border",
+        681,
+        212,
+        260
+      ],
+      [
+        "Evaluate its determinant",
+        681,
+        262,
+        319
+      ],
+      [
+        "Pass to quotient coordinates",
+        682,
+        211,
+        236
+      ],
+      [
+        "Compare the determinants",
+        682,
+        242,
+        289
+      ],
+      [
+        "Use the subframe identity",
+        665,
+        718,
+        735
+      ]
+    ],
+    "856": [
+      [
+        "Trace the divisors",
+        681,
+        381,
+        446
+      ],
+      [
+        "Choose integral lifts",
+        682,
+        341,
+        376
+      ],
+      [
+        "Exclude zero indices",
+        682,
+        444,
+        488
+      ],
+      [
+        "Add the level condition",
+        682,
+        499,
+        513
+      ],
+      [
+        "Bound the restriction",
+        682,
+        751,
+        791
+      ],
+      [
+        "Obtain the level estimate",
+        682,
+        795,
+        840
+      ]
+    ],
+    "857": [
+      [
+        "Identify the two vectors",
+        685,
+        48,
+        89
+      ],
+      [
+        "Handle the lower cell",
+        685,
+        238,
+        272
+      ],
+      [
+        "Compute their Gram matrix",
+        685,
+        303,
+        345
+      ],
+      [
+        "Evaluate the product",
+        685,
+        347,
+        395
+      ],
+      [
+        "Apply meeting divisibility",
+        686,
+        160,
+        200
+      ],
+      [
+        "Check the minor sizes",
+        686,
+        208,
+        253
+      ]
+    ],
+    "858": [
+      [
+        "Split a lattice with a shear",
+        686,
+        110,
+        154
+      ],
+      [
+        "Price the z tests",
+        686,
+        255,
+        291
+      ],
+      [
+        "Bound the common part",
+        686,
+        364,
+        396
+      ],
+      [
+        "Inspect the output",
+        686,
+        452,
+        484
+      ],
+      [
+        "Construct the three blocks",
+        686,
+        543,
+        607
+      ],
+      [
+        "Combine the factors",
+        686,
+        608,
+        642
+      ]
+    ],
+    "859": [
+      [
+        "Check self-orthogonality",
+        678,
+        761,
+        803
+      ],
+      [
+        "Divide mixed pairings by M",
+        686,
+        645,
+        686
+      ],
+      [
+        "Compare sum and difference",
+        687,
+        122,
+        156
+      ],
+      [
+        "Use the determinant bound",
+        687,
+        212,
+        265
+      ],
+      [
+        "Rule out the kernel",
+        687,
+        274,
+        301
+      ],
+      [
+        "Apply to both lattices",
+        687,
+        316,
+        348
+      ]
+    ],
+    "860": [
+      [
+        "Identify the allowed span",
+        687,
+        464,
+        514
+      ],
+      [
+        "Transport the discrepancy",
+        687,
+        572,
+        627
+      ],
+      [
+        "Write the corrected vector",
+        687,
+        629,
+        668
+      ],
+      [
+        "Prove divisibility",
+        687,
+        702,
+        751
+      ],
+      [
+        "Get rank and discriminant",
+        687,
+        756,
+        804
+      ],
+      [
+        "Exchange the two motions",
+        687,
+        806,
+        822
+      ]
+    ],
+    "861": [
+      [
+        "Choose a common meeting factor",
+        687,
+        373,
+        411
+      ],
+      [
+        "Combine the two splittings",
+        687,
+        412,
+        443
+      ],
+      [
+        "Check symmetry",
+        687,
+        806,
+        822
+      ],
+      [
+        "Match the crossed indices",
+        687,
+        826,
+        855
+      ]
+    ],
+    "862": [
+      [
+        "Start from height bounds",
+        677,
+        541,
+        581
+      ],
+      [
+        "Establish the lower bound",
+        687,
+        793,
+        805
+      ],
+      [
+        "Bound the level gauge",
+        687,
+        867,
+        919
+      ],
+      [
+        "Compare the powers",
+        654,
+        89,
+        134
+      ],
+      [
+        "Check membership",
+        654,
+        141,
+        151
+      ]
+    ],
+    "863": [
+      [
+        "Assign a shared label",
+        688,
+        63,
+        99
+      ],
+      [
+        "Restrict the lattice",
+        688,
+        102,
+        124
+      ],
+      [
+        "Count each group",
+        688,
+        125,
+        178
+      ],
+      [
+        "Recover the scale",
+        688,
+        187,
+        211
+      ],
+      [
+        "Compare the definition",
+        677,
+        104,
+        109
+      ],
+      [
+        "Recover the reduction",
+        654,
+        57,
+        65
+      ]
+    ],
+    "864": [
+      [
+        "Multiply two allowances",
+        654,
+        153,
+        206
+      ],
+      [
+        "Normalize a single pair",
+        654,
+        208,
+        232
+      ],
+      [
+        "Count coranks",
+        654,
+        233,
+        246
+      ],
+      [
+        "Inspect the quantifiers",
+        654,
+        248,
+        283
+      ],
+      [
+        "Sum the weights",
+        654,
+        284,
+        306
+      ]
+    ],
+    "865": [
+      [
+        "Define the retained family",
+        654,
+        310,
+        331
+      ],
+      [
+        "Compare discriminants",
+        687,
+        85,
+        99
+      ],
+      [
+        "Treat different links",
+        654,
+        335,
+        378
+      ],
+      [
+        "Treat equal lower links",
+        654,
+        384,
+        426
+      ],
+      [
+        "Close the other case",
+        654,
+        427,
+        448
+      ],
+      [
+        "Check both moment assumptions",
+        673,
+        513,
+        521
+      ]
+    ],
+    "866": [
+      [
+        "Apply the meeting factor",
+        687,
+        826,
+        855
+      ],
+      [
+        "Evaluate the retained sum",
+        654,
+        454,
+        485
+      ],
+      [
+        "Reconstruct the pair",
+        654,
+        504,
+        547
+      ],
+      [
+        "Expand the block",
+        654,
+        606,
+        655
+      ],
+      [
+        "Recover the error bound",
+        654,
+        682,
+        715
+      ],
+      [
+        "Recover the link bound",
+        654,
+        759,
+        805
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    2,
+    0,
+    2,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+  ]
+}

@@ -1,0 +1,1023 @@
+{
+  "overview": [
+    [
+      "What must pass from one lift to the next?",
+      "Pass through one lift",
+      "F(h)=\\int_{[R]}W\\Theta",
+      "Hold the target point fixed and follow the terms in its theta kernel.",
+      "Does unfolding immediately give a finite sum?",
+      "The first series may still be infinite. Support and a second averaging argument enter later.",
+      [
+        718,
+        719,
+        726,
+        727
+      ],
+      [
+        992
+      ]
+    ],
+    [
+      "Which changes leave the important entries alone?",
+      "Read the height restrictions",
+      "M_{ba}=0\\quad(b<a+d)",
+      "Reflection turns a condition on selected columns into control on both sides of the string.",
+      "Can the middle vector mix freely with X?",
+      "The group still distinguishes string entries even when the heights agree.",
+      [
+        720
+      ],
+      [
+        993
+      ]
+    ],
+    [
+      "How can a map shorten a string without scrambling it?",
+      "Shorten the string",
+      "T^\\dagger T=\\mathrm{shift}",
+      "Normalized powers pass to the same positions until the last disappears.",
+      "Is T†T an orthogonal projection?",
+      "The adjoint uses the graded forms and the product advances the string.",
+      [
+        720,
+        724
+      ],
+      [
+        994
+      ]
+    ],
+    [
+      "How does the theta sum remember just part of a matrix?",
+      "Average and group the terms",
+      "\\sum_{[w]} C_d(f,w)=f(0)",
+      "An average along positive directions depends only on a rational class modulo nonnegative maps.",
+      "Does the averaging include degree zero?",
+      "Only positive degrees are averaged. The rational class can forget more.",
+      [
+        726
+      ],
+      [
+        995
+      ]
+    ],
+    [
+      "Which terms can resist a phase change?",
+      "Test the phase ratio",
+      "\\chi_T(u)/\\chi_w(u)",
+      "A candidate survives when every permitted twist gives the same phase for w and T.",
+      "Is the test family independent of w?",
+      "The degree of w(u−1) restricts which translations can test this candidate.",
+      [
+        725,
+        726,
+        727
+      ],
+      [
+        996
+      ]
+    ],
+    [
+      "Why can we discard an orbit but hesitate over one term?",
+      "Group a whole orbit",
+      "I=cI,\\quad c\\ne1",
+      "The stabilizer fixes the label. The unfolded integral on that quotient vanishes by the twist lemma.",
+      "Must the same translation kill all orbits?",
+      "A different witness suffices for each representative.",
+      [
+        725,
+        727
+      ],
+      [
+        997
+      ]
+    ],
+    [
+      "Why start with a deliberately flat target?",
+      "Align the positive columns",
+      "A^*J'A=B^*J'B",
+      "With target weights zero, Gram tests and injectivity allow a rational isometry to align the columns.",
+      "Why keep translates of the agreeing block?",
+      "A separate rational motion may be needed to put each survivor into that block.",
+      [
+        725,
+        727
+      ],
+      [
+        998
+      ]
+    ],
+    [
+      "How can changing the weights leave the answer unchanged?",
+      "Isolate one class",
+      "\\max(0,b)<a",
+      "After regrouping and cancellation only the class of T is needed inside the block.",
+      "Does the surviving matrix equal T?",
+      "Only its entries of negative degree have to match.",
+      [
+        720,
+        726,
+        725,
+        727
+      ],
+      [
+        999
+      ]
+    ],
+    [
+      "If only one class remains, why is there still a sum?",
+      "Index the translates",
+      "F(h)=\\sum_q U(q^{-1}h)",
+      "The subgroup preserving the block determines how many distinct translates to include.",
+      "Why the inverse on h?",
+      "Move the action from the class label to the target variable using covariance.",
+      [
+        727,
+        726
+      ],
+      [
+        1000
+      ]
+    ],
+    [
+      "Where does the outer integral go?",
+      "Enlarge the quotient",
+      "\\int_{[\\!G'\\!]} F y=\\int_{R'_0\\backslash G'}U y",
+      "The rapid automorphic test allows the sum to unfold over a larger quotient.",
+      "Is this already a Bessel period on the target?",
+      "The integration variable still runs over the full group modulo rational Bessel points.",
+      [
+        727,
+        725
+      ],
+      [
+        1001
+      ]
+    ],
+    [
+      "What information about a finite point can a string see?",
+      "Compare projection with intersection",
+      "L^-_x\\subseteq L^+_x",
+      "A projected vector may require a companion outside the string. Pairing interchanges the two lattices.",
+      "Which lattice is more restrictive?",
+      "Minus demands that the string vector belong by itself.",
+      [
+        721
+      ],
+      [
+        1002
+      ]
+    ],
+    [
+      "Can we inspect one height at a time?",
+      "Grade a representative",
+      "v=bn d^{-1}",
+      "Correct the Gram matrix with an integral basis change and transport by the inverse unipotent isometry.",
+      "Does graded imply split on each line?",
+      "Only projections by height are guaranteed. A height can contain several coordinates.",
+      [
+        722
+      ],
+      [
+        1003
+      ]
+    ],
+    [
+      "Why should a nonzero term force a lattice inclusion?",
+      "Detect forbidden frequencies",
+      "(\\bar b/\\alpha)T L_x^+\\subseteq L_{x'}^-",
+      "Nonvanishing and translation periods force the scaled string map to carry plus into minus.",
+      "Can membership certify nonvanishing?",
+      "The conclusion only gives a necessary condition.",
+      [
+        729
+      ],
+      [
+        1004
+      ]
+    ],
+    [
+      "What should that inclusion look like at the standard point?",
+      "Fix the local scales",
+      "v_w(c_{\\rm gen})=v_w(a\\bar a)",
+      "An idele specifies local scales. The standard lattice has a mixed generator for odd length.",
+      "Does the valuation identity give equality of scalars?",
+      "It only compares sizes at finite places.",
+      [
+        728,
+        730
+      ],
+      [
+        1005
+      ]
+    ],
+    [
+      "Why is the odd middle exactly the right discrepancy?",
+      "Match consecutive lattices",
+      "T L_1^+=a{L'}_1^-",
+      "The stricter early-position test for projected coefficients at length s matches intersection at length s−1.",
+      "Where can the two tests at equal length differ?",
+      "Only at 2i+1=s. The local factor N then determines how much freedom is added.",
+      [
+        730,
+        724
+      ],
+      [
+        1006
+      ]
+    ],
+    [
+      "How does a bound travel one step?",
+      "Gain one power",
+      "(\\bar q/a)T(\\bar q^k z)=\\bar q^{k+1}y",
+      "Lift a target vector, apply the dual bound, then use the necessary frequency condition.",
+      "Why would a one-sided image estimate be insufficient?",
+      "Every standard target vector needs a preimage of its multiple by a.",
+      [
+        721,
+        730,
+        729,
+        731
+      ],
+      [
+        1007
+      ]
+    ],
+    [
+      "What if the other bound fails?",
+      "Identify the exceptional place",
+      "q^ky\\in L_1^+\\setminus L_1^-",
+      "An escaped vector generates the discrepancy at one place and forces local splitting there.",
+      "Does this prove both bounds for every point?",
+      "A split place at odd length is still possible.",
+      [
+        730,
+        731
+      ],
+      [
+        1008
+      ]
+    ],
+    [
+      "Why do two bounds leave only finitely many choices?",
+      "Count bounded orbits",
+      "\\bar q^k L_1^-\\subseteq L_x^-\\subseteq q^{-k} L_1^-",
+      "A compact set has finite image modulo an open subgroup. Recover minus from the image and match full lattices up to X.",
+      "Are there only finitely many points?",
+      "The finite list works modulo Bessel motion and standard level.",
+      [
+        721,
+        723,
+        731
+      ],
+      [
+        1009
+      ]
+    ],
+    [
+      "How often does a finite list count an orbit?",
+      "Count the covering classes",
+      "m(t)=[S_t:S_t\\cap A]",
+      "Close one seed per orbit under the reference subgroup. The stabilizer measures repeated coverage.",
+      "Does a Lean count of zero always mean empty?",
+      "The cardinality function also returns zero on infinite sets.",
+      [
+        732
+      ],
+      [
+        1010
+      ]
+    ],
+    [
+      "How does the cut turn an integral into a weighted sum?",
+      "Recover the weighted sum",
+      "\\kappa\\sum_{t\\in C} b(t)/m(t)",
+      "The reciprocal multiplicity corrects overlaps. The coset volume cancels the level factor in the assumed period formula.",
+      "Does the cut itself prove the factorization?",
+      "The period on each selected coset must still have the stated product form.",
+      [
+        732
+      ],
+      [
+        1011
+      ]
+    ]
+  ],
+  "links": {
+    "912": [
+      [
+        "Trace a different test",
+        718,
+        215,
+        259
+      ],
+      [
+        "Read the frame condition",
+        719,
+        91,
+        105
+      ],
+      [
+        "Transport to maps",
+        719,
+        163,
+        209
+      ],
+      [
+        "Separate planes",
+        719,
+        263,
+        305
+      ],
+      [
+        "Name the new weight",
+        726,
+        273,
+        289
+      ],
+      [
+        "See the destination",
+        727,
+        518,
+        533
+      ]
+    ],
+    "913": [
+      [
+        "Set the grades",
+        720,
+        100,
+        134
+      ],
+      [
+        "Define the group",
+        720,
+        157,
+        184
+      ],
+      [
+        "Read the zero condition",
+        720,
+        209,
+        226
+      ],
+      [
+        "Reflect the restrictions",
+        720,
+        466,
+        497
+      ],
+      [
+        "Extract the X action",
+        720,
+        556,
+        598
+      ],
+      [
+        "Factor the group",
+        720,
+        609,
+        630
+      ]
+    ],
+    "914": [
+      [
+        "Define the map",
+        720,
+        337,
+        382
+      ],
+      [
+        "Check the error degree",
+        720,
+        809,
+        848
+      ],
+      [
+        "Compute the products",
+        720,
+        875,
+        931
+      ],
+      [
+        "Normalize each line",
+        724,
+        47,
+        81
+      ],
+      [
+        "Check the pairing",
+        724,
+        121,
+        151
+      ],
+      [
+        "Shorten a power",
+        724,
+        235,
+        246
+      ],
+      [
+        "Transport a list",
+        724,
+        276,
+        304
+      ]
+    ],
+    "915": [
+      [
+        "Set up the average",
+        726,
+        264,
+        289
+      ],
+      [
+        "Split off positive degrees",
+        726,
+        304,
+        336
+      ],
+      [
+        "Identify the zero term",
+        726,
+        374,
+        418
+      ],
+      [
+        "Change representatives",
+        726,
+        419,
+        457
+      ],
+      [
+        "Check the adelic phase",
+        726,
+        468,
+        491
+      ],
+      [
+        "Bound the expansion",
+        726,
+        538,
+        578
+      ]
+    ],
+    "916": [
+      [
+        "Read the quantifier",
+        725,
+        533,
+        538
+      ],
+      [
+        "Move the unipotent",
+        726,
+        747,
+        783
+      ],
+      [
+        "Compare phases",
+        726,
+        800,
+        828
+      ],
+      [
+        "Extract a failed test",
+        727,
+        228,
+        249
+      ]
+    ],
+    "917": [
+      [
+        "Establish compactness",
+        725,
+        133,
+        157
+      ],
+      [
+        "Use finite measure",
+        725,
+        257,
+        272
+      ],
+      [
+        "Move the label",
+        727,
+        136,
+        167
+      ],
+      [
+        "Exchange series and integral",
+        727,
+        206,
+        227
+      ],
+      [
+        "Unfold each orbit",
+        727,
+        250,
+        290
+      ],
+      [
+        "Discard a stable difference",
+        727,
+        295,
+        319
+      ]
+    ],
+    "918": [
+      [
+        "Detect form entries",
+        725,
+        550,
+        584
+      ],
+      [
+        "Check injectivity",
+        725,
+        722,
+        773
+      ],
+      [
+        "Extend the isometry",
+        725,
+        774,
+        825
+      ],
+      [
+        "Identify the translates",
+        727,
+        320,
+        336
+      ],
+      [
+        "Remove the complement",
+        727,
+        346,
+        369
+      ]
+    ],
+    "919": [
+      [
+        "Define agreement",
+        720,
+        354,
+        369
+      ],
+      [
+        "See the common coefficient",
+        726,
+        581,
+        614
+      ],
+      [
+        "Sum the free entries",
+        726,
+        615,
+        658
+      ],
+      [
+        "Force the missing entries",
+        725,
+        680,
+        721
+      ],
+      [
+        "Switch weights in the sum",
+        727,
+        370,
+        399
+      ]
+    ],
+    "920": [
+      [
+        "Index translated blocks",
+        727,
+        55,
+        83
+      ],
+      [
+        "Check the stabilizing condition",
+        727,
+        327,
+        336
+      ],
+      [
+        "Move the representative",
+        727,
+        404,
+        431
+      ],
+      [
+        "Sum the translates",
+        727,
+        435,
+        458
+      ],
+      [
+        "Check invariance",
+        726,
+        829,
+        851
+      ],
+      [
+        "Pass equivariance on",
+        726,
+        876,
+        913
+      ]
+    ],
+    "921": [
+      [
+        "Bound the terms",
+        727,
+        459,
+        482
+      ],
+      [
+        "Apply rapid decay",
+        727,
+        483,
+        517
+      ],
+      [
+        "State and exchange integrals",
+        727,
+        518,
+        553
+      ],
+      [
+        "Unfold the quotient",
+        727,
+        554,
+        582
+      ],
+      [
+        "Distinguish the row average",
+        725,
+        408,
+        434
+      ]
+    ],
+    "922": [
+      [
+        "Transport the lattice",
+        721,
+        79,
+        101
+      ],
+      [
+        "Check duality and level",
+        721,
+        121,
+        165
+      ],
+      [
+        "Define the two parts",
+        721,
+        188,
+        222
+      ],
+      [
+        "Test minus",
+        721,
+        262,
+        288
+      ],
+      [
+        "Test plus",
+        721,
+        326,
+        363
+      ],
+      [
+        "Conjugate a bound",
+        721,
+        372,
+        383
+      ]
+    ],
+    "923": [
+      [
+        "Keep degree zero",
+        722,
+        45,
+        80
+      ],
+      [
+        "Correct the Gram matrix",
+        722,
+        132,
+        156
+      ],
+      [
+        "Choose the basis",
+        722,
+        192,
+        212
+      ],
+      [
+        "Match the two forms",
+        722,
+        235,
+        266
+      ],
+      [
+        "Construct the isometry",
+        722,
+        282,
+        331
+      ]
+    ],
+    "924": [
+      [
+        "Extract one degree",
+        729,
+        74,
+        93
+      ],
+      [
+        "Pass to the finite term",
+        729,
+        172,
+        206
+      ],
+      [
+        "Find a compatible frequency",
+        729,
+        229,
+        266
+      ],
+      [
+        "Return to matrix coordinates",
+        729,
+        267,
+        306
+      ],
+      [
+        "Project the moved lattices",
+        729,
+        307,
+        346
+      ]
+    ],
+    "925": [
+      [
+        "Match the chosen scale",
+        728,
+        44,
+        61
+      ],
+      [
+        "Locate the M factor",
+        728,
+        62,
+        85
+      ],
+      [
+        "Compare valuations",
+        728,
+        86,
+        115
+      ],
+      [
+        "Identify the basis",
+        728,
+        116,
+        134
+      ],
+      [
+        "Combine level conditions",
+        728,
+        135,
+        154
+      ],
+      [
+        "Test membership",
+        730,
+        224,
+        257
+      ]
+    ],
+    "926": [
+      [
+        "Relate the scales",
+        730,
+        65,
+        99
+      ],
+      [
+        "Compare the lattices",
+        730,
+        288,
+        323
+      ],
+      [
+        "Test normalized powers",
+        730,
+        386,
+        430
+      ],
+      [
+        "Prove both inclusions",
+        730,
+        431,
+        477
+      ],
+      [
+        "Drop the last coefficient",
+        724,
+        289,
+        304
+      ]
+    ],
+    "927": [
+      [
+        "Dualize the upper bound",
+        721,
+        372,
+        383
+      ],
+      [
+        "Lift a target vector",
+        730,
+        431,
+        477
+      ],
+      [
+        "Apply the frequency inclusion",
+        729,
+        307,
+        346
+      ],
+      [
+        "Compute the new lower bound",
+        731,
+        144,
+        165
+      ]
+    ],
+    "928": [
+      [
+        "Find a pole",
+        730,
+        478,
+        513
+      ],
+      [
+        "Generate locally",
+        730,
+        514,
+        569
+      ],
+      [
+        "Define local splitting",
+        731,
+        58,
+        86
+      ],
+      [
+        "Preserve a local lattice",
+        731,
+        112,
+        143
+      ],
+      [
+        "Transfer the generator",
+        731,
+        170,
+        207
+      ],
+      [
+        "Derive the alternative",
+        731,
+        208,
+        234
+      ]
+    ],
+    "929": [
+      [
+        "Read both bounds",
+        721,
+        209,
+        221
+      ],
+      [
+        "Recover from a finite image",
+        723,
+        115,
+        153
+      ],
+      [
+        "Match full lattices",
+        721,
+        429,
+        467
+      ],
+      [
+        "Restrict the places",
+        723,
+        154,
+        194
+      ],
+      [
+        "Find representatives",
+        723,
+        195,
+        225
+      ],
+      [
+        "Obtain a bounded orbit",
+        731,
+        238,
+        267
+      ]
+    ],
+    "930": [
+      [
+        "Define multiplicity",
+        732,
+        43,
+        63
+      ],
+      [
+        "Use the stabilizer",
+        732,
+        78,
+        104
+      ],
+      [
+        "Bound its index",
+        732,
+        126,
+        155
+      ],
+      [
+        "Choose the cut",
+        732,
+        156,
+        209
+      ]
+    ],
+    "931": [
+      [
+        "Normalize each orbit",
+        732,
+        210,
+        242
+      ],
+      [
+        "Use the coset volume",
+        732,
+        243,
+        266
+      ],
+      [
+        "Average the cutoff",
+        732,
+        285,
+        321
+      ],
+      [
+        "Separate the density",
+        732,
+        322,
+        366
+      ],
+      [
+        "Read the hypotheses",
+        732,
+        367,
+        398
+      ],
+      [
+        "Evaluate the integral",
+        732,
+        399,
+        426
+      ]
+    ]
+  },
+  "labParagraphs": [
+    2,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ]
+}

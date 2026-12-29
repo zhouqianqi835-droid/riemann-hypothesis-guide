@@ -1,0 +1,283 @@
+## New/Spanning/Unfolding/ReducedPoints.lean | 1–670
+
+- 1–25. BorderedDeterminant supplies the background for constructing rational congruence elements, counting by colours and finding one reducing right coset.
+- 26–49. The smaller group fixes the full frame including z. D represents residues modulo M𝓞 with bound b^26. Class coordinates transport the split Gram form to the lattice basis.
+- 50–75. In the Eichler identity, conjugate the mixed vanishing using hermitian J. After association, three kinds of contraction vanish. Skew s and τ + star τ = g cancel the surviving linear and quadratic terms.
+- 76–91. Expand the split Gram entries. Vanishing of dual coordinates through every selected p b′ kills each summand at equal or lower level. This is stronger than ordinary triangularity within blocks.
+- 92–115. Transport x and u to integral X and V. The split Gram matrix J′ is integral by unimodularity. Thus W = τ VᴴJ′V − s is integral under the stated finite-adelic hypotheses.
+- 116–133. classCoord_conj_splitGram and compatibility with adjoint turn the level quotient into (XVᴴ − (V+XW)Xᴴ)J′. Closure under integral operations finishes. Next construction asks for a conditional frame fixer.
+- 134–155. No injectivity of the selected indices is required. HasPrimitiveRoot5040 supplies integral τ₀ of trace one to avoid dividing by two.
+- 156–179. Split entries give isotropy, mixed orthogonality, frame orthogonality and integrality of selected columns. Mτ₀ has trace M, yielding a unitary element by the hermitian unit property.
+- 180–200. Combine level triangularity with the integral quotient and unimodular mem_unitaryLevel, using principalLevel_eq_unitaryLevel. If u also pairs trivially with the frame both correction terms vanish there.
+- 201–223. Prescribe the free part of one row and zero changes in the others away from e*ₐ. Control at the exceptional column is asserted only for l = 0. Gram invertibility gives l = uJ.
+- 224–239. Integral values on classBasis imply the adjoint column belongs to the lattice by multiplying by the integral inverse of the unimodular Gram matrix and taking adjoints.
+- 240–262. Nonfree zeros give the needed dual zeros. Use the one-column construction with integral skew singleton. Split the row computation by column inequality or vanishing l, which kills the quadratic correction.
+- 263–282. Seek a frame coordinate functional with freedom on X₀. Integrality on classBasis cuts out an open set in those adelic coordinates. The classCoord row has the required fixed entries.
+- 283–303. Inverse basis multiplication makes this row integral on the lattice. Product density from denseRange_algebraMap_finAdele hits the open set. Extension by the frame delta preserves prescribed values.
+- 304–325. For a < b, a cannot be last. Scale the b-dual by integral x. Every nonfree j is outside X₀ and distinct from frame b, hence has zero coefficient.
+- 326–351. Scaling preserves integrality. Use skew zero and read off 1 + Mx Eₐᵦ. The last row follows by triangularity and no frame column is the excluded dual column.
+- 352–377. Conversely principal level implies integral divided differences. frameImage_translateByClassReps identifies the off-diagonal entry, algebraMap_mem_Ô descends integrality, and prime M is nonzero for rescaling.
+- 378–400. Relative index counts the intersection inside the second lattice. The abstract ENNReal bound requires control on every nonempty pairwise related subset, including self pairs.
+- 401–412. Index fibres by actual colours to ensure a witness. Inject subtype values to apply the subset bound. tsum_fiberwise then bounds the total by the constant sum over the range.
+- 413–428. Nonzero relative index provides a finite quotient of K′ by K ∩ K′. Coordinatewise equality there means differences in K. The full function space bounds the number of colours by index^card ι.
+- 429–450. For an integral finite idele use submoduleIndex_colLattice_intVectors on c times identity. Its determinant gives genIndex(c)^card ι, nonzero by genIndex_pos.
+- 451–477. Reduction in an arbitrary commutative ring assumes unique additive translates, all elementary lifts, and upper entries in L. Uniqueness here is for matrix multipliers in Γ.
+- 478–499. Grade by distance from diagonal. Upper entries determine the matrix because all other entries are fixed. An elementary lift changes only its own coordinate.
+- 500–518. In right multiplication at (a,b), intermediate indices strictly between a and b use a lower-degree entry of γ, hence zero under h_low. Triangularity removes outer indices, leaving the two additive endpoints.
+- 519–539. Apply existsUnique_mul_mem_box to these coordinates and translate the pi condition back. For rational triangles the desired multiplication rule first uses the normalized frame.
+- 540–552. gramSchmidtMatrix_besselS_mul applies via agreement with identity on the prescribed entries. ratToInf_apply inserts basis-scale ratios. Nonvanishing permits cancellation in each summand.
+- 553–574. Embed E diagonally at infinity. frameMatrix_mul and unitriangularity define θ into the triangular group over tuples. The action on triangles uses inverse right multiplication.
+- 575–598. mem_besselU0_iff and injectivity identify ker θ with the frame fixer. Unit diagonal gives determinant one. The triangle sum then gives T(uy) = T(y)θ(u⁻¹).
+- 599–616. In the image of θ elementary level translations exist by the one-row result. Conversely every upper entry is a level multiple by the divided-entry result.
+- 617–632. Unique reduction in θ.range uses hD.existsUnique_add_mem. Invert a lift of the reducing multiplier. Every reducing u then satisfies uγ₀⁻¹ in the kernel, and conversely.
+- 633–650. With admissibility, D gives measurability and frame-box support for the indicator. Parameterize that right coset injectively by fixer elements multiplied on the right by γ₀.
+- 651–670. Nonzero weighted indicator implies membership in this image. Reindex the tsum and drop the indicator there, obtaining one from the assumed coset normalization of a. Indicator bounds and fixer invariance follow pointwise.
+
+## New/Spanning/Unfolding/Packing.lean | 1–538
+
+- 1–32. ReducedPoints feeds the cutoff sum and frame packing. Terms are integral after changing class bases. The frame box controls inverse images while Bessel length is an infimum over translations.
+- 33–54. When the lower rows of two rational frame images agree, normalized frame-vector differences lie in the span of y⁻¹eₐ with embedded coefficient differences times scale ratios.
+- 55–67. Compute each coordinate of y⁻¹uf_b, split the index sum and cancel the common lower rows before collecting scalar multiples.
+- 68–90. Use exists_isResidueDomain and its reducing coset at its own representative for the b^26 Gram–Schmidt bound. Classical epsilon picks the domain used by reducedIndicator.
+- 91–109. On nonzero support the box partition costs b^27 times length. b ≥ 1, R ≥ 0 and the dimension inequality absorb 27 + 6n + 2 into 37n.
+- 110–131. A nonzero class cutoff forces nonzero indicator. Apply the preceding radius result or, under InCut everywhere, the imported boxedPoints criterion.
+- 132–143. exists_classCutoff_eq_mul factors out β. Summing β over fixer translates of γy normalizes each right coset, so the indicator partition gives the full sum one pointwise.
+- 144–163. Equality of frame pairings to identity determines all dual coordinates and z of each changed column by split Gram expansion. N prime guarantees the needed nonzero factor.
+- 164–186. Diagonal unitarity removes the remaining middle variation. Separate z and isotropic frame cases, cancel dual contributions and invoke eq_zero_of_ratMiddle_form_eq_zero on the z-free isotropic difference.
+- 187–206. realFrameGram_eq_inner and realFrameGram_ratToInf express pairing differences through J₁ with scale t/N. Each realM modulus is at least one and N is nonzero.
+- 207–225. Apply norm_inner_J₁_le after clearing that factor. Separately, integral translated matrices give integral upper frame coordinates since basis changes preserve those entries.
+- 226–245. Cancel common √N from basis scales. Bound the denominator power by b^(23ϱ) using abs_realM_le and the numerator below by one.
+- 246–262. For common lower rows and common upper coordinates later than a, estimate the a-th scaled coefficient by the norm of wy times the frame-vector distance for any Bessel unipotent w.
+- 263–274. Apply norm_sum_le_mul_norm_sum_frameVector to the difference sum. Triangularity kills earlier coordinates and equality kills later ones, isolating the diagonal contribution.
+- 275–299. Rigidity uses admissibility, R ≥ 1, radius ρ = b^(37n)R and strict displacement below 1/(Nρ) at every place, plus a separate length bound.
+- 300–320. For quantities integral on terms, subtract the value at identity and use eq_zero_of_forall_norm_lt_one. isIntegral_frameProducts and the box estimate give unchanged pairings, hence lower rows.
+- 321–343. Descend in upper row index. RealPlace.exists_norm_le_of_besselLength_le supplies w. The scale loss times the length bound fits in ρ, hence within Nρ. Integral upper entries are rigid too.
+- 344–358. Packing itself omits the root hypothesis. Terms have common source class but may vary in residue and target. Differences must lie in the specified real subspace V.
+- 359–375. Assume both size and box bounds for every inverse translate. The exponent is the real dimension of V and the counted set consists of distinct rational frame images.
+- 376–391. Handle emptiness separately. Pick one representative per image and embed its difference from a reference frame-vector tuple in V.
+- 392–408. For p and q, termsOver inversion and multiplication put p⁻¹q over appropriate classes. The sup norm controls each displacement at p⁻¹y. Rigidity would equate frames, contradicting distinct representatives.
+- 409–424. The differences lie in radius 2ρ. The packing ratio is 1 + 4Nρ², at most 5 b^(60n)ρ² by admissible N_le and lower bounds.
+- 425–437. Absorb 5 into b, then 134n + 1 into 6n² using n ≥ 23. Apply encard_le_of_separated with separation (Nρ)⁻¹ and transfer by image injectivity.
+- 438–461. For weighted packing require joint injectivity of class and element, common source and residue, and control by cutoff times x on support. Length and subspace conditions are support-local too.
+- 462–478. Positivity of the dominating product forces box membership. Colour the support by frame. termsOver.eq_and_mem_classUnipotent₀ gives equal target classes and pairwise quotients in the fixer.
+- 479–496. Bound the colour range by packing γ applied to the support. In a related subset with base p inject q by γ(q)⁻¹γ(p) into the unipotents at k(p), using joint injectivity.
+- 497–506. Transport the base cutoff by that injection. Extend its ENNReal sum to the whole group and use normalization, bounding each colour by x.
+- 507–527. The nonzero total supplies a nonzero cutoff translate. besselLength_besselS_mul preserves InCut under that unipotent, so the translate belongs to boxedPoints.
+- 528–538. Measurability follows by multiplying measurable β and the measurable indicator partition.
+
+## New/Spanning/Unfolding/CutoffIntegral.lean | 1–749
+
+- 1–22. UnipotentHaarMeasure and Packing give the normalization for the product group. Distinguish bounding one tensor integral from computing the mass of one translated cutoff.
+- 23–47. M is a product of two level primes. The mass formula uses admissibility and the fixed archimedean scales. Both full and cut kernels are in scope.
+- 48–67. Continuous local Bessel coordinates multiply to continuous global coordinates. Translation and conjugation preserve continuity of the tensor kernel.
+- 68–89. Square the nonnegative norms and distribute the Euclidean coordinate sums over both tuples and all places. enorm_integral_le_lintegral_enorm and enorm_toReal_smul_le give the amplitude bound without asserting summability.
+- 90–115. For covolume use all free entries in each isotropic row plus the imaginary part at its own dual. Translation is only conditionally additive.
+- 116–137. For free j or e*ₐ require real later dual diagonals and zero free entries in later rows or the row paired with j. Reduce additivity to vanishing of the (a,j) entry of (X−1)(U−1).
+- 138–155. Outside dual columns, relevant rows are identity by the free zeros and triangularity. In the product, low intermediate levels already give zero from X−1.
+- 156–176. For j = e*𝚌 expand U(JUᴴJ) = 1. The remaining off-diagonal pair is skew and one side is free, hence zero. A real skew diagonal also vanishes.
+- 177–201. classBasis changes only the middle block. Taking genIndex of the determinant in unitarity gives square one, and piN_mul_star gives index N^f for π by positivity. The block has index N^(−f).
+- 202–225. Conjugate the divided difference into the principal level. Left multiplication by classBasis preserves the eₐ row, giving integrality after right multiplication by that basis.
+- 226–246. All middle indices are free. The complementary square block is identity and the crossing block zero. twoBlockTriangular_det identifies the free determinant with the full determinant.
+- 247–260. Restriction to free columns commutes with row multiplication when using the transposed free block. Contributions from outside vanish by the block form.
+- 261–279. Restrict the rational embedding into each unipotent group via agreement with identity. Entrywise injectivity of the field embeddings makes the homomorphism injective.
+- 280–299. rowCoords groups complex free entries and real dual imaginary parts by row and place. The two families take values in different spaces.
+- 300–315. Apply measurePreserving_freeEntries_besselHaar placewise. Product, flip and sigma equivalences regroup the coordinates without a volume factor.
+- 316–337. Assume a measurable B with a unique right multiplier into B. Inversion gives a fundamental domain B⁻¹ for left translations of the embedded group Γ.
+- 338–352. Reindex by the injective embedding to use tsum_classCutoff_eq_one. Countability, measurable action and Haar invariance allow fundamental-domain unfolding and lintegral_tsum. Inversion preserves the measure.
+- 353–374. Under dual-entry additivity at one place, substitute x = γ⁻¹. Its JγᴴJ expression forces skewness of the divided rational entry by injectivity of Φ.
+- 375–386. The dual column lies outside the middle block. Apply divided-row integrality there and descend by algebraMap_mem_Ô.
+- 387–406. Split the free-column product into both outer tails and the middle. Squared scale products cancel the determinant correction, giving ((∏ᵥ M²/frameScaleSq)/volÔ)^(2a.rev+k+1).
+- 407–423. Reverse the defining sum and regroup powers. Each row also contributes the product of absolute M/frameScaleSq times the fourth root of the absolute discriminant.
+- 424–441. Free columns exclude the row diagonal and paired dual. Identity coordinates vanish, and injective_freeEntries_besselU at each place proves global injectivity.
+- 442–456. If later rows have zero coordinates, free entries add. Any dual column among them belongs to a later index, as required by besselU_mul_apply_eq_add.
+- 457–471. For the paired dual require current free entries zero too. This gives additivity of the entire complex entry before taking imaginary parts.
+- 472–500. Build freeBlock as the invertible transposed restriction. Restriction and determinant lemmas give the row action and genIndex N^(−f) independently of c.
+- 501–519. Each scale M times column/row scale is a unit by nonvanishing. Define freeLattice via the inverse block, zero torsion class and that archimedean scaling.
+- 520–536. exists_fundamental_domain_classLattice gives measurable strict representatives for every translate. Substitute the block index and squared scale product to evaluate volume.
+- 537–552. Restrict the divided rational row. Its integral block product makes the torsion class zero and rescaling recovers the free entries because diagonal columns are excluded.
+- 553–578. To realize a free lattice vector extend its rational witness by zero. Free columns use torsionClass_eq_zero, others use the identity block, proving integrality on the full class basis.
+- 579–589. Apply exists_eichler_classUnipotent with skew zero. Neither the target free coordinates nor later free and paired dual coordinates encounter the exceptional column e*ₐ.
+- 590–610. Combine unconditional divided-entry integrality with skewness conditional on additivity at one place. All places then give the scaled imaginary embeddings of the same skew integer.
+- 611–636. Conversely take the Eichler form zero and prescribe this skew integer. The exception is controlled in that case, so all other coordinates vanish. This lift omits admissibility.
+- 637–655. Seek measurable row domains with given product of real volumes and unique right multiplier for every point, using the embedded arithmetic group.
+- 656–675. Choose domains by the free result and exists_fundamental_domain_im_skew. Multiply volumes by the covolume identity. Combine coordinate families using a sum index and retain injectivity and identity values.
+- 676–693. Degrees 2a.rev and 2a.rev+1 put later rows first and free before imaginary. Convert lower-degree vanishing to the two required row conditions for existsUnique_mul_mem_box.
+- 694–705. Verify translations with both additivity lemmas. Free membership always holds. For imaginary membership choose one place where the lower-degree conditions give full dual-entry additivity.
+- 706–720. The free lift fixes all preceding coordinates and the skew lift fixes every other coordinate. These give the required attainment for the graded reduction.
+- 721–738. Take the measurable preimage of the product box under rowCoords. Its unique arithmetic right multiplier permits replacing the cutoff integral by its Haar measure.
+- 739–749. Measure preservation and product volume evaluate the real value as unipotentCovolume. Its strict positivity excludes infinite measure since toReal of infinity is zero, legitimizing ofReal_toReal.
+
+## New/Spanning/Unfolding/AmplitudeSums.lean | 1–953
+
+- 1–30. Orthonormality and CutoffIntegral feed the block analysis. Both kernels have convergence and motion laws. The identity evaluation uses the full Bessel function.
+- 31–55. The residue is taken after translating by class representatives. Stability here is membership invariance under rational unipotents on both sides. Bounds feed both moments and remaining terms.
+- 56–80. Subgroup cancellation proves stability of besselS. The chosen unimodular cutoff is a.e. finite, hence its density gives a σ-finite orbit measure.
+- 81–94. Regroup the product of quotient and subgroup measures by place. measurePreserving_orbitMeasure applied componentwise sends (x,u) to ux with ambient Haar distribution.
+- 95–111. Finite summed norm integrals imply each function integrable and its integral family summable. Bound coordinate norms by vector norms to project the tsum, evaluate under integrals and invoke integral_tsum.
+- 112–127. ResidueGL has a finite instance. On class unipotents the character is one by principal-level comparison after class conjugation, giving exact Bessel invariance.
+- 128–150. For rational unipotents, the second argument becomes u′γ⁻¹y. besselFn_ratToInf_mul on each side and unit modulus under conjugation give ψ(u)⁻¹ψ(u′).
+- 151–174. Unfold a nonnegative cutoff integral by product orbit measure. Left-invariant measurable factors ignore u. The inner mass is ν by CutoffIntegral and lintegral_pi_prod separates the quotient factors.
+- 175–201. Put counting measure with density w on the discrete index space. Convert sublevel sums to measures and invoke lintegral_rpow_neg_le_of_measure_sublevel_le. For u ≥ 1 and i > 2ed obtain 2K^d.
+- 202–220. L(y) multiplies max(1,length/b^(6n)) over places. Every omitted factor is at least one, so L bounds each local factor and is itself ≥ 1.
+- 221–244. Sum over dependent pairs of target class and term, with weight the cutoff at z = γ⁻¹y. The whole real space of frame tuples has dimension 2nrf, f the number of infinite places.
+- 245–260. On support truncated by L(z) ≤ R, derive the packing length hypothesis placewise. Use tsum_le_of_le_classCutoff_mul with top subspace, Sigma.subtype_ext and x = 1.
+- 261–275. Large ϱ and rank imply 8n < r², giving i = r³f greater than four times the dimension. Reindex by tsum_sigma′ and apply layers with e = 2 to get 2b^(12n³rf).
+- 276–304. If L(y)L(z) < b then both products are below b. A local discrepancy contradicts isCutPair.lt_besselLength_of_ne and le_scaledBesselLength, so unequal kernels require L(y)L(z) ≥ b.
+- 305–334. A local IsDecayMajorant supplies 3i powers. Nonnegative lengths let ofReal commute with products and powers, giving L^i times L^(2i) times the norm product bounded by ∏w.
+- 335–349. Drop the first power using L ≥ 1 to leave a weighted norm bounded by the invariant majorant product.
+- 350–370. Alternatively divide by the positive finite L^i and use wᵥ ≤ aᵥ, retaining inverse-length decay times ∏a on the right.
+- 371–389. The kernel difference estimate combines the invariant bound at y and decay at z with a factor 2b^(−2i). Split first on equality.
+- 390–411. On disagreement the two L^(2i) factors dominate b^(2i). Apply the factored kernel norm to both choices and add via enorm_sub_le. Positive finite gain permits division.
+- 412–427. Assuming k ≥ 12n³ + 500, r ≥ k + 1 and f ≥ 1, bound counting and dimension losses by r² each before multiplying by f. Use 402r² ≤ r³ and k³ ≤ r³.
+- 428–442. Extract an arbitrary ENNReal constant A from both sums. Multiplying the earlier inverse-power estimate requires no finiteness of A.
+- 443–463. The integrated majorant includes both cutoffs, ∏w at y, ∏a and L(z)^−i. Its bound includes ν, the packing sum and local integral losses times card BesselCoord.
+- 464–486. Measurability permits lintegral_tsum. Apply the pointwise count, unfold the invariant product and use bound_mul_lintegral_le at each place. card_pi identifies the product of dimensions.
+- 487–507. Derive the lower bound on k from pow_le_k and use cut_exponent_le to control the combined power including the desired k³f saving.
+- 508–520. Pass to real values with finiteness and positivity, clear denominators and cancel ν. IsAdmissible.card_besselCoord_le and b ≥ 8 absorb the remaining factors.
+- 521–541. Powers of L can always be inserted into upper bounds. The pointwise sum sought is uniform in y over all target classes for fixed T, source and residue.
+- 542–563. Choose w and a via isCutPair.exists_majorant. Decay gives a bound by ∏a times L^−i. bound_ne_top makes the resulting counting constant finite.
+- 564–579. Compare termwise and apply the constant-weight estimate, then take toNNReal. Next seek finiteness of the integrated tensor majorants over the same indexing family.
+- 580–599. Majorize the first norm product by ∏w and the second by ∏a times inverse powers. enorm_besselKernel gives exactly the two factors. The previous integrated bound is finite for arbitrary T.
+- 600–619. For the cut error choose the same majorants and set gain = b^(2i), whose inverse is finite by positivity.
+- 620–636. Pull 2/gain through integrals and sums and apply the exponent bound for total error ≤ νb^(−k³f)/2. For each target, enorm_amplitude_le and domination by the all-target sum imply Summable.
+- 637–647. termsOver.mul and inv give both directions of the transport of residue s to tst′⁻¹ and of endpoint classes. No admissibility needed.
+- 648–667. A Bessel term σ normalizes unipotents. Apply transport with both motions σ and residue one, then reindex the translated cutoff sum along conjugation to obtain one.
+- 668–678. The finite cutoff lintegral implies a.e. finiteness. integral_toReal and complex coercion recover the same covolume for complex integration.
+- 679–692. Stability preserves T under the paired class-unipotent action. Both have trivial reduction in their respective class bases, preserving the termsOver condition.
+- 693–708. For an invariant measurable nonnegative F compare weighted laws through identDistrib_orbitMeasure. Requires s-finite measures, measurable action, invariant ambient measure and inversion-invariant group measure.
+- 709–732. Change of weight requires measurable sections and orbit sums one for every pair (γ,y) in the block. Conclusions include HasSum, each section integrable and transfer of the cut error.
+- 733–754. Define Δ acting on X × Y by (uγu′⁻¹,uy). The discrete permutation and left Haar translation preserve counting times volume. Countability gives joint measurability.
+- 755–768. The kernel is measurable and invariant by trivial class characters. The standard product weight normalizes by the two independent cutoff sums. The alternative weight normalizes by hypothesis.
+- 769–779. Compare each invariant lintegral to that with the standard cutoff. Apply to kernel norm, using finite total majorants, to deduce integrability of every such weighted kernel.
+- 780–792. Fubini and hasSum_integral_measure identify every sum with the same quotient integral. The standard one defines the block. A.e. section integrability for counting measure holds at every term.
+- 793–800. The norm of the kernel difference is also invariant. Transfer its bound and dominate the fixed target by the all-target estimate.
+- 801–819. Moving a stable block by general Bessel motions additionally requires preservation of T by this pair and a continuous complex-linear intertwiner L for the kernel.
+- 820–831. Translate each cutoff by its motion. Their two orbit sums still factor to one by the conjugation result, so weight replacement supplies HasSum and integrable sections.
+- 832–840. Reindex by the restricted two-sided equivalence. Move L through HasSum and each integral, substitute σy using left invariance and apply kernel covariance.
+- 841–857. For integral finite-adelic unipotents choose rational approximants in the appropriate classes by exists_rat_approx_unipotentChar_eq, preserving both character and reduction via principal-level factors.
+- 858–879. Stability supplies T preservation. The scalar ψ(u)⁻¹ψ(u′) moves the block. If reductions intertwine s, the block is fixed, and a nonzero vector forces equal characters. Thus failed Agrees kills the block.
+- 880–903. At residue one in besselS, eq_and_mem_classUnipotent_of_besselS forces equal endpoint classes and membership in the class group of unipotents. Distinct endpoints give an empty sum.
+- 904–917. Restrict the new weight to γ = 1 with value β_c. For each first motion precisely one second motion reaches identity. Their orbit sum reduces to the cutoff sum, allowing replacement.
+- 918–936. At identity kernel coordinates factor into local products of full functions with conjugates. Unipotent phases cancel. Other weighted integrals vanish and the identity section yields integrability of the product coordinate.
+- 937–953. HasSum uniqueness isolates that section. Unfold by product orbit measure, integrate the complex cutoff to ν and factor the quotient integral. Local orthonormality gives a product of deltas, equivalent to global index equality.
+
+## New/Spanning/Unfolding/Climbing.lean | 1–1286
+
+- 1–28. UnfoldingInStages and AmplitudeSums underlie stabilizer cancellation. Two kinds of flag climbing follow, leading respectively to cell ranks and a bound for meeting places.
+- 29–56. CharsAgree compares rational intertwiners of γ, whereas Agrees compares integral finite-adelic motions intertwining after reduction. The determinant bound needs a two-column integral test with nondegenerate final pair.
+- 57–74. Equality of one integral matrix entry passes to the corresponding residue entry by subtype equality and reduceAt.
+- 75–95. Reduce simultaneous prescriptions on y and star y to two lifts a,b with conjugates reducing to zero. Add a + star b.
+- 96–114. Use surjectivity from integers and multiply lifts by singleton-place idempotents. Injectivity of chosen places and exclusion of their conjugates give the required support.
+- 115–134. Bundle the two prescriptions by a Boolean. actionAt uses the component on the chosen side and inverse adjoint on the conjugate side.
+- 135–163. FrameVector includes the side and nonzero coefficients. vectorFixer pulls the standard stabilizer back along this action. On the false side this means ordinary matrix fixation.
+- 164–180. On the true side conjugate by the invertible split Gram matrix. Fixation becomes fixation of the corresponding linear form under inverse transpose.
+- 181–206. Matrix action on frame combinations commutes with forming frame images. Bessel H fixes those columns and intGL_map_reduceAboveM transfers this to both residue actions.
+- 207–224. MeetsAt asks for a shared vector with nonzero first coefficients. meetNorm multiplies prime norms over all such signed places. Fixing a frame vector gives the same coefficients on both sides.
+- 225–236. Positivity of every omitted prime factor gives the subset-product inequality. The empty subset gives the lower bound one.
+- 237–257. fixer intersects only the vector stabilizers over selected places of the first level prime. Pointwise inclusion puts the reduced H inside.
+- 258–283. Inserting a fresh place with updated vector imposes exactly one extra test. IsOpenElement requires all proper leading minors nonzero at one first-prime place. InScalarCoset uses one reduced Bessel element scaled componentwise by ζ.
+- 284–311. Work in the π_N-dependent lattice basis. Left multiplication by scaleAt isolates the scaled row from the unchanged rows for testing integrality.
+- 312–342. The middle inclusion adds a negative divided row and scales k₀ by conjugate π_N. Integrality of the divided row implies that of the original by π_N integral. Conversely divisibility gives precisely the needed extra row.
+- 343–354. The same criterion follows from integrality after dividing row k₀ alone, using mem_span_unit_iff.
+- 355–373. Subtract identity before lattice conjugation. Only the middle-by-κ block survives, equal to the inclusion matrix times k−1 with column k₀ divided by conjugate π_N.
+- 374–395. Thus entrywise predicates true at zero reduce to this block. For general p the forward direction needs p to be a unit at each place or its conjugate.
+- 396–414. Row congruence of k and k⁻¹ = kᴴ yields row and conjugate column divisibility. At the shared corner one local division is by a unit, so the other bound suffices.
+- 415–440. Conversely integral p gives integral undoing scales. Restore the column to obtain the row condition and then restore the row for integrality, using mem_stdLevel for the unitary matrix.
+- 441–469. Unimodularity equates lattice stabilization with integral difference from identity. N_split supplies the local unit alternative. Combine the block and scaling criteria to obtain the source row congruence.
+- 470–489. For an embedded stabilizer element, both identity reductions are equivalent to strict valuation bounds on differences. Reduce the larger test to the middle block.
+- 490–513. Level primes differ from N, so both scaling factors are local units. The extra row repeats an existing test. classAut_eq_bot removes class sum weights and chosenPlaces_q evaluates residue cardinalities.
+- 514–537. For a chosen transporter a(x), shift group indices by right multiplication by a(x). Quotient.out is constant on the orbit, so the representative indicator becomes the stabilizer indicator.
+- 538–559. Fix γ first. Γ is the discrete infinite image of the stabilizer of γU_c′ in U_c, with counting cutoff β. Failure of CharsAgree supplies rational u,u′ for this γ with uγ = γu′ and unequal phases.
+- 560–568. For each stabilizing k, γ⁻¹kγ lies in U_c′. Both Bessel factors are invariant under their corresponding class unipotents, making the kernel Γ-invariant.
+- 569–576. The rational intertwiner instead twists this fixed kernel by ψ(u)⁻¹ψ(u′) ≠ 1. Replace the weighted integral by the orbit integral and invoke integral_quotMeasure_eq_zero_of_twist using continuity and the phase condition. The witness need not stabilize the cutoff.
+- 577–598. For stable T with rational disagreement at each term, choose a measurable stabilizer cutoff φ_x for every coset x via exists_cutoff_classUnipotent. This also supplies discreteness and normalized stabilizer sums.
+- 599–614. Choose one representative per U_c orbit of cosets. Weight γ by β_c′ at γ∞⁻¹ times its representative indicator times φ_[γ](y). The right unipotent sum removes the first factor by normalization.
+- 615–631. Shift the remaining left sum to the stabilizer of the representative, where φ sums to one. Sections are measurable since only φ varies in y. Change weight, apply the fixed-γ vanishing separately, and use HasSum uniqueness. No common twist or individual original-amplitude vanishing is required.
+- 632–658. PairOccursInColumnsAt records a relation with prescribed coefficients and zeros above j. IsTopIndex requires minimal such cutoff for the coordinate pair. Existence uses the last index as an upper witness.
+- 659–677. If x ≠ 0, simultaneous zeros at the top would force x = 0 at index zero or allow the preceding cutoff otherwise. Conversely a nonzero leading pair certifies minimality.
+- 678–691. Fin induction iterates a successor implication from j to any l ≥ j, retaining the pair of coefficients while allowing new witnesses.
+- 692–703. Apply exists_mulVec_eq_of_annihilator with both lower sets Iio j and singleton data at j. Equality against all common annihilators permits corrections only below j.
+- 704–716. Pairing a shifted coordinate vector with a form zero below i+1 leaves just xᵢwᵢ₊₁. Earlier terms lose w and later terms lose x.
+- 717–738. Over E apply the criterion to the frame and γ-frame. Rational character agreement will force the tested next coefficients to coincide on every allowed form.
+- 739–753. Rewrite the test by shifted dot products. eq_of_forall_ψf_mul_eq and density reduce equality to all rational multipliers. Represent mγ by v under the Gram form, so γv represents m by unitarity.
+- 754–771. Use exists_mem_besselU_eq_eichlerMap on both coordinate witnesses with r = −Mδ_E t. The shared vector gives exact intertwining. The scale cancels character normalization and CharsAgree gives equality of ψf tests.
+- 772–798. Iterate to the last index. star_mul_last_eq_of_frameImage_eq compares the two norms there, giving μ star μ = μ′ star μ′ for the original pair and recurrence at every higher index.
+- 799–816. Specialize to a top index. Nonzero x makes one coefficient nonzero. Equal norms and absence of zero divisors then force nonzero common norm.
+- 817–835. Climb to any l ≥ j. Matching the old leading coefficients ensures that l is the actual top index of the new witnesses.
+- 836–855. Bundle equal norm, nonvanishing and the higher-index existence for a shared vector with nonzero first coordinates. All use rational agreement.
+- 856–880. Switch to agreement of the reduction of a lattice stabilizer. intGL_map_reduceAboveM identifies actionAt with entrywise reduction of its integral matrix at the signed place.
+- 881–898. The action is multiplicative and faithful across all chosen places with Boolean fixed by injectivity of idOrInvAdjoint. Conjugation flips the Boolean on scalar reductions.
+- 899–914. Lift a scalar at one signed place using the simultaneous lift of a singleton minus the lift of zero. This ensures exact preservation of zero and vanishing at every other signed place.
+- 915–944. Over Ô represent the form via the lattice Gram matrix and use exists_skew_unit to get trace one. Map the integral Eichler element to the stabilizer. Its root sum is the shifted pairing times r, and where star x reduces to zero only the rank-one correction survives.
+- 945–967. Given a common vector modulo w and a form killing the lower columns of both flags, aim for equality of shifted pairings. Choose the lift supported at w = (p,b).
+- 968–982. Conjugated lifts vanish across the fixed b-side. Divisibility of the lifted pairing difference by M implies equality at w by inv_ideleM_smul_mem_iff. Test it against every integral r by forall_selfDualChar_mul_eq_one_iff.
+- 983–998. For either g = 1 or γ lift z and mg entrywise, preserving required zeros. The integral Eichler result gives a rank-one update at p and identity elsewhere on the b-side.
+- 999–1015. The shared vector equates both reduced products to γ plus the same rank-one matrix at p. The fixed side determines all reductions. Agrees now equates the two characters and the character quotient gives the divisibility test.
+- 1016–1037. Combine the residue pairing equality with the shifted dot product and annihilator criterion to obtain the next occurrence at this signed place.
+- 1038–1057. A meeting starts with nonzero x. Take its least cutoff and climb to the last index. The residue pair is not both zero. This step supplies no rational norm equality.
+- 1058–1076. If integral δ vanishes on all meetings and star δ is an idele, genIndex_eq_card computes the quotient cardinal. Positive index ensures finite quotient.
+- 1077–1088. Simultaneous lifting surjects onto the meeting residue product and δ lies in its kernel. Compare the product cardinal, equal to meetNorm, with the quotient cardinal.
+- 1089–1111. Enumerate the two final columns by a two-element equivalence. Test the two frames by integral T with every earlier column killed. Seek vanishing of this last determinant at each meeting.
+- 1112–1135. Apply the climbed relation and identify the reduction of K. The tested matrix kills (x,−y). Restrict to its two surviving columns. An invertible minor would annihilate only zero, contradicting the top pair.
+- 1136–1158. For an integral two-column t assume the earlier rows of framePairᴴ t vanish and the selected determinant is an idele. Realize tᴴ, k and the tested product over Ô.
+- 1159–1175. The original pairing matrix is the adjoint of Q. Transfer row zeros to column zeros and its determinant to star δ. Apply the meeting vanishing and quotient index estimate.
+- 1176–1193. A natural lower bound x for meetNorm passes to this determinant index by casting and transitivity under the same hypotheses.
+- 1194–1215. Return to rational CharsAgree. For the least threshold j of a persistent norm-one pair, take the actual top l of any nonzero shared vector. Both coefficients there are nonzero by norm equality.
+- 1216–1224. Divide both coordinate vectors by y_l. The resulting pair (ζ,1) has norm one and persists above l, forcing j ≤ l by minimality.
+- 1225–1241. Suppose j ≤ ϱ and its leading minor vanishes. det_paddedLeading gives a nonzero kernel vector y supported below j and killed by the first j rows of the product matrix.
+- 1242–1255. Test the remaining rows against arbitrary w. exists_frameImage_eq_of_normOnePairOccursFrom for the inverse supplies the required conjugate tail. frameProducts_mulVec_of_frameImage_eq leaves a multiple of y_top = 0, so every row kills y.
+- 1256–1263. The zero product yields a shared frame vector by exists_frameImage_eq_of_frameProducts_mulVec_eq_zero. Injectivity gives x ≠ 0. A nonzero coordinate of y at or above j contradicts its support.
+- 1264–1286. A threshold exists vacuously at ϱ+1. Take the least. termDisc_eq_zero_iff_exists furnishes a nonzero shared vector, forcing j ≤ ϱ. Persistence and the nonzero leading minor now give HasCellRank.
+
+## New/Spanning/Unfolding/TermStructure.lean | 1–897
+
+- 1–22. Climbing supplies the rational recurrence. Use A for the isotropic span, A⁺ for its extension by z, I for A ∩ γA. Index j counts the first j columns, starting at zero.
+- 23–43. The link exchanges the roles of the z coefficients in source and target. HasCellRank includes persistence, a nonzero leading minor, and j = n iff termDisc ≠ 0.
+- 44–58. For a submatrix with injective column selection reindex by the injection and extend by zero to characterize the span by supported coefficients.
+- 59–83. Define frameSum, its Gram annihilator framePerp, the inclusion of X₀ with final coordinate zero and linkedX₀ as the inverse image of that range under the link after inclusion.
+- 84–101. Restrict projection to X₀ on framePerp. Membership in I is membership in both isotropic spans, giving both inclusions.
+- 102–122. A zero last coordinate characterizes the positive inclusion range. Thus linkedX₀ tests the last coordinate after applying the link. colSpan_fromCols gives frameSum.
+- 123–137. Move the adjoint from the combined columns to the Gram operator. Testing all coefficient vectors and using dotProduct_eq_zero identifies the kernel with orthogonality to frameSum.
+- 138–155. Split Gram multiplication gives the conjugated coefficients against dual coordinates minus N times the z term. Unitarity transfers the γ-frame pairing to the ordinary frame against γ⁻¹y.
+- 156–169. Test single coordinates. Orthogonality to the ordinary frame kills all dual entries and the z entry since N is nonzero, and those zeros suffice.
+- 170–185. Split orthogonality over the sum using linearity. Apply the ordinary-frame criterion twice to get isotropicPerp plus both z coordinates zero.
+- 186–195. Apply linkIsometry_linkSource to linkMatrix of a perpendicular vector. The two z zeros leave the X₀ projections of y and γ⁻¹y as source and target.
+- 196–211. Surjectivity from ker_perpToPositive_and_surjective lifts (v,0) to y in isotropicPerp. Its γ⁻¹y z-coordinate is zero and the link target has last coordinate y(z).
+- 212–224. Projection from framePerp lands in linkedX₀. For the converse use this lift and linked membership to kill the remaining z coordinate.
+- 225–235. With both dual parts zero, ratGram_form_of_eStar_eq_zero leaves only middle blocks. Vanishing z reduces the pairing to the standard X₀ product.
+- 236–258. I kills the link matrix and lies in framePerp. On framePerp the projected kernel equals the restricted perpToPositive kernel since λ vanishes. Its imported kernel description gives I.
+- 259–272. Embed the X₀ projection into the positive Gram space. Anisotropy forces zero projection for any self-isotropic perpendicular vector, hence exactly membership in I.
+- 273–297. The selected-column span lemma puts I in both full frames. A vector in frameSum and framePerp is self-isotropic, giving radical I by both inclusions.
+- 298–315. zRowBlockDiagonal kills precisely pairs with both z entries zero. This gives the criterion for commonLink via agreement of the two link isometries on (v,0).
+- 316–331. A common pair gives the same source and target in both links. Conversely lift the source into the first link and use mem_link_iff_linkIsometry for the second. Both z entries vanish by the equations.
+- 332–355. The diagonal commonLink is linkedX₀ and any commonLink lies in both such spaces. Restricted projection is injective since zero projected coordinates plus zero z imply zero source, hence zero pair. This identifies ranks.
+- 356–373. Apply the dimension formula to link γ intersected respectively with the z kernel and with link γ′. Their sum lies in rank k+1. This bounds the loss of rank in commonLink.
+- 374–388. Pair a common vector with final coefficients (ζ,1) against y in isotropicPerp. Only z terms survive, giving (γ⁻¹y)(z) = star ζ times y(z) after cancelling −N.
+- 389–407. A zero discriminant with cell rank forces j ≤ ϱ. The persistent pair therefore reaches the last index. Lift any (v,0) and use nonzero star ζ to force zero output z, making linkedX₀ full.
+- 408–427. Under rational agreement and the root hypothesis, Climbing supplies that cell rank at zero discriminant. Independently, nonzero discriminant gives disjoint full frames by termDisc_eq_zero_iff and hence I = 0.
+- 428–445. Each full frame has rank n by injectivity. The invertible Gram matrix and adjoint preserve rank, so rank-nullity gives dim frameSum + dim framePerp = r.
+- 446–462. Apply rank-nullity to framePerpToX₀ for dim linkedX₀ + dim I = dim framePerp. Disjointness gives frameSum dimension 2n when the discriminant is nonzero.
+- 463–487. Thus linkedX₀ is a hyperplane in that case since r − 2n = k − 1. Given HasCellRank, both cases have codimension the natural subtraction j − ϱ.
+- 488–513. flagSpan M j uses columns of indices below j. By supported extension its combinations vanish in coefficients from j on. Isotropic span asks only that the last coefficient vanish.
+- 514–527. The corresponding rows of γ⁻¹ give a left inverse to the selected columns of γ. Hence the image flag has rank j.
+- 528–540. star_mul_last_eq_of_frameImage_eq shows that if either last coefficient of a common vector vanishes both do. This puts the vector in I.
+- 541–560. If a subspace realizes every tail with last coordinate zero, subtract a matching tail to land in the first j columns. For j ≤ ϱ these columns are isotropic, proving the span equality.
+- 561–574. exists_frameImage_eq_of_normOnePairOccursFrom supplies arbitrary tails on the image side. Last-coordinate vanishing puts each witness in I, so γA is the image flag plus I.
+- 575–590. Apply the tail construction to γ⁻¹ and transport by γ. This gives the corresponding decomposition of A.
+- 591–604. A nonzero matrix-kernel vector supported below j also lies in the padded leading kernel. det_paddedLeading forces the leading minor to vanish.
+- 605–630. With zero discriminant any cell rank is the least persistence threshold. Earlier occurrence yields a vector with second leading coefficient one and zero top, killed by frameProducts and supported below j. This contradicts the nonzero minor.
+- 631–651. Under CharsAgree and the root hypothesis, a nonzero vector shared by the first j standard columns and the full image frame must have a nonzero standard coefficient at or above the least threshold j by Climbing. This contradicts support.
+- 652–670. Reverse the roles of the flags. Use the same common vector lemma and its nonzero coefficient in the image coordinates to prove the second disjointness.
+- 671–686. Specialize the two span equalities to HasCellRank at zero discriminant by using its persistence and j ≤ ϱ, without an extra agreement requirement.
+- 687–704. Under agreement the least threshold gives disjointness from the opposite full span. Restrict to I in each case to make both sums direct.
+- 705–719. The image-side direct sum and finrank_isotropicSpan_coe give j + dim I = ϱ.
+- 720–731. Conversely obtain a cell rank i from agreement and zero discriminant. The identical dimension equation forces i = j. This gives uniqueness under these hypotheses.
+- 732–747. Bessel unipotents preserve A since lower block coordinates remain zero. Apply the same argument to their inverses for the reverse implication.
+- 748–764. Test both isotropic memberships for uγu′ by expanding its inverse. Preservation of A reduces to u⁻¹y in I_γ, giving I_{uγu′} = u I_γ.
+- 765–784. Invertible transport preserves rank. simpleRootSum_mul on finite images of rational unipotents gives character multiplicativity by additivity of the underlying character.
+- 785–810. Cancel the nonzero character value to prove conjugation invariance within U. Conjugating the two intertwining motions separately now transfers CharsAgree in both directions on each rational double coset.
+- 811–826. A and γA both have dimension ϱ. Their equality is equivalent to dim I = ϱ by inclusion with equal rank.
+- 827–849. remainingTerms includes all nonzero discriminants and exactly the agreeing zero-discriminant terms with unequal isotropic spans. Stability uses frameDisc_frameGram_inv_mul_mul_of_mem_besselU, agreement invariance and rank invariance.
+- 850–866. The flag of length zero is bottom. A persistent norm-one pair starting at zero will exclude both branches of remainingTerms.
+- 867–880. The index-zero witness has nonzero second coefficients, forcing vanishing discriminant. Both span decompositions reduce to I, ruling out unequal spans.
+- 881–897. Conversely, with rational agreement and the primitive root, exclusion forces zero discriminant and equal spans. Full rank I gives cell rank zero, hence persistence from zero. This classification alone gives no orbit count or denominator estimate.

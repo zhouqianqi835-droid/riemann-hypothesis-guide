@@ -1,0 +1,34 @@
+{
+  "A": [
+    [
+      "denominator of positive weight λ+ρ",
+      "denominator of weight λ+ρ"
+    ],
+    [
+      "Apply lowest-weight projection then the translate identity to show smearing multiplies c by a scalar.",
+      "Average c(g⁻¹k) against conjugate m_Λ(k) for Λ highest in the lowest K-type, then use the translate identity to obtain a scalar smear."
+    ],
+    [
+      "Either detection vanishes or a positive squared sum forces c_K(Λ)+2t≤θ, hence t≤s and orthogonality by inclusion.",
+      "If every detector vanishes, earlier orthogonality gives the conclusion by the detector converse. Otherwise a positive squared sum forces c_K(Λ)+2t≤θ, hence t≤s and orthogonality by inclusion."
+    ]
+  ],
+  "B": [
+    [
+      "The real parts both vanish",
+      "Both E-valued derivatives along real Lie directions vanish"
+    ],
+    [
+      "Span by words whose l-pairing drops at least their length, a property preserved by lowering.",
+      "Use word values already in M₀ whose l-pairing drops at least their length. Compact lowering preserves both conditions."
+    ],
+    [
+      "Strict positive real part gives a positive integral under integrability and nonzero measure.",
+      "An integrable function with everywhere positive real part has integral with positive real part for nonzero measure."
+    ],
+    [
+      "assume strictly positive coefficient at every positive definite z.",
+      "assume a positive real coefficient with zero imaginary part at every positive definite z."
+    ]
+  ]
+}

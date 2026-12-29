@@ -1,0 +1,46 @@
+{
+  "A": [
+    [
+      "On the translated class, the scaled inverse gives the new support and twist characters supply the nonzero values there.",
+      "The scaled inverse gives a necessary congruence at the chosen places. When it holds the datum is the product of twist characters on marked determinants, which can still vanish at a twist place."
+    ],
+    [
+      "use injectivity of the trivial single lift L.",
+      "use the earlier injectivity of the single lift L on principal forms at trivial twist."
+    ],
+    [
+      "Integrate termwise, remove the translations and count repetitions by the cardinal of the correction group.",
+      "Neither kernel needs separate invariance. The unnormalized sum contributes the full correction group cardinal after integration."
+    ],
+    [
+      "positive entries below negative ones by sign block",
+      "parameter values on the positive block below those on the negative block"
+    ],
+    [
+      "p(a)=1−τ times the prefix sum",
+      "p(a)=1−τ·(prefix sum of x)"
+    ]
+  ],
+  "B": [
+    [
+      "Maximize the signed weight. Depending on its sign take that weight plus one or the weight itself to separate the blocks.",
+      "Choose m maximizing s(m)u(m). To separate the blocks take u(m)+1 if s(m)=1 and u(m) if s(m)=−1."
+    ],
+    [
+      "Only integral finite coordinates reducing to zero after division by α should survive.",
+      "Only terms with z = α⁻¹x_f integral and reducing to zero can survive. The remaining unit phase uses x_f."
+    ],
+    [
+      "The c condition places every nonzero contributing vector in the separated set.",
+      "The c condition makes cαz = c x_f integral, so each nonzero contributing vector y has c y in the lattice. This gives a support inclusion."
+    ],
+    [
+      "an invertible residue change killing scaled reduced columns outside S",
+      "an invertible residue change K such that ϖ times the changed columns of the reduced ϖγ⁻¹ vanishes modulo ϖ² outside S"
+    ],
+    [
+      "compare the twist only character of x",
+      "compare the possibly zero product of twist character values on the selected determinant of x"
+    ]
+  ]
+}

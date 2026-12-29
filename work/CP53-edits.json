@@ -1,0 +1,66 @@
+{
+  "A": [
+    [
+      "Choose v along b, including v=0 at zero frequency. The extra imaginary unit gives a lower bound 1+‖b‖ without dividing by the frequency in the estimate.",
+      "Set v=‖b‖⁻¹•b using the total inverse, so v=0 at b=0. Adding i to the multiplier 2πi‖b‖ bounds its norm below by 1+‖b‖ even at zero."
+    ],
+    [
+      "Vanishing is for bounded continuous left-invariant tests with extra height and moment hypotheses. The later unitary dilation construction supplies the neighbourhood ingredient.",
+      "Vanishing tests bounded continuous functions invariant on the left by this radical under height, moment and neighbourhood hypotheses. The dilation construction addresses the neighbourhood condition for isotropic A and hermitian involution J."
+    ],
+    [
+      "The real part is a translation over complex coordinates.",
+      "The real coordinates from imaginary dual diagonals translate over complex coordinates. No assumption that ug remains in the prescribed subgroup is needed."
+    ],
+    [
+      "Factor u⁻¹ and reverse the order to append a final step.",
+      "From u⁻¹=γν recover u=ν⁻¹γ⁻¹, appending γ⁻¹ on the right. Uniqueness concerns floorUnipotent elements in increasing order."
+    ],
+    [
+      "The scalar phase and fixed linear isometry commute with weighted translation integration and preserve norm.",
+      "A phase and fixed linear isometry preserve the weighted integral norm for arbitrary β and μ without separate integrability hypotheses. Scalar covariance for Schur remains a distinct assumption."
+    ],
+    [
+      "q times the squared integral of x divided by d",
+      "q times the integral of ‖x‖² divided by d"
+    ],
+    [
+      "the mixed scalar term by ρρ′",
+      "the mixed matrix term ωᴴω′ by ρρ′"
+    ],
+    [
+      "The initial Fatou argument only needs measurability on the parameter space.",
+      "The initial Fatou argument asks for measurability in the integration variable and almost sure lower semicontinuity in the first-countable variable."
+    ]
+  ],
+  "B": [
+    [
+      "The skew unit provides a nonzero trace preimage even for c=0.",
+      "For star c=c and z−star z a unit, z(c−star z)/(z−star z) has trace c and is nonzero even for c=0."
+    ],
+    [
+      "Use the absolute supremum as a nonnegative bound. Bounding the supremum by its half in absolute value or c forces every value below c when c≥0.",
+      "For bounded-above f and s=sup f use |s| as the bound. Then s≤max(|s|/2,c) gives f≤c for c≥0."
+    ],
+    [
+      "The quasi-period convention requires χ(a)=c if cF(x+a)=F(x).",
+      "RespectsQuasiPeriods separately requires χ(a)=c whenever cF(x+a)=F(x) for all x."
+    ],
+    [
+      "Q_l prescribes entries for low columns or all columns past n.",
+      "Q_l requires identity entries when level j≤level i and either floor j and level j are both below l or n<l."
+    ],
+    [
+      "Kernel value at identity equals the nonnegative square integral.",
+      "Given ψ(1)=d real, self-convolution gives d=∫|ψ|²≥0. Kernel nonvanishing excludes zero separately."
+    ],
+    [
+      "Define Z=x*(z∘inv) and establish F*Z belongs to L².",
+      "For z assumed L¹ with possibly infinite square integral, define Z=x*(z∘inv) and prove F*Z belongs to L²."
+    ],
+    [
+      "A separate dilation result supplies the uniform scale condition.",
+      "For dilationGroup A, a separate result constructs small representatives under the isotropy and hermitian involution hypotheses."
+    ]
+  ]
+}

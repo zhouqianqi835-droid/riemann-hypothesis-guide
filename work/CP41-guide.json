@@ -1,0 +1,824 @@
+{
+  "overview": [
+    [
+      "Where did chapter 447 get its representation?",
+      "Two promises",
+      "\\exists R,\\ \\mathrm{Attached}(P,R)",
+      "A nonzero eigenform supplies existence even at a place where the symmetry test fails.",
+      "Does the transfer have to make the form spherical at the labelled place?",
+      "Chapter 447 uses the existence clause, which precedes the spherical hypothesis.",
+      [
+        421,
+        423,
+        431,
+        264
+      ],
+      [
+        529
+      ]
+    ],
+    [
+      "How closely must Frobenius match the polynomial?",
+      "Agreement by limits",
+      "\\|\\Delta_{w,i}\\|_\\ell\\leq\\eta",
+      "The exceptional data can depend on the tolerance.",
+      "Can we take the tolerance to zero at a fixed place?",
+      "The same place need not qualify at every tolerance. The proof instead takes limits near a group element.",
+      [
+        423,
+        422,
+        303
+      ],
+      [
+        530
+      ]
+    ],
+    [
+      "Which special forms give a starting point?",
+      "The auxiliary character",
+      "k\\longmapsto u(\\operatorname{tr}(b(k-I)))",
+      "A first-order layer of the subgroup carries an additive trace test.",
+      "Must every shear have a nontrivial value?",
+      "Each relevant family must contain a detected element. The identity itself has value one.",
+      [
+        424,
+        425
+      ],
+      [
+        531
+      ]
+    ],
+    [
+      "What does the geometric construction actually supply?",
+      "One embedding at a time",
+      "P_w(\\rho_\\tau(F))=0",
+      "The initial polynomial relation is weaker than a characteristic polynomial identity.",
+      "Why undo the central character?",
+      "It changes both the Hecke readings and the local weights. Both have to agree with the original form.",
+      [
+        425
+      ],
+      [
+        532
+      ]
+    ],
+    [
+      "How can we keep every jump while discarding copies?",
+      "Keep one copy",
+      "A\\oplus A\\oplus B\\longmapsto A\\oplus B",
+      "The set of occurring weights survives even when multiplicities change.",
+      "Why does the smaller representation retain the weights?",
+      "A missing period would vanish after all intertwiners whose images span the original space.",
+      [
+        424,
+        425
+      ],
+      [
+        533
+      ]
+    ],
+    [
+      "How do the weights reveal hidden dimensions?",
+      "Test a diagonal family",
+      "D(T)_{ii}=T^{\\kappa_i}",
+      "Polynomial identities extend to a family whose exponents record the weights.",
+      "Must the representation contain every D(T)?",
+      "It suffices that the polynomial identities under consideration pass to D(T).",
+      [
+        425,
+        424,
+        422
+      ],
+      [
+        534
+      ]
+    ],
+    [
+      "What equation detects an extra weight?",
+      "Exclude new weights",
+      "\\det(V)=\\prod_{i<j}(u_j-u_i)",
+      "A new weight would make one forbidden minor nonzero.",
+      "Why can a repeated weight escape?",
+      "Equal diagonal entries give identical rows, so this determinant vanishes.",
+      [
+        422
+      ],
+      [
+        535
+      ]
+    ],
+    [
+      "Why can no weight occur twice?",
+      "Exclude repeated weights",
+      "\\sum_t Q_{at}(Q^{-1})_{ta}=1",
+      "Repeated weights would force every summand in a diagonal entry of the identity to vanish.",
+      "Why are distinct weights alone insufficient?",
+      "Different monomials in distinct weights can still merge. Bounded equal-degree separation prevents this.",
+      [
+        422
+      ],
+      [
+        536
+      ]
+    ],
+    [
+      "When does annihilation become equality?",
+      "Identify the polynomial",
+      "\\chi_M=P\\quad\\text{for most Frobenius data}",
+      "Independence rules out a nonzero difference of degree below n.",
+      "Does this argument give equality at every place?",
+      "The surviving minor is obtained on smaller open regions. The conclusion uses the specified Frobenius filter.",
+      [
+        422,
+        425
+      ],
+      [
+        537
+      ]
+    ],
+    [
+      "How can special weights approximate an ordinary form?",
+      "Vary the weight",
+      "B=(n+1)^2",
+      "Keep the tested weights and create enough gaps at the auxiliary places.",
+      "Are the weights themselves converging?",
+      "The models of the forms are approximated as functions. The weights may be far apart.",
+      [
+        426,
+        427
+      ],
+      [
+        538
+      ]
+    ],
+    [
+      "Why does approximating forms give a representation?",
+      "Recover the trace",
+      "2\\det M=(\\operatorname{tr}M)^2-\\operatorname{tr}(M^2)",
+      "Products need the same approximation scheme as individual readings.",
+      "Can traces alone distinguish two matrices of the same rank?",
+      "A single trace can miss their determinants. The proof also controls traces of powers.",
+      [
+        427,
+        426
+      ],
+      [
+        539
+      ]
+    ],
+    [
+      "How can we arrange the missing splitting conditions?",
+      "Arrange the field",
+      "N_\\chi=\\ker(\\mathrm{sym}\\,\\chi)\\cap\\ker\\chi",
+      "The step preserves selected places and provides corrections elsewhere.",
+      "Does the symmetry fixing the new field alone suffice?",
+      "The representation comparison takes place on the intersection of two kernels.",
+      [
+        429,
+        428
+      ],
+      [
+        540
+      ]
+    ],
+    [
+      "Why use a whole family of quadratic steps?",
+      "Extend across the group",
+      "K\\cap N_0\\subseteq\\ker\\rho_0",
+      "Later steps make all the required corrections invisible.",
+      "Why is a correction independent of choices?",
+      "Their quotient lies in the part of the correction group on which the initial representation is trivial.",
+      [
+        428
+      ],
+      [
+        541
+      ]
+    ],
+    [
+      "How can odd rank help with even rank?",
+      "Lift to odd rank",
+      "n+(n+1)=2n+1",
+      "The larger rank is odd and satisfies a strict size condition.",
+      "Why not just add one dimension to an even rank?",
+      "The injectivity argument requires more than twice the original rank.",
+      [
+        430,
+        431
+      ],
+      [
+        542
+      ]
+    ],
+    [
+      "Why make two different lifts of the same form?",
+      "Disjoint additions",
+      "\\gcd(R_0,R_1)=1",
+      "Every cross-list pair has to be separated.",
+      "Is it enough for the two lists to differ?",
+      "Two different lists can still share a root. The proof rules out each cross-list equality.",
+      [
+        431
+      ],
+      [
+        543
+      ]
+    ],
+    [
+      "When does subtracting traces give a representation?",
+      "Subtract the characters",
+      "h_0=h_1=\\operatorname{tr}R",
+      "The other expression rules out a negative multiplicity.",
+      "Why is a single subtraction dangerous?",
+      "The character being subtracted could be absent. A formal difference need not be a representation.",
+      [
+        431,
+        423
+      ],
+      [
+        544
+      ]
+    ],
+    [
+      "How do two longer equations give the short one?",
+      "Cancel locally",
+      "P=U(PR_0)+V(PR_1)",
+      "Coprimality removes both added factors by addition.",
+      "Does P need to be coprime to each extra factor?",
+      "Only the two extra factors must be coprime to each other.",
+      [
+        431
+      ],
+      [
+        545
+      ]
+    ],
+    [
+      "When can later chapters use the chosen representation?",
+      "Use the chosen value",
+      "0\\ne f\\in x\\Rightarrow \\mathrm{Attached}(P_x,R_x)",
+      "A term defined by choice has its desired property once existence is proved.",
+      "What does the zero space tell us?",
+      "Its zero vector lies in every eigenspace. Membership alone cannot give the required nonzero eigenform.",
+      [
+        421,
+        431,
+        302,
+        303
+      ],
+      [
+        546
+      ]
+    ]
+  ],
+  "links": {
+    "449": [
+      [
+        "Find the call in chapter 447",
+        421,
+        465,
+        476
+      ],
+      [
+        "Separate the quantifiers",
+        423,
+        76,
+        101
+      ],
+      [
+        "Read the theorem",
+        431,
+        453,
+        473
+      ],
+      [
+        "Find the other clause",
+        264,
+        686,
+        692
+      ]
+    ],
+    "450": [
+      [
+        "Inspect the order of the tests",
+        423,
+        57,
+        74
+      ],
+      [
+        "Read the meaning of most",
+        422,
+        27,
+        34
+      ],
+      [
+        "Follow the common limit",
+        423,
+        230,
+        258
+      ],
+      [
+        "Use the coefficient limit",
+        303,
+        313,
+        320
+      ]
+    ],
+    "451": [
+      [
+        "Choose an irreducible residue matrix",
+        424,
+        68,
+        97
+      ],
+      [
+        "Detect a direction",
+        424,
+        109,
+        133
+      ],
+      [
+        "Build the character",
+        424,
+        169,
+        215
+      ],
+      [
+        "Locate the extra hypotheses",
+        425,
+        822,
+        840
+      ]
+    ],
+    "452": [
+      [
+        "Introduce the central action",
+        425,
+        166,
+        196
+      ],
+      [
+        "Protect the comparison places",
+        425,
+        713,
+        741
+      ],
+      [
+        "See the geometric input and twist",
+        425,
+        767,
+        812
+      ],
+      [
+        "Read the output needed per embedding",
+        425,
+        324,
+        332
+      ]
+    ],
+    "453": [
+      [
+        "Realise the sum of traces",
+        424,
+        349,
+        374
+      ],
+      [
+        "Check the spanning argument",
+        424,
+        375,
+        417
+      ],
+      [
+        "Keep one of each block",
+        424,
+        438,
+        465
+      ],
+      [
+        "Pass to the smaller action",
+        424,
+        483,
+        510
+      ],
+      [
+        "Use the resulting span",
+        425,
+        332,
+        344
+      ]
+    ],
+    "454": [
+      [
+        "Find the list of weights",
+        425,
+        246,
+        278
+      ],
+      [
+        "Separate the monomials",
+        424,
+        517,
+        560
+      ],
+      [
+        "Use the period equation",
+        425,
+        282,
+        311
+      ],
+      [
+        "Translate the identity",
+        422,
+        417,
+        444
+      ]
+    ],
+    "455": [
+      [
+        "Read the power minor",
+        422,
+        58,
+        68
+      ],
+      [
+        "Turn annihilation into a relation",
+        422,
+        274,
+        288
+      ],
+      [
+        "Pass to the diagonal",
+        422,
+        452,
+        463
+      ],
+      [
+        "Find the Vandermonde rows",
+        422,
+        310,
+        335
+      ]
+    ],
+    "456": [
+      [
+        "Separate the monomials",
+        422,
+        112,
+        158
+      ],
+      [
+        "Force every variable to occur",
+        422,
+        166,
+        223
+      ],
+      [
+        "Read one coefficient",
+        422,
+        224,
+        252
+      ],
+      [
+        "Test the diagonal units",
+        422,
+        337,
+        359
+      ],
+      [
+        "Rule out duplicates",
+        422,
+        464,
+        476
+      ]
+    ],
+    "457": [
+      [
+        "Change the size of the minor",
+        422,
+        477,
+        490
+      ],
+      [
+        "Subtract the monic polynomials",
+        422,
+        289,
+        302
+      ],
+      [
+        "Count the jumps",
+        425,
+        332,
+        356
+      ],
+      [
+        "Finish the special case",
+        425,
+        841,
+        862
+      ]
+    ],
+    "458": [
+      [
+        "Check the gap bound",
+        426,
+        278,
+        321
+      ],
+      [
+        "Separate the inputs",
+        426,
+        334,
+        385
+      ],
+      [
+        "Fix part of the weight",
+        426,
+        625,
+        654
+      ],
+      [
+        "Return to forms",
+        426,
+        682,
+        723
+      ],
+      [
+        "Separate the places",
+        427,
+        573,
+        601
+      ],
+      [
+        "Pass to eigenforms",
+        427,
+        613,
+        633
+      ]
+    ],
+    "459": [
+      [
+        "Collect the pairs",
+        427,
+        635,
+        660
+      ],
+      [
+        "Pass through Newton identities",
+        427,
+        165,
+        205
+      ],
+      [
+        "Transfer the local clauses",
+        427,
+        304,
+        350
+      ],
+      [
+        "Use equality of traces",
+        427,
+        657,
+        667
+      ],
+      [
+        "Check operator bounds",
+        426,
+        487,
+        507
+      ]
+    ],
+    "460": [
+      [
+        "Choose a real twist",
+        429,
+        241,
+        266
+      ],
+      [
+        "Construct the step",
+        429,
+        464,
+        521
+      ],
+      [
+        "Correct two signs",
+        429,
+        374,
+        405
+      ],
+      [
+        "Read the local guarantees",
+        429,
+        547,
+        569
+      ],
+      [
+        "Check both kernels",
+        428,
+        78,
+        97
+      ]
+    ],
+    "461": [
+      [
+        "Compare on the overlap",
+        428,
+        328,
+        356
+      ],
+      [
+        "Build the extension",
+        428,
+        366,
+        407
+      ],
+      [
+        "Grow the protected set",
+        428,
+        418,
+        445
+      ],
+      [
+        "Kill corrections and descend",
+        428,
+        487,
+        516
+      ],
+      [
+        "Find the descent used in 447",
+        428,
+        199,
+        233
+      ]
+    ],
+    "462": [
+      [
+        "Choose the finite vector",
+        430,
+        218,
+        242
+      ],
+      [
+        "Read the factorisation",
+        430,
+        432,
+        456
+      ],
+      [
+        "Protect nonvanishing",
+        430,
+        458,
+        501
+      ],
+      [
+        "Twist the attached representation",
+        431,
+        386,
+        414
+      ],
+      [
+        "See the chosen size",
+        431,
+        468,
+        482
+      ]
+    ],
+    "463": [
+      [
+        "Choose the two weights",
+        431,
+        114,
+        139
+      ],
+      [
+        "Check the valuation contradiction",
+        431,
+        140,
+        166
+      ],
+      [
+        "Pass from values to characters",
+        431,
+        474,
+        500
+      ]
+    ],
+    "464": [
+      [
+        "Compute the trace difference",
+        431,
+        230,
+        264
+      ],
+      [
+        "Apply character cancellation",
+        431,
+        303,
+        333
+      ],
+      [
+        "Recover attachment",
+        431,
+        270,
+        298
+      ],
+      [
+        "Check the coefficient estimate",
+        423,
+        195,
+        216
+      ]
+    ],
+    "465": [
+      [
+        "Transfer good behaviour and jumps",
+        431,
+        170,
+        205
+      ],
+      [
+        "Align the added weights",
+        431,
+        416,
+        448
+      ],
+      [
+        "Obtain both equations",
+        431,
+        506,
+        529
+      ],
+      [
+        "Combine them by Bézout",
+        431,
+        206,
+        223
+      ]
+    ],
+    "466": [
+      [
+        "Return to the inertia argument",
+        421,
+        467,
+        476
+      ],
+      [
+        "Find the choice",
+        431,
+        593,
+        624
+      ],
+      [
+        "Preserve the isotypic space",
+        431,
+        676,
+        705
+      ],
+      [
+        "Separate a finite family",
+        431,
+        735,
+        768
+      ],
+      [
+        "Justify the choice",
+        431,
+        774,
+        795
+      ],
+      [
+        "See both tests used",
+        302,
+        295,
+        306
+      ],
+      [
+        "Return to trace limits",
+        303,
+        313,
+        320
+      ]
+    ]
+  },
+  "labParagraphs": [
+    2,
+    1,
+    1,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    4,
+    3,
+    3,
+    0,
+    3,
+    1,
+    2,
+    2
+  ]
+}

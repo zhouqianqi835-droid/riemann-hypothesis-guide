@@ -1,0 +1,24 @@
+# Checkpoint 53 · Local measures, operators and the cusp kernel
+
+- Lib/Adelic/Witt/WittTheorem
+- Lib/General/Analysis/MeanValueAndTaylor
+- Lib/Adelic/Witt/SmoothWitt
+- Lib/General/Analysis/FourierTransforms
+- Lib/General/Analysis/GaussianIntegral
+- Lib/General/Measure/IntegralOperators
+- Lib/General/Analysis/PackingAndSobolev
+- Lib/General/Measure/FibreMeasure
+- Lib/General/Measure/QuadricDisintegration
+- Lib/General/Measure/IdempotentKernel
+- Lib/DiscreteSeries/Bruhat/FloorFibre
+- Lib/DiscreteSeries/Bruhat/FloorGroups
+- Lib/DiscreteSeries/Bruhat/FloorMeasures
+- Lib/DiscreteSeries/Bessel/Basic
+- Lib/DiscreteSeries/Bessel/SchurBound
+- Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure
+- Lib/DiscreteSeries/Bessel/FrameFibre
+- Lib/DiscreteSeries/Bruhat/BigCell
+- Lib/DiscreteSeries/Bruhat/QuadricBlocks
+- Lib/DiscreteSeries/Bruhat/FourierKernels
+- Lib/DiscreteSeries/Bruhat/SphereFibres
+- Lib/DiscreteSeries/CuspKernel

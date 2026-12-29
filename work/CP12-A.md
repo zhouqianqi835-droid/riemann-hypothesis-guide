@@ -1,0 +1,252 @@
+## New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean | 1–761
+
+- 1–26. The grid origin needs steep discrete series on both ranks. A separate analytic estimate isolates the identity coset of a period by its last column.
+- 27–54. Fix the CM embeddings, doubled Harish-Chandra parameters, operator groups and principal congruence levels. The standard extra line uses a primitive root of order 5040.
+- 55–75. Assume a numbering matching signs and shifted doubled target values. The difference L from twice the lowest K-weight is bounded by the rank N, with an exact near-entry count when i+1<k.
+- 76–101. Induct on prefixes for signed comparisons, using gap² ≤ initial lift weight and parity for sign equality. Reindex the two-rho counts to get L+N = N+min(N,k)−1−2i−((N−k) mod 2) at near entries.
+- 102–125. Compose the sum numbering with the inverse grid numbering once for all places. The near indices come first and the alternating block has 2ϱ+2+z entries.
+- 126–154. Match both Boolean cases. The exact correction cancels near weights. The uniform bound and lift weights up to twice B keep the strictly decreasing far weights in [−3B,−B], with B the initial lift weight.
+- 155–183. To unfold one integrable function, push counting measure times quotient measure to Haar by multiplication. Fubini gives integrability of each translate and summation of its integral.
+- 184–202. Multiply conjugated coefficients at α⁻¹gω across places. The slice constant combines the translation cost, 16^A and small-group unit ball volume at each place.
+- 203–229. Factor x through its translate and use equality of inverse norms. Imported coefficient decay for a large gap at 2A splits into a translation factor times (2/‖x‖)^A and ‖x‖^−A.
+- 230–254. For enlarged rank N require A>8N², large gap at 2A and a positive lower bound t on products of norms across the entire embedded slice. Seek an L¹ bound proportional to t^−A.
+- 255–281. Properness gives integrable local decay. Evaluate at inverse small-group arguments to match norms. Spend the other half of decay on t, integrate the product by inversion invariance and identify the block ball.
+- 282–308. Embedding h as diag(h,1) reflects principal level entrywise. A last column is a rational vector with specified moved coordinates for every left coordinate change and embedded right factor.
+- 309–324. For rational γ take its action on the extra basis vector. Every embedded k fixes that vector, so rational embedding and moving coordinates give the required identity.
+- 325–347. Two elements with the same column have quotient γ⁻¹γ′ fixing the last vector. The unitary stabilizer description and block matrix comparison place this quotient in the embedded group.
+- 348–367. For distinct columns meeting level a≠0 after possibly different right translations at the same x, divide their difference by a to obtain a nonzero vector w.
+- 368–386. Subtract the two congruences at each last-column entry and cancel a in the finite adeles. Thus w is in the moved lattice. The definite extra line preserves the lower bound by the capped minimum of V.
+- 387–410. If every embedding stretches by at least R≥0, the length of the difference is at least R times that minimum. The identity column has length √f ≤ f for f infinite places.
+- 411–432. Each translated matrix takes the identity column to the desired one. The product of local operator norms bounds its action, giving a column bound f times this product independent of the right factor.
+- 433–453. Restrict a transversal C to W containing all representatives with possibly nonzero terms. Inject W × V.Γ into enlarged rational points by multiplication, using uniqueness of representatives.
+- 454–487. Rationality descends to the embedded factor and support lies in that injection. For countably many integrable functions, unfold norms first, justify sum-integral exchange by summable L¹ norms, then sum within each fiber.
+- 488–509. For a≠0 the level indicator is measurable and integrable inside standard level. Multiplying by a real-place function gives product integrability and the L¹ norm picks up exactly the finite volume.
+- 510–528. In an integral against F(xh), remove the finite part on the indicator support by right level invariance. The remaining integral is the real right convolution multiplied by level volume.
+- 529–549. Define the Poincaré kernel as the real function times a finite indicator. If the initial finite component lies in the subgroup, membership after right embedding reduces to the smaller principal level.
+- 550–571. A whole adelic slice need only meet the level at one k. With uniform norm-product lower bound t and real decay assumptions the kernel has L¹ norm at most small-level volume times slice constant times t^−A.
+- 572–595. Translate the variable by k, obtain the indicator formula and test the lower bound on k(r,1). Apply the real estimate, then undo translation by Haar invariance.
+- 596–622. For d≥10, d²-separated columns and base norm ≤d force other norms and separations ≥d²/2. With exponent ≥real dimension+2, imported packing bounds the sum of (d/‖col‖)^A by (10/d)^A ≤10/d.
+- 623–651. The period theorem requires bounded automorphic F of level a≠0, every |a|≥R≥0, d≥max(f,10), d²≤Rλ(x), A≥2fN+2 and A>8N² for enlarged rank N, plus large gaps at 2A.
+- 652–675. Define translated kernel terms weighted by F. Product norms ≥1 give slice integrability. Choose representatives containing 1, restrict to those meeting level and select witnesses, including x as a witness for 1.
+- 676–696. Choose rational last columns. Equality would identify the two representatives. Apply separation, the identity bound and the real dimension of the complex coordinate space to invoke packing.
+- 697–721. Boundedness of F gives integrability of each term. Off the base, column length is positive and its ratio to d bounds the norm product below, yielding the summable decay factor with multiplier volume times slice constant times S.
+- 722–740. A nonzero indicator supplies the support witness. Automorphy allows the small rational factor to translate the variable in F. Add the singleton to the summable tail and unfold the period.
+- 741–761. Translate by x in the identity term to recover volume times convolution. Subtract the singleton integral, bound the norm by the sum of L¹ bounds and obtain the error with factor 10/d.
+
+## New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean | 1–768
+
+- 1–26. Orthogonality to translated restrictions gives a small smoothing away from the cusp. The proof undoes smoothing using a lower bound on the pairings, and uses slow variation in the cusp to halve any global bound.
+- 27–52. Forms reproduce under convolution with the product of formal degrees times conjugated coefficients. Distinguish chosen level J_M from the principal level generated by π_M^natB for the enlarged tests.
+- 53–76. Related restriction results motivate the setup. The smaller rank n uses gap condition 4A and the enlarged rank uses 2A, with A>8(n+1)².
+- 77–105. At distance ≤δ from identity, convert left translation of a conjugate to right translation at the inverse. The coefficient Lipschitz estimate with entries bounded by L costs at most βδ per place.
+- 106–120. Each factor has norm ≤1. The norm-one multilinear product map costs at most f≤β times the largest coordinate difference, giving β²δ overall.
+- 121–147. HasDeepLevelSizes requires A>N and A≥2f(n+1)+2 besides the rank bound. β dominates Mκ² for cusp constant κ, 2000(n+L+1)^6 and f. Require m≥β^(20A(f+1)) and every generator modulus ≥m^(3n+2).
+- 148–171. The polynomial bound gives β≥16. Positivity of the exponent then gives β≤m, with m a real radius separate from the lift count.
+- 172–192. Bound each local cost by β powers. The exponent 1+2n²+2A+N+6A is ≤20A. The extra two powers absorb 16β, leaving the integral allowance m/(16β)/(β^N(2β)^(3A))^f.
+- 193–215. At or above threshold (m⁻²/(Mκ²))^n the minimum is ≥m^−3n since 0<Mκ²≤m. This is the required separation m²≤m^(3n+2)λ.
+- 216–237. Define a majorant using formal degrees and local (2/‖u‖)^(2A), retaining half the decay available from the smaller parameter.
+- 238–251. Apply the imported tail integral bound locally and integrate the product over places. Positivity of the formal degrees allows multiplication of the estimates and the preceding cost comparison.
+- 252–280. For dist(u,1)≤m⁻² factor out the degree product. Each remaining coefficient product is bounded by the square of the corresponding decay product.
+- 281–298. Bound one copy of the difference by Lipschitz continuity and one by the sum of squares of decays. Taking square roots and restoring degrees gives β/m times the sum of both majorants.
+- 299–326. Below the strict cusp threshold the form of principal level M satisfies the imported cusp estimate using the conductor in the different. It suffices to control local variation, with majorant integral ≤m/(16β).
+- 327–351. Reproduce both values by convolution and shift the variable to align y. Integrating the two majorants against βS/m costs S/8, enough for the S/2 cusp conclusion.
+- 352–376. At any level subgroup K, orthogonality to every enlarged form restricted after one fixed ω yields a zero Poincaré period for every center x and left parameter α.
+- 377–398. Obtain a kernel form at inverse center ((x⊕1)α)⁻¹ by imported cusp decay. Its conjugated translated restriction equals the series times the nonzero degree product. Reverse Petersson slots by conjugation and cancel.
+- 399–425. For bounded automorphic y invariant at the deep principal level, assume orthogonality there and the separation inequality at x. Then every α gives an integrable slice with convolution bounded by sliceConst times 10S/m.
+- 426–440. Substitute the zero period in the preceding file’s estimate at d=m and R=m^(3n+2), then cancel the positive smaller level volume.
+- 441–469. If ‖ω‖²≤β, bound ‖diag(r,1)ω‖ by ‖r‖‖ω‖. Absorb translation growth and 16^A into the smaller kernel’s decay, leaving the majorant factor times (2β)^(3A).
+- 470–490. Pair the enlarged restricted translate at α=ω against the conjugated small kernel normalized at identity. Positive formal degrees cancel, leaving a product of local coefficient integrals.
+- 491–502. Changing variables moves right translation by u at the convolution point into the left coefficient argument as diag(u,1)α.
+- 503–532. For λ at least the threshold, require both gaps, the entry bound, deep invariance, orthogonality, ‖ω_w‖²≤β and local pairing norms ≥v/β^N for unit ball volume v.
+- 533–559. The ball has finite positive volume. Apply the convolution bound for all α at x. Fubini and rank-one reproduction identify the kernel average with η y(x), where ‖η‖≥(v/β^N)^f.
+- 560–573. Translate α to diag(u,1)ω to control the average without moving the separation test away from x. The integrand is bounded by the majorant times ((2β)^(3A)v)^f 10S/m.
+- 574–583. Integrate and cancel pairing and growth factors to get 16β‖y(x)‖≤10S. Since β≥16 this implies the desired half bound.
+- 584–612. State vanishing for a chosen-level form against all enlarged deep tests at a fixed point ω with the size and quantitative pairing hypotheses.
+- 613–630. Divisibility by π_M supplies deep invariance in the large-minimum branch and principal M invariance in the small branch. Both halve every bound, so boundedness and repeated halving imply pointwise zero.
+- 631–657. Restate the criterion for signs identified with s⊕1, expanding the size assumptions and asking separately at each place for a bounded point with the required pairing.
+- 658–672. Substitute the sign equality and choose the local points before quantifying over y. The single product point detects every nonzero form through some enlarged test.
+- 673–701. From π_M times its conjugate equal to M, compute the generator modulus as (√M)^natB. Specialize the detection statement to Y₀, principalForms and gridLevelForms 0.
+- 702–723. Obtain steep numberings for both Boolean grids at every place. Use parameter bound ⌈20b⌉, monotonicity of powers of √M and logarithmic rank and growth bounds.
+- 724–744. Choose β=(√M)^⌈x⌉, A=r⁴, N=20(2r+1)² and m=β^(20A(f+1)). Log comparisons supply all size fields and both gaps, negating the enlarged grid parameter.
+- 745–768. Transport enlarged signs, use steepness of the negative of the actual enlarged parameter, and verify rank-weight, logarithmic and even-block hypotheses. The imported steep pairing theorem supplies each local witness.
+
+## New/Determinant/AuxiliaryForms/FirstPath.lean | 1–462
+
+- 1–26. Traverse the enlarged first column down from m, then the ordinary one up to m. GridForm and TriangleForm have opposite weights. The ordinary side uses π_M Q and twisted lifts, the enlarged side π_M^natB and fixed index weights.
+- 27–52. The first endpoint needs both surjectivity of the enlarged transposed chain Θ♭ and a surjective restriction represented by periods to pair against the ordinary lifted chain.
+- 53–78. For an integral point reducing to identity, the determinant character is one. Outside the relevant modulus the tame part is trivial by the respective twisted or untwisted descent pair, so character evaluation factors through reduction.
+- 79–104. Apply the finite action on matrix data to both entries of pairWeil. Trivial reductions and both character identities fix arbitrary residue function and Fock datum.
+- 105–128. For i<m isolate the final transposed lift to i, using the reverse arrow for point data from the edge family.
+- 129–139. The pair (u,1) fixes its datum. Equivariance therefore fixes the transposed output, and multiplying by the smaller GL order preserves this invariance.
+- 140–164. For 0<i≤m write i as successor. Now (1,u) fixes the last forward datum, giving the corresponding level invariance for the weighted chain from node zero.
+- 165–187. Induct on the meeting node i. The integral of the two opposite-weight outputs is constant as i moves because one can transfer each edge under the bilinear integral.
+- 188–200. Put the GL order inside the forward lift, swap by the paired arrow identity, and regroup the same scalar with the transposed lift before using induction.
+- 201–226. The earlier triangle result gives injectivity of the untwisted enlarged forward chain on deep conjugate forms. Nonzero m and the reduction criterion give inclusion of the transpose image in deep level at zero.
+- 227–244. Finite dimensionality of the deep source supplies orthogonal projection onto the image. Surjectivity reduces to vanishing of each deep z orthogonal to the image.
+- 245–257. Conjugate z into the triangle base, lift it to U and conjugate U into φ. Forward invariance proves φ has the required deep level, making it an admissible test.
+- 258–273. At i=m transposition yields ⟪U,U⟫=⟪z,Θ♭φ⟫. Orthogonality kills U, injectivity kills the conjugate of z, and conjugation gives z=0.
+- 274–302. Seek one point g₀ such that each nonzero J_M form pairs nontrivially with a translated restriction of Θ♭φ for some terminal deep φ depending on the form.
+- 303–318. Choose the deep detection point. If all terminal periods vanish, lift every deep test through the surjective transpose. These periods are precisely Petersson products with the restrictions, forcing y=0.
+- 319–334. IsFlatRestriction characterizes a linear map r by pairings against every levelY ϑ 0 test for every twist. Its output has chosen level and need only represent the translated restriction under these pairings.
+- 335–346. At any g compose the transposed chain restricted to the deep spaces with the projection obtained from the diagonal pairing result.
+- 347–370. Choose the detecting g for surjectivity. A nonzero form orthogonal to the range would contradict a nonzero terminal period using the trivial twist and inclusion of chosen-level forms among the tests.
+- 371–397. For arbitrary twisted pairing at Y_m, transpose y′ down to Y₀. Its conjugate has levelY ϑ 0 by reduction invariance, so the stronger all-twist restriction identity applies.
+- 398–411. Remove the double conjugation under Petersson, identify the lift weights with finite GL orders and transpose to obtain the diagonal period with Θ♭φ.
+- 412–433. The first-column data construction turns this identity into α times gridPeriod for every flat restriction, with one α and twist-dependent data of root count ≤edgeMatrixCountBound^(2m) and left inverses on twisted support.
+- 434–462. Combine with the chosen onto r. The final statement retains one g, α and surjection for all twists and terminal tests. It makes no explicit assertion that α is nonzero or that other paths have been reached.
+
+## New/Determinant/AuxiliaryForms/GridFirstColumns.lean | 1–810
+
+- 1–26. The two terminal forms descend by transpose to meet at the origin. The product of point indicators gives a period expansion. Summing weighted translates produces admissible data with a multiplicity.
+- 27–56. Distinguish the common modulus 𝔟Q from the two triangle moduli π_M Q and 𝔟. Node indices and the two GL orders normalize different sums. Matched finite translations preserve diagonal pairing.
+- 57–83. The mean of the unit indicator counts GL divided by all matrices. Boolean tags separate the column edge sets. Reduction to π_M Q reflects units by lifting to a power of the ideal and factoring.
+- 84–109. At Y_j the node level is trivial in the common finite GL group. Surjective reduction preserves means, and locality applied to determinants makes the invertible fractions equal.
+- 110–127. The shared Q factor cancels in the residue cardinality ratio. Its rank-squared power gives the twist-independent triangle-order to index ratio. Next compare translations by u and diag(u,1).
+- 128–156. The integrand embeds x with the flip scalar to power j. A rational factor embeds with last block one, giving rational invariance. Continuity and right translation of the quotient integral prove the period identity.
+- 157–183. A deep-level u on Y₀ embeds into the enlarged deep group by entrywise congruence, hence fixes φ. At the ordinary origin the opposite kernel is the complex conjugate.
+- 184–203. Seek a linear representative in J_M forms for the period functional at g with a deep enlarged input. The test y may have the finer level π_M Q for any twist.
+- 204–225. Smoothness follows from existence of levels, finite dimension from the cusp kernel. Conjugate the period and evaluate the restricted functional’s adjoint at 1 to represent it on chosen-level tests.
+- 226–244. Right translation of y by u in J_M leaves the product with this representative fixed. To treat the period lift the inverse deep reduction of u to a supported v, so uv is deep and v remains in J_M.
+- 245–262. Support away from twist primes makes v trivial there, hence v fixes y. Translate both entries by uv and its block extension. Averaging y over J_M now preserves both functionals and puts it in the represented subspace.
+- 263–285. With terminal matrix one, descend by induction on b. Choose integral lifts of the family at each node and require actual identity at the end, where the empty column acts identically.
+- 286–304. Move translation across one edge using the Weil action on a single datum, collecting the determinant character. The new edge is absent from the remaining path, so its factor multiplies the inductive product.
+- 305–330. Assume identity at both ends and the block condition at the enlarged origin. Lift the ordinary origin matrix and use its block extension as the compatible enlarged lift.
+- 331–348. Positive m separates origins from terminals. Multiply the two disjoint character products, use simultaneous translation invariance and pull scalars through the bilinear period.
+- 349–379. On disjoint edge sets split tuple sums by cutting into the part on the first set and its complement. Piecewise gluing is inverse because the inputs vanish off their respective sets.
+- 380–403. The column edges are indexed by b≤i<m. The first path combines both columns from zero. Each edge indicator tests reduction to the standard inclusion at that grid’s triangle modulus.
+- 404–430. Multiply indicators on a column and then across columns. Only those edges matter. A nonzero product is one, yielding a sum of at most one root of unity.
+- 431–448. On an ordinary edge, nonzero indicator implies Jᵀy reduces to identity for standard inclusion J. Locality lifts invertibility to the common ring, so (Jᵀy)⁻¹Jᵀ is a left inverse.
+- 449–465. Pull the triangle datum back to the common ring and expand in singleton functions. The weighted transposed lift becomes the triangle GL order times the indicator-weighted sum of transposed moves.
+- 466–483. Iterate the expansion down a column. The empty chain gives identity on the sole zero tuple. The inductive formula retains a product of smaller-node GL orders.
+- 484–508. Updating the fresh edge contributes exactly one indicator and leaves the later form map unchanged. Distribute composition and split tuple sums. The enlarged chain is twist-independent edge by edge.
+- 509–533. Expand a bilinear pairing between the two terminal descents. The factor outside the sum is the product of both sets of GL orders, and disjointness lets each column see its own input.
+- 534–554. Split the glued point indicator and form maps, use bilinearity to combine the sums, and replace the trivial enlarged twist by the common twist for the expansion.
+- 555–584. Node-level elements reduce to one and have trivial edge character. For the enlarged side lift to an integral matrix and read the untwisted determinant character at the trivial twist modulus.
+- 585–608. Families in level along both columns fix every reduced matrix, and the product of their determinant character ratios is one. Thus they preserve the point product with its character weight.
+- 609–636. Select cosets at both sets of nodes i<m. Extend representatives by identity, then overwrite the enlarged origin by the block of the ordinary origin. The unused coset is still counted in the weighted sum.
+- 637–659. For an admissible family, left multiplication permutes the cosets. Comparing chosen representatives after this permutation gives discrepancies lying in node levels, including the terminal nodes.
+- 660–671. The ordinary origin discrepancy is identity since its level is trivial. The block condition gives the same at the overwritten corner. Apply point-product invariance to the discrepancy and recombine actions and characters.
+- 672–699. Each quotient has size bounded by the corresponding matrix count, giving at most edgeMatrixCountBound^(2m) families. Dependence only on first edges and character-weighted invariance follow.
+- 700–717. Nonzero sum implies some translated point product survives. Vertical first edges are ordinary, so transport the left inverse back by the two node matrices. Each character-weighted indicator costs at most one root.
+- 718–740. For the symmetrizing families both ends equal one and the origins match. The period at a translated tuple picks up the character product exactly.
+- 741–761. Reindex tuple sums to show each weighted translate gives the same total. Count families by the product of ordinary node indices and enlarged triangle orders, including the duplicated corner.
+- 762–786. Extract the product of twist-independent ordinary GL-to-index ratios. All remaining factors equal the family count, converting the chain pairing to a constant times the symmetrized grid period.
+- 787–810. Package firstPathDatum and that constant simultaneously for every twist, real point and terminal pair, retaining the explicit root count.
+
+## New/Determinant/AuxiliaryForms/GridPaths.lean | 1–368
+
+- 1–24. A left/up path crosses the diagonal once. Record each half from (0,m) to (l,l), reading the ordinary half backwards and exchanging coordinates of the enlarged half. A turn moves a corner by (1,1).
+- 25–51. GridPath has dependent endpoints and constructors for no steps, decreasing the second coordinate and increasing the first. Concatenation recurses on the second path.
+- 52–76. Build the column by decreasing induction and the row by recursion. A down step ending at (a,b) contributes the strip i<a at height b, and a right step adds nothing.
+- 77–99. Coordinate monotonicity rules out down steps for an endpoint on the original row, proving row uniqueness. Squares of a concatenation are the union by induction.
+- 100–121. Each marked square has first coordinate below the final column and height from the final row up to but excluding the initial row. This excludes a down-right corner from prefix, suffix and new strip.
+- 122–147. Switching to right-down adds the corner square. Induction classifies paths by having a down-right corner, ending down or staying at initial height, extending the suffix when a corner persists.
+- 148–172. TwoGridPath stores one diagonal index and two Boolean-indexed halves with that endpoint. First uses two columns at index zero, last two rows at m.
+- 173–193. Inner turns update one half, reversing the label coordinates on true. Diagonal turns replace both final down steps by right steps. The square set combines a central block, ordinary strips and mirrored enlarged strips.
+- 194–221. Split membership into three cases. Half-path bounds force diagonal index ≤m and all square coordinates strictly below m.
+- 222–246. First has no squares and last has all m². For an inner turn, the suffix forces b≥l, ruling out overlap with the central block or the other reflected half. Exactly one fresh square is inserted.
+- 247–262. At a diagonal turn the old two terminal strips join the central block with the new diagonal corner. Thus every turn label belongs to the full product range.
+- 263–281. A turn at i<j must update the false half since a+1≤l≤b at an inner corner. Recover its prefix and suffix and the swapped path explicitly.
+- 282–300. For j<i only the true half can turn, at recorded corner (j,i). The other half and meeting index stay fixed.
+- 301–315. Equal label coordinates exclude an inner turn by the suffix inequalities. Recover the two prefixes and the simultaneous replacement of their final steps.
+- 316–336. Any available corner gives a turn. Otherwise l=m forces the unique last path, while l≠m forces both halves to end down and hence admits a diagonal turn.
+- 337–368. Strongly induct on the number of unmarked squares. A forward turn reduces this number by one, so a property transported backwards with fresh insertion runs from last with empty set to first with every square.
+
+## New/Determinant/AuxiliaryForms/LastPath.lean | 1–1151
+
+- 1–29. The last path is definite. Branching and duality turn a period into a finite pairing sum Ξ up to normalization. Bounding the resulting denominators and conjugates belongs to a later file.
+- 30–60. Algebraic forms give scalar functions using highest vectors. Class integrals normalize the selected level to volume one. Distinguish the common modulus, ordinary triangle modulus and enlarged deep modulus.
+- 61–80. A diagram row exceeds the next by the column count at the intervening height and vanishes from the final row onwards. The determinant exponent shifts each row to the highest weight.
+- 81–107. Locate the qth decreasing smaller parameter between the qth and next larger entries. Either violation contradicts the assumed threshold count difference in [0,1]. Expand doubled parameters to get interlacing of shifted rows.
+- 108–133. Replace box counts by sums of row lengths, since consecutive ranks leave no intermediate height. The last empty rows give e≤e₀, so the upper interlacing inequalities bound each smaller row.
+- 134–156. For rank N>0, let d at row q be the smaller shifted row minus the next larger shifted row. It lies between zero and κ(q+1), determining how many columns keep a box.
+- 157–175. Differences of successive d give κ₀(q)=κ₁(q)+γ(q+1) for interior heights, with γ the columns shortened. At the last row the retained height-N columns add to the determinant exponent.
+- 176–188. Imported duality represents the pairing by a Gram vector of the same norm. Positive-definite Cauchy–Schwarz bounds its absolute value by the product of Gram norms.
+- 189–212. A branching matrix over integers pairs the smaller weight of parameter −l with the larger of parameter l′. Simultaneous block action introduces line determinants with exponents bounded by larger box count plus |e|.
+- 213–233. Require norm cost (M^M)^3 for a box bound M. For each real point one scalar works for every standard smaller space, pair of algebraic forms, finite line argument and level, dividing by standard level index.
+- 234–258. Definite signs descend along the block equivalence. Construct the weight for l opposite to the smaller form. Threshold interlacing with l′ supplies both the box comparison and horizontal strip.
+- 259–274. Compose the imported branching matrix b with duality A. Branching passes the common g through b up to determinant powers, then A removes g. The exponent is the first row of γ plus e.
+- 275–291. The removed first row is bounded by the full first row and hence by total boxes. Combine dual Cauchy–Schwarz with the branching norm estimate using the earlier box comparison.
+- 292–301. Apply imported multiplicity one for the real block integral, incorporating g⁻¹ in the highest-vector functional. Identify the smaller space with standard space and use the duality formula for its scalar form.
+- 302–324. For definite corresponding parameters with increasing rank, a matched smaller shifted entry lies above the added block. This gives the integer bound γ′≤⌊l_i/2⌋+⌊n/2⌋ used to initialize the weights.
+- 325–357. LastPathIndex follows nodes (z,j,m). Seek one column list for the whole half, stage-dependent determinant exponents satisfying the lift conditions and parameters equal to the negatives of gridParam.
+- 358–384. Correspondence holds along valid edges with both signs positive. Ranks increase strictly and m≥1. Use the first edge’s bound to fit the initial weight, prescribing gap−t−z columns at higher path ranks and zero elsewhere above the initial rank.
+- 385–407. Strictly increasing ranks exclude intermediate heights, giving the lift condition. The new rank count compensates lift-weight growth and half-rank changes. Propagate the HC parameter by correspondence up to m.
+- 408–435. Choose lastPathColumns and lastPathDetExp from the same existence proof. Record the lift property and the lower character weight equal to the next determinant exponent for all j, and the parameter identity for j≤m.
+- 436–460. Define Weyl-coordinate vectors, algebraic forms and finite data on Hom of standard spaces. Choose the integral branching matrix at the final diagonal via interlacing and positive signs.
+- 461–477. Specialize the branching certificate with l the ordinary grid parameter and l′ the negative enlarged one. The smaller form has parameter −l. Define the bilinear dot product with the matrix.
+- 478–503. For ring maps into a characteristic-zero field, simultaneous actions of g and its block extension leave only the product of line determinant powers, bounded using enlarged boxes and determinant exponent.
+- 504–535. Extract the Gram norm inequality and the quotient integral identity. The fixed real point determines the scalar before choosing either algebraic form, finite line point or level K.
+- 536–554. At the ordinary starting node use standardness of Y_m, elsewhere the all-positive signed space. This gives linear equivalences to algebraic forms at the outer ends.
+- 555–581. For j≤m bound rank by 2n_m and absolute determinant exponent by ⌈20b⌉. Bounding boxes by places times rank times entry bound and comparing logarithmic sizes yields natB·r⁴.
+- 582–610. Pull node levels back to the finite group. The ordinary start uses J(𝔟Q), every other last-path node J(𝔟). Two-stage reduction proves all are contained in the deep principal level.
+- 611–630. Match the lower character weight with the next determinant exponent. Build the theta kernel with the two character specifications, jet scaling and source level.
+- 631–653. Embed the final evaluation point with line scalar flipScalar^m. FixedByOuterLevels is imposed on the algebraic outer forms. Each edge datum is a singleton vacuum scaled by vacuumScale to the matrix entry count.
+- 654–679. Compose the algebraic kernels to form lastPathChain. Define Ξ by summing Ψ-weighted finite class integrals of the branching pairing at the ordinary point and its block extension.
+- 680–707. Both edge sets are injective row images of indices j<m and disjoint across grids. Thus the total character splits into singleton factors indexed by Boolean half and stage.
+- 708–731. With integral endpoints reducing to the family, the kernel action on the translated singleton returns the original scaled datum times the edge character by the finite Weil identity.
+- 732–754. For level elements matched at the final block, aim to preserve the weighted tuple sum of pairings of arbitrary linear images of the two pure tensors. Lift the elements to integral representatives.
+- 755–770. Extend their reductions on row m by identity elsewhere. The outer node conditions follow from level membership and diagonal compatibility from block reduction at m and identity elsewhere.
+- 771–785. Multilinearity extracts all character factors. Use the path datum reindexing law and cancel the finite-order character product to obtain joint invariance of the weighted sum.
+- 786–816. Each individual pairing is rationally left invariant because the line block of a rational translation is one and the two algebraic transformation laws cancel through branching equivariance.
+- 817–833. Intersect the ordinary open stabilizer with the inverse image of the enlarged one under the continuous block inclusion. This open subgroup fixes the pairing, proving smoothness.
+- 834–865. To show right invariance of the weighted sum for outer-level inputs, act at the two final nodes by u and diag(u,1). Block reduction checks enlarged level membership.
+- 866–877. Realize the chain evaluations as linear maps on pure tensors. Chain equivariance using the outer levels converts the desired translation into the established joint invariance identity.
+- 878–908. Assume a reached-vector predicate at all starting points preserved by each translated jet map for every tuple. Assume a bound R on ‖σ(M·pairing)‖ for matched final reached vectors. Seek a sum of such bounded terms.
+- 909–937. Chosen-level containment and rank bounds imply trivial class stabilizers. For each tuple, the root sum with at most N terms preserves the bound termwise under σ. Pad with zeros to obtain N summands.
+- 938–956. Hold an arbitrary reached ordinary linear image fixed. Activate only the enlarged level family with final identity. Joint invariance and the imported class expansion multiply the summand count by enlarged classes at j<m.
+- 957–977. Represent the enlarged evaluation linearly in its tensor. Activate the ordinary family with final identity and expand the ordinary chain, using the enlarged expansion for each reached ordinary input.
+- 978–994. Commute the smooth invariant sum with class integration. Right level invariance and freeness add the final ordinary class count. There are 2m+1 class factors and L=N times tuple count, at most N·edgeMatrixCountBound^(2m).
+- 995–1022. For each row prefix j seek a twist-independent constant converting the analytic map to the scalar function of its algebraic chain times the final over initial level index ratio.
+- 1023–1044. At zero use the inverse algebraic identification. At a successor invoke the imported definite lift comparison with the matched weights. Divide the new constant by the vacuum power and the next untwisted index.
+- 1045–1066. Separate the unscaled singleton datum f from the scaling s. The new algebraic step is s times its lift T. Standardness and the forward arrow identify the analytic step with β times T divided by the source index.
+- 1067–1089. The source standard index equals its node index, and the next node index is twist-independent since j+1≠0. Cancel nonzero indices and s, pulling scalars through the two linear maps.
+- 1090–1112. For arbitrary Ψ and fixed g choose both row constants, the branching scalar and the ordinary triangle-to-index ratio κ. Absorb the enlarged end-to-start ratio into γ.
+- 1113–1133. Apply the two row comparisons and the period identity at the final ordinary level to each tuple. The ordinary final index cancels, leaving γ divided by the ordinary outer index times the finite integral.
+- 1134–1151. Nonzero GL order implies κ≠0. Rewrite using γκ over triangleGLCard false ϑ m, then sum with Ψ. This proportionality requires neither the path datum axioms nor outer level assumptions used for the bounded class expansion.
+
+## New/Determinant/AuxiliaryForms/PathData.lean | 1–820
+
+- 1–38. Import the square law and path combinatorics. Node tags determine order of indices. Twists have nontrivial tame powers through m at each modulus place. Single-matrix moves and weighted tuple periods set up later comparisons.
+- 39–73. The chosen exponent natB is positive. Define gridLevelGen=π_M^natB and the common grid modulus 𝔟Q. The trivial twist gives exactly the ideal generated by gridLevelGen.
+- 74–100. For the ordinary triangle keep the twist with exponent one on chosen places, giving π_M Q. For the enlarged triangle take trivial twist and full exponent, giving 𝔟.
+- 101–130. Compare ideals by the positive exponent on chosen primes or by dropping Q. This supplies reductions from the common ring to both triangle rings and π_M divisibility of the generator.
+- 131–158. At offset zero the ordinary first column is spaceY and the enlarged corner is Y₀ plus a standard line. Positive corner offsets negate recursively. The remaining cases use diagonal signed spaces.
+- 159–187. GridForm uses the negative parameter, giving ordinary conjugate and enlarged original forms. Vertical characters include twist^(l+1) and floor half-rank splitting power. Horizontal characters use trivial twist and ceiling.
+- 188–216. Define the tame part, triangle GL order and node indices. Finite node level is trivial at ordinary first-column nodes, the kernel of reduction to 𝔟 elsewhere. levelIndex is its complex-valued index.
+- 217–242. The enlarged first-column forms are fixed by the deep principal level. For indices ≤m rank bounds and gap estimates supply conjugate cusp kernels. The edge weight follows by multiplying the lift character by the splitting power.
+- 243–267. Apply parameter correspondence and both endpoint character weights to construct edge families with joint harmonics. Increasing the first index uses twist flag z and increasing the second uses !z.
+- 268–279. At a diagonal index j≤m identify the enlarged space with the reindexed ordinary sum with a line of sign (−1)^j. For j>0 compare block diagonal forms.
+- 280–302. Opposite subdiagonal nodes have equal rank by odd t and matching negative-sign counts. A sign-preserving bijection reindexes their signed spaces.
+- 303–333. The first-column transposed point lift uses the triangle inclusion indicator times the smaller GL order. Compose from m down to b, with identity at m and zero above m by convention.
+- 334–357. For a general singleton matrix over the common ring define the unweighted transpose for a down step and forward lift for a right step. Both use the relevant harmonic and negative-parameter kernels.
+- 358–378. Evaluate the character on an integral determinant via reduction. The tame character is trivial outside Q and the chosen primes, yielding the same residue formula regardless of rank in the splitting power.
+- 379–411. Away from the ordinary first column lift an arbitrary GL element at 𝔟 integrally, then reduce at the common modulus. Surjectivity makes the kernel index the untwisted GL order.
+- 412–439. Represent a sum of at most N roots by a multiset. Empty and singleton witnesses supply zero and one-term cases. Relax the count or multiply by a root without increasing the required count.
+- 440–467. Concatenate witnesses for a finite sum, multiplying the count by the number of inputs. If a set contains zero and all root multiples of a, induction followed by zero padding puts za in its N-fold sum.
+- 468–493. An EdgeTuple assigns a target-by-source matrix to every ordered pair and a NodeFamily an invertible matrix to each node. Vertical means changed first coordinate on true or unchanged on false. The changing index selects the tame character.
+- 494–518. Zero-extend finite edge assignments and bound matrix and vector counts using rank 2n_m. Admissible families satisfy both outer levels and the block relation at every diagonal, with other nodes free.
+- 519–548. Act by g_q⁻¹Sg_p and weight by characters at det(g_q)/det(g_p). A datum depends only on the specified edges, satisfies weighted invariance, requires split injections on vertical edges wherever nonzero, and has an adjustable root count.
+- 549–570. Determinant character products multiply and have finite order. The tuple transformation is a right action, so applying g followed by g′ acts by gg′.
+- 571–603. Membership in tuplesOn means vanishing off the set, with only zero on the empty path. Remove a fresh matrix coordinate by zeroing it and retaining its old value, giving a bijective double sum.
+- 604–624. Any family permutes supported tuples using the inverse family. For admissible g the Ψ-weighted sum of a translated test picks up the character product by the datum law.
+- 625–650. Matrix counts are residue cardinality to the product of ranks, bounded by edgeMatrixCountBound for endpoints in range. The supported tuple count is bounded by this number to the edge count.
+- 651–684. Column edges point toward increasing second index even though the form travels by transpose downwards. Row edges point toward increasing first index. Recursively collect edges and compose the prescribed maps.
+- 685–707. Concatenation gives union of edge sets and composition in traversal order. Induction shows that agreement on the path suffices for equality of form maps.
+- 708–734. For any edge both tags match the half and both coordinates lie within the endpoint rectangle. Bound a new edge by monotonicity, widening the preceding bounds for older edges.
+- 735–755. Inserting each edge increases the count by at most one, giving the displacement bound for a half. Union the two halves at the common diagonal index.
+- 756–776. Each half has at most m edges with endpoints within the square. Thus at most edgeMatrixCountBound^(2m) tuples occur on any full path.
+- 777–794. Use the diagonal embedding with finite line flipScalar^j, weight one and real translation g. Reindexing and the orthogonal-sum height bound supply the growth control for this bilinear period.
+- 795–820. A PeriodTriple allows arbitrary outer levels. Sum the two half outputs paired at their meeting point against Ψ. Proportionality means for each g one scalar, possibly zero, works across all twists and forms.
+
+## New/Determinant/AuxiliaryForms/RegularParameters.lean | 1–165
+
+- 1–32. A weight consists of column multiplicities and determinant powers per place. Recover one from a regular doubled parameter and bound the visible boxes and determinant powers from its entries.
+- 33–52. Every position in decreasing order is realized by an entry, so an absolute bound transfers. At positive rank N the last row contains no counted heights and the doubled parameter ends at 2e+1−N.
+- 53–75. Comparing each entry with the last gives row length ≤β under |l|≤β. Summing the rows gives at most number of places times rank times β boxes of height below rank.
+- 76–89. For nonempty rank, compare the first entry using the nonnegative first row and the exact last entry. Together their bounds give |e|≤β.
+- 90–106. Given distinct integer values bounded below by g, reconstruct a column list by minimum induction. Put the minimum at the final position and bound the other values below by minimum plus one.
+- 107–117. Prescribe minimum minus g as the new full-height count in the recursive problem, retaining the requested higher counts. Extending the interval sum verifies the old positions.
+- 118–135. Assume e≤⌊l_i/2⌋+⌊N/2⌋. Common parity and injectivity from the gap ensure the integer halves remain distinct. Seek the weight with determinant exponent e plus the full-height count.
+- 136–149. Apply minimum induction at each place with lower bound e−⌊N/2⌋. Separate the height-N term from the strict row sum and use parity to recover the exact doubled parameter.
+- 150–165. Without a prescribed e choose a common lower bound over the finite indices at each place. Apply the construction with zero prescribed above rank, proving weight existence.

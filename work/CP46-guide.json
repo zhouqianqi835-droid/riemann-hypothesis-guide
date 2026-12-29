@@ -1,0 +1,1026 @@
+{
+  "overview": [
+    [
+      "Why might two sections survive reduction but their product disappear?",
+      "Compare two peaks",
+      "\\|fg\\|\\le\\|f\\|\\|g\\|",
+      "Sizes can peak at different points. Good reduction requires equality.",
+      "Does boundedness of both lists force equality?",
+      "Even two lists bounded by one can have disjoint support.",
+      [
+        477,
+        491,
+        492
+      ],
+      [
+        629
+      ]
+    ],
+    [
+      "Why must the error shrink strictly?",
+      "Discard the smaller term",
+      "S\\le\\max(\\sqrt T,\\rho S)",
+      "Strict contraction forces the first term to carry the bound.",
+      "Could we replace ρ<1 by ρ≤1?",
+      "At ρ=1 the maximum always reaches S, even when T=0.",
+      [
+        491
+      ],
+      [
+        630
+      ]
+    ],
+    [
+      "Why does the proof need a second prime?",
+      "Reach all shifts",
+      "D\\le\\sqrt D\\Rightarrow D\\le1",
+      "Squaring a size moves it into another degree already covered by the same bound.",
+      "Where is complex smallness used?",
+      "Inverses shrink the lattice mesh. The valuation controls coefficients in the resulting finite expression.",
+      [
+        491,
+        477
+      ],
+      [
+        631
+      ]
+    ],
+    [
+      "How can a finite cycle force equality?",
+      "Close the cycle",
+      "R_{k+1}^2\\le R_kR_{k+2}",
+      "A strict increase would propagate around a periodic sequence.",
+      "Why not argue that the two maximizing points agree?",
+      "The proof compares every pair of values. The best value might only be a supremum.",
+      [
+        477,
+        491,
+        455
+      ],
+      [
+        632
+      ]
+    ],
+    [
+      "Why must three labels survive together?",
+      "Choose three units",
+      "\\max_u\\min(a_{-u},a_{s-u})=M",
+      "Maximizing the weaker entry enforces both conditions at once.",
+      "Why do we also get u?",
+      "Inversion makes the sizes at u and −u equal.",
+      [
+        492,
+        455
+      ],
+      [
+        633
+      ]
+    ],
+    [
+      "Why does a strict inequality mean vanishing?",
+      "Detect the ideal",
+      "m=r^j,\\qquad e=r^{j+1}-m",
+      "Multiplying by the chart variable moves a local test to the next power degree.",
+      "Does multiplying by X꜀ hide an equation?",
+      "It suppresses points outside the chart. On the chart its value is a unit.",
+      [
+        492,
+        455
+      ],
+      [
+        634
+      ]
+    ],
+    [
+      "How does the theta relation manufacture addition?",
+      "Build the sum map",
+      "\\sum_i\\bar a_i b_i=0",
+      "The cross terms cancel across the product, so its shifts obey one law.",
+      "Why express each list from the other?",
+      "If every new section vanished at one point, the reverse formula would force every old coordinate there to vanish.",
+      [
+        492,
+        497
+      ],
+      [
+        635
+      ]
+    ],
+    [
+      "When do the operations give a smooth group?",
+      "Test triples",
+      "A\\times_S A\\times_S A",
+      "The space where the equality must hold changes with the number of arguments.",
+      "Why is a smooth open enough on the geometric fibre?",
+      "Translations are isomorphisms. They move a smooth neighbourhood to other points.",
+      [
+        485,
+        497
+      ],
+      [
+        636
+      ]
+    ],
+    [
+      "Why does moving one line give n−1 parameters?",
+      "Vary a positive line",
+      "1-\\|b\\|^2>0",
+      "Normalizing the first coordinate removes one scalar parameter.",
+      "Does this change the number of marked points?",
+      "The ball describes the base. Each marked vector varies in an additional fibre direction.",
+      [
+        493,
+        454
+      ],
+      [
+        637
+      ]
+    ],
+    [
+      "How do the labels recover a torus model?",
+      "Recover the period lattice",
+      "V/L\\longrightarrow A(\\mathbb C)",
+      "Half-period lifts start the construction. The pairing and signature determine the rest.",
+      "Does doubling a lift choose a unique lattice vector?",
+      "Changing the lift changes its double by twice a period. The construction checks the resulting frame against all the data.",
+      [
+        494,
+        495
+      ],
+      [
+        638
+      ]
+    ],
+    [
+      "What is the difference between extending a point and a map?",
+      "Extend the graph",
+      "\\pi_1\\circ s=\\mathrm{id}",
+      "A section of the first projection is the graph of a map to the second factor.",
+      "Why worry about one common zero if the orbit test passed?",
+      "The orbit test excludes simultaneous vanishing everywhere on an orbit. The graph identity propagates a single failure to that whole orbit.",
+      [
+        453,
+        494,
+        496
+      ],
+      [
+        639
+      ]
+    ],
+    [
+      "Why multiply a lifted torsion point before measuring it?",
+      "Read the error",
+      "f_C(y)(l)=\\omega(cY)_2(l)",
+      "Killing the reduction makes a first-order reading possible.",
+      "If the logarithm kills a change of lift, must that change itself vanish?",
+      "No. The reading is unchanged, which is enough to define it independently of the lift.",
+      [
+        498,
+        455
+      ],
+      [
+        640
+      ]
+    ],
+    [
+      "How does an invisible motion become a constant family?",
+      "Detect every direction",
+      "G=g\\circ[c]",
+      "Vanishing of all the readings gives a factorization and then rigidity.",
+      "Is c a unit in the residue field?",
+      "Its residue is zero. The proof removes it by factoring through an isogeny.",
+      [
+        498
+      ],
+      [
+        641
+      ]
+    ],
+    [
+      "Why do only powers of q need to be recorded?",
+      "Find the leading degree",
+      "i=q^j,\\qquad j>0",
+      "A finite root count restricts the lowest possible term.",
+      "Does the argument classify every monomial?",
+      "It constrains the first nonzero term. That suffices to test whether a reading vanishes.",
+      [
+        499
+      ],
+      [
+        642
+      ]
+    ],
+    [
+      "Where does the missing dimension go?",
+      "Count the slots",
+      "e+(n-e-1)=n-1",
+      "More distinct field points leave fewer powers available at the origin.",
+      "Why is the upper endpoint strict?",
+      "At j=n−e the parameter power is already zero. The linear term at the lower endpoint was excluded separately.",
+      [
+        499,
+        498,
+        455
+      ],
+      [
+        643
+      ]
+    ],
+    [
+      "Which agreements between two maps can we count?",
+      "Test an agreement",
+      "\\ker(du_w-dc_w)=0",
+      "Look for motions that preserve the equality.",
+      "Can a single isolated solution have a nonzero tangent?",
+      "Yes. At a double root the linear part is zero, so the tangent equation imposes no restriction.",
+      [
+        503,
+        504
+      ],
+      [
+        644
+      ]
+    ],
+    [
+      "What does the fraction in a local symbol mean?",
+      "Represent a common zero",
+      "\\det N\\equiv a\\det M\\bmod I",
+      "Compare changes in equations and in first-order data.",
+      "Does a zero determinant force a zero multiplier?",
+      "If both determinants vanish the congruence alone may leave the multiplier undetermined.",
+      [
+        500
+      ],
+      [
+        645
+      ]
+    ],
+    [
+      "How do local equations describe one diagonal?",
+      "Glue the diagonal",
+      "\\Delta=\\{y_1=y_2\\}",
+      "Localize first to exclude pairs on different sheets.",
+      "What does the extra unit remove?",
+      "It removes false matches without removing pairs of the form (y,y) in the chart.",
+      [
+        501
+      ],
+      [
+        646
+      ]
+    ],
+    [
+      "Why remove one eigenvalue and divide by it?",
+      "Normalize the line",
+      "B_{\\rm base}=N/\\bar\\mu",
+      "One eigenvalue fixes the reference line and sets the scale.",
+      "Does the whole tangent space have dimension n−1?",
+      "That is the base dimension. Moving marked fibre points introduces further blocks.",
+      [
+        493,
+        458
+      ],
+      [
+        647
+      ]
+    ],
+    [
+      "What changes when the graph is scaled?",
+      "Scale only one motion",
+      "n_w(t)=P_w(t)/P_w(1)",
+      "At t=1 every admissible ratio is one.",
+      "Why insist on a nonzero denominator?",
+      "It rules out an infinitesimal agreement and makes the Jacobian comparison invertible at the original graph.",
+      [
+        503
+      ],
+      [
+        648
+      ]
+    ],
+    [
+      "How does one class become a sum over points?",
+      "Read the local sum",
+      "G_t^*\\delta=\\sum_w n_w(t)[w]",
+      "Each multiplier comes from the same transformation law.",
+      "Why keep support until this step?",
+      "It lets us isolate one point and compute its multiplier before summing in ordinary cohomology.",
+      [
+        500,
+        503,
+        504
+      ],
+      [
+        649
+      ]
+    ],
+    [
+      "How can we separate the two maps?",
+      "Separate the factors",
+      "G_t^*(x\\times y)=s_t^*u^*x\\smile c^*y",
+      "Only the first factor varies with the map in the family.",
+      "Must we compute a basis for the product?",
+      "Finite generation of each expression by products suffices for induction on sums.",
+      [
+        502,
+        504
+      ],
+      [
+        650
+      ]
+    ],
+    [
+      "How does scaling pick out a weight?",
+      "Extract one coefficient",
+      "[t^h]\\,t^j=\\mathbf{1}_{j=h}",
+      "The second pullback and sign are common to every term at that weight.",
+      "Why require all first degrees up to d?",
+      "The Künneth expansion can contain any of these degrees even after the weight has been fixed.",
+      [
+        504
+      ],
+      [
+        651
+      ]
+    ],
+    [
+      "What does Woods Hole give back to the tower?",
+      "Return to nullity",
+      "\\sum_i b_i\\sum_{w\\in s_i} L_{iw}=0",
+      "The two calculations evaluate exactly the same weighted coefficient.",
+      "Must each local term vanish?",
+      "Only the weighted total is forced to vanish. A surviving total rules out the proposed relation under the stated hypotheses.",
+      [
+        504,
+        465
+      ],
+      [
+        652
+      ]
+    ]
+  ],
+  "links": {
+    "549": [
+      [
+        "Read the required equality",
+        477,
+        61,
+        106
+      ],
+      [
+        "See the route via shifts",
+        491,
+        6,
+        29
+      ],
+      [
+        "Find the test for vanishing",
+        492,
+        517,
+        535
+      ]
+    ],
+    "550": [
+      [
+        "Track the eighth power",
+        491,
+        383,
+        403
+      ],
+      [
+        "Bound the phase error",
+        491,
+        440,
+        466
+      ],
+      [
+        "Shift the theta identity",
+        491,
+        493,
+        517
+      ],
+      [
+        "Pass to the supremum",
+        491,
+        558,
+        570
+      ]
+    ],
+    "551": [
+      [
+        "Separate kernel characters",
+        491,
+        590,
+        616
+      ],
+      [
+        "Find a finite bound",
+        491,
+        677,
+        710
+      ],
+      [
+        "Use doubling twice",
+        491,
+        759,
+        803
+      ],
+      [
+        "Read the least constant argument",
+        477,
+        245,
+        273
+      ],
+      [
+        "Use the second prime",
+        491,
+        915,
+        943
+      ],
+      [
+        "Check the determinant",
+        491,
+        963,
+        999
+      ]
+    ],
+    "552": [
+      [
+        "Regroup the four factors",
+        477,
+        351,
+        383
+      ],
+      [
+        "Take both suprema",
+        491,
+        800,
+        810
+      ],
+      [
+        "Assemble good reduction",
+        491,
+        934,
+        957
+      ],
+      [
+        "Use it on an arc",
+        455,
+        140,
+        159
+      ]
+    ],
+    "553": [
+      [
+        "Compare the two products",
+        492,
+        230,
+        253
+      ],
+      [
+        "Bound a paired term",
+        492,
+        360,
+        385
+      ],
+      [
+        "Maximize the minimum",
+        492,
+        444,
+        483
+      ],
+      [
+        "Carry the triple to the chart",
+        455,
+        343,
+        358
+      ]
+    ],
+    "554": [
+      [
+        "Define smallness",
+        492,
+        517,
+        555
+      ],
+      [
+        "Change the degree",
+        492,
+        577,
+        608
+      ],
+      [
+        "Recover the ideal and rank",
+        492,
+        614,
+        677
+      ],
+      [
+        "Test the closed point",
+        455,
+        175,
+        196
+      ]
+    ],
+    "555": [
+      [
+        "Specify the simultaneous constraints",
+        492,
+        86,
+        112
+      ],
+      [
+        "Read the exact sum identity",
+        492,
+        231,
+        251
+      ],
+      [
+        "Turn identities into sections",
+        497,
+        52,
+        80
+      ],
+      [
+        "Build the projective map",
+        497,
+        665,
+        705
+      ],
+      [
+        "Read off addition and action",
+        497,
+        735,
+        775
+      ]
+    ],
+    "556": [
+      [
+        "Propagate separation",
+        485,
+        462,
+        485
+      ],
+      [
+        "Check the group laws",
+        497,
+        254,
+        292
+      ],
+      [
+        "Spread smoothness",
+        497,
+        186,
+        219
+      ],
+      [
+        "Read the construction inputs",
+        497,
+        1020,
+        1079
+      ],
+      [
+        "Identify the family",
+        497,
+        1080,
+        1110
+      ]
+    ],
+    "557": [
+      [
+        "Choose one analytic scale",
+        493,
+        192,
+        216
+      ],
+      [
+        "Identify the positive domain",
+        493,
+        312,
+        337
+      ],
+      [
+        "Compare opposite derivatives",
+        493,
+        642,
+        657
+      ],
+      [
+        "Split off the line",
+        493,
+        664,
+        692
+      ],
+      [
+        "Use the ball in the immersion",
+        454,
+        202,
+        224
+      ]
+    ],
+    "558": [
+      [
+        "List the model data",
+        494,
+        76,
+        101
+      ],
+      [
+        "Lift the half-periods",
+        495,
+        390,
+        429
+      ],
+      [
+        "Identify the frame",
+        495,
+        152,
+        181
+      ],
+      [
+        "Exclude extra periods",
+        494,
+        214,
+        268
+      ],
+      [
+        "Recover the rational matrix",
+        494,
+        565,
+        588
+      ]
+    ],
+    "559": [
+      [
+        "Transport individual sections",
+        453,
+        67,
+        101
+      ],
+      [
+        "Start with a matrix",
+        494,
+        683,
+        710
+      ],
+      [
+        "Control an entire orbit",
+        496,
+        282,
+        307
+      ],
+      [
+        "Propagate a common zero",
+        496,
+        470,
+        533
+      ],
+      [
+        "Read the graph as a map",
+        496,
+        555,
+        611
+      ]
+    ],
+    "560": [
+      [
+        "Choose c and the tangent coordinate",
+        498,
+        776,
+        806
+      ],
+      [
+        "Change a lift",
+        498,
+        808,
+        831
+      ],
+      [
+        "Test pure tangents",
+        498,
+        832,
+        858
+      ],
+      [
+        "Find the caller",
+        455,
+        481,
+        493
+      ]
+    ],
+    "561": [
+      [
+        "Descend multiplication",
+        498,
+        165,
+        193
+      ],
+      [
+        "Set up the two lifts",
+        498,
+        694,
+        721
+      ],
+      [
+        "Use the auxiliary scalar",
+        498,
+        742,
+        764
+      ],
+      [
+        "Recover an identity lift",
+        498,
+        527,
+        581
+      ],
+      [
+        "Check the second application",
+        498,
+        385,
+        406
+      ]
+    ],
+    "562": [
+      [
+        "Read the universal parameter conditions",
+        499,
+        183,
+        215
+      ],
+      [
+        "Scale the leading term",
+        499,
+        278,
+        311
+      ],
+      [
+        "Use linearity and the tangent test",
+        499,
+        385,
+        411
+      ],
+      [
+        "Count the roots",
+        499,
+        28,
+        55
+      ]
+    ],
+    "563": [
+      [
+        "Set up the two kinds of tests",
+        499,
+        417,
+        455
+      ],
+      [
+        "Count and prove injectivity",
+        499,
+        458,
+        501
+      ],
+      [
+        "State the dimension bound",
+        498,
+        770,
+        795
+      ],
+      [
+        "Return to smoothness",
+        455,
+        466,
+        493
+      ]
+    ],
+    "564": [
+      [
+        "Read all three coincidence conditions",
+        503,
+        98,
+        126
+      ],
+      [
+        "Test constancy",
+        503,
+        368,
+        388
+      ],
+      [
+        "Collect the finite sets",
+        504,
+        256,
+        281
+      ]
+    ],
+    "565": [
+      [
+        "Inspect witnesses",
+        500,
+        161,
+        173
+      ],
+      [
+        "Build the determinant cochain",
+        500,
+        194,
+        229
+      ],
+      [
+        "Check the cocycle",
+        500,
+        249,
+        265
+      ],
+      [
+        "Compare two symbols",
+        500,
+        443,
+        459
+      ]
+    ],
+    "566": [
+      [
+        "Check lower-degree vanishing",
+        501,
+        69,
+        82
+      ],
+      [
+        "Restrict the product chart",
+        501,
+        107,
+        127
+      ],
+      [
+        "Glue the class",
+        501,
+        241,
+        282
+      ]
+    ],
+    "567": [
+      [
+        "Split off the marked eigenline",
+        493,
+        937,
+        968
+      ],
+      [
+        "Multiply all tangent blocks",
+        493,
+        828,
+        860
+      ],
+      [
+        "Locate the tower data",
+        458,
+        150,
+        178
+      ]
+    ],
+    "568": [
+      [
+        "Read the Jacobian condition",
+        503,
+        169,
+        188
+      ],
+      [
+        "Compute the ratio",
+        503,
+        308,
+        330
+      ],
+      [
+        "Exclude infinitesimal coincidences",
+        503,
+        368,
+        386
+      ],
+      [
+        "Inspect the graph",
+        503,
+        416,
+        419
+      ]
+    ],
+    "569": [
+      [
+        "Define a local point sum",
+        500,
+        932,
+        945
+      ],
+      [
+        "Sum after forgetting supports",
+        500,
+        1006,
+        1031
+      ],
+      [
+        "See why the ordinary matrix is the identity",
+        503,
+        748,
+        775
+      ],
+      [
+        "Forget the supports",
+        503,
+        690,
+        723
+      ],
+      [
+        "Insert the actual ratios",
+        504,
+        280,
+        294
+      ]
+    ],
+    "570": [
+      [
+        "See the basis used in the proof",
+        502,
+        100,
+        123
+      ],
+      [
+        "Read the Künneth statement",
+        502,
+        281,
+        327
+      ],
+      [
+        "Pull a product back",
+        504,
+        162,
+        189
+      ]
+    ],
+    "571": [
+      [
+        "See the coefficient argument",
+        504,
+        85,
+        101
+      ],
+      [
+        "Find the sign and scaling factor",
+        504,
+        177,
+        201
+      ],
+      [
+        "Construct both functionals",
+        504,
+        226,
+        248
+      ]
+    ],
+    "572": [
+      [
+        "Read the hypotheses",
+        504,
+        209,
+        238
+      ],
+      [
+        "Identify the local and global sums",
+        504,
+        277,
+        294
+      ],
+      [
+        "Return to the eigenspace argument",
+        465,
+        442,
+        473
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1
+  ]
+}

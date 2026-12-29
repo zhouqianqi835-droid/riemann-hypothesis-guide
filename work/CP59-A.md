@@ -1,0 +1,285 @@
+## New/Spanning/MainTerm/SieveSystem.lean | 1–330
+
+- 1–26. Abstract paired-head recursion and product construction. BesselGroups and IntegralOperators are imports. The application uses complex factors despite the prose about real places.
+- 27–49. Damping multiplies rᵏ by the sixth power of min(1,r). Head weights vanish if a partial product exceeds R and otherwise multiply inverse moduli clipped below at one to exponent K. All weights so defined are nonnegative.
+- 50–71. Assume ψ(0)=1. Updating both heads at i≤n gives an integrable twist at every frequency, recursion at zero and a β times level-i weight product bound at units.
+- 72–89. Top positivity requires a common nth entry. Assume top joint continuity and bottom norm bound separately. The untwisted difference test is only for i<n and uses weights i+1.
+- 90–111. Norm bounds multiply. Starting with the extra kernel, inductively apply Schur positivity for each entrywise factor. Project each head to its place.
+- 112–139. Extract twisted integrability and the unit estimate. Simplification at frequency zero gives untwisted integrability and exact descent.
+- 140–163. Assume s-finite volume for C. Combine the complex unitOrOne systems and C componentwise, multiplying forms, twists and all bounds. Each twist is one at zero.
+- 164–189. Projection commutes with update. Product integration factors the twist and factor integrability gives joint integrability. Apply recursion at zero or project units to every coordinate before multiplying bounds.
+- 190–210. Project common entries and use Schur positivity. Compose continuous top forms with projections. Multiply bottom bounds and use componentwise unit differences for the other test.
+- 211–226. Finite double sums preserve integrability and commute with the common-entry integral by pairwise integrability.
+- 227–244. Distribute the twist before interchanging sums. Two triangle inequalities and the unit bounds yield β times the square of the total weight.
+- 245–259. Package the three summed laws with no assertion of decay at nonunit frequencies.
+- 260–274. At the top evaluate the positive matrix on all ones. Descend by integrating sums with a common next entry. Nonnegativity is for the sum in complex order.
+- 275–292. With first countability seek lower semicontinuity of the extended nonnegative real part at head continuity points. Top joint continuity starts descent.
+- 293–312. Fixing each new entry preserves head continuity in the parameter. Nonnegativity and integrability convert the real integral into a lower integral. Pointwise lower semicontinuity then Fatou bound its value by the liminf of integrals.
+- 313–330. Package positivity everywhere under the common-entry condition and lower semicontinuity only at stated continuity points.
+
+## New/Spanning/RemainingTerms/Size.lean | 1–789
+
+- 1–34. OpenCellPairing, SchurOrbit and TermStructure supply inputs. Plan to transfer full blocks to cut ones and bound each cut block by near-orbit contributions.
+- 35–58. The block fixes two classes and a reduction. The discriminant compares the last two minors. Nearness needs one point boxed before and after inverse translation.
+- 59–84. Ordinary secondMoment sums squared norms over ordered class pairs and allowed reductions divided by ν². linkSecondMoment instead sums squared cut blocks separately per link in extended reals without dividing.
+- 85–100. Under admissibility and a primitive 5040th root split amplitudes by disjoint subsets using summability. Nonnegativity follows for every second moment.
+- 101–120. Encode blocks in finite ℓ² over classes and the reduction subtype. The square root equals its norm divided by positive ν, so Minkowski applies.
+- 121–137. Each cutoff-weighted kernel is integrable by comparison with the finite total amplitude majorant, for either side and any subset.
+- 138–152. Move subtraction under summable series and integrals. Triangle bounds and imported kernel tail control the row sum by η=ν b^(−k³f)/2.
+- 153–179. Count reductions by all matrices, giving M^(r²f) with r=2ϱ+k+1. M≤b²³, k≥1000(2ϱ+2) and f≥k absorb the extra b⁴⁰ into (2b^(k³f))².
+- 180–199. The reduced image is nonempty and source dimension a positive multiple of the class count. Bound that count by the identity second moment d₁.
+- 200–219. Enlarge to all reductions and bound each row sum of squares by η². Cancel the group bound against η²/ν², yielding at most b⁻⁴⁰d₁.
+- 220–252. For pγ=γw with p fixing the frame and nonzero discriminant, w fixes the inverse-translated frame. Its pairing matrix is invertible by conjugate transpose and the discriminant alternative.
+- 253–266. Normalize these fixed columns by the inverse pairing matrix restricted to the first ϱ columns. Identity dual coordinates force the unipotent w to be one.
+- 267–291. Express the chosen representative as uγu′. Every translate by the left frame fixer and right unipotent group has that same representative.
+- 292–306. Isolate (u,u′⁻¹) in the product sum. Another contributing pair would satisfy the stabilizer equation, forcing equality in both coordinates.
+- 307–336. Open-cell integral estimate assumes nearness, nonzero discriminant, measurable invariant weight ≤1, box support on the cut and squared pairing product ≤ε² with ε≥0.
+- 337–357. Identify the pair kernel componentwise. Nonzero discriminant gives positive real Gram discriminants. Check the radius and convert the weight to complex values with controlled norm.
+- 358–378. Nonzero weighted kernel implies cut membership and hence frame-box support. Use the imported pairing bound with the two boxed witnesses and take square roots, retaining the weighted full-minus-cut error.
+- 379–401. At a reduced point with nonzero cut kernel both arguments are in the cut. Translate the second by a right class unipotent to get a near term γu⁻¹.
+- 402–422. Frame-fixing translations preserve nearness and select the smaller orbit representative within the larger orbit. Integral frame entries give integral minors, conjugates and discriminant.
+- 423–437. If no such representative exists the reduced-indicator weighted cut kernel vanishes pointwise by contraposition.
+- 438–456. For stable T with discriminant nowhere zero, seek a normalized weight on full class-unipotent pairs using the representative indicator and box partition.
+- 457–470. Count right translates for each left translate. Stability keeps xγ in T, so the count sums to one on each left fixer coset. Apply the box partition and regroup.
+- 471–496. Bound an open-cell cut block by ν times top orbit bounds evaluated at the discriminant norm. Choose the reduced indicator as box weight.
+- 497–517. Choose representatives favoring near representatives where possible. Multiply by the indicator and apply the imported cutoff-change theorem both for the cut sum and the full-minus-cut tail.
+- 518–535. Drop nonrepresentatives by zero weight. For a near representative integrality gives discriminant norm ≥1. Allocate half the orbit allowance to ε.
+- 536–552. Pairing and the total tail each cost at most ε by imported estimates. If the selected representative fails nearness with the smaller-orbit condition, maximality and vanishing handle that orbit.
+- 553–575. Far terms have disjoint box supports, so the first Schur integral vanishes at parameter zero. The majorant squared is therefore zero.
+- 576–597. For stable fixed rank with discriminant norm ≤Nᶠ times minor norm and no rank-zero term in this block, seek the maxGauge bound.
+- 598–615. Both frame-fixing translations preserve T and have identity reduction at their class. The chosen double-coset representative stays in the block, defining a fibre map.
+- 616–631. A nonzero fibre sum supplies a near element, hence a near representative and nonzero rank. Every fibre member lies in its representative’s double coset.
+- 632–642. Enlarge to that whole orbit and apply the imported Schur orbit estimate. Bound the original series by the majorant regrouped over fibres.
+- 643–664. Remove the discriminant upper hypothesis. If the reduction fails character agreement the stable amplitude vanishes and there are no eligible representatives.
+- 665–680. Split at strict excess of discriminant norm over Nᶠ times minor norm. Invariance of both determinants preserves both parts. Excess forces nonzero discriminant.
+- 681–705. On excess rank is top and both indices one, so maxGauge equals discriminant norm. Use Schur otherwise including equality. Combine by triangle and disjoint union, restricting to agreeing near representatives.
+- 706–727. Regroup the summable amplitude by any function on terms using the fibre image identity. Taking norms gives an upper bound by the sum of fibre norms.
+- 728–750. Remaining terms have nonzero discriminant or agree rationally at zero discriminant while moving the isotropic space. Top rank or the agreement lemma yields an actual cell rank.
+- 751–770. Split stable T inside the remainder by cellRank. Rank predicates are invariant, and rank zero would imply a norm-one pair incompatible with remainder membership.
+- 771–789. Inject eligible near terms of each rank into that rank fibre among all near representatives. There the orbit bound is termSize, giving the asserted upper bound with ν.
+
+## New/Spanning/MainTerm/EnergyEstimate.lean | 1–686
+
+- 1–25. Import FiniteSieveSystem, Size and LabelsAndIndexTypes. Aim for the cut link energy of nonzero discriminant terms over open reductions fixing prescribed vectors.
+- 26–53. Main moment d₂ is sourceDim² divided by degree and genus mass. Admissibility includes quantitative input comparisons. The proposed route gives an upper bound.
+- 54–63. Ring maps commute with leading minors by compatibility of the split Gram matrix, products, submatrices and determinants.
+- 64–86. Use the translated stabilizer matrix over integral adeles. Its frame minors map to the rational minors at finite adeles and to the reduction minors at each chosen place.
+- 87–97. One witness place of openness precludes a zero rational proper minor. No discriminant conclusion follows here.
+- 98–113. Bound (1+b⁻¹⁰)ᶠ by exp(b⁻⁹/1000) using f≤b/1000. The small exponential error gives ≤1+b⁻⁹.
+- 114–136. For u=b⁻¹≤.001 the sixth, ninth and tenth powers are ≤s=u⁴/100. Expansion after replacement costs at most 17s, within u⁴.
+- 137–154. Write r for the product of square-root open constants and scale powers at predecessor k−1 divided by dimension. The Poisson product is r²w with w=volÔⁿ(dim/frameScaleProd)²/openCellConstᶠ.
+- 155–170. Split one scale from each factor of frameScaleProd, interchange products and cancel positive scales and squared square roots.
+- 171–197. Target scaledSiegelConst·w·decayConst ≤ b^(n⁹f) dim d₁ν². Set root discriminant to s²≥1 and k=n⁷+K from the size assumption.
+- 198–219. Put Q=Ms²/(2π), x=Q^(2ϱ+1)/(MN). Products of absolute κ, fourth root of the discriminant and volÔ become fth powers of Q,s,2/s² respectively. Expand the left into cAᶠ.
+- 220–232. Sum 2a+k+1 over a<ϱ to get ϱ(k+ϱ), giving dim d₁ν²=cBᶠ. The nonempty product of absolute κ gives Q≥1.
+- 233–243. Extract x^(−n⁷) from xᴷ relative to xᵏ. Cancel positive unitary volumes and sphere factors. A equals B times the remaining explicit factors.
+- 244–260. Bound 2/s² by b, s/s^(2ϱ) by one and x⁻¹ by b^(23+60n). With ϱ≥10⁵ the exponent fits n⁹. Raise to f and restore c.
+- 261–292. With m places sieved and m≤f substitute r²w. Compare mass and error separately against y=b^(−6km)d₂ν².
+- 293–309. Admissibility bounds scaledSiegelConst·w by (1+b⁻⁹)d₂ degree ν². Cancel degree against the local product. The mass part costs (1+b⁻⁹)²(1+b⁻⁶)y.
+- 310–332. Error exponent 2403n⁹f gains n⁹f and 2kf for decay comparison and dimension. Even adding 10+6km stays within 11kf as k≥512000n⁹. Use b^(11kf)d₁≤d₂ to leave b⁻¹⁰y.
+- 333–356. Include outer 1+b⁻⁶ and apply the small-power inequality to reach r²(1+b⁻⁴)y. Strict positivity of r² follows from positive scales, volume and dimension.
+- 357–383. For heads of units off T and a last entry t with |Φt|²>N² everywhere, seek the archimedean scalar times finite head density as r√((∏(|Φt|²−N²))^(k−1)).
+- 384–408. Positivity permits distributing the root. The modulus half-power is the reciprocal product of embedded norms since both head entries and inverses are integral off T. Separate last scale 1/N, cancelling earlier head powers.
+- 409–435. For a floor element σ with tail t the product of top band kernels is the Gram matrix of the real-scaled cut orbital integrals at Weyl(head)σ.
+- 436–459. Local bounds identify inner products because both heads have that same scaled last entry. Expand tensor coordinates and factor product integrals, retaining the conjugation convention.
+- 460–478. Siegel step uses Weil data and an intermediate group Y. It bounds r² times finite class energy by the weighted real top sum times (1+b⁻⁶)scaledSiegelConst.
+- 479–507. Require injective class-pair, reduction and σ tuples, large tails, integral positions off T, unit heads, integral basis and inverses and lifts landing in Y. Sum over distinct tail values and all ordered head pairs.
+- 508–529. Define archimedean matrix R and scalar ρ. The scalar-density identity removes head dependence from the normalizing weight. Group classes by tail.
+- 530–549. Each nonempty tail fibre has that common Gram matrix and inherits injectivity. Supply a witness, head integrality and weights to the imported last-entry density inequality. Sum over the image, without counting a repeated tail twice on the right.
+- 550–580. Specialize to reductions fixing D at Sg and tails inside T₀. The desired unnormalized finite energy retains ν² and the saving b^(−6k|Sg|).
+- 581–596. Choose kPred and the same filling datum G and group Y for lift containment and finite sieve laws. topSum takes the real part after multiplying all band kernels by G.lastEntryDensity divided by Y.massRatio.toReal.
+- 597–609. Siegel bounds r² times energy above by its coefficient times topSum. Sieve bounds topSum above since image t⊆T₀ and n=ϱ+1 selects the density branch. Poisson constants multiply both the mass and the additive decay error.
+- 610–616. The coefficient is nonnegative and |Sg|≤f. Multiply in the same direction, use the constant comparison and cancel strictly positive r². Line 615 supplies the final transitivity step.
+- 617–636. Result concerns cut squares separated by link for nonzero discriminant over open fixer reductions. Closed reductions, other terms and interactions between distinct links remain outside.
+- 637–654. Choose T for the finite entry set. Flatten the extended-real series and test arbitrary finite subsets of the nonzero support. Recover both classes, reduction and link of each block.
+- 655–670. Openness supplies proper minor nonvanishing. Imported naming and coset expansion give t,σ,n and the head sum. The lift recovers s and σ determines the link, ensuring tuple injectivity.
+- 671–686. Supply named data to the finite estimate. Convert nonnegative real squares and the finite sum into extended reals, giving the uniform bound for all finite tests.
+
+## New/Spanning/RemainingTerms/Sum.lean | 1–836
+
+- 1–26. Count, Denominators and Size supply estimates for near pairs. Write τ⁴=b^(kf), d₁ for identity and d₂ for main moment. Distinguish same nondegenerate link pairs from all others.
+- 27–55. Common lattice corank l uses the dimension of commonLink. termSize depends on the rank moment, level gauge and pairCountScale P.
+- 56–71. A translated term uniquely determines its reduction for fixed classes. Agreement, block membership and ranks give pair discriminant d≥1 by import.
+- 72–85. Apply the discriminant gain at meet bound one. For link codimension i this gives d²≤(2/M)^(2if)GG′ with G,G′ the two gauges.
+- 86–109. Aim for d≤b^(n³f) and l≤n³. Imported rank comparison gives l≤i+(j−ϱ) with truncated difference. A positive gauge lower bounds the common upper bound.
+- 110–137. M≥b¹⁹ and b≥2 give 2/M≤b⁻¹⁸. Squaring and inserting both near gauge bounds yields b^(18if)d≤b^(n³f). Since d≥1 and f positive, 18i≤n³. Rank excess at most one gives the corank claim.
+- 138–148. The ambient dimension bounds commonLink dimension by k, allowing subtraction and membership in the bounded-discriminant set at actual corank.
+- 149–165. With positive gauge and P, square the orbit size and replace its nonnegative rank moment by an upper bound D to obtain τ⁴D/(PGᵏ).
+- 166–191. For a near pair assume η>0 and (dη)²≤GG′. Both gauges are positive and D dominates both rank moments.
+- 192–201. Multiply the squared bounds and replace the denominator (GG′)ᵏ by the smaller (dη)^(2k). Take roots to get τ⁴D/(Pηᵏdᵏ).
+- 202–218. Hypothesis τ^(l+6)D/ηᵏ≤B targets an extended-real bound with weight d⁻ᵏ and coefficient B/(τ^(l+2)P).
+- 219–241. Multiply and divide by positive τ^(l+2) to use the hypothesis. Bound the number n³+1 of candidate coranks by b⁴≤τ.
+- 242–260. Allow pair-dependent η,D with a uniform nonnegative B. Seek a total size-product bound τB over classes and selected near pairs.
+- 261–280. For each pair retain the indicator weight at its own bounded corank, then enlarge to all candidate coranks by nonnegativity.
+- 281–307. Imported inverse discriminant count at fixed l costs τ^(l+2)P, cancelling the coefficient denominator. Enlarge to all pairs by injection, commute sums and allow B for each of at most τ coranks.
+- 308–330. Same link class requires both discriminants nonzero and links equal. Below top the rank moment d₁/τ¹⁶≤τ⁴⁴d₁≤d₂. Top already uses d₂.
+- 331–358. For i>0 and l≤i+1 put x=τ(2/M)^(kf). Since τ⁴=b^(kf) and 2b≤M, x≤1.
+- 359–378. With η=(M/2)^(if), the cost is ≤τ⁷xⁱd₂. Replace xⁱ by x and d₂ by (M/b⁶)^(kf)d₁. Use 2≤b to reach d₁/τ¹²≤d₁/τ¹⁰.
+- 379–404. For pairs outside the same link class choose B=d₁/τ¹⁰. Paying the corank count gives d₁/τ⁹≤d₁/b^(kf).
+- 405–424. If i=0 links coincide. Imported simultaneous discriminant vanishing and exclusion force both zero. Both ranks lie below top, making l=0.
+- 425–447. Then η=1 and D=d₁/τ¹⁶ give the exact budget. For different links use the previous η,d₂ comparison and cancel reciprocal powers in the gauge inequality.
+- 448–469. For equal nondegenerate links with meetNorm≥z>0 set B=τ⁷d₂/zᵏ. Then τB=(b^(2f)/z)ᵏd₂.
+- 470–490. Reduction uniqueness transfers the meet assumption. Equal links and top rank give (dz)²≤GG′ by import and l≤1, sufficient with η=z and D=d₂.
+- 491–508. Encode zero discriminants together by none and every other term by some(link). Only the latter fibres correspond to nondegenerate links.
+- 509–535. Both invariants survive the two unipotent actions, so intersecting stable sets with pieces preserves stability. Near representatives lie in their stated set and block.
+- 536–565. Two such representatives over a common block give an agreeing near pair even for different stable subsets. Prepare to multiply their cut block bounds.
+- 566–584. Multiply the Size inequalities and distribute extended-real series over the product. Nonnegativity converts each product into ν² times the size product.
+- 585–605. Target a block square bound preserving squared norms within each nondegenerate link and estimating all remaining ordered pairs absolutely.
+- 606–628. Define the retained diagonal only as (some Λ,some Λ). Its product sum is exactly the sum of squared link norms by injective reindexing.
+- 629–644. Near representatives of a piece remember that piece and belong to the larger set. A complementary pair cannot have both discriminants nonzero and equal links.
+- 645–667. Forget complementary piece labels injectively because the terms recover both. Apply the product bound piecewise and flatten the dependent sum, extracting ν².
+- 668–675. First bound the norm by the sum of piece norms, then square and split the ordered product series. Even (none,none) belongs to the estimated complement.
+- 676–697. Assume link energy ≤wν² for w≥0. Every nonzero discriminant term lies in the remainder, so its intersection in that hypothesis is harmless.
+- 698–718. For fixed classes, inject complementary pairs summed over allowed reductions into all such near pairs. The first term determines the reduction.
+- 719–743. Apply the block square inequality to the stable remainder and convert finite sums into extended reals. Insert the link and complementary bounds, dividing by positive ν² to obtain w+d₁/b^(kf).
+- 744–765. Alternatively assume all allowed reductions have meetNorm≥z for a positive natural z. Target the unnormalized cut link energy bound (b^(2f)/z)ᵏd₂ν².
+- 766–793. Nondegenerate link fibres are stable subsets of the remainder. Two near representatives in one such block yield a same-link pair satisfying the meet condition.
+- 794–808. In the dependent sum over reduction and link the first term recovers both labels. Thus forgetting them is injective.
+- 809–836. Apply the product bound to each link against itself. Flatten, enlarge by injection, factor ν² and sum over classes. The same-link estimate gives the target.
+
+## New/Spanning/Unfolding/SquareExpansion.lean | 1–698
+
+- 1–26. Import RemainingTerms.Sum. Distinguish Bessel subgroup blocks and their complement. Scalar translates with integral norm-one scalar enter when isolating rank zero.
+- 27–53. Scalar multiplication by ζ with ζζ*=1 is an isometry with inverse ζ*. At ζ=1 it is identity.
+- 54–72. For ϱ>0 the first frame vector is orthogonal to the frame. Preserving its line zeros the first Gram column and all positive leading minors. Squaring gives root subadditivity on nonnegative inputs.
+- 73–90. A real matrix coefficient of positive type is bounded above by its value at one since representing vectors have equal squared norm there. Rewrite filtered subgroup sums as ambient intersections.
+- 91–101. A row vanishing before b paired with a vector zero after b and one at b extracts column b.
+- 102–121. Pair occurrences with leading coefficients one imply Bessel membership. Induct over columns in rows of level at least the column, using earlier vanishing to reduce the two vector relations to the current entries.
+- 122–142. The initial pair (ζ,1) reads ζ off the first frame diagonal. Rescale the left vector by ζ* at every index to deduce ζ⁻¹γ is Bessel.
+- 143–159. Decompose a rational Bessel element into unipotent and middle unitary factors. Both embed into finite Bessel elements, as do class representatives, so class translation stays inside.
+- 160–177. The class-coordinate matrix preserves the first frame row. Thus that rational diagonal equals the stabilizer entry and is integral at finite places.
+- 178–199. Reduce scalar matrices entrywise. Target simultaneous scalar factorizations of the rational element and its reduction from a level-zero norm-one pair.
+- 200–215. Extract ζ, integral by the initial diagonal, and γ₀=ζ⁻¹γ in the subgroup. Integrality of ζ and ζ* gives a scalar lattice stabilizer z.
+- 216–233. Centrality moves z⁻¹ through the class translation. The resulting k₀ is Bessel and reducing k=zk₀ gives the required scalar coset.
+- 234–249. Integral Bessel elements fix the first frame vector and their reductions preserve that column at every chosen place.
+- 250–267. Agreement at one prime component transfers the action for both chosen and conjugate places. The first frame coordinate vector witnesses meeting.
+- 268–284. A scalar coset has first column supported on the first frame index. The size-one proper minor vanishes, excluding openness. Subgroup reductions are the scalar-one case.
+- 285–303. Outside the reduced image no rational Bessel term lies over the block. Complement stability follows by negating subgroup stability.
+- 304–321. An integral norm-one ζ reducing to one at all chosen places of one prime defines a rank-one standard isometry satisfying the imported freeness test, hence ζ=1.
+- 322–345. Record kf≥40. Avoiding nonidentity integral scalar translates precludes a level-zero norm-one pair off the subgroup, since the remaining scalar one would force membership.
+- 346–364. Conversely for a Bessel element take the frame coordinates of its ath column. They equal the unit vector from a onward and the nonframe components vanish by the level criterion.
+- 365–374. Check the vector relation separately on isotropic, middle, final-frame and dual rows. This gives all pairs with both leading coefficients one.
+- 375–397. On either side, unipotent translation acts by the inverse finite character while middle translation acts by the tensor product of local representations. Distribute coordinate products of sums.
+- 398–422. Choose middle unitary matrices placewise for a Bessel element. Adjoint distributes over their tensor product and the scalar has norm one, giving a unitary action.
+- 423–442. For a Bessel witness over (c,s,c′), seek full amplitude νM in output class c′ only, where M represents that witness on Bessel values.
+- 443–457. Left translation acts on the kernel by M tensor identity. Imported transport reduces to the identity block at c′, giving the formula entrywise.
+- 458–483. For the inverse block use adjoint action by unitarity and inversion of the witness. Without a witness both index sets are empty by inversion.
+- 484–511. Right translation by δ⁻¹ on an invariant stable set acts on the second tensor index by conjugate N. This gives matrix multiplication by Nᴴ at reduction st⁻¹.
+- 512–531. On scalar-avoiding Ω seek equality of off-subgroup and remainder blocks for either side. Every remainder term is outside by the Bessel pair criterion.
+- 532–548. Among extra terms those failing rational character agreement have zero stable sum by import. Agreeing ones would give an excluded norm-one pair. Split twice to get equality of sums.
+- 549–576. Under cut link bound Cν² with C≥0 transfer the full complement moment to the remainder on Ω. The square root of b⁻⁴⁰d₁ is b⁻²⁰√d₁.
+- 577–593. The cut moment is ≤C+b⁻⁴⁰d₁ since kf≥40. Minkowski adds the cutoff error. Root subadditivity and 2b⁻⁵≤1 yield √C+b⁻¹⁵√d₁.
+- 594–608. Matching one prime component of a reduced Bessel element forces meeting at all its chosen and conjugate labels. Inject these labels into the meet product.
+- 609–623. This set avoids nontrivial scalar cosets. Comparing first diagonal entries gives residue one throughout that prime, forcing scalar one.
+- 624–634. Each prime is at most b times the other by their size bounds. Hence M/b≤pᵢ² for either i.
+- 635–658. On that neighbourhood set z to the positive product pᵢ^(2f). Each reduction has meetNorm≥z, with both labels counted.
+- 659–676. Use z≥(M/b)ᶠ and d₂≤(M/b⁶)^(kf)d₁. The meeting estimate coefficient reduces to b^(−3kf)d₁≤b⁻³⁰d₁.
+- 677–698. Apply the full complement root bound to get ≤2b⁻¹⁵√d₁. Square and weaken 4b⁻³⁰ to b⁻¹² using b≥1000.
+
+## New/Spanning/SecondMoment/PositiveType.lean | 1–211
+
+- 1–27. Import unitary definitions, finite Fourier theory and integral lattices. Bound weighted singular-minor mass for a finite-group action from vector stabilizer bounds in the action and its contragredient.
+- 28–47. For inner products depending only on a⁻¹b, reindex each row by left multiplication. The summed inner product is |G| times one row sum.
+- 48–62. Tensor each representing vector with the orthonormal vector at the translated point. The inner product vanishes except on equal translates. The squared sum norm becomes |G| times stabilizer mass.
+- 63–86. Primitive character averaging detects zero dot-product frequency. Conjugating the first negative-frequency wave gives the difference frequency. Division by √(q^|n|) makes the family orthonormal.
+- 87–97. Pair the inverse-transpose wave with a point vector at g′z. Conjugation removes the minus sign and the dot product transfers g⁻¹ to the other argument.
+- 98–123. Form tensor sums with contragredient waves and direct point vectors. Their inner product equals |G| times the weighted character sum divided by r=√(q^|n|).
+- 124–137. Both squared norms are ≤|G|Y. Real-part Cauchy–Schwarz and twice-product inequality give the character sum real part ≤rY after cancelling |G|.
+- 138–161. A singular matrix has a nonzero left-kernel vector whose scalar multiples inject the field. The main inequality assumes nonnegative positive-type Θ and stabilizer bounds for every nonzero source vector.
+- 162–179. Choose a primitive character and write the bilinear form through A₁y and A₀v. For y,v nonzero apply both stabilizer bounds. On either axis the sum equals total mass.
+- 180–192. Add both axis indicators and rY for an upper bound, allowing overlap by nonnegativity. Averaging in v exactly selects y in the left kernel.
+- 193–211. Multiply singular mass by q and dominate by kernel cardinality weighted by Θ. Sum in y and average in v. Each axis contributes total mass and the remaining allowance is q^|m|rY.
+
+## New/Spanning/Unfolding/MomentBounds.lean | 1–517
+
+- 1–31. Combine EnergyEstimate, PositiveType and SquareExpansion. Target total full energy ≤(1+9b⁻⁴)d₂ given positive type and the identity bound 2D_X.
+- 32–62. Work with normalized blocks, conjugated when identifying operators. A singleton reduction leaves the sum of squared block norms over both classes divided by ν².
+- 63–84. Commute finite sums to recover any set’s moment from singleton values. Away from reduced Bessel elements the Bessel blocks vanish, so only the complement remains.
+- 85–109. Encode a scalar coset member by chosen residues and one reduced Bessel element. These determine it injectively, bounding all integral scalar translates together by Mᶠ times the reduced subgroup order.
+- 110–128. For a≤f chosen places write Tₐ=b^(−6ka)d₂. Clearing positive factors, admissibility b^(11kf)d₁≤d₂ gives b^(5kf)d₁≤Tₐ.
+- 129–144. A fixer at all chosen first-prime places forces meeting at one label per place, selected by each vector’s Boolean. Injectivity yields meetNorm≥p₀ᶠ.
+- 145–161. With uniform singleton bound 2D_X, counting scalar translates gives total mass ≤2Mᶠd₁.
+- 162–176. M≤b²³ and 23f+1≤5kf yield 8Mᶠd₁≤T_f.
+- 177–195. Since p₀≥b¹⁰ the meeting contribution is ≤b^(−2kf)T_f≤T_f/8.
+- 196–220. For the full fixer separate all integral scalar translates and allow T_f/2 for them from the cardinality estimate.
+- 221–245. Outside these translates both subgroup exclusion and scalar avoidance apply. Meeting bounds the link term by T_f/8, and b⁻³⁰d₁≤T_f/8. Squaring the root sum costs a factor two, giving ≤T_f/2.
+- 246–258. Split the fixer sum and enlarge its scalar part by nonnegativity. The two bounds add to T_f.
+- 259–281. For open elements of any fixer, openness excludes every scalar coset, including the reduced subgroup. Also d₁≤Tₐ.
+- 282–304. Insert the open link bound into the root expansion. With x=b⁻⁴, √(1+x)≤1+x/2 and b⁻¹⁵≤x/2 give root ≤(1+x)√Tₐ. Square to obtain ≤(1+4x)Tₐ.
+- 305–320. For l<n and ambient dimension r=k+2ϱ+1, squaring and using p₀≤b¹¹ and k≥2000n gives p₀ˡ√(p₀ʳ)≤b^(6k).
+- 321–345. For nonnegative positive-type β on a subgroup assume each vector fixer at one place has mass ≤total/b^(6k), allowing either conjugation label.
+- 346–359. Project to the component representation π. With e the first l frame columns and J symmetric split Gram, the minor is det((Je)ᵀπ(s)e).
+- 360–378. Inclusion preserves nonzero coordinates. Stabilizers of ev and contragredient stabilizers of Jev are covered by the false and true vector fixer conditions respectively.
+- 379–390. Apply the singular-matrix estimate and cancel b^(6k) against its Fourier cost. Since p₀≥b¹⁰, singular mass is ≤3 total/b¹⁰.
+- 391–410. At a single place satisfying both stabilizer hypotheses consider all n proper minor vanishing events.
+- 411–428. Every non-open element has a vanishing minor there. Sum the nonnegative masses with overlaps and use 3n≤b⁶, giving ≤b⁻⁴ total.
+- 429–448. For x≤1/10 nonnegative, absorb xM from M≤(1+4x)C+xM by cancelling positive 1−x and using x(4−9x)C≥0. State the whole-group theorem.
+- 449–466. Maximize b^(6k·#places) times full singleton mass over finite place sets and vector choices. A nonzero vector choice supplies nonemptiness.
+- 467–483. Compare with the empty set and cancel the maximizing weight against its target saving. If every place was selected, positive type extends the identity bound to all elements and the full fixer estimate applies.
+- 484–501. Otherwise insert an unused place with any vector. Maximality bounds the additional stabilizer mass by the old mass divided by b^(6k). Thus non-open mass is at most b⁻⁴ of old mass.
+- 502–517. Rewrite the open part as the open fixer moment. Add the two bounds and absorb the non-open fraction, giving coefficient 1+9b⁻⁴.
+
+## New/Spanning/Unfolding/Moments.lean | 1–1253
+
+- 1–28. FewTranslates and MomentBounds are imports. For P into a representation of the two-prime reduction group, write P_s=P*ρ(s)P. Both Hilbert–Schmidt upper bounds and a projected lower bound are sought.
+- 29–51. Source coordinates are classes times Bessel coordinates. d₁ is reduced subgroup order times D_X and d₂ is D_X² divided by degree times genus mass. The whole-group theorem uses a sum.
+- 52–79. In a unitary representation a central idempotent gives an orthogonal projection by mapped idempotence and imported self-adjointness.
+- 80–100. HasAmplitudeBlocks assumes the translated vector in the conjugate-linear slot yields full amplitude divided by ν. Thus matrix entries of P_s are conjugated normalized amplitudes.
+- 101–123. Given instead a positive real coefficient c multiplying amplitudes, scale P by (cν)^(−1/2). The two factors cancel c and leave 1/ν.
+- 124–150. Apply the adjoint identity and sum squared basis entries. Reordering class and coordinate sums identifies the singleton moment exactly with ‖P_s‖².
+- 151–173. Define r(s) by conjugated normalized Bessel-only amplitudes. It vanishes outside the reduced Bessel subgroup R.
+- 174–194. A rational Bessel witness acting by M gives the source action at c by entrywise conjugate M on the corresponding class c′, cancelling ν.
+- 195–210. The identity witness gives r(1)=1. For subgroup multiplication seek r(st)=r(s)r(t).
+- 211–226. Choose successive Bessel witnesses over linked class indices. Their product acts by MN and lies over the product reduction. Commute coordinate sums to identify the composition.
+- 227–250. Left multiplication by a member of R preserves its complement, extending that multiplication rule with arbitrary second argument. Inverse blocks yield r(s)*=r(s⁻¹).
+- 251–270. On R the adjoint product is identity. This gives norm preservation pointwise, hence left composition preserves Hilbert–Schmidt norm in both directions.
+- 271–283. Trace sums normalized Bessel diagonals at s⁻¹, using block inversion to account for conjugation.
+- 284–303. Seek right equivariance P_st=P_s r(t) for t∈R using amplitude blocks alone. Test the map on pairs of basis vectors.
+- 304–321. A witness over t⁻¹ gives the desired column of r(t) with entries Nⱼₖ. Right translation of the stable universe produces conjugated Nⱼₖ coefficients on amplitudes.
+- 322–333. Divide by ν, move P* across the pairing and use conjugate linearity to recover the column expansion and right equivariance.
+- 334–351. With target representation unitary strengthen compression equivariance to ρ(t)P=Pr(t) for t∈R.
+- 352–367. For the difference d at one input, right equivariance gives P*ρ(s⁻¹)d=0. Unitarity makes d orthogonal to all translated images and therefore itself, without needing those images to span V.
+- 368–393. Take adjoints at t⁻¹, obtaining P*ρ(t)=r(t)P*. Compose on the right to get P_ts=r(t)P_s.
+- 394–416. Subtract normalized Bessel blocks from the all-term pairing. The disjoint amplitude splitting leaves precisely the full off-subgroup amplitudes over ν.
+- 417–427. Sum squared entries and reorder, giving ‖P_s−r(s)‖² equal to the singleton complement moment.
+- 428–455. Sum over reductions matching R in the other prime component i+1. SquareExpansion gives ≤b⁻¹²d₁ for this neighbourhood without a unitarity hypothesis on ρ.
+- 456–467. Cancel the positive order of R in a constant sum bound using d₁=|R|D_X.
+- 468–496. On R right equivariance gives P_s−r(s)=(P*P−1)r(s). Pass to adjoints and apply the left isometry to see all these errors have equal Hilbert–Schmidt norm.
+- 497–516. Enlarge the subgroup sum to the neighbourhood at i=0. Cancel |R| to obtain ‖P*P−1‖²≤D_X/b¹². The squared identity norm is D_X.
+- 517–531. Target the singleton identity hypothesis ‖P*P‖²≤2D_X for an amplitude-block map.
+- 532–550. The defect is at most one third of the identity norm since b≥1000. The triangle inequality gives a 4/3 norm ratio, whose square is below two.
+- 551–570. Under Weil data and unitarity seek the full sum ≤(1+9/b⁴)d₂ for any map satisfying the amplitude-block hypothesis.
+- 571–581. Represent positive type by Hilbert–Schmidt vectors of (ρ(s)P)(ρ(s)P)* using the imported translate inner product. At one apply the preceding estimate and invoke MomentBounds.
+- 582–606. For one prime factor and a central idempotent x, seek a D_X/b¹² bound on the squared norm of the coefficient-weighted difference P_t−r(t). No small coefficient assumption yet.
+- 607–630. Embed the factor by φ and truncate the difference’s Hilbert–Schmidt vector to the neighbourhood Ω matching R in the other component.
+- 631–644. For s∈R all sφ(t) stay in Ω. Left equivariance factors r(s) from the convolution, leaving its norm constant there by subgroup unitarity.
+- 645–666. Inversion turns right convolution into the imported contracting left convolution. Enlarge from R to the whole group, contract, apply the neighbourhood bound and cancel |R|.
+- 667–690. For central idempotents the character identity gives x(s⁻¹)=conj x(s). Compare coefficients at one in x²=x to obtain ∑|x(s)|²=Re x(1).
+- 691–712. For diagonal Bessel terms with reduction one at a prime component, decompose γ=uδ. Its translated middle part y is integral by the unipotent-middle factor lemma.
+- 713–724. Each middle entry agrees with the translated matrix or identity so also reduces to identity there. Imported freeness forces rational δ=1, leaving a unipotent translate.
+- 725–745. Define ψ_U by choosing an integral unipotent lift when available and zero otherwise. Its finite conjugacy average is invariant by right reindexing.
+- 746–765. For s trivial at one prime, a unipotent lift gives diagonal blocks at s⁻¹ by multiplying the identity blocks by ψ_U(s). Trace equals D_Xψ_U(s).
+- 766–775. In the absence of a lift any contributing inverse diagonal witness would have unipotent translate. Its inverse would lift s, so all those sums are empty.
+- 776–796. For star-stable T containing the level support and a filling datum F, identify the extended local Bessel character on a stabilizer component with ψ_U of its reduction.
+- 797–822. Equal reductions give a congruence difference from the chosen lift, so the simple-root character identity applies. Conversely nonzero local character gives a unipotent representative lift integral off T and integral at T by congruence, contradicting absence.
+- 823–849. Seek the conjugated local character integral over K as real volume times the finite conjugacy average. Admissibility supplies surjective reduction.
+- 850–873. Left translate by lifts of all reductions preserving Haar measure and K. Lift y∈K to the stabilizer. The resulting integrand sum equals group order times the same average by conjugation invariance.
+- 874–884. Continuity on compact K permits the finite interchange. Integrate the constant and cancel nonzero group cardinality.
+- 885–912. Assume also T contained in the chosen places and conjugates. For lifts with distinct reductions seek a bound 2vol(K)² on the sum of squared conjugacy integrals.
+- 913–940. The averaged character is constant on each measurable K(M) coset by normality in K and right invariance. Injective reductions ensure disjoint cosets. Each lower integral of its squared norm supplies a volume factor.
+- 941–953. The size chain supplies k≥n+2·10⁹n⁴. Enlarge the union to the full mass integral and use the imported main-plus-error estimate at Q=2. Since 2⁻ⁿ≤vol(K), the allowance is 2vol(K)²vol(K(M)).
+- 954–962. Finiteness permits real conversion and positivity of the open subgroup measure permits cancelling vol(K(M)).
+- 963–982. For T containing every chosen place and conjugate the off-T idempotent and its conjugate reduce to zero there. Level divisibility gives integrality of the inverse level idele off T.
+- 983–1006. Choose lifts of all reductions and exactly the chosen places plus conjugates as T. Check star stability and the off-T condition, then obtain the filling datum.
+- 1007–1023. The lifts have distinct reductions. Substitute volume times mean for each integral and cancel positive finite vol(K)². The global sum of squared character means is ≤2.
+- 1024–1044. For x on one factor with Re x(1)≤b⁻⁸/2, the embedded argument is trivial at the other prime, giving the D_Xψ_U trace formula.
+- 1045–1058. Central coefficients allow replacing ψ_U by its mean using conjugation in that factor. Injectivity of the embedding bounds the restricted sum of squares by two.
+- 1059–1077. Triangle and Cauchy–Schwarz give squared modulus ≤(b⁻⁸/2)·2. Multiply by D_X and bound the real part of the weighted trace by b⁻⁴D_X.
+- 1078–1106. Return to a finite-dimensional unitary target and amplitude-block map. For such a small central projection seek ‖xP‖²≤2b⁻⁴D_X.
+- 1107–1129. The represented idempotent e is a symmetric projection. Thus (eP)*(eP)=P*eP, allowing the squared norm to be computed by trace.
+- 1130–1146. Expand the algebra action and split real trace into the preceding Bessel term and the weighted difference. Express the latter trace as a Hilbert–Schmidt pairing against identity.
+- 1147–1169. Cauchy–Schwarz and the contraction estimate give squared trace allowance D_X²/b¹²≤D_X²/b⁸. Adding the Bessel term proves the bound. Source dimension is its coordinate count.
+- 1170–1193. For two central projections gᵢ require small identity coefficients of their complements. Target squared loss ≤4b⁻⁴D_X for the tensor projection.
+- 1194–1211. Factor the tensor action as e(0)e(1). Apply the one-prime estimate to both complements and the imported squared-loss inequality for a product with first factor orthogonal.
+- 1212–1235. Desired near-isometry is a lower bound for every subspace U on ‖e₀P pr_U‖² by dim U minus 5b⁻⁴ times the whole source dimension.
+- 1236–1253. The Gram defect bound gives near-isometry of P at b⁻⁴ via the imported Hilbert–Schmidt criterion. Project by the symmetric tensor idempotent, adding the 4b⁻⁴ loss. This controls subspace averages, without a pointwise isometry claim.

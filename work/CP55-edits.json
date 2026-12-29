@@ -1,0 +1,54 @@
+{
+  "A": [
+    [
+      "With l≤ϱ, differing input columns vanish in every retained output row of R. For U below l the retained coordinates themselves stay fixed on orthogonal vectors.",
+      "With l≤min(j,ϱ), differing input columns vanish in every retained row of R^(j). For any l, U below l fixes retained coordinates of vectors orthogonal below l."
+    ],
+    [
+      "The average is invariant, nonzero and finite almost everywhere for each complementary factor. Division recovers the same integral for either complement by Haar invariance.",
+      "The average is left S-invariant, nonzero everywhere and finite almost everywhere for each complement. Division recovers equal integrals for measurable nonnegative left S-invariant tests."
+    ],
+    [
+      "real depth by minimizing two squared induced lengths over normalized duals.",
+      "real depth as the infimum over normalized duals of the sum of two squared induced lengths, allowing different lifts of the same class."
+    ],
+    [
+      "An active point would force both prefix products through j≤ϱ below the ρ^(9n) bound at the original scale. A violation therefore permits zero gain in the auxiliary gauge, with positive volume exponent.",
+      "Activity forces both prefix norms through j≤ϱ to be ≤ρ^(9n) at scale ρ. Strict excess excludes activity. An auxiliary scale makes p a head for the vacuous zero gain, with 0^s·∞²=0 since s>0."
+    ]
+  ],
+  "B": [
+    [
+      "The dual coordinate one fixes the sign.",
+      "Dual coordinate one recovers c exactly. Coordinate two would give 2c."
+    ],
+    [
+      "Heads bound inverse prefix products.",
+      "Heads bound inverse prefix products and are preserved by star."
+    ],
+    [
+      "Star preserves the head condition. Multiply by one",
+      "Multiply by one"
+    ],
+    [
+      "Floor modulus uses the higher dimension plus one half.",
+      "Floor modulus uses exponent k+1+2 max(ϱ−l−1,0) plus 1/2. Only for l<ϱ is its integer part the higher-floor dimension."
+    ],
+    [
+      "start with H mass ≤1 or the identity atom.",
+      "start with H mass ≤1 on {h | hc∈UK} or the identity atom."
+    ],
+    [
+      "Almost sure higher-floor support forces",
+      "Almost sure support of Q_(l+1) in G^(l+1) forces"
+    ],
+    [
+      "Use the inverse chart density, H support and finite majorant integral in the general descent lemma.",
+      "Push cellDensity dc by c↦cellChart(c)⁻¹ and convolve with H. Use H support in R^(ϱ+1)∩G^(ϱ) and finite majorant integral for descent."
+    ],
+    [
+      "the real coordinate of β.",
+      "r where β=ri."
+    ]
+  ]
+}

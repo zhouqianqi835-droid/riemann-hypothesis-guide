@@ -1,0 +1,522 @@
+{
+  "overview": [
+    [
+      "Who has to agree on a twist?",
+      "One twist",
+      "\\exists\\tau\\ \\forall j\\ \\forall i\\ P(i,\\tau^j)",
+      "A single twist must work across both lists and all required powers.",
+      "Why test more than the diagonal?",
+      "The joint result applies to both finite lists at once. The last step uses the matching index for each lift.",
+      [
+        266,
+        276
+      ],
+      [
+        337
+      ]
+    ],
+    [
+      "How much can a projection cost?",
+      "The price of averaging",
+      "(M-I)^2=0",
+      "The type projection can introduce denominators. Inertia also satisfies a polynomial constraint.",
+      "Does a repeated root force identity?",
+      "A shear survives the squared test. The later comparison needs the actual polynomial statement.",
+      [
+        268
+      ],
+      [
+        338
+      ]
+    ],
+    [
+      "When do two errors count as one?",
+      "One error per class",
+      "z(gh)=z(g)+\\rho(g)z(h)",
+      "Moving the origin changes a cocycle. One scalar action fixes the ambiguity.",
+      "What makes that choice unique?",
+      "Multiplication by ζ − 1 is invertible, including at finite precision.",
+      [
+        269
+      ],
+      [
+        339
+      ]
+    ],
+    [
+      "What does a short Selmer group buy?",
+      "Bound the cost",
+      "c=(4f+3)r\\,v_\\ell(H)",
+      "Different tests use different group elements. A common allowance covers all the ranks.",
+      "Why not reuse γ?",
+      "The global estimate needs a nontrivial cyclotomic difference. The normalizing element would give zero.",
+      [
+        269,
+        270,
+        275
+      ],
+      [
+        340
+      ]
+    ],
+    [
+      "Can one new prime control two readings?",
+      "Choose primes",
+      "z(\\gamma_v)=s_{v,i}z(\\phi_v)",
+      "Inertia and Frobenius give two measurements. The tie constrains the pair.",
+      "What if the slope vanishes?",
+      "Only the inertia reading is forced to zero by that equation.",
+      [
+        267,
+        269
+      ],
+      [
+        341
+      ]
+    ],
+    [
+      "Why replace an L-value by a finite sum?",
+      "A finite sum",
+      "F=F_0(NQ)^aR^{a+1}",
+      "The special value at one requires a squared ratio. The modulus has valuation zero.",
+      "Can the starting value hide a loss?",
+      "An integral starting value has nonnegative valuation. A negative one can hide a loss when clipping at zero.",
+      [
+        271,
+        273
+      ],
+      [
+        342
+      ]
+    ],
+    [
+      "How does the same character test a second condition?",
+      "Test the character",
+      "\\Theta_Q(\\psi)=\\sum_g c_g\\psi(g)",
+      "Character evaluation turns the class sum into a second test for the twist.",
+      "What rules out a zero evaluation?",
+      "The starting value is nonzero and the allowance finite. Zero would cost infinity.",
+      [
+        272,
+        273
+      ],
+      [
+        343
+      ]
+    ],
+    [
+      "How can different witnesses become one point?",
+      "A common point",
+      "v(P_i(\\zeta-1))\\le v(P_i(x_i))+\\varepsilon",
+      "Use the geometry of polynomial roots to move different witnesses to one point.",
+      "How can a clipped estimate be enough?",
+      "Once the total lies strictly below one, no single term can have reached the clipping threshold.",
+      [
+        274
+      ],
+      [
+        344
+      ]
+    ],
+    [
+      "Why do all the powers still work?",
+      "Test every power",
+      "\\psi^j=(\\tau^j)_{\\rm inv}",
+      "One character supplies all the powers. Each must stay ramified where required.",
+      "Does a successful first power suffice?",
+      "The cube of a character of order three is trivial. The actual theorem tests every required power.",
+      [
+        275,
+        276
+      ],
+      [
+        345
+      ]
+    ],
+    [
+      "Where does the twist enter the volume bound?",
+      "Return to volume",
+      "\\sum_{\\ell\\in S}v_\\ell(C)\\log\\ell\\le\\log C",
+      "Use one twist per prime and identification. Sum the costs over primes.",
+      "Where is the extra class count paid?",
+      "The projection onto the line of a trivial lift needs an extra allowance. It fits under a single logarithm.",
+      [
+        276,
+        11
+      ],
+      [
+        346
+      ]
+    ]
+  ],
+  "links": {
+    "257": [
+      [
+        "Recall the first list",
+        266,
+        480,
+        490
+      ],
+      [
+        "Build the rank-one list",
+        276,
+        265,
+        313
+      ],
+      [
+        "Combine the indices",
+        276,
+        377,
+        403
+      ],
+      [
+        "Take the diagonal",
+        276,
+        482,
+        511
+      ]
+    ],
+    "258": [
+      [
+        "Project to a tuple",
+        268,
+        165,
+        210
+      ],
+      [
+        "Clear the average",
+        268,
+        517,
+        561
+      ],
+      [
+        "Keep a common level",
+        268,
+        589,
+        604
+      ],
+      [
+        "Inspect the local test",
+        268,
+        614,
+        641
+      ]
+    ],
+    "259": [
+      [
+        "Inspect the local data",
+        269,
+        105,
+        158
+      ],
+      [
+        "Find the scalar",
+        269,
+        188,
+        210
+      ],
+      [
+        "Apply the relations",
+        269,
+        234,
+        250
+      ],
+      [
+        "Use a commutator",
+        269,
+        537,
+        562
+      ]
+    ],
+    "260": [
+      [
+        "Separate the terms",
+        269,
+        165,
+        179
+      ],
+      [
+        "Bound global errors",
+        270,
+        105,
+        128
+      ],
+      [
+        "Restrict locally",
+        270,
+        155,
+        179
+      ],
+      [
+        "Estimate determinants",
+        270,
+        237,
+        255
+      ],
+      [
+        "Add the costs",
+        270,
+        262,
+        280
+      ],
+      [
+        "Choose the data",
+        270,
+        294,
+        352
+      ],
+      [
+        "Compare all ranks",
+        275,
+        304,
+        326
+      ]
+    ],
+    "261": [
+      [
+        "Read the prime data",
+        267,
+        71,
+        98
+      ],
+      [
+        "Adjust the lift",
+        267,
+        317,
+        332
+      ],
+      [
+        "Prescribe the readings",
+        267,
+        429,
+        457
+      ],
+      [
+        "Use the first prime",
+        267,
+        474,
+        482
+      ],
+      [
+        "See both conjugates",
+        269,
+        234,
+        246
+      ],
+      [
+        "Set the slopes",
+        269,
+        319,
+        350
+      ]
+    ],
+    "262": [
+      [
+        "Read the class sum",
+        271,
+        62,
+        78
+      ],
+      [
+        "Add an unused prime",
+        271,
+        142,
+        152
+      ],
+      [
+        "Inspect the exceptional case",
+        271,
+        311,
+        330
+      ],
+      [
+        "Compare genuine twists",
+        271,
+        369,
+        378
+      ],
+      [
+        "Recover a tame character",
+        271,
+        437,
+        450
+      ],
+      [
+        "Check the valuation step",
+        273,
+        274,
+        295
+      ]
+    ],
+    "263": [
+      [
+        "Read the system",
+        272,
+        173,
+        201
+      ],
+      [
+        "Change modulus",
+        272,
+        222,
+        258
+      ],
+      [
+        "Bound the excess",
+        272,
+        296,
+        315
+      ],
+      [
+        "Build the signed system",
+        273,
+        185,
+        205
+      ],
+      [
+        "Identify the evaluation",
+        273,
+        255,
+        277
+      ],
+      [
+        "Use the chosen prime",
+        273,
+        312,
+        337
+      ],
+      [
+        "Return to ratios",
+        273,
+        369,
+        406
+      ]
+    ],
+    "264": [
+      [
+        "Locate the radius",
+        274,
+        46,
+        67
+      ],
+      [
+        "Count collisions",
+        274,
+        97,
+        116
+      ],
+      [
+        "Average over roots",
+        274,
+        207,
+        225
+      ],
+      [
+        "Bound the loss",
+        274,
+        300,
+        326
+      ],
+      [
+        "Move a coordinate",
+        274,
+        376,
+        400
+      ],
+      [
+        "Choose uniformly",
+        274,
+        474,
+        510
+      ]
+    ],
+    "265": [
+      [
+        "Read all conclusions",
+        275,
+        370,
+        383
+      ],
+      [
+        "Call the general result",
+        275,
+        398,
+        420
+      ],
+      [
+        "Preview the general result",
+        "New/Congruences/Selmer/GeneralTheorem",
+        392,
+        416
+      ],
+      [
+        "Recover and test τ",
+        275,
+        421,
+        450
+      ],
+      [
+        "Split the two lists",
+        276,
+        391,
+        403
+      ]
+    ],
+    "266": [
+      [
+        "Inspect the cost",
+        276,
+        51,
+        61
+      ],
+      [
+        "Sum prime factors",
+        276,
+        158,
+        181
+      ],
+      [
+        "Bound the total",
+        276,
+        232,
+        258
+      ],
+      [
+        "Apply the denominator input",
+        276,
+        415,
+        434
+      ],
+      [
+        "Use the diagonal",
+        276,
+        475,
+        512
+      ],
+      [
+        "Choose the family",
+        276,
+        517,
+        535
+      ],
+      [
+        "Return to LongForms",
+        11,
+        135,
+        151
+      ]
+    ]
+  },
+  "labParagraphs": [
+    2,
+    3,
+    2,
+    3,
+    3,
+    3,
+    2,
+    3,
+    1,
+    2
+  ]
+}

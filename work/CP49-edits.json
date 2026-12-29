@@ -1,0 +1,78 @@
+{
+  "A": [
+    [
+      "If q and π have the same kernel and πj is reduction, lift πx along πj and use the kernel equality to hit qx.",
+      "Assume q is onto with ker q=ker π=mX. For any y=qx, lift πx along the reduction πj. Kernel equality gives qj(w)=y and ker(qj)=mW."
+    ],
+    [
+      "Recovering a generic class requires bijectivity in its own degree.",
+      "For an input of degree q, surjectivity onto the q+h summand gives a generic representative there. Injectivity makes it unique."
+    ],
+    [
+      "Cancel pair restriction for Y and commute B with twists by functoriality of Spec. Semilinearity converts χ(g⁻¹)ʰ to χ(g)⁻ʰ.",
+      "Cancel pair restriction for Y and commute B with twists by functoriality of Spec. The character law gives χ(g⁻¹)ʰ=χ(g)⁻ʰ. Semilinearity through ε from ℚ̄ₚ to k transports the scalar and injectivity of J on Y detects the weight."
+    ],
+    [
+      "Restricting Y to C gives its monoid of endomorphisms indexed by ℕ.",
+      "The action k↦Y(id,k) gives a homomorphism from ℕ into the endomorphisms of the restriction of Y to C. Distinct shifts can coincide."
+    ],
+    [
+      "For each n cut by an idempotent comparing r with pⁿ. Its constant sequence is near zero, so f(e) vanishes mod p and 1−f(e) is a unit. Separatedness then kills f(r).",
+      "For each n compare r with pⁿ using an idempotent e whose generic image lies in I. Wherever 1−e is a unit it equals one, so e dies by localization injectivity. Its constant sequence is near zero, forcing f(e) into (p) in the Jacobson radical. Cancel the unit 1−f(e) to get pⁿ∣f(r) for every n, hence f(r)=0 by separatedness."
+    ],
+    [
+      "Use the place to make R integral, specialize periods to O_C and ℂₚ, and check scalar compatibility.",
+      "The place carries the image of R into O_C. Specialize periods to O_C and ℂₚ and check scalar compatibility."
+    ],
+    [
+      "The leading generator contributes its scalar part minus its vector part wedged with the remaining contraction.",
+      "The scalar part of the leading generator multiplies the transported tail. Subtract its vector part wedged with the contraction of that tail."
+    ],
+    [
+      "Next-degree injectivity of a also permits lifting modulo im f′.",
+      "If cx=g′y, next-degree injectivity of a forces δx=0, giving x=gz and y−bz in im f′."
+    ],
+    [
+      "Cohomological bijectivity requires finite integral cohomology, flat base change, the period hypotheses and almost comparison.",
+      "Finite generation of integral cohomology, flat base change, the period hypotheses and almost comparison suffice for cohomological bijectivity."
+    ]
+  ],
+  "B": [
+    [
+      "Conversely a next-degree injection detects δx = 0 and leaves an f′ correction.",
+      "In a separate lifting argument, cx = g′y and injectivity of a in degree n+1 imply δx = 0. Thus x = gz with y−bz in im f′."
+    ],
+    [
+      "The constant tilt of e dies where 1−e is a unit. Hence fe vanishes modulo p, making 1−fe invertible by the Jacobson condition. Every pⁿ divides fr.",
+      "For each n the chosen e gives a constant tilt dying where 1−e is a unit. Hence f(e) vanishes modulo p, making 1−f(e) invertible by the Jacobson condition. Every pⁿ divides f(r), so p-adic separatedness forces f(r) = 0."
+    ],
+    [
+      "Predicts χ(g⁻¹)^h on a restricted class arising from Hodge cohomology over the fixed field.",
+      "Predicts χ(g⁻¹)^h on a restricted class arising from Hodge cohomology over a field E fixed pointwise by g."
+    ],
+    [
+      "Move the lifted cyclotomic scalar through mulMu by linearity.",
+      "Linearity moves the lifted scalar through mulMu, giving ι_c(z) = ι_tw(χ(g⁻¹)z)."
+    ],
+    [
+      "Requires a section ε on the full algebraic closure, compatibility over E and proper W. The existential conclusion gives v and a semilinear Θ working for every u, without requiring a nonzero v.",
+      "Assume compatibility over E, proper W and a right inverse ε to k ↪ ℚ̄_p. A single v and Θ work for all u, with Θ(zy) = ε(z)Θ(y) for z ∈ ℚ̄_p. The conclusion allows v = 0."
+    ],
+    [
+      "Surjectivity lifts B ξ to v. Compose J W with inverse B and pair restriction. Reduce weight via injective J Y and its twist formula.",
+      "Surjectivity of J_Y lifts B_Y ξ to v. Use J_W forward, then B_W⁻¹ and pair restriction, so W needs no charting. Reduce weight by injectivity of J_Y and its twist formula."
+    ],
+    [
+      "Spec functoriality commutes twist with B and semilinearity recovers the exponent −h.",
+      "Spec functoriality commutes twist with B. Semilinearity transports the scalar and χ((toGp g)⁻¹)^h = χ(toGp g)^(−h) gives the exponent."
+    ],
+    [
+      "The shift negates the next divided power at a=0 and multiplies by p·c(a)·v elsewhere.",
+      "The shift negates the next divided power at a=0. For a≠0 it multiplies by p·c(a)·v, where q = pη(a)c(a)."
+    ],
+    [
+      "For the second identity cancel n! to use vyₙ = tyₙ−(n+1)yₙ₊₁, with the n=0 constant supplied by κ. Apply the base-change criterion.",
+      "Cancel n! to use vyₙ = tyₙ−(n+1)yₙ₊₁ in m∘(qtκ)−qv·id = S∘G, with κ supplying the n=0 constant. After base change a fixed qvx forces S(Gx) fixed, so Gx = 0."
+    ]
+  ]
+}

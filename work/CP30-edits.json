@@ -1,0 +1,54 @@
+{
+  "A": [
+    [
+      "Lift to an open B containing U and Q normal in B containing U by indexing inverse translates by primes and cosets.",
+      "Lift by indexing inverse translates by primes and cosets. Take B open containing U and Q open normal in B containing U. Require Q also to fix μₘ."
+    ],
+    [
+      "Inertia fixes roots of a unit off m.",
+      "Away from m, inertia fixes the mth roots of a local unit x that it fixes. Here x is G-invariant."
+    ],
+    [
+      "Local powers over N and fixedness under I remove other terms, leaving selected orders times Frobenius values.",
+      "Complex conjugations in U fix r. Above N the decomposition groups fix r, killing the local cyclic class. At other unselected primes use the root equation, inertial fixedness from I and unramifiedness of the character. Only selected orders times Frobenius values remain."
+    ],
+    [
+      "A unit coordinate somewhere and normalization at γ give spanning by the imported Sah lemma.",
+      "Normalization at γ and a unit coordinate somewhere give a unit coordinate on H by the Sah argument. The stable span is full because the datum requires the action matrices to span all matrices."
+    ]
+  ],
+  "B": [
+    [
+      "In the kernel the residual cocycle away from S has zero inertial and Frobenius values since chosen split primes avoid N.",
+      "For v in T outside S, kernel membership gives zero residual Frobenius value. The split primes avoid N, so y is unramified there and trivial inertia action also kills the coboundary."
+    ],
+    [
+      "Wherever z vanishes the root is fixed.",
+      "Each element of U where z vanishes fixes the root."
+    ],
+    [
+      "If y kills H, multiply the conjugate of g by its commutator with γ_* to recover g.",
+      "If y kills H, use [g,γ_*]·(γ_*gγ_*⁻¹)=g with the commutator on the left."
+    ],
+    [
+      "The tests with a detect all unramified-off-ℓ twists. For each test and exponent one φ realizes twice its value uniformly on even classes.",
+      "The tests with a detect unramified-off-ℓ twisted cocycles for every natural exponent. For each test point and each 0<e<t, one φ realizes twice its value on all even classes of that exponent unramified off ℓ."
+    ],
+    [
+      "and normal Q inside B containing U.",
+      "and open normal Q inside B containing U and fixing the mth roots of unity."
+    ],
+    [
+      "For a local unit away from m, inertia fixes its mth root when it fixes the unit.",
+      "Away from m, inertia fixes an mth root of the local unit x because x is G-invariant."
+    ],
+    [
+      "Contributions outside lifted primes vanish by the local power condition at level primes or inertial root fixing together with unramifiedness elsewhere.",
+      "Above N the decomposition groups fix the root, so the restricted cyclic class vanishes. Elsewhere outside the family use the exact root equation, inertia fixing that root and the unramified character."
+    ],
+    [
+      "A unit coordinate somewhere, with z(γ_*)=0 and the cocycle law, supplies spanning via the datum lemma.",
+      "Normalization at γ_* moves a unit coordinate into z(H). Its stable span fills the quotient because the representation matrices span all matrices by the datum hypothesis."
+    ]
+  ]
+}

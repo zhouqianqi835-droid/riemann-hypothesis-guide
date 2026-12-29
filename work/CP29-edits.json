@@ -1,0 +1,58 @@
+{
+  "A": [
+    [
+      "finite local cocycle modules",
+      "finitely generated local cocycle modules"
+    ],
+    [
+      "finite crystalline cocycles with coboundaries",
+      "finitely generated crystalline cocycle modules containing coboundaries"
+    ],
+    [
+      "Its squared difference from one is a unit.",
+      "Its scalar ζ satisfies the stronger unit condition on ζ²−1."
+    ],
+    [
+      "The total loss stays below one, allowing β+1 throughout.",
+      "The sum stays at most β+#t·δ with #t·δ≤1, allowing β+1 throughout."
+    ],
+    [
+      "The squared insertion factor supplies both exponents 0 and 1.",
+      "The insertion factor times its complex conjugate supplies both exponents 0 and 1."
+    ],
+    [
+      "Artin surjectivity and",
+      "Artin surjectivity onto the abelianization and"
+    ],
+    [
+      "by Artin surjectivity.",
+      "by Artin surjectivity onto the abelianization."
+    ]
+  ],
+  "B": [
+    [
+      "each local excess of unrestricted restriction length over coefficient length",
+      "each local excess of the length of restrictions of global cocycles with no imposed equations over the length of (O/a)^n"
+    ],
+    [
+      "avoiding self-conjugate prime norms",
+      "excluding self-conjugate places of prime norm"
+    ],
+    [
+      "Surjectivity of the Artin map and evaluation at x/x̄",
+      "Surjectivity of the Artin map onto the abelianization and evaluation at x/x̄"
+    ],
+    [
+      "Track both the individual increase and the total increase by the number moved times δ, starting with unchanged points.",
+      "For t already moved, each value is bounded by its original valuation plus #t·δ, while the sum is bounded by β+#t·δ. Start with unchanged points."
+    ],
+    [
+      "The product tame part vanishes multiplicatively",
+      "The product tame part equals one"
+    ],
+    [
+      "total complexity rules out real-place conditions",
+      "the absence of real embeddings makes the real-place condition vacuous"
+    ]
+  ]
+}

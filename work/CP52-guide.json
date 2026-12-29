@@ -1,0 +1,1042 @@
+{
+  "overview": [
+    [
+      "How do we count a whole orbit once?",
+      "Count once",
+      "\\sum_\\gamma\\beta(\\gamma g)=1",
+      "A cutoff divides one unit of mass among copies.",
+      "Does the weight have to be zero or one?",
+      "Only the orbit total is prescribed.",
+      [
+        127,
+        567
+      ],
+      [
+        746
+      ]
+    ],
+    [
+      "How does a quotient move across an integral?",
+      "Move one weight",
+      "F(\\gamma s,\\gamma x)=F(s,x)",
+      "The orbit is a collection of pairs.",
+      "Can we restrict both bits to zero?",
+      "That erases the unequal orbit.",
+      [
+        568
+      ],
+      [
+        747
+      ]
+    ],
+    [
+      "When does translating force zero?",
+      "Compare two scales",
+      "(a-d)I=0",
+      "One integral is evaluated in two orders.",
+      "Does a zero integral imply convergence in Lean?",
+      "The default value can also be zero when integrability fails.",
+      [
+        569
+      ],
+      [
+        748
+      ]
+    ],
+    [
+      "Why does unfolding leave a stabilizer?",
+      "Unfold one orbit",
+      "S=\\{\\gamma:\\gamma y=y\\}",
+      "Sum over labels once, keeping their stabilizer.",
+      "Why are six permutations too many for three labels?",
+      "Two permutations give the same target.",
+      [
+        567,
+        570
+      ],
+      [
+        749
+      ]
+    ],
+    [
+      "What survives after a coordinate disappears?",
+      "Keep the volume factor",
+      "g=n\\,i(m)\\,k",
+      "Removing n from a value leaves a measure calculation.",
+      "Is c selected for each F?",
+      "It is fixed before F is supplied.",
+      [
+        570,
+        145
+      ],
+      [
+        750
+      ]
+    ],
+    [
+      "Whose coordinates make a point rational?",
+      "Undo the frame",
+      "x^*Jx=D",
+      "Check rational entries in the original coordinates.",
+      "Is the raw array g tested directly?",
+      "Undo the frame first unless it is the identity.",
+      [
+        571,
+        573,
+        574
+      ],
+      [
+        751
+      ]
+    ],
+    [
+      "Why change two places together?",
+      "Keep both partners",
+      "T=S\\cup\\overline S",
+      "A cut must respect conjugation.",
+      "Do the two pieces commute?",
+      "At every place at least one piece is the identity.",
+      [
+        574
+      ],
+      [
+        752
+      ]
+    ],
+    [
+      "How do we approximate an exact isometry?",
+      "Approximate in a chart",
+      "C(u)=(I-u)(I+u)^{-1}",
+      "Skew coordinates turn exact preservation into cancellation of cross terms.",
+      "Can every target use the same chart?",
+      "The inverse needs a nonzero determinant. A common scalar avoids the finitely many obstructions for the given targets.",
+      [
+        572
+      ],
+      [
+        753
+      ]
+    ],
+    [
+      "Why does a level have an index?",
+      "Count residue classes",
+      "[K_0:K(a)]\\le N(a)^{n^2}",
+      "A kernel index counts the image of reduction.",
+      "Is the bound always an equality?",
+      "Even the zero matrix has been counted in the upper bound.",
+      [
+        575
+      ],
+      [
+        754
+      ]
+    ],
+    [
+      "How can we find a manageable frame?",
+      "Choose independent vectors",
+      "\\ell_1\\le\\cdots\\le\\ell_n",
+      "A bound on a product can hide an extreme shape.",
+      "Does a rational basis generate the lattice?",
+      "Independence over the field does not ensure generation over the integers.",
+      [
+        576
+      ],
+      [
+        755
+      ]
+    ],
+    [
+      "Why measure the shortest vector upside down?",
+      "Take a reciprocal",
+      "H=\\lambda^{-1}",
+      "Including one in the infimum keeps the height at least one.",
+      "Is λ always an actual vector length?",
+      "If all vectors are longer than one, the inserted one wins.",
+      [
+        577,
+        165
+      ],
+      [
+        756
+      ]
+    ],
+    [
+      "How can counting empty matrices give volume?",
+      "Integrate a count of one",
+      "n\\times0\\ \\Longrightarrow\\ \\#=1",
+      "An empty set of columns allows a unique assignment.",
+      "Does a matrix with zero columns contribute zero?",
+      "It contributes one object to the count.",
+      [
+        578
+      ],
+      [
+        757
+      ]
+    ],
+    [
+      "Where does the finite list come from?",
+      "Cover by open cosets",
+      "\\Gamma_f\\backslash G_f/K",
+      "A compact set needs only finitely many open cosets to cover it.",
+      "Would finite volume alone suffice?",
+      "Infinitely many positive masses can have a finite sum.",
+      [
+        579,
+        581
+      ],
+      [
+        758
+      ]
+    ],
+    [
+      "Why divide by the number of symmetries?",
+      "Weigh each class",
+      "f(g)/|A_g|",
+      "Extra descriptions of one neighbourhood must be removed.",
+      "Is the stabilizer another name for the level index?",
+      "Its order is local to a class. The level index is shared by all classes.",
+      [
+        580,
+        579,
+        107
+      ],
+      [
+        759
+      ]
+    ],
+    [
+      "Which level really enters the sum?",
+      "Refine the level",
+      "[K_0:S]=[K_0:K][K:S]",
+      "The finer sum grows while the assigned volume shrinks.",
+      "Must K itself fix f?",
+      "Its intersection with the stabilizer does the actual work.",
+      [
+        581,
+        579,
+        586
+      ],
+      [
+        760
+      ]
+    ],
+    [
+      "When does a choice of representative disappear?",
+      "Move fixed vectors",
+      "\\pi(gk)v=\\pi(g)v",
+      "A fixed vector forgets a choice on the right.",
+      "Can f alone make a vector term independent of k?",
+      "The vector action must also agree whenever the coefficient matters.",
+      [
+        580,
+        581
+      ],
+      [
+        761
+      ]
+    ],
+    [
+      "What has Lean assumed about a form?",
+      "Read the implication",
+      "e\\in L^1\\Rightarrow R(e)F=F",
+      "Check integrability before using reproduction.",
+      "Does every form automatically supply an integrable e?",
+      "The definition leaves this as the premise of an implication.",
+      [
+        582,
+        567
+      ],
+      [
+        762
+      ]
+    ],
+    [
+      "Why is one convolution enough?",
+      "Project by convolution",
+      "e*e=e",
+      "A second pass leaves the first output unchanged.",
+      "Can we commute an arbitrary infinite series with the integral?",
+      "The series application proves a uniform absolute bound first.",
+      [
+        583
+      ],
+      [
+        763
+      ]
+    ],
+    [
+      "How can an average be fixed and killed?",
+      "Kill a mean",
+      "R(e)\\Psi=\\Psi=0",
+      "The mean is both reproduced and annihilated.",
+      "Which step needs the special kernel?",
+      "Killing a radical invariant function uses the dilation argument.",
+      [
+        584,
+        585
+      ],
+      [
+        764
+      ]
+    ],
+    [
+      "How does a short vector constrain an orbit?",
+      "Control every shear",
+      "YP+Q(X^*J)=I",
+      "A matrix identity recovers every orthogonal vector.",
+      "What happens to Q on an orthogonal vector?",
+      "Its input vanishes, so the Y columns alone reconstruct the vector.",
+      [
+        585
+      ],
+      [
+        765
+      ]
+    ],
+    [
+      "Why does one small neighbourhood give every power?",
+      "Halve a weighted bound",
+      "\\delta^{nA}=(\\kappa/H)^A",
+      "The rank determines which exponent recovers a chosen height power.",
+      "Does halving force F to vanish here?",
+      "There is a positive threshold supplied by the large translates.",
+      [
+        584,
+        585,
+        133
+      ],
+      [
+        766
+      ]
+    ],
+    [
+      "How can finitely many samples detect a function?",
+      "Detect by sampling",
+      "M\\mapsto M/2\\mapsto M/4",
+      "Zero on the sample set improves every bound with no floor.",
+      "Why can the centres stay fixed?",
+      "The estimates scale with M and the covering region depends on R.",
+      [
+        585,
+        124,
+        125
+      ],
+      [
+        767
+      ]
+    ],
+    [
+      "How does a scalar function remember a vector?",
+      "Recover a vector",
+      "d\\int y(x,g)\\rho(x)v\\,dx",
+      "The dimension corrects a rank one average.",
+      "Does the dimension come from the volume of a level?",
+      "It comes from representation orthogonality. The level index is separate.",
+      [
+        586,
+        106
+      ],
+      [
+        768
+      ]
+    ],
+    [
+      "Where does the branching matrix enter the period?",
+      "Put the pieces together",
+      "B=C A",
+      "The infinite average is an intertwiner. The finite calculation supplies the index and the weighted sum.",
+      "Does uniqueness guarantee a nonzero average?",
+      "Zero is also a scalar multiple. Detecting a nonzero value is separate.",
+      [
+        587,
+        127
+      ],
+      [
+        769
+      ]
+    ]
+  ],
+  "links": {
+    "666": [
+      [
+        "The integral after the matrix",
+        127,
+        292,
+        300
+      ],
+      [
+        "Choice and its hypothesis",
+        567,
+        64,
+        97
+      ],
+      [
+        "Independence on invariant tests",
+        567,
+        220,
+        249
+      ],
+      [
+        "Produce a cutoff",
+        567,
+        345,
+        366
+      ]
+    ],
+    "667": [
+      [
+        "Move integrability",
+        568,
+        29,
+        45
+      ],
+      [
+        "Move the cutoff",
+        568,
+        46,
+        81
+      ]
+    ],
+    "668": [
+      [
+        "Integrate in stages",
+        569,
+        89,
+        111
+      ],
+      [
+        "Compare the two orders",
+        569,
+        316,
+        345
+      ],
+      [
+        "Build a group from the defect",
+        569,
+        365,
+        395
+      ]
+    ],
+    "669": [
+      [
+        "Ordinary unfolding",
+        567,
+        462,
+        481
+      ],
+      [
+        "Compare nonnegative sums",
+        570,
+        127,
+        148
+      ],
+      [
+        "The two convergence routes",
+        570,
+        271,
+        300
+      ]
+    ],
+    "670": [
+      [
+        "Compare the Haar measures",
+        570,
+        505,
+        526
+      ],
+      [
+        "Read the uniform formula",
+        570,
+        600,
+        626
+      ],
+      [
+        "See the constant term call",
+        145,
+        532,
+        552
+      ]
+    ],
+    "671": [
+      [
+        "Check the standard form",
+        571,
+        40,
+        61
+      ],
+      [
+        "Return to J",
+        571,
+        81,
+        111
+      ],
+      [
+        "Recover a rational matrix",
+        573,
+        152,
+        172
+      ],
+      [
+        "Combine rational points",
+        573,
+        203,
+        226
+      ],
+      [
+        "Combine frames",
+        574,
+        540,
+        568
+      ]
+    ],
+    "672": [
+      [
+        "The partner condition",
+        574,
+        122,
+        163
+      ],
+      [
+        "Cut out a region",
+        574,
+        187,
+        215
+      ],
+      [
+        "Insert split components",
+        574,
+        291,
+        328
+      ]
+    ],
+    "673": [
+      [
+        "Invert the chart",
+        572,
+        127,
+        151
+      ],
+      [
+        "Cancel the cross terms",
+        572,
+        195,
+        231
+      ],
+      [
+        "State the dense family",
+        572,
+        366,
+        408
+      ]
+    ],
+    "674": [
+      [
+        "Define principal level",
+        575,
+        148,
+        164
+      ],
+      [
+        "Shrink into a neighbourhood",
+        575,
+        193,
+        208
+      ],
+      [
+        "Keep conjugates apart",
+        575,
+        246,
+        263
+      ],
+      [
+        "Lift the residues",
+        575,
+        330,
+        355
+      ],
+      [
+        "Count all matrices",
+        575,
+        458,
+        477
+      ]
+    ],
+    "675": [
+      [
+        "Translate a half box",
+        576,
+        102,
+        132
+      ],
+      [
+        "Choose outside the span",
+        576,
+        256,
+        287
+      ],
+      [
+        "Bound the product",
+        576,
+        525,
+        562
+      ],
+      [
+        "Round lengths to powers of two",
+        576,
+        582,
+        603
+      ]
+    ],
+    "676": [
+      [
+        "Read the height convention",
+        577,
+        284,
+        298
+      ],
+      [
+        "Force an integral pairing to vanish",
+        577,
+        563,
+        578
+      ],
+      [
+        "Use definiteness",
+        577,
+        598,
+        616
+      ],
+      [
+        "Produce a short field basis",
+        577,
+        857,
+        892
+      ],
+      [
+        "Choose the rows",
+        165,
+        195,
+        199
+      ]
+    ],
+    "677": [
+      [
+        "Compact normalized frames",
+        578,
+        155,
+        181
+      ],
+      [
+        "Count via Gram matrices",
+        578,
+        579,
+        607
+      ],
+      [
+        "Sum over exponents",
+        578,
+        707,
+        748
+      ],
+      [
+        "Use the empty matrix",
+        578,
+        772,
+        777
+      ]
+    ],
+    "678": [
+      [
+        "Anchor bounded frames",
+        579,
+        79,
+        101
+      ],
+      [
+        "Apply the height ceiling",
+        579,
+        121,
+        154
+      ],
+      [
+        "Pass to finite classes",
+        579,
+        167,
+        202
+      ],
+      [
+        "Both finiteness conditions",
+        581,
+        79,
+        88
+      ]
+    ],
+    "679": [
+      [
+        "Identify the stabilizer",
+        580,
+        80,
+        84
+      ],
+      [
+        "Read the weight",
+        580,
+        132,
+        150
+      ],
+      [
+        "Volume of a level",
+        579,
+        223,
+        232
+      ],
+      [
+        "Count the repetitions",
+        579,
+        293,
+        331
+      ],
+      [
+        "An earlier class sum",
+        107,
+        179,
+        187
+      ]
+    ],
+    "680": [
+      [
+        "The definition uses a stabilizer",
+        581,
+        59,
+        87
+      ],
+      [
+        "Double count transporters",
+        581,
+        265,
+        291
+      ],
+      [
+        "Use any finer fixing subgroup",
+        581,
+        363,
+        369
+      ],
+      [
+        "Restore standard volume",
+        579,
+        368,
+        389
+      ],
+      [
+        "Allow any reference level",
+        586,
+        293,
+        316
+      ]
+    ],
+    "681": [
+      [
+        "Define the operator",
+        580,
+        54,
+        81
+      ],
+      [
+        "Control finite support",
+        580,
+        241,
+        272
+      ],
+      [
+        "Choose representatives",
+        580,
+        285,
+        306
+      ],
+      [
+        "Recover the output level",
+        580,
+        395,
+        419
+      ],
+      [
+        "Average onto fixed vectors",
+        581,
+        726,
+        742
+      ]
+    ],
+    "682": [
+      [
+        "Compare the two structures",
+        582,
+        104,
+        132
+      ],
+      [
+        "From almost everywhere to everywhere",
+        582,
+        165,
+        187
+      ],
+      [
+        "Use density on invariant sets",
+        567,
+        266,
+        282
+      ],
+      [
+        "Make an inner product",
+        582,
+        242,
+        275
+      ]
+    ],
+    "683": [
+      [
+        "Extra cusp kernel conditions",
+        583,
+        86,
+        97
+      ],
+      [
+        "Use the large gaps",
+        583,
+        140,
+        164
+      ],
+      [
+        "Compose two convolutions",
+        583,
+        285,
+        306
+      ],
+      [
+        "Use the open level",
+        583,
+        338,
+        353
+      ],
+      [
+        "Produce a form",
+        583,
+        372,
+        383
+      ],
+      [
+        "Pass through a series",
+        583,
+        564,
+        585
+      ]
+    ],
+    "684": [
+      [
+        "Specify the subgroup",
+        584,
+        61,
+        90
+      ],
+      [
+        "Apply the dilation test",
+        584,
+        173,
+        209
+      ],
+      [
+        "Pass to the mean",
+        584,
+        222,
+        262
+      ],
+      [
+        "State cuspidality",
+        585,
+        591,
+        627
+      ]
+    ],
+    "685": [
+      [
+        "Read the cover and frame",
+        585,
+        112,
+        143
+      ],
+      [
+        "Pair opposite lengths",
+        585,
+        200,
+        217
+      ],
+      [
+        "Force a short pair",
+        585,
+        273,
+        338
+      ],
+      [
+        "Reduce a shear",
+        585,
+        499,
+        531
+      ],
+      [
+        "Control the radius",
+        585,
+        543,
+        562
+      ]
+    ],
+    "686": [
+      [
+        "Turn zero mean into a bound",
+        584,
+        278,
+        299
+      ],
+      [
+        "Halve the oscillation",
+        585,
+        710,
+        739
+      ],
+      [
+        "Split the translates",
+        585,
+        750,
+        793
+      ],
+      [
+        "Choose the power",
+        585,
+        799,
+        853
+      ],
+      [
+        "Use rapid decay",
+        133,
+        501,
+        510
+      ]
+    ],
+    "687": [
+      [
+        "Find the samples",
+        585,
+        875,
+        913
+      ],
+      [
+        "Use closedness on truncations",
+        585,
+        914,
+        946
+      ],
+      [
+        "See the first path",
+        124,
+        233,
+        243
+      ],
+      [
+        "Use the chosen level",
+        125,
+        208,
+        219
+      ]
+    ],
+    "688": [
+      [
+        "Integrate the scalar function",
+        586,
+        113,
+        124
+      ],
+      [
+        "Identify the two compositions",
+        586,
+        140,
+        175
+      ],
+      [
+        "Transport the finite action",
+        586,
+        261,
+        287
+      ],
+      [
+        "Track both constants",
+        586,
+        385,
+        409
+      ],
+      [
+        "Earlier norm calculation",
+        106,
+        94,
+        105
+      ]
+    ],
+    "689": [
+      [
+        "Check the block restriction",
+        587,
+        80,
+        106
+      ],
+      [
+        "Use the branching span",
+        587,
+        107,
+        133
+      ],
+      [
+        "Place the quantifiers",
+        587,
+        145,
+        178
+      ],
+      [
+        "Take the finite sum",
+        587,
+        179,
+        206
+      ],
+      [
+        "Return to the last path",
+        127,
+        292,
+        300
+      ]
+    ]
+  },
+  "labParagraphs": [
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ]
+}

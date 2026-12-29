@@ -1,0 +1,185 @@
+## New/Spanning/Frames/QuadricVolumes.lean | 1–558
+
+- 1–37. The two measures use the same free orthonormal coordinates. Solving in a block means bounded fibre mass over unrestricted complementary volume.
+- 38–69. Basis entries have size one. Its adjoint times the split Gram has size three, taking a vector of size j back to paired coordinates at j+4.
+- 70–102. The paired Gram merely permutes coordinates. Use the last two blocks after the free indices for a joint injection. The same coordinate measure must work for every eligible block.
+- 103–123. Volume uses the product box estimate. For the quadric apply the gauge’s s-finite block disintegration, checking hermitian complement and orthonormality of the selected columns.
+- 124–146. Count at most m+ϱ residual pairs and use m≤9n. At most 99n coordinates outside X′ pay the scalar box rate including the solved block.
+- 147–175. An indicator and the map inequality enlarge the box by four without a measurability premise on Φ. The projected estimate then requires measurable φ.
+- 176–201. Pairing with free columns recovers exactly those coordinates by the Gram identity. Solve in a disjoint block to bound the full integral by Λ^(99n(j+6)) times the free bound.
+- 202–230. For skew differences divided by u at j+1 combine two differences with the trace-one coefficient at j+3. The squared Haar bound yields |u|^(1/2) Λ^(j+2).
+- 231–255. On nonzero Heisenberg support assume a congruent short lift after dividing by u and domination by C times Ψ on the scaled vector part. Freeze ω=uv.
+- 256–281. Invert the element and read v and (c−β)/u at size j with c fixed. Subtraction costs one, so the skew support bound leaves a size indicator on v.
+- 282–304. Integrate with a measurable Ψ controlled on the next floor box. B must absorb the full floor modulus times the skew loss and the next integral.
+- 305–333. Scaling the next r coordinates contributes |u|^r. Map and product inequalities suffice for Φ. Pull finite constants out and combine with the skew half power.
+- 334–366. The section measure scales the pushforward under c n⁻¹e*_a by |c|^r. For unit c the inverse single Weyl element followed by n gives exactly this orbit point.
+- 367–397. Push the floor measure through the orbit and unfold the Weyl density. Almost every c is a unit. In Heisenberg coordinates the section point is c(e*_a−ω+μe_a).
+- 398–425. Floor group membership zeros earlier coordinates. Congruence therefore transfers a box bound from a lift to the section point, using zero below the retained levels.
+- 426–459. Opposite-index involution isolates one Weyl row, reading p_a times the original entry. Taking the inverse for the orbit of e_a instead produces star(p_a).
+- 460–489. A lower unipotent on the right changes the section point only below a by orthogonality. Congruence through ϱ preserves all middle entries and thus the free projection.
+- 490–516. With y in the box and the Weyl translate near, nν itself can be undone on the left. Apply head control for star p twice at 10n to bound the section point at 20n.
+- 517–540. For unit c start the section estimate with Heisenberg scale (−c)⁻¹ at j+1. The volume projection bound then needs the free integral at j+5.
+- 541–558. Read c from the dual entry, subtract the base point at cost one and project to −cω. The density cancels r modulus powers, leaving |c|^(−1/2) and losses j+3 and 99n(j+7).
+
+## New/Spanning/Frames/QuadricPlancherel.lean | 1–419
+
+- 1–30. Combine disjoint solved blocks with the imported Fourier kernel estimate. For correlations the transform runs over the next frame vector.
+- 31–58. A chart only at box representatives suffices for floor mass. Require measurable left R^(b+1)-invariant f and measurable dominance on the floor group with quadric integral controlled at size seven.
+- 59–94. If g is far at b the restricted integrand vanishes almost everywhere. Otherwise shift by ξ bringing g into the box using conditional right invariance. Push the size-seven majorant through the orbit.
+- 95–120. For f=1 use either a uniform coordinate quadric bound at eleven or the projection estimate Λ^(99n·13) times free box volume at eleven.
+- 121–146. The squared Fourier bound starts on a quadric and ends on volume or quadric at the same floor for unit ξ. Choose different solved blocks jointly disjoint from the free coordinates.
+- 147–165. Transport the phase by the floor Gram identity and enlarge both boxes by four. Identity rows give the kernel theorem, costing 99n(i+6) and 99n(j+6) beyond the free frequency factor.
+- 166–185. For t in the floor group and t⁻¹q lower unipotent, conjugation preserves the near condition. Size j of qx then bounds the transformed orbit on correlation support by j+6 almost everywhere.
+- 186–216. The shifted transform allows arbitrary v₀. Use left invariance on the intersection subgroup to factor the successor correlation measurably through the orbit.
+- 217–237. Precompose with t⁻¹, cut at j+6 and absorb v₀ by a unit phase. The transformed orbit law and support equality transfer integrability.
+- 238–250. Both the Fourier integral and squared input norm push to the quadric. Applying the kernel estimate makes the input loss 99n(j+12).
+- 251–283. Given a root difference identity on the entire Heisenberg group for ε natural, open one floor and conjugate n past σ. Equivariance gives the negative pairing phase with the vector part.
+- 284–304. The Weyl ratio acts diagonally. Only row a can contribute to the superdiagonal sum, and j≤a+1 keeps its next column unchanged.
+- 305–326. For ε≤1 the two possible powers give root sum ε times the original. The frequency before the minus sign is (p_a/q_a−ε)/M at j=a+1 and (1−ε)/M earlier.
+- 327–357. Parseval needs units ξ,u, the root identity, support domination and for each centre in S a correction sizing x and all relative lifts divided by u. The rank power uses |ξu|.
+- 358–377. Unless the integral vanishes, choose a nonzero point in the subgroup. Split the correction as next-floor t times Heisenberg r and substitute r⁻¹t⁻¹n(v)trn₀.
+- 378–400. Only t⁻¹v₁ plus the centre vector remains in the vector part. Isometry gives frequency −ξ star(u) and a shift. Two-sided and conjugation invariance justify substitution.
+- 401–419. Use next-floor volume Plancherel inside the Heisenberg bound. The relative group quotient simplifies to n(v)⁻¹ so the common lift hypothesis supplies the support condition.
+
+## New/Spanning/Frames/Depth.lean | 1–917
+
+- 1–35. Depth is reciprocal stable-product volume. Rarity over frames and rarity over position translates concern opposite powers. Prefix control comes from the head.
+- 36–67. A short orthogonal vector uses the same lift twice. For openness move both lifts’ current dual coordinates together and pull back the open close-pair condition.
+- 68–96. Updating preserves earlier orthogonality and congruence. Simultaneous left R^(a+1) motion transports both lifts without changing the dual entry. The inverse gives equality.
+- 97–121. Moving just the second point by U_(<a) changes its lift within the congruence class. Openness of the whole family specializes to each fibre.
+- 122–153. Zero gives nonemptiness. A continuous coordinate image of the compact closure of close pairs gives finite volume. Depth is finite and nonzero and inherits both invariances.
+- 154–175. A measurable section-volume function gives measurable depth. A common bound controls depth at σg if σ sends embedded common vectors into the earlier orthogonal complement.
+- 176–195. Isometry turns each projected pairing into the dual coordinate of a stable vector. Inclusion of these products reverses under reciprocal volume.
+- 196–221. Appending a floor multiplies the positive finite weight by inverse depth to s. The old weight divided by the new equals depth to s. R^j preserves every factor.
+- 222–255. Restrict the reciprocal weight to near points, setting it to zero outside. This preserves left invariance and measurability follows from the finite product and near indicator.
+- 256–278. For a position x use the common bound with zero row matrix on each box chart. Floor elements preserve the orthogonality of the embedded free vectors.
+- 279–307. The free moment at eleven projects to the quadric at seven. Combine exponents 99n·12 and 99n·13 within 10⁴n. Earlier primal coordinates are fixed by the floor group.
+- 308–332. For the Heisenberg section use the first rows of ν times the free embedding as constraints, where ν lies below a. Set c=star(p_a) and use a head through a.
+- 333–360. The kernel condition zeros earlier entries before Weyl exchange, giving orthogonality after it. Congruence identifies free projections and nearness cuts the section to size 20n.
+- 361–387. The section bound uses the moment at 20n+5 and costs at most Λ^(10⁶n²) times the inverse half power. Removing the section density completes the inverse floor modulus.
+- 388–415. Lower inverse weights ignore the new Weyl and Heisenberg factors. For near points split off the current depth power and integrate using the section bound. Off the near set the left side vanishes.
+- 416–439. Split the correction into floor and lower unipotent parts. At the corrected box point induct on head prefixes, using almost sure lower unipotent support for the previous convolution.
+- 440–469. Right invariance and floor conjugation transport the result back. The floor correction commutes with the Weyl element. Since j≤n the total loss fits floorsConst.
+- 470–487. Under convolution with an s-finite measure pull out a measurable R^b-invariant factor supported near at b≥j. Apply the previous estimate there. floorConst includes the level modulus and kernel power.
+- 488–510. Move n⁻¹ across the pairing. Orthogonality through a leaves only one correction, and congruence removes earlier lift discrepancies. The difference is star(ζ_a*) times the vector-part pairing.
+- 511–539. closeBelow allows a lower unipotent before testing the position ball. For two ball points after the same box translate, the scaled quotient difference costs 4+9+1=14.
+- 540–568. Write y(νny)⁻¹ as μn⁻¹ by conjugating the lower unipotent. Its difference column gives a lift congruent to (n⁻¹−1)e*_a and sized at 17 after division by M.
+- 569–588. Cancel g and y using isometry. Self-adjoint M and hermitian Gram convert the free projection pairing with scalar c into star(c) times the original pairing divided by M.
+- 589–611. Inverse depth over the close translates of y uses a common bound with zero rows for g and y. The inputs require g boxed and g⁻¹y in the position ball.
+- 612–633. The two close pairs put every stable product in the admissible scalar set. Project the moment at 21 to volume at 17 and insert the lift bound. Including skew cost gives Λ^(4600n) times floor modulus.
+- 634–656. Advance a uniform finite bound for the ball-restricted weight over the lower convolution. A nonzero integral furnishes a right translate τy in the required ball relative to g.
+- 657–675. A contributing lower coset witnesses closeBelow. The last depth is constant there by second-point invariance, leaving the shorter integral controlled by C.
+- 676–700. Right translate by τ and integrate the lower subgroup first. Extract finite C and use the inverse-depth estimate. The resulting full weight bound needs g near at j and allows arbitrary y.
+- 701–732. Induct uniformly in y with finite products at the corrected box point. Left invariance and conjugation change y to γy and simultaneous motion preserves the weight.
+- 733–758. Enlarge 4600n to 4900n and insert the kernel bound power ≥1. A separate two-nearness statement seeks one floor translate controlling both g and its Weyl pullback.
+- 759–776. Factor a box correction into σν, conjugate ν by σ and commute σ with the Weyl element. The imported head bound gives sizes 60n² and 99n² for this same σ.
+- 777–793. A unit stable product with size-one inverse normalizes both lifts by c⁻¹. Close pairs give length and divided agreement bounds, relaxed to five.
+- 794–815. The top quotient comparison uses v⁻¹uω as the lift. Multiplying the scaled difference by (vy)⁻¹ gives cost nine. Only the second box bound is used here.
+- 816–842. Both boxed translates give induced lengths and each stable unit gives a short dual. Apply the imported whole-space descent at 9+32ϱ then convert to size 99n for (y−1)/M.
+- 843–869. For a<j use both ordinary and inverse Weyl nearness at each point. The head bounds the translated dual column at 8ϱ+1, then the inverse box matrix gives length 8ϱ+7.
+- 870–889. With M⁻¹ of size one choose one unit shrinking both readings to a close pair. Its scaled dual vector is short and orthogonal, with inverse scalar size at most 10n.
+- 890–917. For a<j recover ordinary nearness from the boxed pair and use j≠0 to transfer the S witness into Γ. Use the assumed unit for a≥j. At j=0 neither conditional premise is needed.
+
+## New/Spanning/Frames/Densities.lean | 1–713
+
+- 1–38. The density multiplies an integral over positions and frames. The file relates orbital integrals and pairing kernels to these forms and gives a one-floor descent.
+- 39–67. Use a finite-dimensional complex W. The head density multiplies square roots of |p_a q_a| raised to the next rank. The frame correlation translates the second argument.
+- 68–92. Bessel means bounded measurable with the specified unipotent law. A cut fixes frequency M⁻¹ and support up to Bessel unipotents. Multiply a plain correlation by a conjugated twisted one.
+- 93–124. The pivot double integral carries ω(στ⁻¹). The form uses density and both group measures. Its positionwise L¹ quantity takes modulus after the pivot integration, while the majorant separates absolute pivot integrals.
+- 125–148. The reference square product omits head density and uses inverse p floor moduli squared. Every active y must admit some deep a≥j, potentially depending on y.
+- 149–176. Reciprocal depth thresholds translate exactly into volume bounds even at endpoints. Identify the frame Gram diagonal as the pairing of the frame vector and its translate.
+- 177–207. The intersection subgroup fixes the frame vector so both left and right products preserve the diagonal. Bound the form by head density times the position integral of the L¹ quantity.
+- 208–237. The last pair of measures gives H convolved with the top floor. Entry boxes pull back compactly. For Bessel W, inverse unipotent translation contributes a conjugated character.
+- 238–255. Substitute u⁻¹y under left-invariant measure to obtain the orbital character law with conjugation on the left. Cut support implies nearness at every floor.
+- 256–280. A nonzero orbital integral forces simultaneous nonzero values somewhere, hence all leading minors have size 9n. For the positionwise majorant only the pointwise norm bound on ω is required.
+- 281–311. Cancel σ in the twisted arguments and drop the bounded weight. Two triangle inequalities leave separate nonnegative factors. Finiteness of each plain value and measurability justify pulling them out.
+- 312–333. At a full head the extra top group factor preserves nearness. Use the actual Bessel unipotent correction below ϱ to bound y itself at 60n² on simultaneous support.
+- 334–367. With Haar measure and continuous cut W each coordinate integrand has compact support by this bound. The product of the conjugated first and ordinary second integrands is integrable.
+- 368–397. Pass the finite sum through the product integral and rearrange coordinates to obtain the two inner products. For pairing kernels the Weyl ratio uses arbitrary unit sequences.
+- 398–431. Conjugation by σ preserves the relevant superdiagonal entries. The diagonal twist acts on the second unipotent, while conjugating the first scalar in the inner product gives the character difference.
+- 432–462. The twist commutes with the floor group. Bound the quotient integral by the uniform kernel bound times V^(n−l) from floor near mass. A far first argument kills the integral almost everywhere.
+- 463–490. Take both lists one for the plain kernel. At weight one the pivot averages split and the floor recursions recover the pointwise product from j onward.
+- 491–508. The empty head gives density one and trivial Weyl factors. The empty partial product is Dirac at one, so the floor-zero form integrates the squared norm of the plain correlation.
+- 509–538. General descent requires measurable bounded-by-one φ, a finite integrated majorant and a floor decomposition into the inverse v law with almost everywhere finite density and a supported s-finite measure ζ.
+- 539–568. Diagonal Gram invariance on both sides permits a scalar test. Define two measurable integrands and their product measures, placing ζ before the floor measure on the successor side.
+- 569–594. Left invariance in τ uses the twisted correlation. Substitute τ=(v c)⁻¹nσ and move n into the plain point. Conditional right invariance removes σ from the fibre law.
+- 595–621. Testing by arbitrary measurable nonnegative functions proves equality of distributions. Dropping the bounded test exposes the pivot majorant, so integrability transfers to the successor term.
+- 622–640. Convert the weighted scalar measure into multiplication by its real density. Fubini and equality of integrals give both integrability and the scaled identity for the prescribed almost everywhere representative.
+- 641–668. For a<ϱ insert the Weyl law convolved with Heisenberg measure. Update both entries by unitOrOne c. Almost every c is a unit, enough for the density and integrand identities.
+- 669–692. The new density contributes |c| to the next-rank power. The added Weyl factor cancels in the ratio. Expand the weight-one form, append the measures and read c on the Gram diagonal.
+- 693–713. For any η in A the character is measurable of norm one. The same finite majorant yields integrability and descent without a unit-frequency or adapted-head requirement.
+
+## New/Spanning/Frames/OneFrame.lean | 1–790
+
+- 1–33. Pair each frame with itself after Cauchy–Schwarz. Lower floors consume depth weights and upper floors advance by Parseval. The weighted sum starts at its indicated floor.
+- 34–60. A nonzero pivot norm gives a nonzero successor correlation on floor support. Otherwise vanishing of the base kernel throughout the floor group would force that correlation to vanish.
+- 61–79. For l≤ϱ move the positive finite depth weight inside using invariance. The resulting weighted square is the first contribution to the sum.
+- 80–106. Descend recursively from the zero range to obtain joint measurability of the weighted sums. The fixed unit points in the induction serve only as placeholders.
+- 107–126. Factor a left R^(j+1) action at j. The floor part fixes the correlation and the lower part contributes a unit phase. The weight is invariant and the square vanishes off near points.
+- 127–148. Descend again for the sum using monotonicity of the kernel hypothesis. Both the immediate square and recursive term are invariant and supported near at j+1.
+- 149–165. Absorb a right shift by conditional floor invariance. A far g at j forces σg far at j+1 throughout the floor group, killing the sum.
+- 166–198. Cut the pivot modulus to the floor group where its square admits the given product bound. On near support Cauchy–Schwarz costs the first factor’s floor mass K times the full second integral.
+- 199–222. Setting the first factor to one gives the unweighted version. Split the convolution to express the integrated sum as the current integrated square plus the successor integral.
+- 223–251. Nonnegativity and induction bound each integrated tail through n by the full integrated sum. The next estimates allow separate gauges.
+- 252–278. At x in positions, factor the near-restricted reciprocal weight into its shorter value and the current depth power. Floor mass gives Λ^(10⁴n) for this step.
+- 279–303. For l+i≤ϱ integrate floor l last. Induct on the i higher factors with the translated base point to accumulate one such loss per floor.
+- 304–328. A single square at l+i integrated over i+1 floors is bounded by the weighted sum starting at l. Retain the recursive part until reaching the requested summand.
+- 329–354. If each integrated square costs c, descend from n with l·c added to the remaining integral. This yields n·c over any position measure without subtracting extended values.
+- 355–387. Lower unipotents in the second argument preserve the successor modulus. closeMass integrates a position indicator and cutSquare takes the minimum with infinity times that mass. At zero mass the cut vanishes.
+- 388–410. Matching left and right translates of the lower convolution preserve closeMass by substitution. The measured cut is jointly measurable without needing measurability of closeBelow.
+- 411–435. For a near g and centre witness ν₀n₀y factor the box correction at a. Its floor part remains in R^(a+1) and its lower part also belongs below a+1.
+- 436–456. Conjugate nn₀⁻¹ using the next-floor and Heisenberg decomposition of t. A lower correction κ restores closeness, so Depth gives the inverse relative lift at size 17.
+- 457–488. Advance the cut square for j≤l≤ϱ. If the next closeMass vanishes then the integral of the present masses vanishes by convolution, even after multiplying by infinity.
+- 489–510. Otherwise simultaneous floor shifts preserve positive mass and remove the successor cut. Below the top use ε=0 and twist commutation at l≥j for frequency M⁻¹.
+- 511–537. Nonzero cut supplies a closeBelow witness and nearness. Apply the centre estimate then Parseval with u=M, so the frequency product has modulus one and the loss exponent is 4900n.
+- 538–568. At l=ϱ the Heisenberg measure is Dirac. H has near mass ≤1, sufficient for Cauchy–Schwarz. The simultaneous factorization and square bound next require Haar group measure.
+- 569–599. At ϱ+1 use the quotient measure and unaveraged kernel. Moving downward prepend each Heisenberg factor to the remainder. Lower invariance lets the factor integral absorb a floor shift.
+- 600–624. Apply the one-step inequality at each y, swap integrations and remove the shift. This bounds the upper part of the integral needed for a single pivot.
+- 625–649. For the position ball substitute x=g⁻¹νy via Haar factorization. A zero correlation is immediate and a zero closeMass makes the restricted lower integral vanish almost everywhere.
+- 650–671. Otherwise nearness allows the lower depth-weight bound, and unipotent invariance pulls out the squared modulus. Summing all pivots costs n times the floor product and quotient squared norm.
+- 672–695. Combine squared density, squared inverse p floor moduli and the translation modulus with exponent r+1. The unit identity cancels all p powers, leaving the modulus of the inverse q prefix.
+- 696–726. For Haar measure and a subset of Γ′’s ball, assume the pointwise square bound in Γ. Only q must be a Γ head here. It bounds the remaining modulus by Λ².
+- 727–751. Dominate possibly nonmeasurable f by a measurable square root on S. Enlarge to the ball and use Cauchy–Schwarz to separate the weighted integrals.
+- 752–773. Bound both integrals using Γ′. The second kernel’s quotient translation contributes J. Absorb n and the floor losses into Λ′^(25000n²), retaining the level and free kernel powers.
+- 774–790. Compare squares and insert the modulus cancellation. The gain survives linearly and the cube of floorsConst gives Λ^(1500000n³), with one extra Λ from the q head.
+
+## New/Spanning/Frames/Gains.lean | 1–1011
+
+- 1–39. At a fixed position cross the weights to separate the frames. Character, distinct-head and deep-vector estimates apply to different quantities.
+- 40–75. Assume a p head through j≤ϱ, x in positions and Haar group measure. The two measurable majorizing factors are R^j-invariant with near support. Only require the square bound where f is nonzero.
+- 76–104. Replace divisions by the near-restricted reciprocal weights and pair each numerator with the other denominator. In the first integral the resulting floor-invariant function admits the inverse Weyl change of variable.
+- 105–128. The other branch uses star p, giving identical floor moduli. Cauchy–Schwarz thus squares the product of the inverse p floor moduli and floorsConst.
+- 129–151. For a cut W take the two weighted sums starting at j. Enlarge the first integrated tail to start at zero. An additional floorsConst in the assumed bound supplies the third power.
+- 152–179. deepModulus cuts the successor modulus at depth ≥D. Assuming a witness at every orbit point with nonzero kernel, bound the pivot by a sum over possible witness floors.
+- 180–207. Induct on ϱ−l. At zero gap nonzero pivot would force an impossible witness. Otherwise integrate floor l last and retain its own term if deep.
+- 208–229. A shallow current floor stays shallow under every successor floor action. Apply the hypothesis to the composite, recurse with a later witness and enlarge the index set. This proves domination without disjointness.
+- 230–255. On a nonzero piece, nearness removes the inverse weight’s indicator. Threshold ε⁻¹ gives 1≤ε times depth because depth is finite and nonzero.
+- 256–276. Raising to s expresses the extra depth power as a quotient of consecutive weights. Over a−l+1 floors bound the inverse weight by the moment estimate and the weighted square by the full tail.
+- 277–301. Cauchy–Schwarz gives ε^s for the squared piece times Λ^(10⁴nϱ) and the weighted sum divided by the initial weight. The hypothesis concerns nonzero kernel values along the whole orbit.
+- 302–333. Sum at most ϱ square roots before squaring. The squared count is bounded by Λ^(2ϱ), which fits together with the moment loss inside floorsConst.
+- 334–361. For a plain mass estimate apply the unweighted pivot bound on each side. A floor mass bound V costs V² after separation, using floorsConst≥1.
+- 362–387. For the deep estimate assume also V≥1 and threshold σ⁻¹ at every active point. Bound the twisted pivot by mass and obtain a joint nonzero kernel witness τ from its positivity.
+- 388–404. Commute the Weyl elements past floor translations. Both inverse Weyl nearness tests then hold on the entire orbit. Wherever the plain kernel contributes, activity gives the first pivot gain. Enlarge V to V².
+- 405–428. Only demand depth when σ<1, since otherwise the mass estimate suffices. With empty head and both lists one the two pivots coincide and the majorant is a square.
+- 429–454. A contributing W supplies a box point and hence universal floor-zero nearness. This permits the deep pivot estimate at the identity with weight one.
+- 455–481. Squaring gives (σ^s)² without V or a Haar premise in this special theorem. The character theorem instead assumes Haar, p adapted, j≤ϱ and agreement of η with a unit ξ on size 200n².
+- 482–502. Apply frame separation and reduce the sums divided by weights to integrals of squared amplitudes. Rewrite the Gram diagonal at στ⁻¹ as the pairing of orbit points.
+- 503–531. A nonzero integral forces both supports to contribute. One floor translate t bounds both bases at 60n² and 99n². Add six for the orbit vectors and use isometry for character agreement.
+- 532–555. Define the twisted transform G with frequency −ξ. On both supports the inner integral equals f times conjugate G, and elsewhere a vanishing factor suffices. The two projection losses fit floorsConst.
+- 556–584. Push the translated first orbit to its quadric. Correlation Plancherel for G and Cauchy–Schwarz on the first support leave (kernelBound/|ξ|)^rank times the two energies and floorsConst.
+- 585–607. Two different next-floor corrections fix the same dual basis vector. Read the relative column using their two bounded products with g, giving 2s+6 after inversion and subtraction.
+- 608–636. The last-head estimate uses i+1≤ϱ and a unit ξ exactly (p_i⁻¹−q_i⁻¹)/M. Start from domination by the twisted squared correlation with w_p n g near.
+- 637–666. Weyl-ratio conjugation with ε=1 gives root frequency −ξp_i. Nonzero support forces ng near too. These two tests give a correction sizing ng at 99n² and bound p_i at 10n.
+- 667–690. At the centre take n₀ itself as the lower adjustment. The relative column is its own lift and multiplication by p_i fits 999n². Parseval at scale p_i⁻¹ leaves |ξ| in the denominator.
+- 691–714. On near points the shorter reciprocal weight ignores the last inverse Weyl factor. The section argument keeps length i on one side while integrating length i+1 on the other.
+- 715–741. Assume measurable floor-invariant φ and measurable near-supported R^(i+1)-invariant B. Cut the weighted square to Weyl nearness. The positive finite long weight cancels the section denominator.
+- 742–765. Both weights are constant along the current Heisenberg subgroup. Extract them and apply the assumed section bound. The cut and value also respect next-floor translations.
+- 766–788. Remove the inverse Weyl shift and expose the current Heisenberg factor. Use the shorter head for all lower reciprocal weights, leaving the integral of B over floors through i.
+- 789–816. Separate measurable factors with the section bound on the second. Cross the first weighted square of length i against the inverse weight of length i+1, and reverse lengths for the second.
+- 817–835. If either argument is far the relevant factor vanishes. On the common near support the shorter Weyl identity and the long inverse weight cancel both pairs exactly.
+- 836–855. Apply the full star-head bound to the first factor and the indicator estimate to the second. Cauchy–Schwarz restores the squared full product and three powers of floorsConst.
+- 856–885. Write n in Heisenberg coordinates and expand the section point at star(p_i). The Weyl-ratio transform at ε=1 uses the vector part with coefficient −(p_i/q_i−1)/M.
+- 886–917. The next orbit is orthogonal to both vectors of pair i by floor support. The remaining section pairing is −p_i times the vector pairing. The coefficient thus becomes −ξ on the section.
+- 918–946. Insert the measurable Weyl-nearness indicator. The phase identity identifies the section transform with the twisted correlation, so the Heisenberg bound applies with C=1.
+- 947–976. At j=i+1 the weight-one integrand factors into the two correlation moduli. Only p must be a head here. The twisted factor is invariant under the next floor group and supported near.
+- 977–1011. Apply the section bound to that factor and dominate by the weighted tail divided by its weight. Bound the plain i-th term by the full integral from zero. Section separation gives the free-rank frequency factor.

@@ -1,0 +1,738 @@
+{
+  "overview": [
+    [
+      "What does a box ask a polynomial to do?",
+      "Read a column",
+      "\\lambda_i=\\sum_{i<h<n}\\kappa(h)",
+      "Count how many determinants see input column i.",
+      "Does height two mean two factors?",
+      "One determinant sees two input columns.",
+      [
+        127,
+        557
+      ],
+      [
+        729
+      ]
+    ],
+    [
+      "Why test a matrix of variables?",
+      "Keep the variables",
+      "t^2-t\\in\\mathbb F_2[t]",
+      "Point values can forget coefficients.",
+      "Is the coefficient of the square zero?",
+      "It is one even when both point values vanish.",
+      [
+        557,
+        558
+      ],
+      [
+        730
+      ]
+    ],
+    [
+      "How much of a row can survive at the top?",
+      "Trap the leading power",
+      "\\gamma_i\\le a-b",
+      "Each extra T needs an s to accompany it.",
+      "Why can a different pair of powers fail to cancel?",
+      "With its first power smaller it would already have won in the later column.",
+      [
+        558
+      ],
+      [
+        731
+      ]
+    ],
+    [
+      "How do we put the row back?",
+      "Border a smaller minor",
+      "a x_1-b x_0",
+      "Appending the row restores a leading term with its coefficient intact.",
+      "Do we divide by a?",
+      "No. The smaller basis supplies a before the row is restored.",
+      [
+        558,
+        559
+      ],
+      [
+        732
+      ]
+    ],
+    [
+      "Which way does the matrix act?",
+      "Substitute and expand",
+      "b(zy)=S(z)b(y)",
+      "Read a row of coefficients for each output polynomial.",
+      "When does the determinant appear?",
+      "A column can become full height on the smaller side.",
+      [
+        557,
+        559
+      ],
+      [
+        733
+      ]
+    ],
+    [
+      "Why does a rational calculation give integers?",
+      "Recover the lattice",
+      "QA=I",
+      "An integer left inverse recovers every coordinate.",
+      "Would rational injectivity suffice?",
+      "Doubling is injective but misses odd integers.",
+      [
+        560
+      ],
+      [
+        734
+      ]
+    ],
+    [
+      "Where does the norm come from?",
+      "Measure every filling",
+      "G=A^{\\mathsf T}A",
+      "The sum of squares is computed in a larger space.",
+      "Can a nonzero coordinate vector have zero length here?",
+      "Over the complex numbers the integer left inverse prevents it.",
+      [
+        561
+      ],
+      [
+        735
+      ]
+    ],
+    [
+      "What does the hook number pay for?",
+      "Clear a denominator",
+      "GF=H I",
+      "Scaling the target by H makes an integral preimage available.",
+      "Is H the best scale?",
+      "The argument needs a sufficient multiplier and an upper bound.",
+      [
+        557,
+        561,
+        233
+      ],
+      [
+        736
+      ]
+    ],
+    [
+      "Can one example cover all inputs at once?",
+      "Choose coefficients once",
+      "\\exists c\\;\\forall Y",
+      "An identity in variables survives every specialization.",
+      "Can we choose c after Y?",
+      "That would allow a different formula at each input.",
+      [
+        561,
+        562,
+        164
+      ],
+      [
+        737
+      ]
+    ],
+    [
+      "How do common rows save a factorial?",
+      "Remove common rows",
+      "h\\mapsto\\max(h-q,0)",
+      "Lift an identity after paying for the remaining boxes.",
+      "What happens at a singular top block?",
+      "The final polynomial identity specializes there after the generic argument.",
+      [
+        563
+      ],
+      [
+        738
+      ]
+    ],
+    [
+      "Which columns lose a box?",
+      "Drop one row",
+      "\\kappa_0(h)=\\kappa'(h)+\\gamma(h+1)",
+      "Columns either shorten or stay put. Full determinants shift the twist.",
+      "Why does γ use h+1?",
+      "Exactly those columns shorten to height h.",
+      [
+        564,
+        565,
+        127
+      ],
+      [
+        739
+      ]
+    ],
+    [
+      "Why clear a row without dividing?",
+      "Clear, then compare",
+      "[X^{\\mu+\\delta}]X^\\mu P=[X^\\delta]P",
+      "Shift exponents instead of dividing values.",
+      "Why introduce a ring with square zero terms?",
+      "The additive quotient alone need not have multiplication.",
+      [
+        565,
+        559
+      ],
+      [
+        740
+      ]
+    ],
+    [
+      "Why measure the map backwards?",
+      "Test the output",
+      "\\|B\\xi\\|_G^2\\le c^2\\|\\xi\\|_G^2",
+      "An isometric extension of tests avoids a dimension factor.",
+      "Is the length multiplied by c²?",
+      "The bound for length uses c. Its square uses c².",
+      [
+        564,
+        565
+      ],
+      [
+        741
+      ]
+    ],
+    [
+      "How can one scalar detect an entire matrix?",
+      "Detect one scalar",
+      "\\ell(T)=xTv",
+      "A cyclic input and a spanning family of output rows propagate zero.",
+      "Would one arbitrary entry work?",
+      "Without spanning, a matrix could hide on an untested direction.",
+      [
+        565
+      ],
+      [
+        742
+      ]
+    ],
+    [
+      "Why take the rows that are missing?",
+      "Complement a minor",
+      "h\\mapsto n-h",
+      "Move inversion into a twist and reverse the column counts.",
+      "Does reversing heights remove the twist?",
+      "Every nonempty column still contributes an inverse determinant.",
+      [
+        566,
+        169
+      ],
+      [
+        743
+      ]
+    ],
+    [
+      "What makes the product norm exact?",
+      "Multiply the norms",
+      "\\|y\\otimes z\\|^2=\\|y\\|^2\\|z\\|^2",
+      "The product becomes a pure tensor under an isometry.",
+      "Does an arbitrary projected tensor give equality?",
+      "Projection may shorten it. The proof identifies this specific image.",
+      [
+        566,
+        177
+      ],
+      [
+        744
+      ]
+    ],
+    [
+      "What does the last path actually multiply?",
+      "Compose the maps",
+      "u^{\\mathsf T}P Bv",
+      "Branch first and then cancel the two smaller actions by pairing.",
+      "Which map is invertible over the integers?",
+      "The dual change J is. The pairing includes a Gram matrix and comes with an inverse up to a hook.",
+      [
+        566,
+        127
+      ],
+      [
+        745
+      ]
+    ]
+  ],
+  "links": {
+    "649": [
+      [
+        "Where the matrix is needed",
+        127,
+        253,
+        269
+      ],
+      [
+        "Weight and polynomial test",
+        557,
+        63,
+        113
+      ],
+      [
+        "Why each minor qualifies",
+        557,
+        596,
+        628
+      ]
+    ],
+    "650": [
+      [
+        "Equality of substitutions",
+        557,
+        104,
+        109
+      ],
+      [
+        "Compare later columns first",
+        558,
+        69,
+        89
+      ],
+      [
+        "Collect a single row",
+        558,
+        149,
+        162
+      ]
+    ],
+    "651": [
+      [
+        "Exclude another exponent",
+        558,
+        394,
+        410
+      ],
+      [
+        "Introduce the two variables",
+        558,
+        420,
+        459
+      ],
+      [
+        "Isolate the coefficient",
+        558,
+        490,
+        530
+      ]
+    ],
+    "652": [
+      [
+        "Border one determinant",
+        558,
+        199,
+        220
+      ],
+      [
+        "Lower the weight",
+        558,
+        531,
+        555
+      ],
+      [
+        "Independence and spanning",
+        558,
+        667,
+        718
+      ],
+      [
+        "Induct over the rows",
+        558,
+        807,
+        842
+      ],
+      [
+        "Choose a basis",
+        559,
+        97,
+        116
+      ]
+    ],
+    "653": [
+      [
+        "When the shape fits",
+        557,
+        232,
+        241
+      ],
+      [
+        "Rectangular expansion",
+        559,
+        512,
+        530
+      ],
+      [
+        "Composition on the left",
+        559,
+        555,
+        580
+      ],
+      [
+        "Evaluate the expansion",
+        559,
+        775,
+        800
+      ]
+    ],
+    "654": [
+      [
+        "Expand each filling",
+        560,
+        183,
+        214
+      ],
+      [
+        "Compare the actions",
+        560,
+        240,
+        255
+      ],
+      [
+        "Build an integer left inverse",
+        560,
+        256,
+        299
+      ],
+      [
+        "Recover a rational preimage",
+        560,
+        323,
+        345
+      ]
+    ],
+    "655": [
+      [
+        "Evaluation gives the kernel",
+        561,
+        330,
+        353
+      ],
+      [
+        "Sum over all fillings",
+        561,
+        382,
+        417
+      ],
+      [
+        "Read off positivity",
+        561,
+        418,
+        457
+      ]
+    ],
+    "656": [
+      [
+        "Differentiate monomials",
+        557,
+        281,
+        300
+      ],
+      [
+        "Prove positivity",
+        561,
+        57,
+        70
+      ],
+      [
+        "Count three factorials",
+        561,
+        89,
+        134
+      ],
+      [
+        "Apply the Gram identity",
+        233,
+        510,
+        525
+      ]
+    ],
+    "657": [
+      [
+        "Extend polynomial tests",
+        561,
+        585,
+        607
+      ],
+      [
+        "One scalar on a spanning orbit",
+        561,
+        647,
+        668
+      ],
+      [
+        "Use orthogonality",
+        562,
+        61,
+        88
+      ],
+      [
+        "Choose the finite sum first",
+        562,
+        167,
+        188
+      ],
+      [
+        "Average a character",
+        562,
+        286,
+        302
+      ],
+      [
+        "Use the scalar",
+        164,
+        311,
+        321
+      ],
+      [
+        "Use the finite sum",
+        164,
+        396,
+        408
+      ]
+    ],
+    "658": [
+      [
+        "Prepend fixed rows",
+        563,
+        99,
+        141
+      ],
+      [
+        "Work at generic variables",
+        563,
+        211,
+        234
+      ],
+      [
+        "Factor the general minor",
+        563,
+        302,
+        324
+      ],
+      [
+        "Pad the tensor",
+        563,
+        431,
+        475
+      ],
+      [
+        "Keep the smaller hook",
+        563,
+        476,
+        502
+      ]
+    ],
+    "659": [
+      [
+        "Two row orders",
+        564,
+        65,
+        86
+      ],
+      [
+        "Bound a smaller hook",
+        564,
+        303,
+        347
+      ],
+      [
+        "Match split and twist",
+        565,
+        472,
+        495
+      ],
+      [
+        "Check the actual threshold",
+        127,
+        258,
+        268
+      ]
+    ],
+    "660": [
+      [
+        "Use the cleared row",
+        565,
+        228,
+        251
+      ],
+      [
+        "Multiply by a monomial",
+        565,
+        271,
+        310
+      ],
+      [
+        "Read matrix columns",
+        565,
+        317,
+        348
+      ],
+      [
+        "Make an additive test a ring test",
+        559,
+        377,
+        400
+      ]
+    ],
+    "661": [
+      [
+        "Pair two extended lists",
+        564,
+        508,
+        534
+      ],
+      [
+        "Restrict to spanning tests",
+        564,
+        595,
+        624
+      ],
+      [
+        "Apply the norm comparison",
+        564,
+        656,
+        713
+      ],
+      [
+        "Insert the bound",
+        565,
+        485,
+        502
+      ]
+    ],
+    "662": [
+      [
+        "Read the competitor condition",
+        565,
+        63,
+        85
+      ],
+      [
+        "Propagate a zero",
+        565,
+        394,
+        423
+      ],
+      [
+        "Extend and fix the ratio",
+        565,
+        424,
+        460
+      ],
+      [
+        "Collect all three promises",
+        565,
+        472,
+        501
+      ]
+    ],
+    "663": [
+      [
+        "Complementary minor identity",
+        566,
+        81,
+        110
+      ],
+      [
+        "Complement all columns",
+        566,
+        218,
+        254
+      ],
+      [
+        "Separate the guarantees",
+        566,
+        391,
+        415
+      ],
+      [
+        "Transfer the multiplier",
+        566,
+        488,
+        522
+      ],
+      [
+        "Apply the dual hook",
+        169,
+        744,
+        758
+      ]
+    ],
+    "664": [
+      [
+        "The integral isometry",
+        566,
+        557,
+        581
+      ],
+      [
+        "Read the height conditions",
+        566,
+        733,
+        752
+      ],
+      [
+        "Identify the tensor",
+        566,
+        797,
+        820
+      ],
+      [
+        "Factor its norm",
+        566,
+        911,
+        937
+      ],
+      [
+        "See the remaining cost",
+        177,
+        725,
+        741
+      ]
+    ],
+    "665": [
+      [
+        "Four pairing guarantees",
+        566,
+        1046,
+        1066
+      ],
+      [
+        "Reverse the parameters",
+        566,
+        1079,
+        1102
+      ],
+      [
+        "Compose both maps",
+        127,
+        251,
+        270
+      ],
+      [
+        "Follow the estimate",
+        127,
+        271,
+        296
+      ]
+    ]
+  },
+  "labParagraphs": [
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ]
+}

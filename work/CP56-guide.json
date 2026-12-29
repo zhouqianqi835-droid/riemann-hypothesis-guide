@@ -1,0 +1,566 @@
+{
+  "overview": [
+    [
+      "What does the local argument still owe?",
+      "Two sizes",
+      "A(x)\\le M(x)",
+      "Choose when to take absolute values.",
+      "Why keep A?",
+      "The majorant removes the phase that can make two contributions cancel.",
+      [
+        633,
+        628
+      ],
+      [
+        824
+      ]
+    ],
+    [
+      "Which coordinates can still move?",
+      "Reserve the blocks",
+      "r+2b\\le N",
+      "Preserve the same r coordinates on both sides.",
+      "Does solved mean unique?",
+      "It bounds conditional mass. Several solutions may contribute.",
+      [
+        630
+      ],
+      [
+        825
+      ]
+    ],
+    [
+      "How does a free coordinate give a power of decay?",
+      "Squared output",
+      "(K/|\\xi|)^r",
+      "Each free coordinate contributes one factor.",
+      "Where is the square root?",
+      "Only on passing from squared size to size.",
+      [
+        631
+      ],
+      [
+        826
+      ]
+    ],
+    [
+      "Why do both a weight and its reciprocal appear?",
+      "Two weight estimates",
+      "H_a/H_{a+1}=d_a^s",
+      "Check the direction before dividing.",
+      "Can one average control both?",
+      "Small values can make the reciprocal arbitrarily large.",
+      [
+        632
+      ],
+      [
+        827
+      ]
+    ],
+    [
+      "How can several scalar witnesses control a matrix?",
+      "Restore the coordinates",
+      "9+32\\varrho\\le99n",
+      "Supply the prefix before using contraposition.",
+      "Can a missing witness be below j?",
+      "The head hypotheses and the size inclusion rule that out.",
+      [
+        632,
+        628
+      ],
+      [
+        828
+      ]
+    ],
+    [
+      "How do we keep every possible floor in one bound?",
+      "One frame",
+      "E_l=Q_l+E_{l+1}",
+      "A sum of squares can pay for any tail.",
+      "What is discarded?",
+      "Only earlier nonnegative contributions.",
+      [
+        634
+      ],
+      [
+        829
+      ]
+    ],
+    [
+      "What does infinity times zero do here?",
+      "The mass switch",
+      "\\min(\\infty m,R)",
+      "Keep a square exactly on positive mass.",
+      "Does one admissible point suffice?",
+      "Only if the admissible set has positive measure.",
+      [
+        634
+      ],
+      [
+        830
+      ]
+    ],
+    [
+      "Why exchange the two denominators?",
+      "Cross the weights",
+      "\\mathcal P=L^2 C^3 E_0E'_j",
+      "Regroup first, then integrate.",
+      "Why is the exchange legal?",
+      "Both prefix weights are finite and positive. Only the pairing of factors changes.",
+      [
+        635,
+        634,
+        633
+      ],
+      [
+        831
+      ]
+    ],
+    [
+      "How can different deep floors give one saving?",
+      "A moving witness",
+      "M^2\\le\\sigma^s V^2\\mathcal P",
+      "Sum the candidate floors before squaring.",
+      "Must the same floor be deep everywhere?",
+      "Each contributing point needs a witness. The finite sum includes all possible witnesses.",
+      [
+        633,
+        635,
+        627,
+        628
+      ],
+      [
+        832
+      ]
+    ],
+    [
+      "Where does the inserted wave survive?",
+      "An inserted wave",
+      "A^2\\le(K/|\\xi|)^r\\mathcal P",
+      "Keep the phase until after the transform.",
+      "Must η equal ξ?",
+      "Agreement of the characters on the specified size range suffices.",
+      [
+        635,
+        629
+      ],
+      [
+        833
+      ]
+    ],
+    [
+      "How can a constant weight leave a frequency?",
+      "A phase from the heads",
+      "(-\\xi p_i)p_i^{-1}=-\\xi",
+      "The character changes under conjugation.",
+      "Why exclude equal entries?",
+      "They produce zero frequency and the unit hypothesis fails.",
+      [
+        635,
+        631,
+        629
+      ],
+      [
+        834
+      ]
+    ],
+    [
+      "What makes the shared entry an exact descent?",
+      "Shared descent",
+      "\\int J_+(c)\\,dc=J_a[1]",
+      "A shared variable becomes a diagonal entry.",
+      "Can we integrate two entries independently?",
+      "That would change the measure and would not yield this diagonal test.",
+      [
+        633,
+        629
+      ],
+      [
+        835
+      ]
+    ],
+    [
+      "Which pieces have to work together?",
+      "Back to the local family",
+      "\\int M<\\infty",
+      "Connect support, cancellation and descent.",
+      "Where is absolute convergence needed?",
+      "It lets the shared-entry integral be rearranged in the descent proof.",
+      [
+        633,
+        635,
+        629
+      ],
+      [
+        836
+      ]
+    ]
+  ],
+  "links": {
+    "744": [
+      [
+        "Compare the integrals and read the active condition",
+        633,
+        90,
+        149
+      ],
+      [
+        "Apply the triangle inequality",
+        633,
+        278,
+        317
+      ],
+      [
+        "Locate the promised depth",
+        628,
+        311,
+        347
+      ]
+    ],
+    "745": [
+      [
+        "Choose disjoint blocks and bound the fibers",
+        630,
+        82,
+        126
+      ],
+      [
+        "Project onto the free entries",
+        630,
+        169,
+        205
+      ],
+      [
+        "Compare the section estimate",
+        630,
+        524,
+        541
+      ]
+    ],
+    "746": [
+      [
+        "Combine two block estimates",
+        631,
+        127,
+        169
+      ],
+      [
+        "Descend to orbit vectors on bounded support",
+        631,
+        170,
+        218
+      ],
+      [
+        "Read the centered version",
+        631,
+        340,
+        368
+      ]
+    ],
+    "747": [
+      [
+        "Bound depth and divide successive weights",
+        632,
+        169,
+        216
+      ],
+      [
+        "Use a section",
+        632,
+        315,
+        339
+      ],
+      [
+        "Integrate the reciprocal",
+        632,
+        412,
+        430
+      ],
+      [
+        "Reverse the estimate",
+        632,
+        597,
+        622
+      ],
+      [
+        "Keep the position restriction",
+        632,
+        698,
+        714
+      ]
+    ],
+    "748": [
+      [
+        "Construct a dual and descend",
+        632,
+        782,
+        842
+      ],
+      [
+        "Recover earlier witnesses",
+        632,
+        851,
+        888
+      ],
+      [
+        "Combine the two ranges",
+        632,
+        890,
+        913
+      ],
+      [
+        "Apply the contrapositive",
+        628,
+        311,
+        347
+      ]
+    ],
+    "749": [
+      [
+        "Locate one floor in the weighted sum",
+        634,
+        65,
+        87
+      ],
+      [
+        "Use a mass bound on support",
+        634,
+        172,
+        213
+      ],
+      [
+        "Split the integrated tail",
+        634,
+        214,
+        236
+      ]
+    ],
+    "750": [
+      [
+        "Read the switch",
+        634,
+        375,
+        391
+      ],
+      [
+        "Compare the last two cases",
+        634,
+        529,
+        548
+      ],
+      [
+        "Factor group measure",
+        634,
+        559,
+        587
+      ],
+      [
+        "Sum the integrated estimates",
+        634,
+        665,
+        672
+      ]
+    ],
+    "751": [
+      [
+        "Cross the weights",
+        635,
+        65,
+        90
+      ],
+      [
+        "Count the three floor costs",
+        635,
+        129,
+        151
+      ],
+      [
+        "Restore the density after integration",
+        634,
+        677,
+        725
+      ],
+      [
+        "Read the common target",
+        633,
+        125,
+        134
+      ]
+    ],
+    "752": [
+      [
+        "Read the quantifiers",
+        633,
+        137,
+        158
+      ],
+      [
+        "Pass to later floors",
+        635,
+        174,
+        208
+      ],
+      [
+        "Extract the power",
+        635,
+        237,
+        259
+      ],
+      [
+        "Pay for the sum",
+        635,
+        296,
+        319
+      ],
+      [
+        "Use the other pivot to prove activity",
+        635,
+        370,
+        424
+      ],
+      [
+        "Check the shell parameter τ²",
+        628,
+        353,
+        369
+      ]
+    ],
+    "753": [
+      [
+        "Open the phase",
+        635,
+        476,
+        505
+      ],
+      [
+        "Restrict the agreement and check the sign",
+        635,
+        514,
+        549
+      ],
+      [
+        "Use the squared transform",
+        635,
+        550,
+        581
+      ],
+      [
+        "Choose identical characters",
+        629,
+        648,
+        657
+      ]
+    ],
+    "754": [
+      [
+        "Compute the twist",
+        635,
+        618,
+        649
+      ],
+      [
+        "Supply the center estimate",
+        635,
+        650,
+        694
+      ],
+      [
+        "Distinguish the coefficient from its modulus",
+        631,
+        381,
+        405
+      ],
+      [
+        "Expose the section phase",
+        635,
+        862,
+        876
+      ],
+      [
+        "Match the two squares",
+        635,
+        955,
+        1007
+      ],
+      [
+        "Specialize the level",
+        629,
+        659,
+        671
+      ]
+    ],
+    "755": [
+      [
+        "Follow the substitutions",
+        633,
+        522,
+        553
+      ],
+      [
+        "Apply the earlier floor chart",
+        633,
+        648,
+        698
+      ],
+      [
+        "Choose a character",
+        633,
+        700,
+        710
+      ],
+      [
+        "Supply the finite integral",
+        629,
+        678,
+        686
+      ]
+    ],
+    "756": [
+      [
+        "Dominate the form",
+        633,
+        196,
+        211
+      ],
+      [
+        "Use depth",
+        635,
+        370,
+        377
+      ],
+      [
+        "Use a wave",
+        635,
+        476,
+        486
+      ],
+      [
+        "Compare the heads",
+        635,
+        955,
+        962
+      ],
+      [
+        "Return to local bounds",
+        629,
+        688,
+        711
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+  ]
+}

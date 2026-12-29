@@ -1,0 +1,935 @@
+{
+  "overview": [
+    [
+      "Can one local rule determine a global extension?",
+      "A silent character",
+      "\\nu_w=0,\\quad(\\nu+\\nu^c)_w=\\chi",
+      "The field uses the sum with the conjugate character.",
+      "Where could the signal come from?",
+      "The conjugate term reads the other prime above the real subfield.",
+      [
+        392,
+        391
+      ],
+      [
+        459
+      ]
+    ],
+    [
+      "What is an idele, and why use one?",
+      "Local coordinates",
+      "a=(a_v)_v",
+      "Only finitely many orders can be nonzero.",
+      "Is a unit always one?",
+      "No. At the prime five both two and three are units, as neither is divisible by five.",
+      [
+        377,
+        375
+      ],
+      [
+        460
+      ]
+    ],
+    [
+      "Which way does volume change?",
+      "Index and volume",
+      "\\operatorname{ord}_v(Ny)=fk",
+      "Shrinking a lattice raises its index. Norms convert orders by residue degree.",
+      "Which factor multiplies the order of a norm?",
+      "The residue degree f. Restricting the upstairs valuation to downstairs elements instead introduces the ramification index e.",
+      [
+        376,
+        378
+      ],
+      [
+        461
+      ]
+    ],
+    [
+      "How can finitely many places control the rest?",
+      "A finite obstruction",
+      "P\\,U=\\mathbf A_{K,f}^\\times",
+      "The overlap consists of T-units and has finitely many classes modulo powers.",
+      "Why can a character on U fail to extend trivially on P?",
+      "Any nontrivial value on their intersection would have to equal one at the same time.",
+      [
+        377,
+        379,
+        392
+      ],
+      [
+        462
+      ]
+    ],
+    [
+      "Why does a uniformizer give inverse Frobenius?",
+      "Check the inverse",
+      "\\xi(\\mathrm{Art}_v(\\pi))=-r",
+      "The sign links the invariant convention to geometric Frobenius.",
+      "Can the unit part be ignored?",
+      "Only when the character is trivial on inertia or that particular unit gives a trivial reading.",
+      [
+        381,
+        382
+      ],
+      [
+        463
+      ]
+    ],
+    [
+      "Did a choice operator assume the map exists?",
+      "Audit the choice",
+      "\\xi(\\mathrm{Art}(a))=\\prod_v \\xi_v(a_v)",
+      "A later construction proves the property of the previously chosen map.",
+      "Which places might contribute?",
+      "Those with a nonunit component or a ramified character. Some of these factors can still equal one.",
+      [
+        381,
+        382
+      ],
+      [
+        464
+      ]
+    ],
+    [
+      "How can averaging over primes force an exact bound?",
+      "No room for a loss",
+      "0<h\\le d(1-\\sum m_\\xi)",
+      "Positivity rules out even one integer loss.",
+      "Why does this give primes in other cosets?",
+      "Translation changes the nontrivial characters by constant factors. Their means are zero, so every translated indicator has the same positive mean.",
+      [
+        383,
+        378
+      ],
+      [
+        465
+      ]
+    ],
+    [
+      "How can separate local zeros give one global zero?",
+      "Glue norm conditions",
+      "N\\subseteq C,\\quad [E:N]=[E:C]",
+      "Two index bounds force local tests to identify exactly the global norm subgroup.",
+      "Do the local witnesses have to agree?",
+      "No. Equality of subgroups supplies a global witness by a counting argument.",
+      [
+        383,
+        365
+      ],
+      [
+        466
+      ]
+    ],
+    [
+      "How does one character handle every troublesome prime?",
+      "One auxiliary choice",
+      "n_v\\mid d_v",
+      "A finite list of infinite-index subgroups cannot cover the available characters.",
+      "Why replace both entries of the symbol?",
+      "The new character already satisfies reciprocity. Equality of classes transfers the entire list of local readings.",
+      [
+        384
+      ],
+      [
+        467
+      ]
+    ],
+    [
+      "What does a trivial global reading tell us?",
+      "Identify the kernel",
+      "\\ker(\\xi\\circ\\mathrm{Art})=P^+N(I_L)",
+      "Surjectivity gives the exact index that meets the earlier upper bound.",
+      "Does a trivial tuple have to be a norm?",
+      "The conclusion permits a totally positive principal factor as well.",
+      [
+        385
+      ],
+      [
+        468
+      ]
+    ],
+    [
+      "Why can we ask for a prime with a particular action?",
+      "Find a prime",
+      "H/U=\\langle gU\\rangle",
+      "Pass to a cyclic subgroup to recover the action of a chosen element.",
+      "Why choose the inverse idele?",
+      "The symbol of a uniformizer represents inverse arithmetic Frobenius.",
+      [
+        386,
+        372,
+        267
+      ],
+      [
+        469
+      ]
+    ],
+    [
+      "When does a character come from Galois symmetries?",
+      "Descend a character",
+      "\\ker\\mathrm{Art}\\subseteq\\ker\\theta",
+      "Enough Kummer characters detect the whole finite quotient.",
+      "How can the test fail?",
+      "Two representatives of the same quotient element can receive different readings.",
+      [
+        387
+      ],
+      [
+        470
+      ]
+    ],
+    [
+      "What part of a local prescription can we keep?",
+      "Agree on the overlap",
+      "\\psi(P\\cap B)=1",
+      "The overlap gives consistency. The power condition keeps the order under control.",
+      "Why can the character change outside S?",
+      "The theorem guarantees agreement on S and at specified units elsewhere. Other inputs remain available to enforce the global relation.",
+      [
+        392
+      ],
+      [
+        471
+      ]
+    ],
+    [
+      "How does an extra prime remove a bad class?",
+      "Exclude bad classes",
+      "\\gcd(d,p)=1",
+      "Each offending class has a prime where it fails the local power test.",
+      "Why choose primes of prime norm?",
+      "The extra constraints must preserve local units at places of nonprime norm.",
+      [
+        392,
+        387
+      ],
+      [
+        472
+      ]
+    ],
+    [
+      "Why send the rule to the other prime?",
+      "Use the conjugate",
+      "\\sigma=\\nu+\\nu^c",
+      "The extra conjugation returns the local input to its original place.",
+      "Why include both primes in S?",
+      "The global extension must preserve the value before conjugation and the value after it.",
+      [
+        381,
+        388,
+        392
+      ],
+      [
+        473
+      ]
+    ],
+    [
+      "Why do the exceptional places stay unramified?",
+      "Protect inertia",
+      "\\gcd(p,q-1)=1",
+      "Two power conditions force the reading of a unit to be trivial over p.",
+      "Does the character vanish on every local number there?",
+      "The unit argument says nothing about the remaining uniformizer value.",
+      [
+        390,
+        392,
+        382
+      ],
+      [
+        474
+      ]
+    ],
+    [
+      "How can the prime be split and still have only one place above it?",
+      "Two different fields",
+      "g\\,|\\sigma(D)|=p",
+      "A unique place over w can still be exchanged with the unique place over its conjugate.",
+      "What does split refer to here?",
+      "Complex conjugation moves the place. The count over w concerns F over E.",
+      [
+        392,
+        389,
+        382,
+        391
+      ],
+      [
+        475
+      ]
+    ],
+    [
+      "Where does the sign at a fixed prime come from?",
+      "Resolve the sign",
+      "\\upsilon(\\pi_w^k)=(-1)^k",
+      "The kernel decides which of two possible signs appears at a fixed prime.",
+      "Does self-inversion force the sign to be negative?",
+      "No. The quadratic norm test distinguishes the two signs.",
+      [
+        388,
+        380,
+        88
+      ],
+      [
+        476
+      ]
+    ],
+    [
+      "Why does dividing an order by two require a choice?",
+      "Split an integer order",
+      "b_u+b_{cu}=-t",
+      "At a fixed place the two halves must coincide.",
+      "What does the extra ordering accomplish?",
+      "It decides which member of a pair gets the rounding adjustment when the order is odd.",
+      [
+        380,
+        392
+      ],
+      [
+        477
+      ]
+    ],
+    [
+      "What exactly has the field construction delivered?",
+      "Complete the step",
+      "\\mathrm{Tr}(\\mathcal O_F)=\\mathcal O_E",
+      "The original character tests a norm condition for the field defined by its symmetrization.",
+      "Why insist on an integral trace of one?",
+      "The degree gives trace p immediately. Dividing by p may leave the integers.",
+      [
+        391,
+        392
+      ],
+      [
+        478
+      ]
+    ]
+  ],
+  "links": {
+    "379": [
+      [
+        "Read both local demands",
+        392,
+        747,
+        767
+      ],
+      [
+        "Check the hypotheses",
+        392,
+        928,
+        934
+      ],
+      [
+        "Unpack a field step",
+        391,
+        62,
+        76
+      ]
+    ],
+    "380": [
+      [
+        "Compare the two insertions",
+        377,
+        62,
+        103
+      ],
+      [
+        "Find the finite exceptional set",
+        377,
+        146,
+        161
+      ],
+      [
+        "Kill almost all units",
+        377,
+        192,
+        201
+      ],
+      [
+        "See additive approximation",
+        375,
+        443,
+        486
+      ]
+    ],
+    "381": [
+      [
+        "Compare through the intersection",
+        376,
+        276,
+        295
+      ],
+      [
+        "Reduce a matrix to its determinant",
+        376,
+        359,
+        378
+      ],
+      [
+        "Check the full product formula",
+        378,
+        122,
+        134
+      ],
+      [
+        "Read the inverse index",
+        378,
+        246,
+        268
+      ],
+      [
+        "Change orders by a norm",
+        378,
+        582,
+        596
+      ]
+    ],
+    "382": [
+      [
+        "Use the ideal classes",
+        377,
+        309,
+        346
+      ],
+      [
+        "Enlarge the finite set",
+        377,
+        376,
+        393
+      ],
+      [
+        "Compute the rank",
+        379,
+        133,
+        171
+      ],
+      [
+        "Locate the finite quotient",
+        392,
+        188,
+        200
+      ]
+    ],
+    "383": [
+      [
+        "Correct a Frobenius lift",
+        381,
+        164,
+        184
+      ],
+      [
+        "Compare with the completion",
+        381,
+        263,
+        276
+      ],
+      [
+        "Read norm compatibility",
+        381,
+        594,
+        600
+      ],
+      [
+        "See inverse Frobenius and inertia",
+        381,
+        626,
+        649
+      ],
+      [
+        "Find the minus sign",
+        381,
+        770,
+        799
+      ],
+      [
+        "Read an unramified value",
+        382,
+        163,
+        180
+      ],
+      [
+        "Check the local normalization",
+        381,
+        300,
+        315
+      ]
+    ],
+    "384": [
+      [
+        "Read the choice and its premise",
+        381,
+        114,
+        149
+      ],
+      [
+        "Discard trivial factors",
+        382,
+        193,
+        215
+      ],
+      [
+        "Supply the missing witness",
+        382,
+        218,
+        246
+      ],
+      [
+        "Check continuity and local insertions",
+        382,
+        247,
+        275
+      ]
+    ],
+    "385": [
+      [
+        "Read the integer losses",
+        383,
+        216,
+        242
+      ],
+      [
+        "Compare the two counts",
+        383,
+        257,
+        293
+      ],
+      [
+        "Force positivity and find primes",
+        383,
+        294,
+        352
+      ],
+      [
+        "Use residue degree one",
+        378,
+        590,
+        596
+      ]
+    ],
+    "386": [
+      [
+        "Count local symbols",
+        383,
+        570,
+        589
+      ],
+      [
+        "Choose the finite set",
+        383,
+        602,
+        622
+      ],
+      [
+        "Compare the indices",
+        383,
+        653,
+        690
+      ],
+      [
+        "See the general reduction",
+        383,
+        697,
+        730
+      ],
+      [
+        "Recall the norm index",
+        365,
+        387,
+        401
+      ]
+    ],
+    "387": [
+      [
+        "Start at cyclotomic characters",
+        384,
+        179,
+        191
+      ],
+      [
+        "Force a large order",
+        384,
+        309,
+        332
+      ],
+      [
+        "Kill the restricted symbol",
+        384,
+        367,
+        392
+      ],
+      [
+        "Avoid all bad subgroups",
+        384,
+        453,
+        516
+      ],
+      [
+        "Check the signs",
+        384,
+        521,
+        536
+      ]
+    ],
+    "388": [
+      [
+        "Prove surjectivity",
+        385,
+        44,
+        84
+      ],
+      [
+        "Compare the theorem for numbers",
+        385,
+        134,
+        155
+      ],
+      [
+        "Squeeze the kernel index",
+        385,
+        162,
+        214
+      ]
+    ],
+    "389": [
+      [
+        "Pass to a cyclic quotient",
+        386,
+        30,
+        62
+      ],
+      [
+        "Choose a prime and descend",
+        386,
+        63,
+        106
+      ],
+      [
+        "Return to the density argument",
+        372,
+        295,
+        317
+      ],
+      [
+        "See the auxiliary prime call",
+        267,
+        356,
+        368
+      ]
+    ],
+    "390": [
+      [
+        "Bound the quotient",
+        387,
+        335,
+        354
+      ],
+      [
+        "Count Kummer characters",
+        387,
+        585,
+        619
+      ],
+      [
+        "Kill the Artin kernel",
+        387,
+        667,
+        695
+      ],
+      [
+        "Control the commutators",
+        387,
+        731,
+        774
+      ],
+      [
+        "Descend from a cyclic extension",
+        387,
+        810,
+        873
+      ],
+      [
+        "See the existence statement",
+        387,
+        883,
+        902
+      ]
+    ],
+    "391": [
+      [
+        "Extend and control order",
+        392,
+        115,
+        154
+      ],
+      [
+        "Read the exact prescription",
+        392,
+        177,
+        200
+      ],
+      [
+        "Check which inputs remain",
+        392,
+        245,
+        265
+      ]
+    ],
+    "392": [
+      [
+        "Apply the field norm",
+        392,
+        85,
+        112
+      ],
+      [
+        "Choose a prime per class",
+        392,
+        201,
+        223
+      ],
+      [
+        "Check the intersection",
+        392,
+        224,
+        265
+      ],
+      [
+        "Test a root locally",
+        387,
+        302,
+        319
+      ]
+    ],
+    "393": [
+      [
+        "Move a local insertion",
+        381,
+        72,
+        80
+      ],
+      [
+        "Conjugate the Artin symbol",
+        388,
+        781,
+        797
+      ],
+      [
+        "Define the sum",
+        392,
+        273,
+        302
+      ],
+      [
+        "Recover the prescribed character",
+        392,
+        814,
+        833
+      ]
+    ],
+    "394": [
+      [
+        "Check the field hypothesis",
+        390,
+        155,
+        179
+      ],
+      [
+        "Use coprime exponents",
+        392,
+        771,
+        779
+      ],
+      [
+        "Separate the special places",
+        392,
+        834,
+        851
+      ],
+      [
+        "Kill inertia after conjugation",
+        392,
+        870,
+        884
+      ],
+      [
+        "Translate units into inertia",
+        382,
+        143,
+        162
+      ]
+    ],
+    "395": [
+      [
+        "Build the CM field",
+        392,
+        318,
+        343
+      ],
+      [
+        "Check the CM criterion",
+        389,
+        38,
+        64
+      ],
+      [
+        "Compute the prime degree",
+        392,
+        445,
+        465
+      ],
+      [
+        "Count the places",
+        382,
+        66,
+        81
+      ],
+      [
+        "Keep both conditions",
+        392,
+        883,
+        915
+      ],
+      [
+        "Compare the matched condition",
+        391,
+        89,
+        96
+      ]
+    ],
+    "396": [
+      [
+        "Identify the quadratic character",
+        388,
+        543,
+        580
+      ],
+      [
+        "Check the four properties",
+        388,
+        583,
+        601
+      ],
+      [
+        "See the unit correction",
+        388,
+        628,
+        649
+      ],
+      [
+        "Extend the phase",
+        388,
+        690,
+        714
+      ],
+      [
+        "Combine local factors",
+        380,
+        154,
+        187
+      ],
+      [
+        "Return to the original Weil data",
+        88,
+        418,
+        430
+      ]
+    ],
+    "397": [
+      [
+        "Generate the different by an idele",
+        380,
+        115,
+        134
+      ],
+      [
+        "Lift the character by the norm",
+        392,
+        552,
+        579
+      ],
+      [
+        "Transfer the order",
+        392,
+        616,
+        651
+      ],
+      [
+        "Choose both halves",
+        392,
+        659,
+        712
+      ],
+      [
+        "Verify self-duality",
+        392,
+        713,
+        739
+      ]
+    ],
+    "398": [
+      [
+        "Read the requirements together",
+        391,
+        62,
+        76
+      ],
+      [
+        "Exclude a trace obstruction",
+        392,
+        398,
+        436
+      ],
+      [
+        "Read the norm identity",
+        392,
+        473,
+        502
+      ],
+      [
+        "Collect the conclusions",
+        392,
+        909,
+        934
+      ],
+      [
+        "Check the retraction",
+        391,
+        295,
+        306
+      ],
+      [
+        "Distinguish operator commutation",
+        391,
+        381,
+        405
+      ],
+      [
+        "Preview the application",
+        "Lib/GaloisRep/LocalGlobal/IwahoriCompatibility",
+        381,
+        401
+      ]
+    ]
+  },
+  "labParagraphs": [
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2
+  ]
+}

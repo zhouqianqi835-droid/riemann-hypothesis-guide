@@ -1,0 +1,82 @@
+{
+  "A": [
+    [
+      "with the exact desired support and depths.",
+      "with exactly the desired support and at least the required depths."
+    ],
+    [
+      "with singleton jump requirements",
+      "with jumps required at one embedding per witness"
+    ],
+    [
+      "The coefficient is constant on the stabilizing integral subgroup and vanishes outside it by the two integrality lemmas.",
+      "Among elements integral off S, the coefficient is constant on J intersected with the standard level and vanishes elsewhere by the two integrality lemmas."
+    ],
+    [
+      "with scaled polynomial factorization at split places.",
+      "with scaled polynomial factorization wherever the original form has a split Hecke polynomial."
+    ],
+    [
+      "A uniformizer remains one in the local setting",
+      "A uniformizer remains a uniformizer in the decomposition field"
+    ],
+    [
+      "Integrality of b ensures the trace pairing kills every matrix at the deeper level.",
+      "For Z with entries divisible by the square of the uniformizer, integrality of b gives u(tr(bZ)) = 0. This applies to Z = k−1 at the deeper level."
+    ],
+    [
+      "For other split primes the sufficient safety test avoids the images of S and the auxiliary place in both orientations and avoids N.",
+      "The safety test requires IsSplitPrimeToDisc below u, avoidance of the images of S and the auxiliary place in both orientations, and avoidance of N."
+    ],
+    [
+      "Outside S, its conjugate and places above ℓ, nonzero eigenform data yield monic degree-a polynomials after mapping.",
+      "At prime-norm places outside S, its conjugate and places above ℓ, splitting and nonzero eigenform data yield monic degree-a polynomials after mapping."
+    ],
+    [
+      "Density assumes a compact domain and matrix entries in one finite extension.",
+      "Density assumes a compact nonempty domain, matrix entries in one finite extension, and a continuous target factoring through z."
+    ]
+  ],
+  "B": [
+    [
+      "Integral closure lifts the monic divisor and injectivity descends divisibility and evaluation.",
+      "Integral closure lifts the monic divisor. Monicity and injectivity descend divisibility, while entrywise injectivity descends the zero evaluation."
+    ],
+    [
+      "Multiplication by the inverse removes the quadratic contribution on a common fibre, letting cancellation recover both scalar block identities.",
+      "After right multiplication by the inverse the quadratic term has a repeated row variable on a common fibre. Its α coefficient vanishes, so cancellation gives both scalar block identities."
+    ],
+    [
+      "The transvection detects every proper radical and the next congruence subgroup acts trivially.",
+      "For each proper nonzero idempotent choose a detecting transvection in its radical. The character is trivial on the next congruence subgroup."
+    ],
+    [
+      "Bounded multipliers preserving the module form a ring.",
+      "Multipliers of norm at most one form a ring and preserve the error ball."
+    ],
+    [
+      "nonnegative weights realized in degree ν+1",
+      "nonnegative jumps satisfying OccursInWeight with parameter ν+1"
+    ],
+    [
+      "The hypotheses use an actual primitive 5040th root in E and a coprime conjugate pair in the base prime.",
+      "The field hypothesis uses a primitive 5040th root in E. The base prime must contain β−b for some integer b, with β−b coprime to its conjugate."
+    ],
+    [
+      "A split base prime away from both projected exceptional sets and N suffices for safety at u.",
+      "The base prime must satisfy IsSplitPrimeToDisc. Avoidance of N and both orientations of the projected exceptional places then suffices for safety at u."
+    ],
+    [
+      "Negative multiples of the torsion order",
+      "Nonpositive multiples of the torsion order"
+    ],
+    [
+      "Conversely sphericity off a finite set gives local eigenvalue choices.",
+      "Conversely IsSphericalOff includes the split Hecke polynomial hypothesis that supplies local eigenvalue choices."
+    ],
+    [
+      "On the chosen intersection the coefficient is constant, and outside it the vanishing and stabilizer tests combine.",
+      "For g integral off S, the coefficient is constant on J intersected with standard level and vanishes elsewhere by the two integrality tests."
+    ]
+  ]
+}

@@ -1,0 +1,794 @@
+{
+  "overview": [
+    [
+      "Why do the two weights agree?",
+      "Match the weights",
+      "\\rho_p h_p=r\\sqrt G",
+      "Each entry contributes a power at infinity and its reciprocal at the finite places.",
+      "Can the weight depend on the head?",
+      "The individual factors do. Their product depends only on the common last entry.",
+      [
+        653
+      ],
+      [
+        868
+      ]
+    ],
+    [
+      "Why is the product safe to sample?",
+      "Check the product",
+      "F(x)\\le\\liminf_{y\\to x}F(y)",
+      "Positivity descends through the integral. Fatou’s lemma gives the needed direction of regularity.",
+      "Is every entry of a positive matrix nonnegative?",
+      "No. A negative cross term is compatible with a nonnegative quadratic form.",
+      [
+        651
+      ],
+      [
+        869
+      ]
+    ],
+    [
+      "What exactly did the sieve buy?",
+      "Bound open links",
+      "L\\le(1+b^{-4})b^{-6ka}D_m\\nu^2",
+      "One good residue place certifies all the required rational minors.",
+      "Why take finite subsums?",
+      "There may be infinitely many links. A uniform bound on finite subsums bounds the nonnegative sum.",
+      [
+        653,
+        652
+      ],
+      [
+        870
+      ]
+    ],
+    [
+      "What are these amplitudes measuring?",
+      "Identify the target",
+      "P_s=P^*\\rho(s)P",
+      "Each matrix entry compares a translated column with a source column.",
+      "Where did ν² go?",
+      "The matrix entries are divided by ν before taking squared magnitudes.",
+      [
+        658,
+        17
+      ],
+      [
+        871
+      ]
+    ],
+    [
+      "Why can some terms be removed exactly?",
+      "Remove scalar copies",
+      "\\gamma=\\zeta\\gamma_0",
+      "A stable sum can vanish through character mismatch even when it contains terms.",
+      "Does avoiding scalar copies remove H?",
+      "Only nonidentity scalars are excluded here. The subgroup part was subtracted separately.",
+      [
+        655,
+        652
+      ],
+      [
+        872
+      ]
+    ],
+    [
+      "How big can one remaining block be?",
+      "Price one orbit",
+      "\\|A_{\\rm cut}\\|\\le\\nu\\sum_\\gamma w_\\gamma",
+      "Use the discriminant where it dominates, then a minor bound elsewhere.",
+      "Does the estimate divide by a vanishing discriminant?",
+      "The discriminant estimate is used on the strict large side. The other branch uses a separate orbit estimate.",
+      [
+        652
+      ],
+      [
+        873
+      ]
+    ],
+    [
+      "Which pairs does the main estimate keep?",
+      "Keep the right pairs",
+      "d_\\gamma d_{\\gamma'}\\ne0",
+      "Only two nonzero discriminants and equal links qualify for the main sum.",
+      "Do two missing link labels count as a match?",
+      "No. Both missing labels go into the error, even when the underlying links coincide.",
+      [
+        654
+      ],
+      [
+        874
+      ]
+    ],
+    [
+      "Why does restoring the full function cost so little?",
+      "Restore the full sum",
+      "\\sqrt E\\le\\sqrt C+b^{-15}\\sqrt{D_i}",
+      "The triangle inequality applies to lengths before squaring.",
+      "Can we discard the cross term of the cutoff error?",
+      "No. The proof adds the square roots of the error budgets.",
+      [
+        654,
+        652,
+        655
+      ],
+      [
+        875
+      ]
+    ],
+    [
+      "What replaces openness near the subgroup?",
+      "Use one level factor",
+      "C=(b^{2f}/z)^kD_m",
+      "Agreement on a whole level factor forces a large meeting product.",
+      "Is matching one component the same as lying in H?",
+      "No. It defines a larger set that contains H and also supports the later projection estimate.",
+      [
+        654,
+        655
+      ],
+      [
+        876
+      ]
+    ],
+    [
+      "Why divide by the size of the subgroup?",
+      "Repeat the same error",
+      "\\|P^*P-I\\|_{\\rm HS}^2\\le b^{-12}D",
+      "All subgroup translates have equal error, so the subgroup size divides out.",
+      "Does one small total force identical errors?",
+      "Equality comes from the subgroup action. The sum bound alone gives no such conclusion.",
+      [
+        658
+      ],
+      [
+        877
+      ]
+    ],
+    [
+      "Why deliberately look for a large stabilizer sum?",
+      "Choose the worst fixer",
+      "F^a\\,m(\\Gamma),\\quad F=b^{6k}",
+      "Maximize weighted mass so one more constraint must reduce the actual mass.",
+      "Why maximize a rescaled sum?",
+      "Raw mass is always largest for no restrictions. The factor F pays for imposing a new restriction.",
+      [
+        658,
+        657
+      ],
+      [
+        878
+      ]
+    ],
+    [
+      "How does a small stabilizer rule out many zero minors?",
+      "Detect a zero minor",
+      "q\\,m_{\\rm sing}\\le 2m+q^\\ell\\sqrt{q^r}Y",
+      "A singular matrix has at least q left-kernel vectors. Count them by cancelling character sums.",
+      "Is the number of witnesses always q?",
+      "No. The zero two-by-two matrix over the binary field has four witnesses. A rank-one matrix has two.",
+      [
+        656,
+        657
+      ],
+      [
+        879
+      ]
+    ],
+    [
+      "How can an estimate contain its own unknown?",
+      "Absorb the exceptions",
+      "\\sum_s\\beta(s)\\le(1+9b^{-4})D_m",
+      "A small fraction of the unknown total can be moved to the left.",
+      "Is there a circular estimate?",
+      "The coefficient of the total on the right is strictly below one. Subtract and divide by the positive remainder.",
+      [
+        657,
+        658
+      ],
+      [
+        880
+      ]
+    ],
+    [
+      "How much error survives a projection?",
+      "Project one factor",
+      "\\|E_x\\|_{\\rm HS}^2\\le b^{-12}D",
+      "A projection on functions of the group lets us combine errors without paying for every coefficient.",
+      "Why are we allowed to convolve?",
+      "The coefficients come from a central idempotent. Its action in a unitary representation is an orthogonal projection.",
+      [
+        658
+      ],
+      [
+        881
+      ]
+    ],
+    [
+      "Why average over conjugates?",
+      "Average the character",
+      "\\sum_s|\\psi^\\natural(s)|^2\\le2",
+      "Central coefficients allow conjugate averaging inside the sum. Level mass then bounds its square.",
+      "Does the character equal its conjugate average?",
+      "Only the weighted sum needs to be unchanged. Centrality supplies that equality.",
+      [
+        658
+      ],
+      [
+        882
+      ]
+    ],
+    [
+      "Why is a single coefficient enough?",
+      "Bound discarded types",
+      "\\|(1-e)P\\|_{\\rm HS}^2\\le4b^{-4}D",
+      "Control the trace for each discarded factor, then combine their squared losses.",
+      "Must the two discarded spaces be disjoint?",
+      "No. The second loss can be projected onto the part kept by the first factor.",
+      [
+        658
+      ],
+      [
+        883
+      ]
+    ],
+    [
+      "What does almost preserving length actually guarantee?",
+      "Return to spanning",
+      "\\|eP\\Pi_U\\|_{\\rm HS}^2\\ge\\dim U-5b^{-4}D",
+      "The loss is additive in the whole source dimension, even when the tested subspace is small.",
+      "Does this alone prove injectivity?",
+      "It bounds the dimension of the kernel. A positive allowance of at least one can leave a lost direction.",
+      [
+        20,
+        658,
+        17
+      ],
+      [
+        884
+      ]
+    ]
+  ],
+  "links": {
+    "788": [
+      [
+        "Separate the last scale",
+        653,
+        368,
+        406
+      ],
+      [
+        "Identify each local inner product",
+        653,
+        422,
+        458
+      ],
+      [
+        "Use one Gram matrix per last entry",
+        653,
+        507,
+        545
+      ]
+    ],
+    "789": [
+      [
+        "Read the two frequency clauses",
+        651,
+        59,
+        86
+      ],
+      [
+        "Factor the integral",
+        651,
+        147,
+        192
+      ],
+      [
+        "Descend with the all-ones vector",
+        651,
+        263,
+        273
+      ],
+      [
+        "Check the direction of Fatou",
+        651,
+        281,
+        311
+      ]
+    ],
+    "790": [
+      [
+        "Lift nonvanishing",
+        653,
+        68,
+        98
+      ],
+      [
+        "Compare masses and error",
+        653,
+        288,
+        344
+      ],
+      [
+        "Compose the inequalities",
+        653,
+        581,
+        614
+      ],
+      [
+        "Recover distinct labels",
+        653,
+        631,
+        685
+      ],
+      [
+        "Compare the two moments",
+        652,
+        69,
+        83
+      ]
+    ],
+    "791": [
+      [
+        "See the block hypothesis",
+        658,
+        84,
+        96
+      ],
+      [
+        "Sum the squares",
+        658,
+        137,
+        150
+      ],
+      [
+        "Define the subgroup contribution",
+        658,
+        153,
+        173
+      ],
+      [
+        "Subtract it entry by entry",
+        658,
+        404,
+        426
+      ],
+      [
+        "Find the concrete map",
+        17,
+        160,
+        177
+      ]
+    ],
+    "792": [
+      [
+        "Recover the scalar",
+        655,
+        195,
+        227
+      ],
+      [
+        "Read the exclusion precisely",
+        655,
+        327,
+        344
+      ],
+      [
+        "Split cancellation from emptiness",
+        655,
+        519,
+        547
+      ],
+      [
+        "Identify the remaining set",
+        652,
+        737,
+        750
+      ],
+      [
+        "Preview the term-dependent twists",
+        "New/Spanning/Unfolding/Climbing",
+        549,
+        591
+      ]
+    ],
+    "793": [
+      [
+        "Prove freeness under a hypothesis",
+        652,
+        240,
+        261
+      ],
+      [
+        "Weight copies to total one",
+        652,
+        440,
+        466
+      ],
+      [
+        "Choose a near representative",
+        652,
+        483,
+        512
+      ],
+      [
+        "Switch estimates",
+        652,
+        643,
+        687
+      ],
+      [
+        "Sum the ranks",
+        652,
+        746,
+        785
+      ]
+    ],
+    "794": [
+      [
+        "Read the three tests",
+        654,
+        308,
+        312
+      ],
+      [
+        "Encode the pieces",
+        654,
+        491,
+        507
+      ],
+      [
+        "Define the diagonal",
+        654,
+        606,
+        638
+      ],
+      [
+        "Bound the other ordered pairs",
+        654,
+        646,
+        674
+      ],
+      [
+        "Check the unique reduction",
+        654,
+        708,
+        722
+      ]
+    ],
+    "795": [
+      [
+        "Bound one corank at a time",
+        654,
+        248,
+        288
+      ],
+      [
+        "Separate equal degenerate links",
+        654,
+        409,
+        446
+      ],
+      [
+        "Pay for the other pairs",
+        654,
+        676,
+        696
+      ],
+      [
+        "Check the cutoff loss",
+        652,
+        180,
+        204
+      ],
+      [
+        "Add lengths",
+        655,
+        559,
+        596
+      ]
+    ],
+    "796": [
+      [
+        "Bound equal links by meeting",
+        654,
+        448,
+        473
+      ],
+      [
+        "Pass to link squares",
+        654,
+        751,
+        779
+      ],
+      [
+        "Exclude unwanted scalars",
+        655,
+        599,
+        622
+      ],
+      [
+        "Combine the size comparisons",
+        655,
+        644,
+        694
+      ]
+    ],
+    "797": [
+      [
+        "Build the unitary action on H",
+        658,
+        197,
+        229
+      ],
+      [
+        "Check the adjoint",
+        658,
+        242,
+        271
+      ],
+      [
+        "Translate the block on the right",
+        658,
+        298,
+        320
+      ],
+      [
+        "Sum identical errors",
+        658,
+        480,
+        508
+      ],
+      [
+        "Bound the identity overlap",
+        658,
+        529,
+        549
+      ]
+    ],
+    "798": [
+      [
+        "Realize β as inner products",
+        658,
+        567,
+        580
+      ],
+      [
+        "Choose the maximizing fixer",
+        657,
+        449,
+        476
+      ],
+      [
+        "Handle all places",
+        657,
+        211,
+        245
+      ],
+      [
+        "Insert a missing place",
+        657,
+        484,
+        497
+      ]
+    ],
+    "799": [
+      [
+        "Compare orthonormal families",
+        656,
+        98,
+        134
+      ],
+      [
+        "Count the left kernel",
+        656,
+        147,
+        175
+      ],
+      [
+        "Check the axes and inequality",
+        656,
+        176,
+        209
+      ],
+      [
+        "Identify the leading minor",
+        657,
+        345,
+        368
+      ],
+      [
+        "Use both vector tests",
+        657,
+        369,
+        391
+      ]
+    ],
+    "800": [
+      [
+        "Compare the powers",
+        657,
+        308,
+        319
+      ],
+      [
+        "Use the open estimate",
+        657,
+        259,
+        305
+      ],
+      [
+        "Sum over failed minors",
+        657,
+        399,
+        429
+      ],
+      [
+        "Check the numerical slack",
+        657,
+        430,
+        448
+      ],
+      [
+        "Absorb and compare",
+        657,
+        498,
+        513
+      ],
+      [
+        "Apply to the operator",
+        658,
+        567,
+        580
+      ]
+    ],
+    "801": [
+      [
+        "Check symmetry",
+        658,
+        73,
+        82
+      ],
+      [
+        "State the weighted remainder",
+        658,
+        599,
+        620
+      ],
+      [
+        "Repeat over H",
+        658,
+        627,
+        644
+      ],
+      [
+        "Apply the contraction",
+        658,
+        645,
+        667
+      ]
+    ],
+    "802": [
+      [
+        "Check the diagonal lift",
+        658,
+        696,
+        723
+      ],
+      [
+        "Evaluate the trace on one factor",
+        658,
+        746,
+        785
+      ],
+      [
+        "Recover the finite character",
+        658,
+        791,
+        819
+      ],
+      [
+        "Pass to an integral",
+        658,
+        840,
+        871
+      ],
+      [
+        "Sum disjoint cosets",
+        658,
+        917,
+        959
+      ],
+      [
+        "Remove the volume",
+        658,
+        991,
+        1023
+      ],
+      [
+        "Use centrality",
+        658,
+        1040,
+        1058
+      ]
+    ],
+    "803": [
+      [
+        "Compare identity coefficients",
+        658,
+        680,
+        689
+      ],
+      [
+        "Pair the two square sums",
+        658,
+        1055,
+        1086
+      ],
+      [
+        "Split the trace",
+        658,
+        1117,
+        1156
+      ],
+      [
+        "Combine both projections",
+        658,
+        1187,
+        1210
+      ]
+    ],
+    "804": [
+      [
+        "Turn identity error into a subspace bound",
+        20,
+        157,
+        185
+      ],
+      [
+        "Subtract projected loss",
+        20,
+        236,
+        258
+      ],
+      [
+        "Check the final quantifiers",
+        658,
+        1224,
+        1249
+      ],
+      [
+        "Apply both results to the scaled map",
+        17,
+        256,
+        280
+      ],
+      [
+        "See where they meet",
+        17,
+        339,
+        363
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ]
+}

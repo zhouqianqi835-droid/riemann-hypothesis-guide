@@ -1,0 +1,491 @@
+{
+  "overview": [
+    [
+      "How much does one prime tell us?",
+      "Local readings",
+      "z(\\gamma)=s\\,z(\\phi)",
+      "At a tied prime one Frobenius reading determines the local restriction.",
+      "Why is one reading enough?",
+      "Subtract two errors that agree there. The tie kills the tame reading, and local detection kills the difference.",
+      [
+        277,
+        285
+      ],
+      [
+        347
+      ]
+    ],
+    [
+      "What makes a local assignment global?",
+      "Read a unit",
+      "\\phi_i(r)/r=\\xi^{b_i(y)}",
+      "A split prime measures a unit by how it moves a root.",
+      "Does it matter which root we pick?",
+      "The two roots differ by a multiplier that this Frobenius fixes.",
+      [
+        278,
+        279
+      ],
+      [
+        348
+      ]
+    ],
+    [
+      "Does passing the unit tests suffice?",
+      "Test a list",
+      "\\rho(g)f(x)=f(gx)+z(g)",
+      "The same change rule must hold at every designated place. Units impose equations on the list.",
+      "What does the converse produce?",
+      "Under the field hypothesis it produces prescribed orbit sums made from compatible scalar weights and one vector.",
+      [
+        279
+      ],
+      [
+        349
+      ]
+    ],
+    [
+      "Why does counting force a lift?",
+      "Force a lift",
+      "b=ar\\le ac\\le AC",
+      "Count lifts by counting reachable targets and the choices over each target.",
+      "Can a sharp upper bound prove existence?",
+      "If the middle reaches the product ceiling, a missing target would force a strict inequality.",
+      [
+        279,
+        280
+      ],
+      [
+        350
+      ]
+    ],
+    [
+      "How can more errors mean more equations?",
+      "Count equations",
+      "|F|\\,|\\operatorname{im}(\\mathrm{ev})|=|M|^k",
+      "A smaller image leaves more equations that vanish on it.",
+      "What limits the image?",
+      "All old cocycles are in the kernel. The count of trivialised pairs helps bound the larger group.",
+      [
+        281,
+        282
+      ],
+      [
+        351
+      ]
+    ],
+    [
+      "How can an equation follow us to a new prime?",
+      "Recover every coefficient",
+      "y(\\phi_i)=\\nu_i",
+      "A finite equation extends to a relation that can test fresh primes.",
+      "Why is the extension injective?",
+      "Three prescribed contributions recover even the coefficients without a direct coset match.",
+      [
+        281,
+        282
+      ],
+      [
+        352
+      ]
+    ],
+    [
+      "What survives reduction modulo ℓ?",
+      "Reduce the tests",
+      "\\ell a=0\\Rightarrow(\\ell\\eta)(a)=0",
+      "Relations modulo ℓ can be tested on torsion. A later branch uses even classes.",
+      "Does doubling preserve everything?",
+      "It may erase a nonzero reading at the prime two. Keep the exact multiplier.",
+      [
+        283,
+        284
+      ],
+      [
+        353
+      ]
+    ],
+    [
+      "Which costs cancel when we impose the ties?",
+      "Cancel local costs",
+      "\\operatorname{len}X\\le\\operatorname{len}D+P",
+      "One local copy per new place cancels against the global count.",
+      "Why can we remove the first pair?",
+      "Its tie has slope zero. The tame test proves the cocycle is unramified there.",
+      [
+        285
+      ],
+      [
+        354
+      ]
+    ],
+    [
+      "Why look in a mirror?",
+      "Use the mirror",
+      "\\Psi_{(\\zeta^2-1)t}(h,k)=0",
+      "A second antisymmetry equation removes the off-diagonal ambiguity.",
+      "Why require the stronger unit?",
+      "To reach every coefficient after subtraction, multiplication by ζ² − 1 must be onto.",
+      [
+        286
+      ],
+      [
+        355
+      ]
+    ],
+    [
+      "What if no new prime exposes the error?",
+      "Close the count",
+      "y\\mapsto\\eta_y,\\quad\\eta_y(z(h))=y(h^c)",
+      "If every new prime permits copying, the dual space injects into a bounded space of maps.",
+      "Do we get to pick the exceptional set twice?",
+      "The first estimate works for some choices. The second holds for all, including those first choices.",
+      [
+        286,
+        285
+      ],
+      [
+        356
+      ]
+    ]
+  ],
+  "links": {
+    "267": [
+      [
+        "The tame test",
+        277,
+        147,
+        174
+      ],
+      [
+        "Allow inertia to act",
+        277,
+        186,
+        228
+      ],
+      [
+        "Check both sides",
+        277,
+        262,
+        291
+      ],
+      [
+        "Apply the tie",
+        285,
+        285,
+        324
+      ]
+    ],
+    "268": [
+      [
+        "Choose split primes",
+        278,
+        262,
+        289
+      ],
+      [
+        "Detect roots",
+        278,
+        319,
+        332
+      ],
+      [
+        "Count independent measurements",
+        278,
+        580,
+        598
+      ],
+      [
+        "Identify the exponent",
+        279,
+        838,
+        862
+      ]
+    ],
+    "269": [
+      [
+        "Read the pair",
+        279,
+        55,
+        76
+      ],
+      [
+        "Detect on U",
+        279,
+        538,
+        567
+      ],
+      [
+        "Impose the unit equations",
+        279,
+        619,
+        652
+      ],
+      [
+        "Build compatible readings",
+        279,
+        772,
+        800
+      ],
+      [
+        "Compare the two directions",
+        279,
+        912,
+        935
+      ]
+    ],
+    "270": [
+      [
+        "Count the image",
+        279,
+        98,
+        124
+      ],
+      [
+        "Carry the bounds",
+        279,
+        238,
+        259
+      ],
+      [
+        "Compare the products",
+        280,
+        339,
+        373
+      ],
+      [
+        "Force a full image",
+        280,
+        606,
+        642
+      ],
+      [
+        "Transfer and filter",
+        280,
+        707,
+        732
+      ]
+    ],
+    "271": [
+      [
+        "Produce local witnesses",
+        281,
+        52,
+        89
+      ],
+      [
+        "Use the pair count",
+        281,
+        90,
+        116
+      ],
+      [
+        "Count annihilators",
+        281,
+        440,
+        482
+      ],
+      [
+        "Use the bound",
+        282,
+        595,
+        610
+      ]
+    ],
+    "272": [
+      [
+        "Choose three contributions",
+        281,
+        346,
+        371
+      ],
+      [
+        "Read the relation",
+        282,
+        116,
+        141
+      ],
+      [
+        "Test addition",
+        282,
+        256,
+        278
+      ],
+      [
+        "Recover an index",
+        282,
+        469,
+        496
+      ],
+      [
+        "Count for some T",
+        282,
+        584,
+        618
+      ]
+    ],
+    "273": [
+      [
+        "Reduce a character",
+        283,
+        59,
+        82
+      ],
+      [
+        "Add two primes",
+        283,
+        155,
+        179
+      ],
+      [
+        "Read the lower bound",
+        283,
+        444,
+        470
+      ],
+      [
+        "Define even classes",
+        284,
+        56,
+        74
+      ],
+      [
+        "See the factor two",
+        284,
+        93,
+        114
+      ],
+      [
+        "Separate points",
+        284,
+        227,
+        262
+      ]
+    ],
+    "274": [
+      [
+        "Remove the first pair",
+        285,
+        160,
+        202
+      ],
+      [
+        "Build the setting",
+        285,
+        205,
+        234
+      ],
+      [
+        "Count coboundaries",
+        285,
+        327,
+        360
+      ],
+      [
+        "Change counts to lengths",
+        285,
+        362,
+        402
+      ],
+      [
+        "Bound the local sum",
+        285,
+        478,
+        510
+      ],
+      [
+        "Cancel finite lengths",
+        285,
+        526,
+        555
+      ]
+    ],
+    "275": [
+      [
+        "Use one multiplier",
+        286,
+        230,
+        254
+      ],
+      [
+        "Pair the two readings",
+        286,
+        256,
+        272
+      ],
+      [
+        "Apply reciprocity",
+        286,
+        351,
+        393
+      ],
+      [
+        "Shift the diagonal",
+        286,
+        416,
+        460
+      ],
+      [
+        "Swap the arguments",
+        286,
+        469,
+        496
+      ],
+      [
+        "Conjugate and subtract",
+        286,
+        551,
+        577
+      ]
+    ],
+    "276": [
+      [
+        "Detect zero",
+        286,
+        311,
+        350
+      ],
+      [
+        "Respect dependencies",
+        286,
+        587,
+        630
+      ],
+      [
+        "Check equivariance",
+        286,
+        631,
+        658
+      ],
+      [
+        "Use the unit and inject",
+        286,
+        667,
+        701
+      ],
+      [
+        "Revisit some A and R",
+        285,
+        526,
+        543
+      ],
+      [
+        "See the caller",
+        "New/Congruences/Selmer/Descent",
+        454,
+        468
+      ]
+    ]
+  },
+  "labParagraphs": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    3,
+    2,
+    3,
+    1
+  ]
+}

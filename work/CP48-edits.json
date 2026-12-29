@@ -1,0 +1,86 @@
+{
+  "A": [
+    [
+      "Almost coefficients tensor with N killed by pFlat and the maximal ideal.",
+      "Almost coefficients tensor with both N and the maximal ideal. The hypothesis pFlat·N = 0 concerns N alone."
+    ],
+    [
+      "Choose lifts on the finite reduction image and approximate to generate integral cohomology.",
+      "Index the free module by the entire finite mod-ℓ target. Only values in the reduction image need genuine lifts for approximation."
+    ],
+    [
+      "A finite family of operations can realize a retract after reduction.",
+      "For flat-valued N the required sum of composites equals pullback from N/ℓ along the quotient, which is surjective on cohomology."
+    ],
+    [
+      "Expand x on the base and commute η across every term. Injectivity on the product recovers x from that index.",
+      "Expand the slice of x and commute η across every term. Under the double-line identity hx the image equals that of the singleton x, so product injectivity recovers a preimage at the η index."
+    ],
+    [
+      "Mod p finiteness lifts integrally, and descent of reductions to finitely generated subalgebras give continuity.",
+      "Mod p finiteness lifts integrally, and descent of reductions to finitely generated subalgebras gives continuity."
+    ],
+    [
+      "Replace an excessive variable power by a relation plus its remainder. Both terms lower the ordinary monomial’s cost while preserving the combined bound.",
+      "Induct on cost α while varying γ. The ψ term lowers cost α by one and adds eᵤ to γ, preserving the sum. Each remainder monomial lowers the sum strictly."
+    ],
+    [
+      "A telescoping finite prefix repairs a retraction whose composite multiplies by a power.",
+      "Solve the shift equation for b∘y in E. Add a(u_{j+m}) to the first m weighted terms from yⱼ. Telescoping and ab = πᵐ recover the sequence without division."
+    ],
+    [
+      "An inverse up to Frobenius gives prime surjectivity and faithful flatness. Factoring Frobenius through multiplication makes the separability element a unit.",
+      "Étaleness supplies flatness. The identity sf = Frob gives prime surjectivity, hence faithful flatness. The identity fs = Frob factors tensor Frobenius through multiplication, so the separability element has pth power one."
+    ],
+    [
+      "Two roots over x agree modulo the maximal ideal when f(x) lies there.",
+      "Outside the maximal ideal invert f(x) locally to kill both classes. Otherwise f(x) divides both displacements and the roots agree modulo that ideal."
+    ],
+    [
+      "Apply the same local root-pair test to the two roots. Vanishing of f(y) forces local equality.",
+      "Apply the local root-pair test to the two roots. The displacement y−y′ is locally associated to f(y) = 0, forcing equality."
+    ]
+  ],
+  "B": [
+    [
+      "Finite families of maps into a proper target give finitely many coincidence patterns. Density follows if each geometric pattern forces membership and the loci are relatively affine.",
+      "For finitely many maps to a proper target, a test point must belong to U whenever it preserves the equalities of a geometric point. Extra coincidences are allowed. The proof seeks a finite relatively affine cover."
+    ],
+    [
+      "In the localization case clears powers of a(a−1). As this is a unit on the overlap, the quadratic solvability alternative supplies ε to correct the Bézout decomposition.",
+      "Clear denominators at a(a−1) and take Bézout coefficients for the two powers. Since no element of I becomes a unit on the overlap, a(a−1) lies outside I. The remaining chart alternative gives ε for r=cdjϖ."
+    ],
+    [
+      "Without a first-case splitting, roots of X²−X−r or their complements are units, solving the ε equation. This forces locality and any missing inverse pair suffices.",
+      "Without an admissible splitting, each admissible b or its complement is a unit. Apply this to ρ with ρ(ρ−1)=r in I. Inverting the unit solves the ε equation for every r in I, making every b admissible and forcing locality."
+    ],
+    [
+      "Localizes the product at the pulled-back maximal ideal and extends to the field product. Factoring P through one residue field gives a valuation preimage with local map to R.",
+      "Localize the valuation product at the pulled-back maximal ideal to obtain U inside L. The map into L extends from the valuation product across the field product since non-zero-divisors remain nonzero. A residue-field embedding pulls U back to the desired valuation ring."
+    ],
+    [
+      "Strong degree induction refines twice to comparable images and factors through a perfect valuation domain while preserving the class. Radical p♭ would preserve it even in zero.",
+      "Strong degree induction gives two successive maps with totally comparable images and nonzero composite push. Factoring that composite through a perfect valuation ring V forces survival in V. Radical p♭ would give survival even in zero."
+    ],
+    [
+      "Nonzero nonunit p♭ gives the tilt faithfully flat over the quotient. Lifting the test point forces vanishing there by descent, contradicting quotient survival.",
+      "The map φ from V to a test tilt has kernel contained in p♭V, so the class survives modulo that kernel. The tilt is faithfully flat over the quotient, and the point lift forces vanishing there by descent, a contradiction."
+    ],
+    [
+      "Off the closed fibre the extended maximal ideal is top. The equal-class locus records equal-image pairs, with pointwise injectivity a sufficient condition.",
+      "Off the closed fibre the extended maximal ideal is top. Within the equal-image fibre product the locus requires equal classes modulo ℤ[u⁻¹U]. Pointwise injectivity makes this automatic."
+    ],
+    [
+      "Single-coordinate injectivity gives injectivity of multiplication. Expanding a slice, commuting η through the family and comparing the same coordinate over the double line produces a preimage. The pullback η·1 is defined.",
+      "Single-coordinate comparison proves η multiplication injective. For x with η acting on its slice equal to restricted x composed with the cup class, naturality identifies the transformed expansion’s image with that of single i x. Double-line injectivity recovers the preimage at i. The pullback η·1 is defined."
+    ],
+    [
+      "Restriction of scalars gives tests over A from tests over a closed field k. The k-structure map selects the section whose universal point property is required.",
+      "Restriction of scalars gives tests over A from tests over an algebraically closed field k. The k-structure map selects the section whose universal point property is required."
+    ],
+    [
+      "Above x with f(x) a unit both relative classes vanish. Otherwise the root difference lies in the maximal ideal and association with a zero value forces equality locally. Two excisions and the Thom retraction finish.",
+      "If f(x) is outside the maximal ideal, inverting it kills both relative classes. Otherwise f(x) divides both displacements, so the root difference lies in the maximal ideal. Association with a zero value forces equality locally. Two excisions and the Thom retraction finish."
+    ]
+  ]
+}

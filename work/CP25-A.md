@@ -1,0 +1,259 @@
+## Lib/GLn/SchurModule/GramMatrix.lean | 1–716
+
+- 1–59. Import Witt and Weyl kernel machinery, including Schur's scalar commutant. Distinguish the linear evaluation pairing from the bilinear differential Fock pairing. Basis indices are families of standard fillings.
+- 60–75. For integer Fock matrix H and kernel matrix G, pair the polynomial with coefficients Gξ against basis element k. Mapping the pairing along ℤ→R gives coordinate k of HᵀGξ over any commutative ring.
+- 76–96. The row enumeration permutation satisfies ppᵀ=1 by reindexing. Move substitution across the pairing to remove p, then transport the highest polynomial’s self-pairing, the hook number h.
+- 97–124. Over ℂ, T=HᵀG intertwines all square Schur matrices. Transposed substitution on the polynomial of ξ transfers to ordinary substitution on the test basis, whose expansion is the corresponding Schur row with trivial determinant correction.
+- 125–145. Imported Schur lemma on unitaries forces T=cI. The permutation evaluation v yields the kernel polynomial whose self-pairing is h but also c times its value 1 at the permutation. Descend by injective cast and transpose using symmetric G to get GH=hI.
+- 146–172. Transport this integer identity back to arbitrary rings. Pairing with a basis element gives hξₖ and linear expansion in the second slot gives hξᵀGη. No inversion of h.
+- 173–187. For integer tensor v take η=HFᵀv with filling matrix F. This solves Gη=hFᵀv integrally.
+- 188–230. Encode exponents on first columns by embedding finitely supported functions. This preserves injectivity and products whose zero-exponent terms equal one. Weight monomials by the product of multinomials.
+- 231–252. Under ranks >1 and no active heights strictly between one and rank, size-zero minors are units and higher columns absent. Group single variables by entry to count exponents.
+- 253–264. Highest monomial uses one row index per place. The monomial Fock formula gives h as the product of factorials of the lengths.
+- 265–295. Over a characteristic-zero field basis independence distinguishes exponent families, and fiber counts give the right degrees. Expand the vector polynomial with coefficients Gξ. Only an injection is asserted.
+- 296–316. Extract each coefficient by distinct support, multiply by the exponent factorials and use Fock pairing. The multinomial identity and cancellation of nonzero factorials identify coefficients as ξᵢ times the weights.
+- 317–335. Coordinates in a subring give membership in its span of weighted monomials. Fix a nonzero multinomial weight w for the converse.
+- 336–358. Coefficient divided by w belongs to the subring on every generator (zero or one), hence throughout the span by induction. On this polynomial it recovers ξᵢ. Division takes place in the ambient field.
+- 359–396. Imported Gram positivity gives a nonnegative real squared norm Re ξ*Gξ. Scaling costs |t|², also after any multiplicative map applied coordinatewise.
+- 397–416. Use the matrix-induced inner product and norm symmetry for squared Cauchy–Schwarz. Positivity identifies the Gram value itself with its real part.
+- 417–443. Integral basis evaluation commutes with conjugation, so the real permutation vector has squared norm equal to the diagonal kernel value one.
+- 444–472. Solve Gη_T=hFᵀe_T over ℤ. Cast to ℂ, use reality and symmetry to identify the Gram pairing with h times coordinate T of Fξ.
+- 473–482. Apply G to the reconstruction sum, obtaining h²FᵀFξ. Since FᵀF=G and complex G is positive definite, cancel to recover h²ξ.
+- 483–494. For w=Fη_T the squared norm is hw_T and at least w_T². Together with (h−w_T)²≥0 this bounds it by h², then cast.
+- 495–510. Bound increasing maps by all functions into at most t rows. Multiply choices across columns, using t≥1 and total boxes ≤L to obtain t^L.
+- 511–531. Any semi-invariant has basis coefficients c. Applying the cast Fock matrix to c realizes h times that polynomial via GH=hI, even over rings.
+- 532–574. Store integer basis product coefficients as rows of C. Grading ensures membership, then map and evaluate to send each combined evaluation column to its tensor. Vectorization reverses the displayed outer-product order.
+- 575–596. Over an infinite domain, test polynomial equality at every array. Tensor dot products split into two evaluations and coefficient injectivity gives the row multiplication criterion.
+- 597–610. Test Cᵀ(G⊗G′)C on a spanning set of evaluations. The row criterion and addition of exponents multiply the two kernels, proving isometry.
+- 611–634. The same test after square substitutions yields equivariance with no determinant correction. Bundle both identities.
+- 635–655. Split each combined tableau's columns at each height. The factors are semi-invariants with integer coordinates. Their tensor rows form a left inverse by the product criterion.
+- 656–678. For a vector ζ representing the product, the coordinate identity and C*=Cᵀ show the tensor Gram pairing of Cζ with ξ⊗η equals the squared norm of ζ.
+- 679–695. Tensor norms multiply and C preserves norm. Apply Cauchy–Schwarz for the positive Kronecker form, cancelling the squared norm when positive and using nonnegativity at zero.
+- 696–716. Define pairedDetProd over a commutative complex algebra by mapping each rectangular complex factor, multiplying by the corresponding variable matrix and taking the product of square determinants.
+
+## Lib/GLn/SchurModule/SchurOrthogonality.lean | 1–334
+
+- 1–60. Import PsiKTypes and GramMatrix. Square Schur uses heights below the rank and an additional determinant twist gives weylRep. Gram invariance itself belongs to SchurNorm.
+- 61–74. Compose projection to each sign unitary group with inclusion, entrywise conjugation and the Weyl action, then turn matrices into complex linear operators.
+- 75–98. Count larger labels for the decreasing position and evaluate at the resulting array. Twice the parameter is 2(e+diagram weight)+N−1−2p. IsHCParam requires injective labels from these entries, separately at each place.
+- 99–108. Define Gram pairing by conjugating the first coordinate vector and applying G to the second.
+- 109–137. If columns occur only at rank, all active products are empty. Identity gives the expansion of constant one and uniqueness forces the Schur matrix to be identity. A determinant twist can still remain.
+- 138–168. The permutation unit norm precludes an empty index set. Highest vectors are real even before label injectivity.
+- 169–181. Hermitian symmetry is inherited from G. Test a difference against itself and use strict positivity for separation.
+- 182–195. Sort negative labels using injectivity and count initial and final segments of Fin to identify positions and reversal under negation.
+- 196–203. Continuity of determinant twists and Schur actions gives continuous vector orbits for arbitrary signs.
+- 204–226. On a compact group integrate the continuous matrix S(g)MR(g⁻¹). Finite-dimensional linear maps pass under the integral. Left translation by y cancels R(y⁻¹)R(y), giving BR(y)=S(y)B for any Haar scale.
+- 227–252. For nonzero determinant start with a constant integer weight. Induct over nested cuts p<h, using decreasing weights to add each nonnegative increment as the corresponding power of the principal minor.
+- 253–277. For permutation frames, the bilinear coefficient of the ordinary Weyl action evaluates the highest polynomial times determinant twists. Reindex and transpose leading minors to identify the weightMinors product. This permits different ranks by place.
+- 278–296. For all-positive signs take the conjugate representation and average conjugates of the rank-one map v↦⟨a,v⟩c. Continuity gives a commuting mean B.
+- 297–308. Represent any tuple of unitaries by their conjugates in the sign group. Double conjugation recovers g and the determinant unit cancels. Imported scalar commutant forces B=zI.
+- 309–318. Cyclic trace, inverse cancellation and probability mass give z dim=⟨a,c⟩. Apply the linear test A↦f(Ab), then divide by nonzero cardinality. Rescaling Haar would multiply the answer by its mass.
+- 319–334. Injective labels give actual permutations, hence the highest vector pairs with itself to one.
+
+## Lib/General/LinearAlgebra/Eigenvalues.lean | 1–785
+
+- 1–44. Import congruence subgroups. Separate root formulas over algebraically closed fields, transfer of complex eigensystems, coefficient descent and inertia.
+- 45–60. Factor q into constants and X+a. Multiplicativity, the root count and monic characteristic polynomial evaluation compute det q(−A) with multiplicity.
+- 61–73. Insert x−(−X)^m to compute the characteristic polynomial of A^m pointwise. Sum roots for the trace without assuming diagonalizability.
+- 74–101. In characteristic zero, distinct power characters on naturals are linearly independent even for natural multiplicity coefficients. Include power zero to detect zero roots. Equality of power sums gives multiset addition, hence multiplication of monic split polynomials.
+- 102–117. Insert 1+cX to obtain the root product for det(1−cN), then specialize to ℂ.
+- 118–126. Pass an idempotent matrix to its linear projection onto its range. The projection trace is rank cast into the field.
+- 127–149. A lexicographically maximal admissible permutation has no increasing neighbors because their swap preserves admissibility and improves the first difference. Hence it is antitone.
+- 150–180. Restrictions preserving finite S and commuting there generate an abelian Lie algebra. Its generalized weight spaces span S, so one escapes a given proper U.
+- 181–189. Evaluate the chosen weight on generators. Its ordinary weight vector supplies simultaneous eigenvalues. Only the generalized space must escape U, not necessarily this vector.
+- 190–218. Choose U as the restricted kernel of a nonvanishing eigenfunctional. If η differs from χ at m, induction on powers of φₘ−χₘ kills the functional throughout that generalized space, a contradiction.
+- 219–242. For word operators stable under appending letters, span the pairs of predicted scalar products and operators. Commuting left actions preserve the span. The first coordinate is an eigenfunctional nonzero at the empty word.
+- 243–251. Every output of the eigenpair's operator component would be a common eigenvector with the forbidden values, so the component vanishes. Normalize the nonzero scalar and unpack (1,0) as a finite combination.
+- 252–276. A commutative monoid action on a nonzero finite invariant space supplies an eigenvector. Cancel the nonzero vector to derive multiplicative and unit laws, then rephrase nontriviality.
+- 277–299. On a nonzero finite invariant subspace in one generalized complex eigenspace the difference from the scalar is nilpotent. The trace is eigenvalue times dimension, nonzero if the eigenvalue is.
+- 300–312. Distinct generalized eigenspaces are disjoint. Separately, cycle the trace past an intertwiner and commute the additional multiplier to replace one operator by another.
+- 313–340. Apply the escaping generalized-space result to commuting left multiplications on a stable finite subspace of an algebra. Pick z with nonzero functional and translate generalized membership into (Gₐ−χₐ)^N z=0 for each a.
+- 341–362. A nonzero commuting map has nonzero stable range, giving a simultaneous eigenvector in it. Commutation also preserves each generalized space and their intersection.
+- 363–376. When commutation holds only after restriction, identify the intersection with p as the image of the restricted joint space and transport stability back.
+- 377–401. Conjugate the two restrictions using the subtype equivalence. With both stability statements available to form restrictions, trace nonvanishing transfers.
+- 402–424. Define the linear subspace of pairs commuting with their families and preserving a twisted trace identity on tests in Q whose second components commute. Trace linearity proves closure.
+- 425–439. Left multiplication by a matching pair preserving Q keeps the identity by shifting the test and commuting the multipliers.
+- 440–455. For sA′ₐ=A′ᵦs, left multiplication by (0,A′ₐ−A′ᵦ) works by cyclic trace and the second commuting condition.
+- 456–470. In a common invariant range contained in specified generalized spaces, disjointness forces any actual eigenvalue of each auxiliary operator to coincide with its specified value.
+- 471–500. For two finite commuting families assume a nonzero restricted trace on U, a nonzero proportionality c on Q, a base pair in Q and stability under paired operators. Products xA_b preserve U for commuting x.
+- 501–520. Use both kinds of commuting pairs to act on multipliers. The functional tr(xA_b on U) is nonzero at the identity multiplier by hypothesis.
+- 521–542. Choose a joint generalized multiplier (x,y) with that trace nonzero and project its annihilating powers to each side. On xA_b(U) disjointness forces χ=θ on paired operators and χ=0 on twist differences.
+- 543–552. Now all of xA_b(V) lies in U. If yA′ᵢ vanished, the base test and c≠0 would kill the full trace, which equals the restricted trace.
+- 553–566. Pick a simultaneous eigenvector in the range of yA′ᵢ. The second powers force equality of twisted eigenvalues and extension along j. Commuting y past A′ᵢ supplies the requested preimage.
+- 567–606. For an ambient space with finite invariant p, restrict the first family. Transfer trace nonvanishing across the subtype equivalence and apply the finite result.
+- 607–645. If characteristic coefficients lift from B, lift that of ρ(−w) to Q. Its constant lifts det ρ(w). Cayley–Hamilton with Q=divX(Q)X+Q₀ gives a two-sided adjugate in the image since polynomials commute with their argument.
+- 646–672. For coefficient k truncate modulo X^e with e one above the reversed index. Extend ρ to the tensor algebra over the image R of B[X]. The reversed characteristic polynomial computes det(1−cρ(s)), lying in R for good s.
+- 673–689. Good tensors span after base change. Descend from t^e=0 to show adding t^jγ preserves determinant membership. Span induction handles sums by successive additions.
+- 690–701. Multiplication by the good factor 1−t^(j+1)cρ(s) realizes the desired increment up to a higher-order term in βs. Use determinant multiplicativity and the next induction level to remove the error.
+- 702–710. Take j=0 and β=0. Agreement with a B polynomial modulo X^e lifts the coefficient in degree e−1, which reverses back to k.
+- 711–728. Beyond the degree both coefficients vanish. Otherwise express the coefficient as a signed sum of size n−k principal minors, each scaling by a^(n−k).
+- 729–760. Distinct characteristic roots indexed by every row give independent eigenvectors. Their column matrix is invertible and intertwines with the stated diagonal.
+- 761–785. From h*Sh=T factor h*h+I=h*(h+ShT). Mismatched signs force zero entries. Without a matching permutation every determinant term vanishes, contradicting positive definiteness.
+
+## Lib/DiscreteSeries/Character/WeylCharacterFormula.lean | 1–990
+
+- 1–65. Import SchurOrthogonality and Eigenvalues. K preserves both the sign form and the ordinary Hermitian form. Its Weyl permutations preserve signs. Dominance for −l means increasing with l within each block.
+- 66–89. Lift integer monomials on nonzero circle coordinates to a Laurent algebra map and expand as a finite coefficient sum. Opposite pairs have positive first sign and negative second.
+- 90–99. Define alternants by summing signed monomials over sign-preserving permutations and define the corresponding antisymmetry condition.
+- 100–124. Record polynomials with nonnegative support and a unique level maximum of coefficient one. Product support lies in the sum of supports. Additive levels force the top decomposition unique, giving a submonoid.
+- 125–138. In xₐ−x_b with lₐ>l_b, the two singleton exponents differ in level, leaving coefficient one on the higher.
+- 139–159. Multiply oriented binomials for any relation on signs. Count lower partners at each index, bounded by zero and rank.
+- 160–178. For any level respecting strict l order the product rule for leading monomials adds singleton exponents to lowerCount.
+- 179–194. Evaluate as ordinary differences. Strict ordering separates indices, so injective torus coordinates guarantee every factor nonzero.
+- 195–212. Read coefficients by summing matching permutation signs. Determinant expansion with zeros outside sign blocks gives the same signed torus sum.
+- 213–230. Evaluation is continuous. Transport monomials to Fourier characters of the additive torus, whose orthonormality implies linear independence, so evaluation detects Laurent equality.
+- 231–249. The torus homeomorphism transports density of finite Fourier combinations. Each transported combination comes from its finitely supported coefficient polynomial.
+- 250–273. Reindex a permuted torus product by the inverse permutation. Consequently the new coefficient at ν is the old one at ν∘w. Evaluation uniqueness translates scalar transformation laws.
+- 274–284. Sign-preserving permutations permute determinant rows. The determinant sign therefore gives coefficient antisymmetry.
+- 285–305. Such permutation matrices preserve both forms and conjugate the permuted diagonal back. Thus torus restrictions of class functions are invariant.
+- 306–329. With injective l, reorient every unlike-sign pair to positive first by an explicit bijection. Each reversal contributes −1 to a constant independent of the torus point.
+- 330–342. Sign-preserving permutations permute the positive-first pairs, giving invariance of the noncompact product.
+- 343–360. For δ counting lower same-sign indices, adding δ makes any dominant weight strictly increasing within each class by strict set inclusion.
+- 361–374. A nonidentity permutation matching two such shifted weights would send the largest moved label lower and have a lower preimage. Both strict inequalities form a cycle. Only the identity contributes to the dominant coefficient.
+- 375–390. Lexicographically minimize the rearranged exponent in l order among block permutations. Swapping a same-block inversion would improve it.
+- 391–413. For strictly sorted integer exponents γ, inject intervening indices into [γⱼ,γᵢ). This bounds the δ difference by the exponent difference, leaving γ−δ dominant.
+- 414–439. A repeated exponent within a class is fixed by an odd swap, forcing any antisymmetric value to vanish. Use multiplier zero there. Otherwise sort strictly, subtract δ and recover by the permutation sign.
+- 440–460. Define kTypeChar on K as conjugacy mean of weightMinors divided by kTypeNormSq. Compact parameter integration gives continuity using invertibility.
+- 461–481. Reindex unitary diagonal blocks by the sign fibers. The result commutes with the sign matrix and is unitary, yielding an element of K with the prescribed blocks.
+- 482–519. Read a dominant weight backwards along increasing block enumerations. Nonnegative successive drops give column counts. Induction telescopes them to a diagram weight plus a constant, allowing empty blocks.
+- 520–542. Block triangular determinant decomposition gives nonzero block determinants. Express each threshold minor by filling omitted rows with identity, retaining block triangularity and factorization.
+- 543–554. Choose a common level bound from absolute weights. Split determinant powers and interchange finite products to factor weightMinors over blocks.
+- 555–586. Compose the block homomorphisms with the ordinary twisted Weyl representation R. For the given decomposition use permutation evaluation v and row w=vᵀG to realize the coefficient wR(k)v.
+- 587–600. Nonzero determinants give continuity. Average R(g)vwR(g⁻¹) using the general intertwining mean. Realizing all unitary blocks and cancelling twists gives scalar z by Schur's lemma. At identity wv=1.
+- 601–610. Testing the mean with tr(XR(k)) identifies the conjugacy average as z tr R(k).
+- 611–624. Testing with wXv yields z itself. Inverse coefficients conjugate, hence z equals the squared-coefficient integral. Cancel using imported positivity. Both averages carry the same measure scale.
+- 625–632. Extract diagonal blocks and evaluate determinant twists to express the character by the twisted diagonal Schur trace.
+- 633–649. Lower same-block indices correspond exactly to the initial segment of the ordered enumeration.
+- 650–669. Reindex by sign fibers and increasing label, then interchange the two indices. The compact product becomes the product of block Vandermonde determinants.
+- 670–696. Injectivity supplies the enumerations. Reverse them for the partition decomposition and matrix coefficient representation.
+- 697–716. Diagonal Schur entries are tableau-weight monomials. Add integer twists on the nonzero coordinates and sum over basis indices for a Laurent polynomial.
+- 717–745. Factor the alternant determinant by blocks. Imported diagonal Weyl character identity absorbs the Vandermondes. Carry twists inside each determinant and use δ(qⱼ)=j to match entries. The multiplied identity includes collisions.
+- 746–771. Package the Laurent representation and character identity. At weight zero the character equals one, so evaluation uniqueness yields the compact denominator identity.
+- 772–794. Write a compact element as an exponential by an imported existence result. The blocks of −iX are Hermitian, so their unitary eigenbases assemble in K.
+- 795–826. Off-block zeros recover the whole matrix from its blocks. Reindex eigenvalues and adjoints, rescale by i, then exponentiate the diagonal conjugacy to obtain circle coordinates.
+- 827–858. With all signs positive, δ runs through the ranks from zero. Each oriented product against earlier indices is a falling factorial, giving ∏i!.
+- 859–888. For a valid all-positive parameter compare paths exp(it(Λ+δ)) and exp(itδ). Character and denominator determinants are transposes, so the first Vandermonde equals the second times the character.
+- 889–899. On the punctured limit divide each difference by t. The exponential derivative gives i times the exponent difference, and finite products preserve limits.
+- 900–912. Continuity at identity yields the reciprocal squared coefficient norm by probability mass. Uniqueness of limits cancels the common nonzero powers of i.
+- 913–927. The lowest-weight formula and complementary counts give 2(Λ+δ)+1=l+n. Differences are half the label differences. Divide by the positive factorial product for the dimension polynomial.
+- 928–952. For nonzero row bases, shift integer powers in a generalized Vandermonde by extracting a common power per row.
+- 953–974. Distinct indexed characteristic roots give diagonalizations by Eigenvalues. Cycle the trace through conjugation and extract determinant twists.
+- 975–990. Apply the diagonal character identity with identity orderings. Invertibility excludes zero eigenvalues so the twist can enter the determinant, giving the regular GL formula.
+
+## Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean | 1–903
+
+- 1–56. Import the Weyl formula and KernelFixes. Normalize the G orbital integral by reciprocal coefficient mass and take Haar probability on K. The target polynomial includes denominator factors.
+- 57–75. For a continuous test, unfold the conjugated character and move its real denominator outside. Compact integrability and conjugation-invariant substitution in a skew Fubini identity transfer conjugation to the test.
+- 76–91. The trivial-character integral equals one at zero weight. Otherwise a nonzero mean would identify two distinct monomials under all torus translations, contradicting evaluation injectivity.
+- 92–113. For nonempty rank, large gap and dominant ν, extend the translated weighted functional analytically near identity by compact integration. Same-sign matrix units belong to the block algebra.
+- 114–123. Right invariance, inverse minor conjugacy and the generator coefficient formula give agreement on K. Differentiate along the compact Lie algebra and extend complex-linearly to compute the derivative via the derived action.
+- 124–133. Opposite Borel equivariance computes that same derivative by ν on diagonal units and zero on strict lowering units.
+- 134–158. Use imported Casimir bounds and highest-generator properties to get finite filtration steps. On each, apply the adjoint of the restricted functional to one for its representing vector.
+- 159–169. Test against each step, transfer raising to lowering via unitary adjunction and apply the functional identity. The representatives are highest of weight ν.
+- 170–178. At s bounding the K-Casimir excess, the representatives at max(s,t) and s differ by an eigenvector orthogonal to step s. Imported filtration rigidity extends orthogonality to step t, so one vector works throughout.
+- 179–215. For the highest subspace at s and an orthonormal basis, construct the weighted functional by strong integration of continuous right translations on compact K. Apply the representative result.
+- 216–229. Unitary norm preservation bounds the difference of functionals. The imported coefficient uniqueness theorem extends equality on all filtration steps to the translated generator. Its weighted evaluation gives the conjugated discrete coefficient average.
+- 230–245. The highest-vector projection from KernelFixes 99–114 gives ⟨v,bᵢ⟩=kTypeNormSq·bᵢ(x), and unitarity gives conjugate evaluation against the translate. Expand v and divide by the positive norm factor to obtain ∑|bᵢ(x)|².
+- 246–270. Choose a natural Casimir cutoff and intersect the highest space with that finite step. Apply the basis formula to define the sum S.
+- 271–278. Products with conjugates are integrable by L². The formal-degree normalization of the module gives each basis term scaled integral one, hence the scaled sum integrates to the dimension.
+- 279–288. The character test R(g) is the compact mean of S(g⁻¹y). Inversion and right translation preserve G volume, so skew integration transfers integrability and the dimension identity.
+- 289–303. For the lowest weight the PsiKTypes 476–492 identity reduces S to |ψ|², giving multiplicity one. Outside the shifted cone a vanishing identity kills S. No general formula for other multiplicities.
+- 304–334. Record formal multiplication by D via finite convolution with t, where t(a)=1 and support lies in alternants from a shifted cone. No analytic convergence of t required.
+- 335–353. Conjugate diagonal functions by u to evaluate polynomials in g=u⁻¹tu. Bound each shifted factor g−tᵢ by 2‖g‖ using ‖g‖≥1.
+- 354–370. Take all negative-sign shifts, killing negative columns in the diagonal. Factor the positive principal minor through u⁻¹ and u. Conjugate minors give a lower bound (‖u‖/2)² times the cross differences. Minor norm bounds give the upper power with exponent m=#oppositePairs.
+- 371–399. Put N=4n²+1. Imported decay is integrable at 2N>8n². Diagonalize k in K. For nonempty rank the specified large gap with extra 10n⁵ allows coefficient decay exponent mN.
+- 400–417. Left multiplication by the compact diagonalizer preserves norm. Raise the minor estimate to N and multiply by decay, cancelling conjugate norms. The residual bound 4^(mN)(2/‖x‖)^(2N) works in supremum norm for dψ, with d given by the −l noncompact product to power N.
+- 418–429. Bessel summability forces squared coefficients below one outside a finite set. Nonzero integers cannot satisfy this bound.
+- 430–454. Left translation gives class invariance of kTypeChar. Antisymmetry in the determinant columns and straightening convert every alternant to the compact denominator times a signed character polynomial, including zero.
+- 455–481. Approximate a class function on the torus uniformly by Laurent polynomials. Average over sign-preserving permutations. Convexity preserves the error bound and compact diagonalization covers K.
+- 482–515. A Weyl family represents class functions Xγ by polynomials Yγ with denominator times Yγ equal to the alternant. Linear combination then realizes signed Weyl summation via finite interchange.
+- 516–531. The denominator is nonzero as a polynomial by the zero dominant coefficient. Cancel in the Laurent domain after evaluation uniqueness to recover a prescribed quotient even at singular points.
+- 532–559. Applying antisymmetrization to the denominator times p gives ordinary symmetrization since signs square to one. Divide by the nonzero Weyl group size to extend invariant D continuously to K.
+- 560–587. Conjugating D reverses exponents and conjugates coefficients on the torus. Invariance lets this polynomial factor out of the signed sum, realizing conjugate d times Xγ by the shifted combination.
+- 588–596. Move d to the first inner slot and use diagonalization. Conjugate linearity restores the original coefficients with index γ−β, giving Brauer's rule.
+- 597–617. For a finite coefficient expansion in an orthonormal family subtract the candidate from the class function. Pairing against the residual kills the family by orthonormality and every Xγ by span.
+- 618–629. Its closed kernel contains the Weyl means approximating h, thus h and the residual. Zero L² self-pairing and injectivity on continuous functions yield pointwise equality.
+- 630–641. Finite alternant combinations evaluate as the compact denominator times the corresponding class combinations.
+- 642–675. Package straightening data and signed virtual characters. Testing alternant coefficients gives the sign times a dominant-weight indicator. Already shifted dominant exponents have sign one and recover their weight.
+- 676–704. Choose the associated Weyl family. Pairing with one gives the denominator coefficients via trivial-character orthogonality. Brauer's rule convolves these to yield alternant coefficients as virtual inner products.
+- 705–725. On shifted dominant indices the preceding formula is orthonormality. Every other virtual character lies in their span by straightening.
+- 726–740. Evaluate the integrable continuous-function-valued average under the integral. Left substitution removes compact conjugation, yielding D times the orbital integral.
+- 741–776. Pass the continuous inner-product test under the G integral of dψ. Brauer's finite expansion uses the individual scalar integrability hypotheses. Multiplying by formal degree gives convolution of D with signed multiplicities.
+- 777–795. Root powers lift to integer Laurent polynomials. IsOrbitalLaurent requires antisymmetry, the denominator-cleared torus identity and the formal cone condition.
+- 796–831. Extend D from the −l noncompact product by Weyl invariance. Construct the continuous conjugation family from the smooth coefficient, apply weighted integrability and choose the multiplicities. The scaled average h has the required torus values and coefficients.
+- 832–867. Choose a straightening for every exponent. Take the shifted dominant virtual characters and t=sign times multiplicity. The torus formula ensures h is a class function.
+- 868–880. The integer lift of D makes the convolution coefficients integral. Orthonormality and Bessel give finite support for h's character coefficients. Completeness identifies the finite sum with h.
+- 881–896. Form P with the same coefficients on alternants. Antisymmetry and torus evaluation follow termwise. Virtual inner products recover the required convolution for every exponent.
+- 897–903. At Λ+δ straightening is unchanged and lowest multiplicity is one. Nonzero t requires both factors nonzero, so the corresponding shifted alternant supplies the cone witness.
+
+## Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean | 1–632
+
+- 1–60. Import WeylCharacterFormula. Compare the G integral against the full compact one only on the sector where Jx is accretive. The complement of GB in U(n) contributes an error.
+- 61–79. Conjugate the positive diagonal 2^f by congruence. Positivity persists after compression, so increasing exponents increase the minor norms via determinant monotonicity.
+- 80–92. Unitarity preserves determinant and turns inversion into exponent negation. Invertibility alone suffices for nonzero determinant.
+- 93–110. For a threshold above some label, truncate exponents at the least outside value f(c). In the h designated cuts separate j from the rest of the outside indices. The label gap puts j outside and i inside.
+- 111–126. On that singleton the inverse minor sums nonnegative weighted squared entries. Keep term i and use m≤f(c)−g(i) for gain |uᵢⱼ|²2^m after rescaling. Otherwise the empty minor contributes one.
+- 127–136. Jacobi expresses the inverse minor by its complement over the determinant. Fischer splits that complement. Monotonicity bounds the two parts by the constant outside exponent and original inside exponents.
+- 137–150. The truncated diagonal agrees with f inside and is constant outside. Cancel the determinant index by index to prove the minor estimate.
+- 151–170. For the other label orientation negate both weights and exponents using the inverse identity. The absolute step and gap bounds survive.
+- 171–188. Expand weightMinors from the minimum label to an upper bound. Exactly h thresholds carry the gain and determinant powers coincide. Multiply all inequalities.
+- 189–211. Define the error over the complement of the open orbit in compact U(n) with probability volume. Numerator uses −(λ−ρ) at k*Jk and denominator −(λ+ρ) at k*Ak.
+- 212–219. Negating the parameter in compact signature yields the required dominance of −(λ−ρ).
+- 220–247. With gap, accretive Jx and assumed quotient integrability, set F to that quotient and w to the normalized squared lowest K coefficient. Claim a compact average over gk times the sign m_{−(λ−ρ)−Λ}(J).
+- 248–260. Accretivity survives congruence by g, permitting J in the Flensted–Jensen formula. The product gk preserves J, making the numerator constant. Determinant powers supply the sign.
+- 261–273. Use integrability of w times F and right invariance on G for skew Fubini. The integral of w is one by positivity of the actual K norm.
+- 274–292. For compact weight λ−ρ and invertible a, the negative-weight holomorphic test at a⁻¹g gives the convolution formula via inversion and conjugacy. This uses a holomorphic averaging theorem.
+- 293–316. Write the compact conjugation integral with two compact variables. Continuity and compactness give integrability of Φ using accretivity for the denominator.
+- 317–328. Split the conjugate of x with a=y⁻¹J⁻¹y. Its remaining factor is accretive. Express the compact coefficient by Flensted–Jensen with one division by the compact squared norm.
+- 329–340. Substitute (y,k)=(vu,u⁻¹). The denominator loses u, and the preceding convolution gives the compact norm times F(v).
+- 341–350. The shear, inversion and swap preserve the product measure. Cancel the nonzero compact squared norm through both divisions, obtaining ∫F=norm squared times compact character.
+- 351–367. Right multiplication by a Borel matrix contributes a diagonal character and its conjugate from the opposite triangular adjoint, giving the squared modulus for each minor weight.
+- 368–378. Divide diagonal characters using nonzero diagonal entries. The two negative weights differ by 2ρ.
+- 379–410. Choose a phase of norm one by evaluating the weight difference on J. Combining both transformation laws gives the quotient exactly the squared modular factor.
+- 411–427. Accretivity guarantees continuity. Imported open-orbit integration supplies G integrability and the full compact integral minus the complement. The compact subgroup in all-positive signature maps measure-preservingly onto U(n), giving σ∫ψ=norm squared times character minus error.
+- 428–439. Near each accretive matrix the quotient is differentiable in its parameter with continuous compact variable. Analytic integration gives analyticity of the complement term.
+- 440–469. Substitute xᵢ=εᵢz^fᵢ. On an accretive arc of the unit circle, Jx is diagonal with entries z^fᵢ and Laurent evaluation acquires the sign monomial times z^(f·γ).
+- 470–488. Continuity gives such an arc near one. Nonzero circle derivative provides accumulating distinct points. Analyticity near the connected positive real ray propagates the identity there.
+- 489–514. Any outside unitary must have a nonzero cross-sign entry or it lies in G⊂GB. The strict estimate at r=0 persists locally, and compactness gives a common r>0, allowing the chosen entry to vary.
+- 515–541. Write μ=λ+ρ. Bound 2|eᵢ| by C and take s>C. Restricted compact mass ≤1 reduces the dyadic integral bound to the pointwise estimate.
+- 542–556. Reverse order o forces steps at least s−C for exponent −(so+e) relative to −μ. The cross-sign gap gives h eligible thresholds. Compute the diagonal denominator exactly and multiply by the gain.
+- 557–565. The large-entry estimate bounds the numerator by |kᵢⱼ|^(2h)/r. The denominator estimate yields a constant times 2^(−s(o·μ+h)), which need not decay absolutely if the exponent has the opposite sign.
+- 566–590. Suppose a prohibited low coefficient survives. Choose a minimum-level β of P and normalize by its power along x=εt^o2^(−e). Shift Q by L=o·μ+h.
+- 591–609. At t=2^(−s) use continuation with exponent so+e and positive base 1/2. The error estimate compensates for the shift by L.
+- 610–615. Shifted powers are nonnegative for P and strictly positive for Q by the strict hypothesis. The inequality extends to zero, killing the least-level sum for every e.
+- 616–632. The characters e↦2^(−e·γ) are distinguished on coordinate units. Linear independence separates tied exponents. The sign monomial never vanishes, contradicting β in support.
+
+## Lib/DiscreteSeries/Character/FormalDegree.lean | 1–592
+
+- 1–50. Combine the multiplicity and open-orbit calculations for nonempty U(p,q), doubled parameters and gap H=500n³+10n⁵ between opposite-sign λ entries. The degree uses compact dual volume as in Defs 197–201.
+- 51–63. For integral reverse order o, perturbing one entry by ±1 preserves weak opposite order to b. Apply rearrangement twice to gain at least |bᵢ−b_{w(i)}| under any permutation.
+- 64–82. Expand the signed sum of block alternants over all permutations. Each block permutation contributes the full determinant since its sign cancels the column permutation. The multiplicity is the order of the block Weyl group.
+- 83–105. Take o to count all higher labels and N=4n². The root product with noncompact power N has nonnegative exponents by the leading monomial lemma, hence nonnegative levels.
+- 106–120. Bound each count by n. The reference reverse-count level is at most n³+4n⁵, strictly below H for nonempty rank.
+- 121–138. For D the noncompact product oriented by −l and δ its higher cross-sign count, D^k has unique top kδ at reverse level o with coefficient one. Consider convolution with a formal series based at a, where b=a+kδ preserves label order.
+- 139–159. Invert a permutation witnessing an alternant term to place γ−β in the shifted cone. This bounds its level by o·a. Weyl invariance keeps the permuted β in D^k support, with strict loss unless it is kδ.
+- 160–173. For γ=b injectivity and strict order let rearrangement force every such permutation to fix each index. Strict loss then excludes all β except kδ.
+- 174–180. The single surviving coefficient equals t(a)=1. Any supported γ admits at least one contributing term, hence a block permutation with level ≤o·b. This does not bound γ itself.
+- 181–203. Compact and noncompact factors partition the full denominator. Reversing the latter flips one sign for each opposite pair, yielding D=(−1)^(pq) times the forward product.
+- 204–220. Split larger labels into like and unlike signs to obtain lowestKType+lowerCount Eq=paramAddRho+o−δ.
+- 221–244. For 2κ=l+n−1, b=κ+Nδ preserves order. A drop greater than Nn dominates any count change. Otherwise the large gap excludes sign changes throughout the interval, leaving the opposite-sign count unchanged.
+- 245–266. A permutation changing a sign incurs a level gain at least the cross gap. Under the strict cutoff for every supported factor exponent, only block permutations contribute, so the two multiplied alternants agree at low levels.
+- 267–272. Injectivity of κ makes identity the sole permutation producing κ itself.
+- 273–288. If two antisymmetric polynomials disagree up to scale at an exponent, at least one supports it. Transport to its low representative and cancel the common permutation sign for a contradiction.
+- 289–311. Strict inclusion of larger-label sets makes o reverse order. Define numerator exponent κ=paramAddRho+o and use complementary counts and parity to derive 2κ=l+n−1.
+- 312–323. With all signs one the cross correction vanishes. The full denominator times the compact lowest character is the full alternant at κ.
+- 324–337. Root reversal changes only a sign. Translate both sides of the level bound by the same exponent level.
+- 338–362. Since κ halves label differences, its cross gap is H. Apply the translated bound with relation Ne on the compact form, whose corresponding product is empty. Thus D^N times the full and block alternants agree through o·b.
+- 363–384. Invariance of D and antisymmetry of the block alternant make their product with power N antisymmetric. The alternant itself supplies the formal series with base κ and zero cone shift.
+- 385–421. Obtain P=Vc D^(N+1) Θ from multiplicities, where Θ is the degree-scaled orbital integral. Independently obtain the phase comparison on the accretive sector with compact weight Λ=λ−ρ.
+- 422–435. The phase σ has norm one so define c=degree·Λ.kTypeNormSq·(−1)^(pq)/σ. The common reference exponent b equals the original lowest shifted weight plus (N+1)δ, since its base is κ−δ.
+- 436–443. Apply the cone argument to P with power N+1 and to D^N times the block alternant with power N. Both have coefficient one at b and low representatives for every supported exponent.
+- 444–458. Substitute the sector comparison. Extract one D to complete the full denominator with sign. Subtract c times D^N times the full alternant. What remains is the error times the full denominator and D^N with scalar −degree·(−1)^(pq)/σ.
+- 459–467. Use the translated bound with relation Eq and shift paramAddRho to exclude every coefficient of that difference through o·b. Replace the full alternant there by the block one and extend equality by antisymmetry.
+- 468–472. Comparing the two coefficients at b fixes c=1. Taking norms removes both unit factors. Positivity gives degree times compact squared norm one, and substitution identifies the orbital polynomial.
+- 473–480. Take the reciprocal and apply the compact dimension formula to obtain the Weyl dimension polynomial, independently of the signature under the gap hypotheses.
+- 481–510. Extend D^(N+1) to a class function and evaluate the weighted integrable family at the given diagonal. Injective coordinates ensure this factor is a unit, giving absolute convergence for the unweighted coefficient.
+- 511–541. For the stable sum write V for the full compact denominator and s=(−1)^(pq). Antisymmetry of V and Vc D^(N+1)=D^N sV isolate the permutation signs.
+- 542–555. Evaluate at every permuted regular torus point and cancel D^N there. Square the permutation sign to one to express V(x)s times the normalized integral as a signed permuted block alternant.
+- 556–569. Conjugating the kernel integral recovers the degree-scaled coefficient integral. Sum over all permutations, use the full alternant identity and cancel V(x)≠0. The result has the block Weyl order and conjugated compact character.
+- 570–592. Bundle degree and regular stable sum. TraceComparison 581–602 applies the second component at each place and uses even place count for the sign. FillingData 351–354 and SpanningTheorem 99–107 use the degree. SmoothAlgebraicForms 538–562 proves its compact product separately by Schur orthogonality.

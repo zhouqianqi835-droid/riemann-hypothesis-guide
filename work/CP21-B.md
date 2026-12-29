@@ -1,0 +1,375 @@
+## Lib/Weil/DualPair/Defs.lean | 1–722
+
+- 1–25. Preview Hom, the determinant twist, the theta functional and the real and finite inputs of a modular kernel.
+- 26–46. Specify background point, Weil choices, characters trivial on rational elements and integrated real vectors from NamedData.
+- 47–71. Set character conventions and finite index types for the two spaces.
+- 72–94. Read rows first. Product signs give the Kronecker product of the standard diagonal forms with the source transposed.
+- 95–114. Transport the unitary Kronecker homomorphism through standard coordinates. Define norm-one determinant and its finite restriction.
+- 115–132. Construct Hom with Gram matrix J_T ⊗ (J_S⁻¹)ᵀ and matching point. Multiply Kronecker factors separately and invert and transpose the source Gram identity.
+- 133–153. Restrict υ to norm one. Distinguish base change divided by υᵏ from the twist by υ to half-rank rounded down.
+- 154–172. Standard character counts negative signs. Sum adds counts and negation replaces the count by its complement.
+- 173–190. Twist ω by b(det g)⁻¹ a(det h). Scalar multiplication respects composition. Apply θ to the result.
+- 191–213. Require a nonzero ideal with no place dividing it alongside its conjugate.
+- 214–239. Nonzero gives a finite residue ring and finite place set. Choose the reduction from the joint existence theorem.
+- 240–256. Cut to those places by the idempotent, evaluate after integral reduction and return zero outside. Both branches are linear in Ψ.
+- 257–269. Apply the Schrödinger operator of the matrix test to vacuum, then integrate the real vector.
+- 270–288. Specialize the real vector to a Fock polynomial for modKernel and use the two standard characters for stdKernel.
+- 289–323. Package generator conditions including valuations, reduction kernel, integrality, off-set value one and ideal multiplication test.
+- 324–350. Choose a generator for this same reduction. Recover disjointness and surjectivity via global representatives.
+- 351–362. Lift two residues, patch integral adeles by a dividing idempotent combination, then map idempotence and divisibilities back.
+- 363–391. Extract generator specifications and identify reduction kernel with the extended ideal.
+- 392–410. Equality at selected places makes the difference a generator multiple supported elsewhere. Cutting by the idempotent therefore preserves reduction.
+- 411–423. Lifting one yields precisely the selected integral box.
+- 424–441. On that box the point mass lifts to a coset indicator by testing the generator inverse against each difference.
+- 442–455. Outside, membership in the coset would reconstruct integrality by multiplying back and adding the representative.
+- 456–474. An integral shift preserves the box and adds its reduction, so lifting intertwines translations.
+- 475–495. Approximate modulo one nonzero ideal element killed by both maps to extend equality on integers. Apply to nested quotient maps.
+- 496–513. Idempotence gives dependence only on selected places. Expand into point masses and lift representatives to prove local constancy.
+- 514–521. Reuse box compactness for support in the selected components.
+- 522–537. Express localInner as the integral of the lift of the conjugated product with integrality imposed off the set.
+- 538–548. Integral representatives preserve this domain under translation. Schwartz–Bruhat control gives integrability.
+- 549–561. Sum translates, use the box Fourier identity at zero and divide by the vector count for a mean.
+- 562–575. Feed surjectivity, kernel description and self-duality to the imported primitive character construction.
+- 576–595. Choose ψ′ and record primitivity and its evaluation at reduction using t⁻¹.
+- 596–616. Disjointness places the conjugate translation inside the joint set. Acting on the projected datum multiplies the box test by a character.
+- 617–634. State the translation for the lift of ψ′ paired with an integral representative and isolate its function identity.
+- 635–647. Push reduction through the dot product on integral inputs and check zero outside. Use double conjugation to identify the translate.
+- 648–662. Target a weighted mean of finite Heisenberg translates for a residue point mass, with representatives chosen for all vectors.
+- 663–671. Character orthogonality on y−a gives the normalized Fourier expansion with weight ψ′(−a·b).
+- 672–686. Disjoint supports kill the self pairing, removing the extra phase. Substitute each translate and distribute the linear maps.
+- 687–712. Mapping rational A ⊗ Bᵀ and multiplying by the inverse Hom point gives x_T⁻¹A ⊗ (Bx_V)ᵀ.
+- 713–722. Recover Gram invertibility from its unit property.
+
+## Lib/Weil/DualPair/Kronecker.lean | 1–53
+
+- 1–22. Describe row-first matrix coordinates and the product map of unitary groups.
+- 23–31. Package a Kronecker product of units using the product of their inverses in the same order.
+- 32–46. For SK = 1 identify K with S⁻¹. Tensor the target unitary identity with the inverse transpose of the source one. Inversion and transpose reverse order twice, ensuring multiplicativity.
+- 47–53. An entrywise ring map respects the Kronecker product.
+
+## Lib/Weil/DualPair/WeilAction.lean | 1–818
+
+- 1–34. List imports and planned rational, real, finite and theta lift laws.
+- 35–59. Recall Fock multiplier, sign blocks and adelic conventions.
+- 60–81. Prepare the joint action and matrix calculations over finite types.
+- 82–99. Matrix and pair-indexed function conversion is inverse and preserves addition, zero and scaling definitionally.
+- 100–111. Expand the conjugated dot product into tr(xᴴy). Row-first coordinates are Mathlib vec of the transpose.
+- 112–125. Use the vec identity on the transpose to make A ⊗ Bᵀ act by x ↦ AxB.
+- 126–149. Specialize to hxg⁻¹ and prove continuity by entries of the Kronecker map.
+- 150–171. Identify the real and finite factors and show a finite pair has trivial real image.
+- 172–185. Determinant is continuous and projects to finite determinant. Kronecker gives det(h)^n det(g)^−n′.
+- 186–204. Evaluate the determinant at each infinite and finite place by ring maps.
+- 205–223. Convert rational matrices by the inverse Hom point. Rational entries remain rational under the conjugated Kronecker product, using closure under inverse in Γ.
+- 224–234. Conjugation by the point leaves determinant unchanged, so automorphic characters kill rational determinants.
+- 235–253. Expand pairWeil. Nonvanishing of the circle denominator yields joint continuity.
+- 254–262. The unit norm scalar cancels in the inner product and ω preserves it.
+- 263–278. For rational group elements apply rational substitution to their Hom image. The twist disappears and the input matrix becomes h⁻¹xg.
+- 279–294. Right multiplication acts on the datum by the representation law. Continuity passes through θ.
+- 295–316. Set up the real model and preview the block diagonal laws.
+- 317–332. Repeat Hom signs at each place and combine real matrix actions into a block unitary.
+- 333–344. Multiply realWeil by the product of determinant powers γ on target and −γ′ on source. Product and power rules give a representation.
+- 345–356. Kronecker continuity and nonzero determinants handle joint continuity including negative powers.
+- 357–374. Identify principal minors with block determinants. Block triangularity gives their product for the total determinant.
+- 375–390. Use multiplication of the negative minor for u⁻¹u to express the real multiplier as inverse negative determinant.
+- 391–399. Ordinary unitarity of sign-preserving blocks preserves the Gaussian.
+- 400–413. Separate the vacuum into real and finite components. Check off-sign zeros in the real block sum.
+- 414–422. Integral action and inverse preserve lattice membership. Combine finite pairing preservation with real Gaussian invariance.
+- 423–444. For compact factors flanking an arbitrary point, off-sign zeros give multiplicativity of the negative minor on either side.
+- 445–452. Finite multiplier is one on integral points and unchanged by their left and right actions. Combine with real products.
+- 453–462. Rewrite vacuum coefficients as evaluations and apply inverse substitution with the multiplier.
+- 463–481. For block isometries state the polynomial substitution, use inverse equal to conjugate transpose and preserve the Gaussian.
+- 482–495. At positive coordinates conjugation of inverse entries gives transpose entries. Negative coordinates use inverse entries. Cross-sign terms vanish.
+- 496–504. Compose polynomial evaluations and restore the inverse negative minor.
+- 505–515. If product signs differ, one factor entry vanishes by the corresponding sign condition.
+- 516–539. For a block pair specify the vacuum character and substitution, choosing yᵀ and x⁻¹ on equal signs and y⁻¹ and xᵀ otherwise.
+- 540–550. Apply block preservation to each Kronecker matrix and combine across places.
+- 551–568. Separate the negative minor of the inverse by multiplying with y ⊗ 1 and justify division by its nonzero minor.
+- 569–582. Group by sign to count repetitions of each opposite-sign block. Multiply over places and insert the weight twist.
+- 583–591. Split determinants into two nonzero minors and collect exponents. Off-place blocks vanish in substitution.
+- 592–606. Apply to one for the vacuum scalar. Target exponent is γ minus the opposite source count and source exponent is opposite target count minus γ′.
+- 607–624. Package pairThetaKer using continuity and rational substitution for left invariance.
+- 625–639. With both HasWeight instances, use their real characters and omega_integrated to act on the real vector.
+- 640–648. Finite elements act on the remaining datum without needing weight hypotheses.
+- 649–661. Real target action alone uses only the weight of a, since the source determinant is one.
+- 662–676. Split an arbitrary pair and compose the two actions by the representation law.
+- 677–697. For finitePart data seek open stabilizers on both sides. Embed the product of finite groups.
+- 698–708. The induced continuous circle character equals one near identity by char_eventually_eq_one.
+- 709–725. Pull back the untwisted stabilizer and intersect. A product of open subgroups lies inside and fixes the twisted datum.
+- 726–747. Return to rational coordinates and the Heisenberg pairing.
+- 748–760. Define the additive matrix map w ↦ x′⁻¹wx and pull back β.
+- 761–770. Let a family indexed by basis type supply both characters.
+- 771–780. Apply Gram identities and trace cycling to obtain the standard additive character at ȷ/2 times tr(y* x), with the form adjoint.
+- 781–794. Finite coordinates include α⁻¹. Define homHeisenbergOp by applying ϱ at the converted matrix.
+- 795–805. Introduce IsThetaLift for maps between algebraic forms on standard positive spaces, linear in finite data and form.
+- 806–818. For each polynomial and source functional demand one target functional valid for every family index, finite datum, form and target point. This defines a predicate.
+
+## Lib/Weil/DualPair/MixedModel.lean | 1–435
+
+- 1–23. Outline the induced splittings, rational sums, zero term, Levi and radical actions.
+- 24–54. Fix dual frames k,l and middle isometry i. A slice is translation along l followed by the k average.
+- 55–72. Construct the dual frame from the inverse adjoint point and signs. Move ϱ past pairWeil by inverse matrix action.
+- 73–90. Splitting the source, use transposes of form covectors and J_T⁻¹ in the k frame. Tensor Gram identities give the dual isotropic pair.
+- 91–106. Check the middle Gram and both orthogonalities by adjoints and Kronecker multiplication. Multiply dimension identity by target rank.
+- 107–122. For split target use k ⊗ J_Tᵀ, l ⊗ 1 and i ⊗ 1. Factor Gram products and dimension.
+- 123–132. Orthogonality of k frames and equality of middle inclusions pass to Hom and imply equality of zero terms.
+- 133–152. Compare the two induced composite splittings via isotropy in blocks, then invoke zeroTerm_comp for successive averages.
+- 153–168. Source k uses inverse dual frame and transposed l-coordinate. Source l uses inverse point and transposed k-coordinate.
+- 169–181. Source middle uses transposed middle coordinate. Target k uses the dual frame transposed and target middle uses identity.
+- 182–196. Define homSlice by translating by x times kCoord and then taking zero term. Identify at x_T⁻¹x with the ordinary slice.
+- 197–206. Reindex the imported theta slice sum by currying rational matrix entries. Obtain HasSum.
+- 207–221. Compare swapping frames before and after forming Hom via l isotropy and equality of middle maps.
+- 222–232. Apply the theta expansion to a translated datum to express the evaluation as a sum over rational shifts.
+- 233–244. Use integrable slices, continuous evaluation and periodicity to unfold the quotient mean into an adelic integral for the swapped zero term.
+- 245–259. Expand the general mixed law in matrices. Translation by y shifts x by yk, acts by ϱ(yi), and inserts a trace phase involving yl and 2x+yk.
+- 260–269. Norm-one ideles remove the absolute value factor from chiAdelic.
+- 270–283. Given gk = km and prescribed middle block g₀, assemble mutually inverse frame and coordinate matrices.
+- 284–290. Take determinant in triangular coordinates to obtain divStar(det m) times det g₀.
+- 291–307. For split source twist a by υᵖ. Adjoint of the frame equation gives lCoord g⁻¹ = mᴴ lCoord.
+- 308–322. Compute the Hom frame action, its middle block and determinant det(h)ᵖ star(det m)ⁿ′.
+- 323–333. Cancel the h twist against chiAdelic. Apply zeroTerm_omega with inverse b.spaceChar at det m and |det m|^(n′/2).
+- 334–350. For split target twist b by υᵖ. Frame action in dual coordinates is Y ↦ mYh⁻¹.
+- 351–359. Identify the middle pair and determinant (det m)ⁿ′(det h)⁻ᵖ.
+- 360–370. Cancel characters and apply zeroTerm_omega with direct a.spaceChar at det m and the same norm power.
+- 371–387. Commute ϱ across the Levi pair then apply the source zero-term formula to obtain the slice at h⁻¹xm.
+- 388–400. Radical elements have both frame and middle action equal to identity.
+- 401–411. Divide out the twist to prove zero-term invariance. Move translation through the radical and reduce to the zero slice of a translate.
+- 412–426. Compare additive characters via the sum with the conjugate. The ȷ times self-conjugate c term cancels, leaving the half trace of z xᴴ ε′ x.
+- 427–435. Substitute the phase into homSlice_rho. The slice index stays x and the smaller action translates by x cᴴ ε₀.
+
+## Lib/Weil/DualPair/Flip.lean | 1–611
+
+- 1–27. Outline the adjoint transport to (W,V⁻) and the additional step giving conjugate reversal to (W,V).
+- 28–49. Recall Weil choices, residue character, pointed spaces, data model and twisted pair action.
+- 50–71. Set up signs t′ = −t and integral unit c with star(c)c = −1.
+- 72–92. Assemble flipIdele and the star-coordinate equivalences. The adelic finite factor cα/ᾱ reduces to c in finite coordinates.
+- 93–105. Sign reversal compensates real conjugation in β. Preserve Gaussian and use norm −1 with the starred additive character.
+- 106–114. Check finite pairing and integral lattice conditions using conjugation and the integral unit.
+- 115–126. The input map is the signed adjoint scaled by flipIdele c 1. Coordinate pullback runs the other way on functions.
+- 127–149. Verify compatibility of matrix actions by signed adjoint. map_omega reduces intertwining to a multiplier ratio.
+- 150–166. Compare with negation of the inverse via reindexed transpose. Transport the finite saturating element and match real minors.
+- 167–171. Conjugation of the multiplier under inversion and the Hom determinant supply υ powers on swapped arguments.
+- 172–185. Seesaw.flipSpace negates J and scales the point by the conjugated flip idele. Its finite norm cancels that sign.
+- 186–201. Combine original and multiplier characters to obtain b⁻¹υ^rank(W), a′⁻¹υ^rank(V) at h and neg g.
+- 202–220. With matched points, V.J⁻¹ ξᴴ W.J witnesses rationality after adjoint transport.
+- 221–227. Apply uniqueness of theta functionals and invert the nonzero unit phase to get a uniform factor.
+- 228–242. For named data the finite input becomes c yᴴ and places change to their conjugates, still disjoint.
+- 243–251. Check idempotents and conjugate closure commute with transport, then apply map_schrodingerOp.
+- 252–267. Allow a point discrepancy l. For fixed b seek a phase uniform in a′, data and points with matrix g′ = lg.
+- 268–287. Move V′ by l, apply intertwining and theta proportionality, then restore its point at cost of b′(det l).
+- 288–310. Define flipPoly by signed variable transposition. Holomorphic coordinates give −s_i t′_j after swapping indices, preserving the Gaussian and coefficients.
+- 311–332. Prepare the modular flip by using point masses and characters as tests.
+- 333–345. Define the finite scalar ū/u for u = generator times α and vacuum translation by the negative generator inverse on selected places.
+- 346–360. Idempotent absorption and projection fixing vacuum express that translate by a shifted box.
+- 361–376. Principal ideal equals reduction kernel. Quotient cardinality and index give finite idele norm 1/N𝔪.
+- 377–394. Use the supported scalar formed from the generator alone to convert translates to point masses up to one constant.
+- 395–413. Compute its determinant over the chosen places using disjointness. The resulting norm is N𝔪^m.
+- 414–429. Circle factors contribute norm one, so ‖C‖² = N𝔪^(mn). The supported action sends the box condition to integrality of (x−w)/generator.
+- 430–447. Aim to transport the translate by the flip for −c to a trace character shifted by −star(c).
+- 448–458. Check the flipped finite vector, commute through ϱ, fix vacuum, and convert the lifted dot-product character to a matrix trace.
+- 459–479. State the modular flip for opposite signs and matched points. The output uses unnormalized matrix Fourier, signed polynomial swap, and g times flipScalar.
+- 480–495. Split the scalar between the generator and α. The α ratio matches the points for the flip by −c and yields phase z.
+- 496–509. Take (zC)⁻¹ for normalized size. Lift one residue matrix and identify the combined scalar on the argument.
+- 510–525. Move the finite action through integration and into the kernel argument. Apply the flip and identify both transformed factors.
+- 526–532. Expand into point masses. Bilinearity and the Fourier sum give the result for arbitrary D.
+- 533–548. Conjugate reversal swaps a and b, uses Fourier on conjugated values and flipPoly on conjugated coefficients, with the finite shift retained.
+- 549–558. First negate the source by conjugation, then flip back using normNegOne. Multiply the two constants.
+- 559–569. Reindex by inverse normNegOne to remove the shifted Fourier character. Cancel inverse character twists.
+- 570–587. For a signed line fix k before choosing the constant and Fourier character. Normalize with the number of residue columns.
+- 588–596. Check norm and point matching for normNegOne to either sign power.
+- 597–611. Apply the modular flip. Nonzero normalization permits a unit constant, absorbing a change to arbitrary a′ via its determinant ratio at the fixed shifted k.
+
+## Lib/Weil/DualPair/KernelLaws.lean | 1–560
+
+- 1–25. List the laws of the modular kernel and the direct sum specializations with standard characters.
+- 26–56. Recall the finite model and negSource pullback from FiniteAction.
+- 57–67. Reduce lattice stabilizers to GL over residues and commute with quotient factors.
+- 68–85. Define finite standard target evaluation, vacuumDatum in finitePart and separate row and column renaming.
+- 86–103. Package bilinearity in the residue test and polynomial by distributing each map in the datum.
+- 104–114. Twisting the two characters scales the operator by μ(det h)/μ′(det g).
+- 115–131. Pass the same scalar through θ and specialize to modKernel.
+- 132–147. For a standard-level pair use the projection law to calculate the vacuum scalar.
+- 148–162. Use liftIntegralFn_mul to commute reduction with k′⁻¹xk. Transport through the Schrödinger operator and integration.
+- 163–181. Translate the source argument on the right. Absorb b(det k)⁻¹ into the test of x times reduced k via pairTheta_mul.
+- 182–200. Translate target finite argument on the right. Use a(det k) and inverse reduced k on the left of the input.
+- 201–216. Integrality on all coordinates is equivalent to integrality on both blocks, so lifts of block products factor.
+- 217–235. State the datum product for a sign-preserving bijection, separate finite tests and renamed polynomial factors.
+- 236–239. Combine integrated products with the real polynomial and finite operator product laws.
+- 240–257. The target seesaw needs compatible signs, block point and block group matrix. Split tests by rows and multiply target characters.
+- 258–270. Build the joint datum by boxProd. Use the group hypothesis for pairWeil and the point hypothesis for θ.
+- 271–283. Direct target sums supply the block conditions automatically.
+- 284–297. Direct source sums split the columns and multiply source characters.
+- 298–309. Form the source product datum and use pairWeil_boxProd_source and theta_boxProd_source.
+- 310–320. Apply stdChar_sum for target row blocks.
+- 321–331. Apply stdChar_sum for source column blocks.
+- 332–351. Reduce the norm −1 unit. For antilinear source negation check that scaling commutes with every finite cut.
+- 352–361. Sign change conjugates the real holomorphic coordinates. Real vacuum invariance gives the coefficientwise conjugate polynomial.
+- 362–379. Inverse unit preserves the integral test and reduces multiplicatively inside the box. Outside both functions vanish.
+- 380–389. Combine finite and real transport and state the resulting conjugate kernel with inverse characters times rank powers.
+- 390–403. Obtain one phase from theta transport before choosing characters or modulus. Use negSource intertwining on the datum.
+- 404–422. For standard kernels isolate the remaining υ power at det g, with exponent minus the target signature.
+- 423–434. Identify the source character by stdChar_neg. Divide opposite and original target characters and apply the twist formula.
+- 435–454. For contained ideal 𝔪′ split its place set into old and added places. Disjointness from conjugates holds on the union and added set.
+- 455–469. The finer lift of the pullback equals the old lift times the additional box on integral inputs by reduction congruence.
+- 470–476. Nonintegrality kills one factor. Split the union operator and use the extra box projection fixing vacuum.
+- 477–486. Substitute the equal data to preserve modKernel for all group arguments.
+- 487–501. Relabel both sides via sign-compatible bijections. Plan a box product with an empty space.
+- 502–514. Assign the trivial finite and real factors to the empty block. Its theta value is the empty product one.
+- 515–528. Check block point and matrix identities. Product with the empty datum realizes the renamed tests.
+- 529–532. Determinants stay the same. Apply ω and θ product formulas and remove the unit factor.
+- 533–549. State target row splitting for standard spaces at finite unitary block elements.
+- 550–560. Constant signs, standard point and reindexed finite block matrices supply the three hypotheses of modKernel_block_right.
+
+## Lib/Weil/DualPair/HolomorphicData.lean | 1–334
+
+- 1–25. Introduce holomorphic data, adelic holomorphy and multiplication of level functions by theta kernels.
+- 26–49. Distinguish the stronger rowwise mixed derivative condition from vanishing of their sum.
+- 50–70. Fix a positive-first ordering convention, weights and real action.
+- 71–87. Define the primitive trace character and the diagonal Fock coefficient of a polynomial.
+- 88–105. Holomorphic data test every continuous linear functional on the first orbit. Adelic holomorphy tests each right real translate at every base point.
+- 106–113. Intersect rapid automorphic functions with principal-level invariants.
+- 114–131. For a positive target require joint highest vectors at every place, same-sign ordering compatibility and a product in disjoint variables.
+- 132–144. Renaming preserves nonvanishing. Swap the pair and use column highest weight for same-sign raising operators.
+- 145–152. Different signs must be positive then negative, so every mixed derivative term vanishes by the joint hypothesis.
+- 153–165. Choose the determinant-twisted column representation and factor the global orbit via piTensor.
+- 166–170. Compose the functional with that multilinear tensor and apply the imported highest coefficient criterion.
+- 171–184. With injective parameters and conjugate Weyl intertwining, propagate holomorphy from the highest vector.
+- 185–198. Express star ξ by a finite sum of translates. Conjugate coefficients, commute the two actions and sum holomorphic coefficients.
+- 199–211. For characters of the specified weights and fixed target point, assert adelic holomorphy for the integrated datum.
+- 212–220. Move real right translation inside via pairWeil_integrated and apply the defining property to the composite bounded functional.
+- 221–237. Record maximal operator norm and unfold rapidOfLevel membership into rapid automorphy and pointwise right invariance.
+- 238–252. Conjugation preserves decay and invariance. Distribute products across finite combinations when each product belongs to the submodule.
+- 253–266. Rapid decay and continuity give integrability termwise, permitting finite sums under the quotient integral.
+- 267–281. Set notation for multiplying by a kernel with residue and polynomial inputs.
+- 282–295. If b has tame part trivial off the modulus, identity reduction kills both its determinant scalar and the test change.
+- 296–312. Use the open kernel of reduction, continuity and left rational invariance to prove automorphy in g.
+- 313–316. Multiply moderate growth of the kernel at fixed h by rapid decay of F.
+- 317–334. If N generates the modulus, principal-level elements reduce to one. Both factors retain right invariance and the product retains rapid decay.
+
+## Lib/Weil/DualPair/TwoEdges.lean | 1–311
+
+- 1–29. Introduce joining consecutive Hom data, finite tensor identification and rational invariance for two of three groups.
+- 30–50. Review the pointed spaces, vacuum model, determinant factors and opposite space.
+- 51–74. Join by flipping the first datum through the scaled adjoint and taking the box product with the second into V⁻ ⊕ V″.
+- 75–84. tripleWeil acts from the middle group to the outer block sum. It includes both rank twists and the flip correction.
+- 85–96. Linearize the joining map on the tensor product of finite parts. Define rank-twisted finite action.
+- 97–117. Unfold arrowProduct and record the two restriction identities for stacked rows.
+- 118–124. Scalar change of the point cancels in rational coordinates for neg g.
+- 125–144. Evaluate the flip theorem at identity and multiply by the other theta factor. The resulting constant is asserted nonzero and chosen via a phase.
+- 145–156. Stacking the form adjoint of w with w′ intertwines the two Heisenberg translations. The flip takes the first adjoint back.
+- 157–171. Finite translations split with normNegOne times conjugate transpose on the first block and unchanged second block.
+- 172–187. Expand the semicharacter by blocks. Sign reversal on the first norm term requires its squared semicharacter. Move ϱ through both maps.
+- 188–207. Vacua join to vacuum. Intertwine the two twisted actions via flipCoords_map_omega and omega_boxProd, checking the scalar product and block action.
+- 208–216. Translated theta gives point evaluation, hence separates finite data.
+- 217–229. For a tensor in the kernel, contract with these separating evaluations on the first factor using tensor_eq_zero_of_separating.
+- 230–240. Lift the first point through the flip, evaluate the second, expand into pure tensors and cancel the nonzero theta factor. Injectivity gives a left inverse.
+- 241–251. Compare the two spans of translates via the joined vacuum and finite translation formula.
+- 252–263. Reduce the remaining inclusion to realizing each pair of finite translation parameters in one block vector.
+- 264–271. Undo unit scaling and conjugation by surjectivity, stack with the second parameter and cancel the nonzero scalar.
+- 272–282. Tensor induction extends intertwining from pure finite tensors to their sums.
+- 283–295. Rational γ embeds as neg γ plus identity on the outer sum. Apply rational invariance of the trivial-character pair using δ in the middle.
+- 296–311. Rational determinants kill the remaining twists. Repackage invariance under left multiplication of the first two arguments for arbitrary joined-space data.
+
+## Lib/Weil/DualPair/GaloisLaw.lean | 1–411
+
+- 1–24. Preview conditional semilinear compatibility on the finite part after factoring a translation scale.
+- 25–52. Depend on FiniteAction. Construction of such maps is attributed to another file.
+- 53–67. Define the multiplier ratio. Applying σ to Δ times its conjugate fixes the product because the squared norm is a natural lattice index.
+- 68–81. Identify the finite determinant idele. Express conjugate Δ as υ(det g) times Δ.
+- 82–97. Clear nonzero denominators for ratio squared υ/σ(υ). The normalized expansion coefficient Δ/‖Δ‖² acquires the ratio since the index is fixed.
+- 98–112. Self-duality and injectivity of σ make integrality equivalent before and after multiplying by the additive character scale t.
+- 113–125. Use single-place adeles to test 1 and inverse uniformizer, forcing valuation one at each place.
+- 126–142. Obtain an integral unit of the same norm as b. With disjoint R and its conjugate, cut it to one on R and the norm on conjugate places.
+- 143–159. Orthogonal idempotents give norm preservation and multiplicativity. Cut the inverse too for an integral unit a.
+- 160–167. The quotient b/a has norm one, yielding b = ua with a trivial on R.
+- 168–185. Identify scalar matrix multiplication and state invariance of the sum of vacuum translates under integral unit scaling.
+- 186–201. Multiplication by the unit and inverse preserves the lattice and its intersection with the inverse g-lattice.
+- 202–209. Descend to a quotient permutation. Independence of representatives identifies summands and bijectivity preserves the sum.
+- 210–224. Require semilinearity, compatible additive character scaling by b star b, preservation of finitePart and translation intertwining there.
+- 225–241. The semicharacter transforms by the same scale in the quadratic pairing, so normalized translations intertwine too.
+- 242–260. Compose with inverse scalar Weil action to remove u. Norm one leaves the character law intact and covariance removes u from translations.
+- 261–275. For a unit scale, pull each lattice translation back by its inverse. The image of vacuum is lattice fixed in finitePart and hence a multiple, possibly zero.
+- 276–290. For finite g use compactness and openness for finite index of the quotient in the vacuum expansion.
+- 291–300. Map each summand, reindex by the unit, and transform the coefficient to get the ratio law on vacuum.
+- 301–310. Extend by span induction. The two compositions scale translated parameters identically because the unit commutes with g.
+- 311–327. When a is one on R, the box condition is unchanged by scaling its translation.
+- 328–333. Use the idempotent equation for the phase and apply σ via the assumed character identity.
+- 334–346. Under a vacuum scalar hypothesis expand a Schwartz–Bruhat test in translates of the box.
+- 347–355. Move each operator across L using the projection fixing vacuum. Semilinearity transforms coefficients and the previous box law identifies σ ∘ Ψ.
+- 356–370. Apply the norm factorization to b and take R empty to deduce finite adelic invertibility.
+- 371–386. For arbitrary scales factor again, apply the unit case to ω(u⁻¹)L on finite data and commute the central scalar action back.
+- 387–398. For each conjugate-disjoint R seek one c and unitary u valid for vacuum and all tests supported there in the Schrödinger model.
+- 399–411. Choose a trivial on R, apply the unit vacuum and named data formulas, then restore ω(u). Neither nonzero c nor existence of L is proved here.
+
+## Lib/Weil/Lift.lean | 1–977
+
+- 1–34. Outline joint highest products, real half edges, two-way edges and arrows. The transpose uses a swapped kernel, while descent includes conjugation.
+- 35–55. Recall forms, Fock tensors, integrated representations and the large-gap projector setting.
+- 56–79. For positive rows define the column weight as vacuum weight minus signed multiplicities strictly above its position and below row count.
+- 80–88. Select entries in the p-square by signed row order, column sign and within-sign position.
+- 89–101. Reindex layers by sign, size and copy. A fixed position contributes once exactly when smaller than the size.
+- 102–114. Injectivity gives an equivalence from each column sign class to its initial interval by counting earlier columns.
+- 115–123. Row positions are bijective and opposite signs reverse their order.
+- 124–135. Two opposite positions add to N−1, forcing layer sizes sharing a row to sum above N. The fit condition excludes this.
+- 136–158. State the joint highest theorem under order injectivity, available columns, opposite size fit and the prescribed signed row weights.
+- 159–170. Choose row and column numberings, retaining the reversal identity.
+- 171–182. An actual copy certifies nonzero multiplicity, hence enough columns. Pull each layer position back to a unique row and column.
+- 183–193. Row layers are injective and intersections force equal signs by reversal and fit.
+- 194–202. A further-out row has no larger position, so belongs to the layer. Reindex layer counts for its weight.
+- 203–212. For columns all rows have one sign. Their column numbering gives injectivity and comparison of filtered counts gives closure.
+- 213–224. Count only matching signs with negative signed contribution. Apply the imported layering criterion and collapse entry sums at unique positions.
+- 225–249. Set up general archimedean groups and a Fock action Ω.
+- 250–265. Define conditional parameter negation and ParamsCorrespond by the local block rule everywhere.
+- 266–280. Select jointHarmonicAt by epsilon, arbitrary without existence. Multiply renamed choices across places.
+- 281–298. Convert the block rule to IsMatch and use symmetry to exchange parameters, weights and signs.
+- 299–305. Negating both parameters and the first sign vector complements both weights by rank.
+- 306–318. A match provides existence for epsilon_spec, making each selected polynomial genuinely joint harmonic.
+- 319–336. Use local uniqueness from row weight, highest conditions and harmonicity in both directions. Multiply scalars to compare global products.
+- 337–344. HasRealPart specifies the action on integrated data with arbitrary remaining factor.
+- 345–360. A half edge requires source cusp kernel, nonzero normalized zeta integral and target form status conditional on an open level of the lift.
+- 361–368. For every polynomial vector one compact continuous convolution must work uniformly across compatible kernels and forms.
+- 369–388. Repackage the two lift conclusions. Only the form conclusion needs the level condition.
+- 389–408. An edge also gives a half edge in reverse with conjugate types. Set up placewise oscillator representations and nonempty source.
+- 409–425. State integration through piTensor and a continuous linear map under a common representation growth exponent and matching moments.
+- 426–433. Bound the tensor by its operator norm times independent integrable factors.
+- 434–443. Commute point evaluations through the integral, factor the product measure integral, then apply the bounded map.
+- 444–461. Specialize to typeKernel acting through a factorwise source orbit with joint harmonics.
+- 462–475. Large gaps supply local moments of order card ι and, after parameter negation, the order-zero cusp property.
+- 476–493. For a form of type −l show the lift is unchanged by projecting each real vector through the type l operator.
+- 494–503. Inversion turns the l kernel into the −l kernel. HasRealPart identifies the action on the integrated datum.
+- 504–513. Source rapid decay yields continuous lift evaluation and a uniform bound depending on target height. Local moments control the real orbit.
+- 514–521. Bound the double integrand by the inverted orbit norm times a fixed height factor, integrable against real volume and finite quotient measure.
+- 522–536. Invert the real variable and move its action to y by lift_omega_left. Swap integrals and collapse realConv using the source form law.
+- 537–553. Set up the target convolution with both nonempty ranks and both factorwise actions.
+- 554–567. Assume continuous local weights with moments and local operators sending projected harmonics to projected v. Seek integrability and the lift identity.
+- 568–579. Apply tensor integration through the continuous lift functional to the projected harmonic orbit.
+- 580–589. Identify target translation with acting on the real vector. The lift ignores the inserted source projections on both sides.
+- 590–605. State nonvanishing of the normalized Fock coefficient integral for joint harmonics.
+- 606–619. Rewrite the conjugate kernel and factor the integral. Local pairings have positive real parts and the cusp normalization is nonzero.
+- 620–641. Build the half edge from −l to l′. Cusp and zeta conditions are already available.
+- 642–654. Swapped gaps provide moments for the target kernel. Local idempotence on projected harmonics gives integrable convolution fixing the lift.
+- 655–659. Continuity, rational invariance and the assumed open level permit isForm_realConv.
+- 660–672. Choose local bumps for every monomial. Form one polynomial-weighted sum of their products before fixing global data.
+- 673–689. Integrate each bump product by the target convolution lemma. Factor monomials into local tensors and distribute the finite sum by integrability.
+- 690–703. For nonempty groups take joint harmonics at l′ and −l and seek both half edges.
+- 704–718. Identify placewise determinant twists with exponents −γ′ and γ. Factor each real action on pure tensors.
+- 719–730. Use the swapped oscillator pair for the forward edge. Conjugating type kernels negates the parameters for the reverse edge.
+- 731–743. Every block-rule match validates the chosen harmonic, hence the edge for nonempty index types.
+- 744–763. Move to abstract theta kernels on a complete normed space and forms for two specified types.
+- 764–775. formLift is bilinear via chosen left inverses of rapid and form inclusions. IsArrow requires all source forms rapid and all their actual lifts target forms.
+- 776–789. Restrict pointwise conjugation as a conjugate-linear map between conjugate types.
+- 790–805. With both character weights, edge and finitePart hypothesis assert arrows for the pair kernel and its swap with reversed conjugate types.
+- 806–817. Obtain two open stabilizers via exists_level_pairWeil. pairWeil_integrated gives both real laws and lift_mul_right passes each stabilizer to the corresponding lift.
+- 818–822. The two cusp properties imply rapid decay. Use both half-edge form implications with the levels.
+- 823–843. Apply the swapped arrow to a conjugated target form and conjugate back to obtain descent of the original source type.
+- 844–868. Seek one polynomial functional κ scaling Petersson pairings for the lift and transposed lift uniformly in spaces, allowed characters, finite data and forms.
+- 869–881. Obtain target cusp by conjugating the reverse cusp. Choose monomial convolutions and extend their normalized kernel integrals linearly.
+- 882–891. The forward arrow and target cusp supply rapid inputs and the base lift form. Compose Petersson linearity with polynomial integration.
+- 892–902. Apply real convolution in the right argument using bounded measurability and integrability. The real translation formula identifies the scalar on each monomial, then use basis extensionality.
+- 903–908. Apply the swapped integral identity to rapid y and conjugated y′ for both data, yielding the same κ.
+- 909–922. An arrow for φ ensures rapidity of y even for another datum φ′. If a target form z realizes that lift, both left inverses undo inclusions.
+- 923–929. Specialize to φ to identify formLift with the underlying lift before relying on the opaque definition.
+- 930–939. Finite equivariance translates the form and datum together. The previous comparison applies to the new datum via the translated target form.
+- 940–946. If the transformed datum equals cφ′, linearity extracts c without a nonzero hypothesis.
+- 947–956. With arrows in both directions, both input forms are rapid. Apply the Fubini identity from ThetaLiftConvergence to obtain the bilinear transpose formula.
+- 957–966. For conjugate reverse types, obtain rapidity of the conjugated target form and identify descent as conjugate of the swapped lift on that input.
+- 967–977. Rewrite inner products via Petersson, use the rapid-function descent identity and conjugate symmetry. The same datum enters both lifts.

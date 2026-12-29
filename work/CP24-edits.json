@@ -1,0 +1,42 @@
+{
+  "A": [
+    [
+      "Multiplication of minors requires vanishing of cross contributions through omitted indices.",
+      "Termwise vanishing through omitted indices suffices for multiplicativity. For selection {1}, x=I+E₁₂+E₁₃ and b=I+E₂₁−E₃₁ give (xb)₁₁=1 by cancellation even with two nonzero cross terms."
+    ],
+    [
+      "A linear equivalence matching quadratic functions pushes one additive Haar measure to another with that same test integral.",
+      "A linear equivalence satisfying q′∘e=q pushes one additive Haar measure to another with that same test integral. The Gaussian laws suffice without a quadraticity hypothesis."
+    ],
+    [
+      "Require E(0)=1 with strict identity derivative and L reproducing the lower mask.",
+      "Require E(0)=1 with strict identity derivative, E(LZ) block diagonal for every Z and L reproducing the lower mask."
+    ],
+    [
+      "identifies the pushforward supported on r>0.",
+      "identifies the pushforward with density on r>0 and zero mass on r≤0. Every neighborhood of zero still has positive mass."
+    ]
+  ],
+  "B": [
+    [
+      "the chart derivative under congruence by σ",
+      "the chart logarithmic derivative under congruence by σ"
+    ],
+    [
+      "The inverse-adjoint involution fixes P.",
+      "The map X ↦ (J⁻¹XᴴJ)⁻¹ fixes P by the sign-group inverse formula."
+    ],
+    [
+      "For left diagonal multiplication count occurrences of d_i from −S up to w_i, including the baseline d_i^(−S).",
+      "For left diagonal multiplication d_i occurs on −S < t ≤ w_i. The S+w_i copies combine with the baseline d_i^(−S), even when the interval is empty."
+    ],
+    [
+      "exchange almost everywhere quantifiers on angles and image points before choosing the test.",
+      "exchange almost everywhere quantifiers on angles and image points. For this parametrization almost every angle works for every test."
+    ],
+    [
+      "Choose t good for this chart with −t good for the target chart.",
+      "Choose t good for the transported source chart with −t good for the target chart."
+    ]
+  ]
+}

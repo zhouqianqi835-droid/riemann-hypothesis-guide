@@ -1,0 +1,523 @@
+{
+  "overview": [
+    [
+      "Can we compare two different routes?",
+      "Chapter 80 left a gap between two periods. Start with one square. Encode the old and new edge matrices as complementary pieces of a single change of basis.",
+      "XY=0,\\qquad\\Phi(X)=\\chi(\\det K)\\Psi(Y)",
+      "Y contains the first columns of K. X contains the last rows of its inverse.",
+      "Is XY = 0 the entire matching condition?",
+      "The permitted support and the determinant weight for every completion are crucial. Change the completion in the example to see why.",
+      [
+        134,
+        133,
+        115
+      ],
+      [
+        107
+      ]
+    ],
+    [
+      "What makes the denominator nonzero?",
+      "A vanishing argument finds one test that works for one character. Comparing two orders of integration makes its nonnegative ratio independent of the character.",
+      "R^2=BC|\\xi|^2,\\qquad R\\ge0",
+      "Two reciprocal L factors cancel.",
+      "What if only the square were constant?",
+      "A signed quantity could switch between 3 and −3. The nonnegative ratio cannot do that. A separate witness rules out zero when the family is nonempty.",
+      [
+        134
+      ],
+      [
+        108
+      ]
+    ],
+    [
+      "Can we reverse the square law?",
+      "Integrate the comparison against two forms. Approximating by polynomial tests gives one scalar for all the resulting measurements.",
+      "O=(\\kappa/c_\\nu)U",
+      "O is the old route and U the new one.",
+      "Are both scalars known to be nonzero?",
+      "Chapter 82 controls c. The approximation argument allows κ to vanish. The proof needs only the displayed direction.",
+      [
+        133,
+        134
+      ],
+      [
+        109,
+        110
+      ]
+    ],
+    [
+      "How can we change just two edges?",
+      "Hold the other matrices fixed. Match the old weight to a new one. Opposite blocks transfer the left inverse requirement at a twisted edge.",
+      "\\Psi_{\\rm new}=\\operatorname{matchOf}(\\widehat\\Psi_{\\rm old})",
+      "The Fourier sum has one term away from the diagonal.",
+      "Does a multiplier occur for every choice of matrix completion?",
+      "The new value uses a compatible completion. The bound counts columns in a Fourier sum, with no extra sum over all completions.",
+      [
+        132,
+        128,
+        133
+      ],
+      [
+        111
+      ]
+    ],
+    [
+      "What changes at the diagonal?",
+      "The old and new meetings share a space after renumbering. Move the integral there, reverse the extra line by a Fourier transform, then apply the square law.",
+      "c_{\\rm turn}=c_{\\rm square}/d,\\qquad |d|^2h=1",
+      "The h columns in the Fourier sum affect the normalization.",
+      "Which way does the argument travel?",
+      "Weights go forward to the last path. A formula for its periods travels back to the first. The induction records each square once.",
+      [
+        130,
+        132,
+        126
+      ],
+      [
+        112,
+        113
+      ]
+    ],
+    [
+      "How do we bound the actual finite sum?",
+      "Follow a denominator along both halves at eligible primes. For ordinary size follow the norm instead and count the terms at the trivial twist.",
+      "N=Dd^{2m},\\qquad N\\Xi_\\vartheta\\text{ integral at }p",
+      "d pays for one lift and D pays for the final pairing.",
+      "Why doesn’t the number of terms enter this denominator?",
+      "A sum of integral numbers stays integral. For the ordinary absolute value each summand can contribute to the bound.",
+      [
+        131,
+        127
+      ],
+      [
+        114
+      ]
+    ],
+    [
+      "How does a period reveal a coordinate?",
+      "A test concentrated on one class selects the value there. Integer duality gives a way to recover its coordinates when the measurements have enough divisibility.",
+      "CA=HI,\\qquad H z_i=H a_i",
+      "H is a fixed positive integer, the hook number.",
+      "Could we just divide an integral measurement by H?",
+      "At a prime dividing H the quotient might fail to be integral. The measurements already have the form H times an integral value, which lets us cancel equal factors in the field.",
+      [
+        131,
+        124,
+        127
+      ],
+      [
+        115,
+        116
+      ]
+    ],
+    [
+      "Do we now have the missing basis vectors?",
+      "One nonzero rescaling handles the unknown common multiplier, even in the zero case. Project the good generators and select enough to complete the original family.",
+      "s\\beta=H\\varepsilon N,\\qquad \\varepsilon\\in\\{0,1\\},\\qquad s\\ne0",
+      "The same s serves every generator. The remaining twist scale is c(ϑ)/c(1).",
+      "Do all vectors in the span inherit the bounds?",
+      "Arbitrary combinations need not be short or integral. When the current span is proper, at least one good generator lies outside it. Choose that generator directly.",
+      [
+        131,
+        11
+      ],
+      [
+        117,
+        118
+      ]
+    ]
+  ],
+  "links": {
+    "81": [
+      [
+        "Recall finite matching",
+        115,
+        53,
+        80
+      ],
+      [
+        "Read the adjoint conversion",
+        134,
+        142,
+        167
+      ],
+      [
+        "Compare the flipped spaces",
+        134,
+        321,
+        352
+      ],
+      [
+        "Lift the finite functions",
+        134,
+        884,
+        915
+      ],
+      [
+        "The matched integral identity",
+        134,
+        1051,
+        1071
+      ]
+    ],
+    "82": [
+      [
+        "Define the L factor",
+        134,
+        26,
+        38
+      ],
+      [
+        "Descend to nonzero volume",
+        134,
+        542,
+        563
+      ],
+      [
+        "Compare the two orders",
+        134,
+        686,
+        714
+      ],
+      [
+        "Recover the sign",
+        134,
+        719,
+        735
+      ],
+      [
+        "Add hyperbolic planes",
+        134,
+        812,
+        842
+      ],
+      [
+        "Check both nonzero factors",
+        134,
+        1017,
+        1029
+      ],
+      [
+        "Handle an empty family",
+        134,
+        1072,
+        1081
+      ]
+    ],
+    "83": [
+      [
+        "Align the four edges",
+        133,
+        683,
+        716
+      ],
+      [
+        "Use one ratio on both routes",
+        133,
+        780,
+        795
+      ],
+      [
+        "Control kernel growth",
+        133,
+        152,
+        174
+      ],
+      [
+        "Take a limit in one line",
+        133,
+        188,
+        217
+      ],
+      [
+        "See which cases share κ",
+        133,
+        482,
+        501
+      ],
+      [
+        "Split polynomial tests",
+        133,
+        511,
+        538
+      ],
+      [
+        "Pair and cancel only c",
+        133,
+        796,
+        845
+      ],
+      [
+        "Read the law for functionals",
+        133,
+        943,
+        989
+      ]
+    ],
+    "84": [
+      [
+        "Identify the corner conditions",
+        132,
+        99,
+        140
+      ],
+      [
+        "Transform before matching",
+        132,
+        169,
+        182
+      ],
+      [
+        "Verify matching and symmetry",
+        132,
+        391,
+        430
+      ],
+      [
+        "Pass the left inverse across",
+        132,
+        450,
+        495
+      ],
+      [
+        "Count roots of unity",
+        132,
+        497,
+        528
+      ],
+      [
+        "Identify the power of the twist",
+        132,
+        607,
+        628
+      ],
+      [
+        "Account for swapped coordinates",
+        132,
+        734,
+        749
+      ],
+      [
+        "Use the other half as the test",
+        132,
+        965,
+        996
+      ]
+    ],
+    "85": [
+      [
+        "Identify the shared space",
+        130,
+        49,
+        74
+      ],
+      [
+        "Move from column to old period",
+        130,
+        342,
+        366
+      ],
+      [
+        "Move from new period to row",
+        130,
+        378,
+        393
+      ],
+      [
+        "Reverse the line",
+        130,
+        406,
+        424
+      ],
+      [
+        "Combine Fourier and square factors",
+        130,
+        526,
+        550
+      ],
+      [
+        "Check which factor divides",
+        130,
+        592,
+        620
+      ],
+      [
+        "Compose the implications",
+        132,
+        803,
+        832
+      ],
+      [
+        "Cross all the squares",
+        130,
+        645,
+        668
+      ],
+      [
+        "Read the final root allowance",
+        131,
+        59,
+        64
+      ]
+    ],
+    "86": [
+      [
+        "Recover the open conditions",
+        127,
+        880,
+        908
+      ],
+      [
+        "Clear one kernel",
+        131,
+        68,
+        100
+      ],
+      [
+        "Clear the extra line",
+        131,
+        164,
+        181
+      ],
+      [
+        "Iterate on both halves",
+        131,
+        223,
+        270
+      ],
+      [
+        "Estimate classes and kernels",
+        131,
+        276,
+        309
+      ],
+      [
+        "Propagate ordinary size",
+        131,
+        325,
+        357
+      ],
+      [
+        "Count and sum",
+        131,
+        362,
+        384
+      ]
+    ],
+    "87": [
+      [
+        "Cancel the level index",
+        131,
+        397,
+        424
+      ],
+      [
+        "Construct the delta form",
+        131,
+        511,
+        534
+      ],
+      [
+        "Read a single class",
+        131,
+        562,
+        590
+      ],
+      [
+        "Control delta inputs",
+        131,
+        607,
+        628
+      ],
+      [
+        "Normalize by the trivial twist",
+        131,
+        635,
+        655
+      ],
+      [
+        "Use integer rows",
+        131,
+        463,
+        476
+      ],
+      [
+        "Test with the Gram vector",
+        131,
+        482,
+        501
+      ]
+    ],
+    "88": [
+      [
+        "Split at β = 0",
+        131,
+        682,
+        699
+      ],
+      [
+        "Recover integrality",
+        131,
+        700,
+        711
+      ],
+      [
+        "Bound the conjugate",
+        131,
+        712,
+        736
+      ],
+      [
+        "Find short generators",
+        131,
+        738,
+        764
+      ],
+      [
+        "Use the onto map",
+        131,
+        773,
+        792
+      ],
+      [
+        "Project to the target",
+        11,
+        59,
+        101
+      ],
+      [
+        "Bound the inverse scale",
+        11,
+        103,
+        115
+      ],
+      [
+        "Pay for the missing directions",
+        11,
+        117,
+        131
+      ],
+      [
+        "Close the step in chapter 7",
+        11,
+        219,
+        245
+      ]
+    ]
+  },
+  "labParagraphs": [
+    4,
+    5,
+    4,
+    6,
+    3,
+    3,
+    7,
+    2,
+    1,
+    5,
+    1,
+    6
+  ]
+}

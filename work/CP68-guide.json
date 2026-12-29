@@ -1,0 +1,1184 @@
+{
+  "overview": [
+    [
+      "What does a single norm contribute?",
+      "Select one norm",
+      "x^*x=\\alpha",
+      "A Fourier coefficient keeps vectors of one prescribed norm.",
+      "Why specify a nonzero frequency?",
+      "The constant contribution then drops out.",
+      [
+        785,
+        649
+      ],
+      [
+        1086
+      ]
+    ],
+    [
+      "How do you measure a thin surface?",
+      "Measure a thin band",
+      "q^{-1}\\sum_{b\\bmod q}e^{2\\pi i ba/q}=\\mathbf1_{q\\mid a}",
+      "The reciprocal scales normalize a shrinking neighborhood.",
+      "Why does the pointer average vanish?",
+      "A nontrivial rotation permutes all terms while multiplying their sum by a different scalar.",
+      [
+        780
+      ],
+      [
+        1087
+      ]
+    ],
+    [
+      "Why square a sum before bounding it?",
+      "Difference a quadratic phase",
+      "Q(x+h)-Q(x)=2xh+h^2",
+      "For the toy square function fixing h leaves a linear character in x.",
+      "Which shifts remain?",
+      "Those whose linear character is trivial on the integration lattice.",
+      [
+        781,
+        782
+      ],
+      [
+        1088
+      ]
+    ],
+    [
+      "How many frequencies can share a denominator?",
+      "Pay for the frequency set",
+      "n\\ge2\\mu+1",
+      "The square root from measuring frequencies costs half an exponent.",
+      "Does the initial integral inequality imply finiteness?",
+      "No. A separate ideal sum provides it.",
+      [
+        782,
+        783
+      ],
+      [
+        1089
+      ]
+    ],
+    [
+      "Where does the surface measure come from?",
+      "Supply the surface measure",
+      "\\ell_t(C)\\le Z(\\mu)\\lvert u\\rvert^{-r}",
+      "A single norm condition leaves r powers from r+1 coordinates.",
+      "How are the other places handled?",
+      "Projection of the region integral elsewhere contributes a fixed volume factor.",
+      [
+        784,
+        636,
+        787,
+        645
+      ],
+      [
+        1090
+      ]
+    ],
+    [
+      "Why does marking a unit vector compare two ranks?",
+      "Compare neighboring ranks",
+      "M_j=M_{j+1}D^{1/4}A\\mathcal D",
+      "The explicit real factor A and finite density determine a mass ratio.",
+      "Why is a logarithm lawful here?",
+      "Both masses are positive. The density factor is identified through the recurrence.",
+      [
+        785,
+        693
+      ],
+      [
+        1091
+      ]
+    ],
+    [
+      "Can averaging erase a needed coefficient?",
+      "Recover all modes",
+      "-Ta_0^*=R",
+      "Invertibility lets the shift run through all needed frequencies.",
+      "Would one zero average suffice?",
+      "The hypothesis is vanishing of the entire shifted family.",
+      [
+        786,
+        144
+      ],
+      [
+        1092
+      ]
+    ],
+    [
+      "What if a new border makes the frequency singular?",
+      "Freeze a shear",
+      "C_{\\mathrm{border}}(g)=M(g)",
+      "Invariance turns an extra integral into a constant.",
+      "Why check two points in the stabilizer?",
+      "The stronger motion identity requires membership before and after the move.",
+      [
+        786,
+        144
+      ],
+      [
+        1093
+      ]
+    ],
+    [
+      "Which rows belong with a given set of columns?",
+      "Match two readings",
+      "\\Phi(X)=\\chi(\\det k)\\Psi(Y)",
+      "A single invertible completion produces both blocks.",
+      "Is XY equal to zero sufficient?",
+      "It allows degenerate choices. Support and a character relation are required too.",
+      [
+        789,
+        134
+      ],
+      [
+        1094
+      ]
+    ],
+    [
+      "Can two short vectors have a nonzero pairing?",
+      "Constrain a motion",
+      "1\\le(c\\delta)^f\\prod_v\\lVert g_v\\rVert",
+      "Compact finite motion makes one denominator bound work uniformly.",
+      "What if the right side equals one?",
+      "Only strict smallness forces vanishing by this estimate.",
+      [
+        788,
+        245
+      ],
+      [
+        1095
+      ]
+    ],
+    [
+      "Can one choice work at every precision?",
+      "Choose a common generator",
+      "\\overline{\\langle\\gamma,\\ker\\kappa\\rangle}=\\Gamma",
+      "Every closed subgroup containing the kernel and the chosen element is the whole group.",
+      "Are all elements literal powers?",
+      "The conclusion concerns closure modulo the kernel.",
+      [
+        790,
+        322
+      ],
+      [
+        1096
+      ]
+    ],
+    [
+      "Why can a string of Hecke roots end only high up?",
+      "Find the stopping threshold",
+      "P(qc)\\ne0\\Rightarrow \\lvert c\\rvert^2\\ge q^{N-2}",
+      "A root below the threshold must continue under the Hecke hypotheses.",
+      "Can any polynomial be used?",
+      "The estimate uses an invariant positive pairing and a spherical eigenvector.",
+      [
+        791
+      ],
+      [
+        1097
+      ]
+    ],
+    [
+      "How does half a string force the other half?",
+      "Reflect root indices",
+      "i\\mapsto k-1-i",
+      "The starting norm fixes the center of this reflection.",
+      "Is an extra step needed at equality?",
+      "No. Reflection fills the remaining indices.",
+      [
+        791,
+        302
+      ],
+      [
+        1098
+      ]
+    ],
+    [
+      "How is a near-surjection measured without picking a basis?",
+      "Count one determinant cost",
+      "\\det A\\mid p^\\ell",
+      "One exponent works for every list while its matrix may vary.",
+      "How do successive allowances combine?",
+      "Mixing matrices multiply so the exponent bounds add.",
+      [
+        792,
+        48
+      ],
+      [
+        1099
+      ]
+    ],
+    [
+      "What keeps a complex period from cancelling?",
+      "Align the phase",
+      "F=A\\overline B\\,e^{-\\phi}",
+      "A purely imaginary phase changes direction and preserves magnitude.",
+      "Can large magnitudes alone ensure a large integral?",
+      "Opposite directions can cancel exactly.",
+      [
+        795,
+        618
+      ],
+      [
+        1100
+      ]
+    ],
+    [
+      "Why take a matrix logarithm?",
+      "Choose a logarithm",
+      "\\det(I+X)=e^{\\operatorname{tr}Z}",
+      "A short invertible path specifies the logarithm.",
+      "Why keep X small?",
+      "The path of inverses and the logarithm estimates require that neighborhood.",
+      [
+        794
+      ],
+      [
+        1101
+      ]
+    ],
+    [
+      "Which motion can a minor miss?",
+      "Leave and return",
+      "\\tfrac12\\operatorname{tr}(QA(I-Q)A)",
+      "A crossing must be paired with a return.",
+      "Why a squared crossing factor in the error?",
+      "Reversing both crossing blocks preserves the expression and the remainder vanishes at zero crossing.",
+      [
+        796
+      ],
+      [
+        1102
+      ]
+    ],
+    [
+      "Why does a positive square appear in the exponent?",
+      "Remove triangular parts",
+      "\\tfrac14\\lVert QZ-ZQ\\rVert^2",
+      "The corrected minor has a positive quadratic term in its exponent.",
+      "Is this a claim about every original minor?",
+      "The statement uses the reduced exponential and an ordered initial segment.",
+      [
+        797
+      ],
+      [
+        1103
+      ]
+    ],
+    [
+      "How do all the minors make one Gaussian?",
+      "Sum over cuts",
+      "q=\\tfrac14\\sum_{ij}\\lvert w_i-w_j\\rvert\\,\\lvert Z_{ij}\\rvert^2",
+      "The positive square occurs downstairs and produces decay.",
+      "Which directions cost nothing in q?",
+      "Entries between equal weights have zero gap.",
+      [
+        798
+      ],
+      [
+        1104
+      ]
+    ],
+    [
+      "Why does the same phase work after taking logs?",
+      "Cancel the higher powers",
+      "P(\\log(I+X))=P(X)",
+      "The additive rule kills all higher powers in this trace difference.",
+      "Is the whole matrix logarithm linear?",
+      "Only this particular linear functional gives the same reading.",
+      [
+        799
+      ],
+      [
+        1105
+      ]
+    ],
+    [
+      "Can a large rotation hide inside the peak?",
+      "Keep the value fixed",
+      "F(t)=F(s)",
+      "The corrected matrices are both close to the identity.",
+      "Must the choice of t preserve volume?",
+      "The substitution only bounds one value at a time.",
+      [
+        799,
+        800
+      ],
+      [
+        1106
+      ]
+    ],
+    [
+      "How does the local estimate survive integration?",
+      "Protect the integral",
+      "\\lvert F\\rvert\\le2\\operatorname{Re}F+6\\beta^{-50N}G",
+      "A positive amount of mass survives the integrated error.",
+      "Why is a small uniform error insufficient?",
+      "The group can have infinite volume.",
+      [
+        800
+      ],
+      [
+        1107
+      ]
+    ],
+    [
+      "What geometry can force those trace identities?",
+      "Lower a flag",
+      "Yi=i(h-I)+VC",
+      "The induced action is specified only modulo the initial columns.",
+      "Why permit VC?",
+      "These corrections disappear on the quotient by those columns.",
+      [
+        801
+      ],
+      [
+        1108
+      ]
+    ],
+    [
+      "How can a polynomial build orthogonal columns?",
+      "Extract a coefficient",
+      "\\sum_i F(x_i)/p'(x_i)=[X^{L-1}]F",
+      "Interpolation explains the alternating weights.",
+      "Where does the degree cutoff come from?",
+      "The interpolation polynomial is specified through degree L minus one.",
+      [
+        793
+      ],
+      [
+        1109
+      ]
+    ],
+    [
+      "Where do the two sets of weights meet?",
+      "Turn powers into columns",
+      "v_a=[X^a q]",
+      "The final pairing is the only one reaching the top degree.",
+      "Why is division safe at the nodes?",
+      "Each large root is simple and lies strictly below every small-space root.",
+      [
+        802
+      ],
+      [
+        1110
+      ]
+    ],
+    [
+      "Why is the leftover phase purely imaginary?",
+      "Track a single step",
+      "\\phi=\\sigma-\\overline{\\sigma}",
+      "The inverse reverses the adjacent coefficient sum.",
+      "Why does the product term contribute zero?",
+      "It lowers by two or more steps.",
+      [
+        801,
+        803
+      ],
+      [
+        1111
+      ]
+    ],
+    [
+      "Where is the period bound actually spent?",
+      "Spend the lower bound",
+      "\\operatorname{vol}(B_1)\\le\\beta^{20N}\\lvert I\\rvert",
+      "A bounded choice of conjugation must also yield a large enough period.",
+      "Why does the phase disappear for adjacent ranks?",
+      "With d zero there are no one-step entries to add.",
+      [
+        803,
+        618,
+        123
+      ],
+      [
+        1112
+      ]
+    ],
+    [
+      "How do these estimates reach a hypothetical zero?",
+      "Cancel the common baseline",
+      "nmT\\le D(4L+2I)",
+      "The family must be large enough to divide by n without losing the estimate.",
+      "Why is a single nonzero vector insufficient?",
+      "The error still carries the full dimension D. The bound needs D divided by n controlled.",
+      [
+        10,
+        5,
+        4
+      ],
+      [
+        1113
+      ]
+    ],
+    [
+      "Which statement does the last line give?",
+      "Return to the critical line",
+      "\\sigma\\le\\tfrac12,\\quad1-\\sigma\\le\\tfrac12",
+      "The second upper bound becomes the missing lower bound.",
+      "Is source coverage a kernel check?",
+      "No. A complete independent replay would also need the pinned dependencies and kernel checks.",
+      [
+        2,
+        3,
+        1
+      ],
+      [
+        1114
+      ]
+    ]
+  ],
+  "links": {
+    "1006": [
+      [
+        "Split off the exceptional line",
+        785,
+        169,
+        191
+      ],
+      [
+        "Filter the norm",
+        785,
+        381,
+        409
+      ],
+      [
+        "Identify the class sum",
+        785,
+        665,
+        691
+      ],
+      [
+        "Apply the formula",
+        649,
+        760,
+        791
+      ]
+    ],
+    "1007": [
+      [
+        "Normalize the place",
+        780,
+        68,
+        86
+      ],
+      [
+        "Read the band",
+        780,
+        499,
+        520
+      ],
+      [
+        "Shrink the band",
+        780,
+        582,
+        600
+      ],
+      [
+        "Identify the density",
+        780,
+        635,
+        657
+      ]
+    ],
+    "1008": [
+      [
+        "Translate the class",
+        781,
+        53,
+        62
+      ],
+      [
+        "Scale its volume",
+        781,
+        73,
+        89
+      ],
+      [
+        "Difference the phases",
+        782,
+        46,
+        73
+      ],
+      [
+        "Bound surviving shifts",
+        782,
+        129,
+        161
+      ]
+    ],
+    "1009": [
+      [
+        "Inspect the infinite branch",
+        782,
+        237,
+        254
+      ],
+      [
+        "Match the ideal",
+        783,
+        103,
+        139
+      ],
+      [
+        "Estimate the class",
+        783,
+        165,
+        176
+      ],
+      [
+        "Compare with one",
+        783,
+        197,
+        215
+      ]
+    ],
+    "1010": [
+      [
+        "Expose a plane",
+        784,
+        98,
+        128
+      ],
+      [
+        "Construct and bound",
+        784,
+        143,
+        178
+      ],
+      [
+        "Use at standard level",
+        636,
+        547,
+        564
+      ],
+      [
+        "Project and compare",
+        787,
+        235,
+        266
+      ],
+      [
+        "Restore the measure",
+        645,
+        208,
+        220
+      ]
+    ],
+    "1011": [
+      [
+        "Mark norm one",
+        785,
+        764,
+        788
+      ],
+      [
+        "Normalize the density",
+        785,
+        797,
+        823
+      ],
+      [
+        "Bound the logarithm",
+        785,
+        852,
+        886
+      ],
+      [
+        "Use in frame mass",
+        693,
+        68,
+        84
+      ]
+    ],
+    "1012": [
+      [
+        "Define shifted means",
+        786,
+        368,
+        390
+      ],
+      [
+        "Produce any frequency",
+        786,
+        524,
+        551
+      ],
+      [
+        "Recover zero",
+        786,
+        570,
+        582
+      ],
+      [
+        "Use the contrapositive",
+        144,
+        823,
+        841
+      ]
+    ],
+    "1013": [
+      [
+        "State the condition",
+        786,
+        605,
+        622
+      ],
+      [
+        "Read the mean",
+        786,
+        640,
+        660
+      ],
+      [
+        "Evaluate it",
+        786,
+        748,
+        760
+      ],
+      [
+        "Check both points",
+        786,
+        825,
+        839
+      ],
+      [
+        "Apply the motion",
+        144,
+        654,
+        669
+      ]
+    ],
+    "1014": [
+      [
+        "Define partners",
+        789,
+        76,
+        85
+      ],
+      [
+        "Stack the rows",
+        789,
+        150,
+        170
+      ],
+      [
+        "Lift the test",
+        789,
+        296,
+        317
+      ],
+      [
+        "Use the residue lift",
+        134,
+        949,
+        965
+      ]
+    ],
+    "1015": [
+      [
+        "Compare coordinates",
+        788,
+        38,
+        65
+      ],
+      [
+        "Multiply over places",
+        788,
+        68,
+        105
+      ],
+      [
+        "Invoke the bound",
+        245,
+        309,
+        326
+      ]
+    ],
+    "1016": [
+      [
+        "Handle the prime two",
+        790,
+        58,
+        82
+      ],
+      [
+        "Intersect generator sets",
+        790,
+        86,
+        119
+      ],
+      [
+        "Read the closed condition",
+        790,
+        126,
+        140
+      ],
+      [
+        "Obtain the witness",
+        790,
+        166,
+        177
+      ],
+      [
+        "Choose it in the application",
+        322,
+        123,
+        137
+      ]
+    ],
+    "1017": [
+      [
+        "Encode a chain",
+        791,
+        45,
+        53
+      ],
+      [
+        "Use the pairing",
+        791,
+        327,
+        352
+      ],
+      [
+        "Read both conclusions",
+        791,
+        445,
+        463
+      ],
+      [
+        "Bound the last root",
+        791,
+        523,
+        536
+      ]
+    ],
+    "1018": [
+      [
+        "Compare adjoints",
+        791,
+        537,
+        570
+      ],
+      [
+        "Fill the string",
+        791,
+        582,
+        614
+      ],
+      [
+        "Apply to Hecke roots",
+        302,
+        295,
+        319
+      ]
+    ],
+    "1019": [
+      [
+        "Read the quantifiers",
+        792,
+        34,
+        60
+      ],
+      [
+        "Combine operators",
+        792,
+        104,
+        127
+      ],
+      [
+        "Control length",
+        792,
+        216,
+        238
+      ],
+      [
+        "Pass to the defect",
+        792,
+        257,
+        263
+      ],
+      [
+        "Use finite generation",
+        48,
+        1235,
+        1249
+      ]
+    ],
+    "1020": [
+      [
+        "Specify the weights",
+        795,
+        67,
+        85
+      ],
+      [
+        "Read the phase requirements",
+        795,
+        94,
+        128
+      ],
+      [
+        "See the lower bound needed",
+        618,
+        429,
+        445
+      ]
+    ],
+    "1021": [
+      [
+        "Define the short path",
+        794,
+        102,
+        126
+      ],
+      [
+        "Exponentiate it",
+        794,
+        232,
+        268
+      ],
+      [
+        "Preserve the infinitesimal form",
+        794,
+        298,
+        320
+      ]
+    ],
+    "1022": [
+      [
+        "Identify the correction",
+        796,
+        216,
+        244
+      ],
+      [
+        "Set crossings to zero",
+        796,
+        332,
+        350
+      ],
+      [
+        "Use evenness",
+        796,
+        493,
+        520
+      ],
+      [
+        "Bound the remainder",
+        796,
+        523,
+        554
+      ]
+    ],
+    "1023": [
+      [
+        "Remove triangular terms",
+        797,
+        191,
+        222
+      ],
+      [
+        "Combine the crossings",
+        797,
+        497,
+        516
+      ],
+      [
+        "Estimate the conjugated minor",
+        797,
+        573,
+        601
+      ]
+    ],
+    "1024": [
+      [
+        "Sum the gaps",
+        798,
+        88,
+        115
+      ],
+      [
+        "Form the denominator",
+        798,
+        232,
+        256
+      ],
+      [
+        "Approximate by a real number",
+        798,
+        332,
+        365
+      ]
+    ],
+    "1025": [
+      [
+        "Expand the phase",
+        799,
+        268,
+        309
+      ],
+      [
+        "Pass through the integral",
+        799,
+        317,
+        352
+      ]
+    ],
+    "1026": [
+      [
+        "Control weighted entries",
+        799,
+        546,
+        578
+      ],
+      [
+        "Rotate both factors",
+        799,
+        608,
+        636
+      ],
+      [
+        "Obtain small representatives",
+        799,
+        664,
+        707
+      ],
+      [
+        "Bound distant points",
+        800,
+        163,
+        181
+      ]
+    ],
+    "1027": [
+      [
+        "Secure a small ball",
+        800,
+        235,
+        256
+      ],
+      [
+        "Add decay",
+        800,
+        423,
+        441
+      ],
+      [
+        "Cover the large region",
+        800,
+        470,
+        488
+      ],
+      [
+        "Integrate and absorb",
+        800,
+        493,
+        546
+      ]
+    ],
+    "1028": [
+      [
+        "Read the geometry",
+        801,
+        42,
+        60
+      ],
+      [
+        "State stationarity",
+        801,
+        62,
+        86
+      ],
+      [
+        "Compute traces on the quotient",
+        801,
+        289,
+        310
+      ]
+    ],
+    "1029": [
+      [
+        "Compare coefficients",
+        793,
+        37,
+        57
+      ],
+      [
+        "Evaluate away from the nodes",
+        793,
+        58,
+        76
+      ],
+      [
+        "Check the signs",
+        793,
+        83,
+        111
+      ]
+    ],
+    "1030": [
+      [
+        "Define weighted evaluations",
+        802,
+        47,
+        69
+      ],
+      [
+        "Pair the powers",
+        802,
+        152,
+        185
+      ],
+      [
+        "Build both matrices",
+        802,
+        392,
+        408
+      ],
+      [
+        "Supply the stationary position",
+        802,
+        699,
+        731
+      ]
+    ],
+    "1031": [
+      [
+        "Identify the two sums",
+        801,
+        454,
+        481
+      ],
+      [
+        "Form the group",
+        803,
+        93,
+        126
+      ],
+      [
+        "Induce the smaller action",
+        803,
+        232,
+        263
+      ],
+      [
+        "Check the phase hypotheses",
+        803,
+        309,
+        341
+      ]
+    ],
+    "1032": [
+      [
+        "Transfer along a surjection",
+        803,
+        426,
+        462
+      ],
+      [
+        "Use the group estimate",
+        618,
+        428,
+        447
+      ],
+      [
+        "Choose a bounded motion",
+        803,
+        678,
+        714
+      ],
+      [
+        "Use it at infinity",
+        123,
+        751,
+        766
+      ]
+    ],
+    "1033": [
+      [
+        "Fill the target",
+        10,
+        410,
+        434
+      ],
+      [
+        "Set up the family",
+        5,
+        87,
+        116
+      ],
+      [
+        "Compare the bounds",
+        5,
+        127,
+        156
+      ],
+      [
+        "Transfer to nonvanishing",
+        4,
+        242,
+        267
+      ]
+    ],
+    "1034": [
+      [
+        "Inspect the propositions",
+        2,
+        1,
+        16
+      ],
+      [
+        "Reflect a character",
+        3,
+        28,
+        43
+      ],
+      [
+        "Reflect completed zeta",
+        3,
+        47,
+        65
+      ],
+      [
+        "Read all five exports",
+        1,
+        1,
+        22
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+  ]
+}

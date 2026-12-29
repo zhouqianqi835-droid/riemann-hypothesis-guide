@@ -1,0 +1,770 @@
+{
+  "overview": [
+    [
+      "Why does a change of coordinates need a price?",
+      "Measure a turn",
+      "d\\theta=dy/(1+y^2/4)",
+      "Equal steps on the line sweep out different arcs.",
+      "Why do we need two factors?",
+      "The derivative corrects the stretching. The constant makes a full turn weigh one.",
+      [
+        224,
+        227,
+        216,
+        220
+      ],
+      [
+        261
+      ]
+    ],
+    [
+      "Turn real coordinates into a motion",
+      "Make a motion",
+      "g=2(I-X)^{-1}-I",
+      "Turn an infinitesimal motion into a group element.",
+      "What if the denominator is singular?",
+      "Lean still returns a matrix. The integration domain excludes that input explicitly.",
+      [
+        222,
+        223,
+        224
+      ],
+      [
+        262,
+        263
+      ]
+    ],
+    [
+      "What about the point the chart misses?",
+      "Rotate past a hole",
+      "w=|\\det(I-X)|^{-2n}",
+      "A phase shift lets us compare integrals despite missing points.",
+      "Can we cover everything with one rotation?",
+      "Every rotated circle chart misses a point. Exchanging the integrations gives just the almost-everywhere statement we need.",
+      [
+        224,
+        216
+      ],
+      [
+        264
+      ]
+    ],
+    [
+      "Separate the shape of a frame from its orientation",
+      "Split a basis",
+      "Y=g\\,\\sigma(Y^*JY)",
+      "Choose a reference frame locally and measure the motion from it.",
+      "Why does the choice disappear?",
+      "The same determinant appears on both sides of the differential calculation.",
+      [
+        225,
+        226
+      ],
+      [
+        265
+      ]
+    ],
+    [
+      "Why the compact group has mass one",
+      "Calibrate the scale",
+      "\\int_{U(n)}1\\,dg=1",
+      "Count one region again, column by column.",
+      "What makes cancellation legal?",
+      "The proof picks a region where both formulas hold and the volume is positive and finite.",
+      [
+        225,
+        227,
+        216,
+        230
+      ],
+      [
+        266
+      ]
+    ],
+    [
+      "What if we prescribe only some columns?",
+      "Extend a frame",
+      "(gE)^*J(gE)=E^*JE",
+      "A separate application keeps old columns fixed while adding new ones.",
+      "Can we prescribe only the lengths?",
+      "The Gram matrix also records pairings between old and new columns. This branch leads to frame integrals.",
+      [
+        228
+      ],
+      [
+        267
+      ]
+    ],
+    [
+      "How much volume can escape to infinity?",
+      "Pay for volume",
+      "R^{4n^2}R^{-c}=R^{4n^2-c}",
+      "Count small balls and compare growth against decay in chapter 189.",
+      "Why is the stated cutoff larger?",
+      "Doubling radii explains convergence. The stronger hypothesis also pays for constants in the explicit estimate.",
+      [
+        222,
+        227,
+        220
+      ],
+      [
+        268,
+        269
+      ]
+    ],
+    [
+      "Which determinant is the weight measuring?",
+      "Read the weights",
+      "m_{-w}(x)=m_w(x^{-1})",
+      "Integer thresholds turn negative weights into complements.",
+      "Why the shift by one?",
+      "On integers the complement of being at least t is being at most t−1.",
+      [
+        222,
+        229,
+        220
+      ],
+      [
+        270
+      ]
+    ],
+    [
+      "How a large gap controls a determinant",
+      "Control the band",
+      "|\\det a|^j\\le |m_{-\\mu}(g)|^2",
+      "Only one sign can enter a narrow band.",
+      "Where is the gap used?",
+      "The block part agrees with the original matrix on that band. Two determinant bounds then control the whole product.",
+      [
+        229,
+        220
+      ],
+      [
+        271
+      ]
+    ],
+    [
+      "Two ways to split the same matrix",
+      "Separate the stretch",
+      "g=k\\exp(\\tfrac12\\log(g^*g))",
+      "Separate rotation and stretch. Each factor preserves the signed form.",
+      "Is the diagonal block part the rotation?",
+      "A stretch can have diagonal entries larger than one. Its polar rotation can be the identity.",
+      [
+        230,
+        231,
+        232,
+        219,
+        221
+      ],
+      [
+        272
+      ]
+    ],
+    [
+      "Why a highest vector gives a complex analytic function",
+      "Extend the coefficient",
+      "\\widetilde F(hb)=F(h)\\chi_w(b)",
+      "Use the highest vector equations to get a complex derivative.",
+      "What stops two decompositions giving two values?",
+      "The discrepancy is a diagonal unitary motion. The weight rule fixes its action.",
+      [
+        230,
+        217,
+        232,
+        222
+      ],
+      [
+        273
+      ]
+    ],
+    [
+      "Why no negative powers sneak into the disc",
+      "Move the powers",
+      "A(0)=I",
+      "Move all the possibly negative powers to the triangular factor.",
+      "Where is the positive exponent guaranteed?",
+      "Only strictly lower entries survive. Each such entry has a positive difference of orders.",
+      [
+        232,
+        218
+      ],
+      [
+        274
+      ]
+    ],
+    [
+      "Recover the average used by the kernel",
+      "Read off the centre",
+      "\\int_K F\\,\\overline{m_w}=T_w F(I)",
+      "One average detects forbidden powers. Another keeps a positive multiple of the intended signal.",
+      "How does this get back to the kernel?",
+      "Chapter 186 uses a vanishing centre. Chapter 187 uses the compact integral to test the highest vector.",
+      [
+        232,
+        218,
+        221
+      ],
+      [
+        275,
+        276
+      ]
+    ]
+  ],
+  "links": {
+    "196": [
+      [
+        "Circle chart",
+        224,
+        345,
+        376
+      ],
+      [
+        "Check total mass",
+        227,
+        297,
+        310
+      ],
+      [
+        "Return to flags",
+        216,
+        382,
+        413
+      ],
+      [
+        "Return to decay",
+        220,
+        507,
+        526
+      ]
+    ],
+    "197": [
+      [
+        "Pair real entries",
+        222,
+        305,
+        344
+      ],
+      [
+        "Fix the Gaussian scale",
+        223,
+        33,
+        41
+      ],
+      [
+        "Evaluate the Gaussian",
+        223,
+        156,
+        170
+      ],
+      [
+        "Transport a Gaussian",
+        224,
+        256,
+        273
+      ],
+      [
+        "Test the denominator",
+        224,
+        315,
+        351
+      ],
+      [
+        "Restrict the domain",
+        224,
+        367,
+        376
+      ]
+    ],
+    "198": [
+      [
+        "Get the determinant power",
+        224,
+        177,
+        184
+      ],
+      [
+        "Differentiate the chart",
+        224,
+        418,
+        426
+      ],
+      [
+        "Compute the density",
+        224,
+        497,
+        529
+      ],
+      [
+        "Rotate the chart",
+        224,
+        616,
+        643
+      ],
+      [
+        "Compare integrals",
+        224,
+        708,
+        719
+      ],
+      [
+        "Reverse the inequality",
+        224,
+        751,
+        766
+      ],
+      [
+        "Use the chart on flags",
+        216,
+        388,
+        413
+      ]
+    ],
+    "199": [
+      [
+        "Read Hermitian coordinates",
+        225,
+        202,
+        219
+      ],
+      [
+        "Change real coordinates",
+        225,
+        335,
+        341
+      ],
+      [
+        "Convert volume",
+        225,
+        376,
+        381
+      ],
+      [
+        "Choose a section",
+        226,
+        78,
+        104
+      ],
+      [
+        "Separate the blocks",
+        226,
+        195,
+        204
+      ],
+      [
+        "Cancel basis factors",
+        226,
+        234,
+        269
+      ],
+      [
+        "Check the exceptional set",
+        226,
+        290,
+        316
+      ],
+      [
+        "Integrate over frames",
+        226,
+        394,
+        415
+      ]
+    ],
+    "200": [
+      [
+        "Split Hermitian coordinates",
+        225,
+        433,
+        445
+      ],
+      [
+        "Separate a column",
+        227,
+        72,
+        103
+      ],
+      [
+        "Correct the Gram matrix",
+        227,
+        122,
+        135
+      ],
+      [
+        "Integrate the radius",
+        227,
+        189,
+        209
+      ],
+      [
+        "Induct on size",
+        227,
+        263,
+        273
+      ],
+      [
+        "Compare both volumes",
+        227,
+        295,
+        331
+      ],
+      [
+        "Return to compact rotations",
+        216,
+        676,
+        706
+      ],
+      [
+        "Check the compact measure",
+        230,
+        148,
+        155
+      ]
+    ],
+    "201": [
+      [
+        "Define the comparison",
+        228,
+        49,
+        54
+      ],
+      [
+        "Recover a bound on the group",
+        228,
+        69,
+        86
+      ],
+      [
+        "Check the full basis",
+        228,
+        110,
+        121
+      ],
+      [
+        "Check the cross terms",
+        228,
+        239,
+        254
+      ],
+      [
+        "Append one column",
+        228,
+        295,
+        301
+      ],
+      [
+        "Start with a point mass",
+        228,
+        327,
+        333
+      ],
+      [
+        "Insert a column",
+        228,
+        352,
+        359
+      ]
+    ],
+    "202": [
+      [
+        "Check the norm",
+        222,
+        365,
+        394
+      ],
+      [
+        "Cover the ball",
+        227,
+        373,
+        396
+      ],
+      [
+        "Integrate by layers",
+        227,
+        416,
+        448
+      ],
+      [
+        "Combine constants",
+        227,
+        449,
+        461
+      ],
+      [
+        "Read the decay call",
+        220,
+        507,
+        526
+      ]
+    ],
+    "203": [
+      [
+        "Define a minor",
+        222,
+        125,
+        134
+      ],
+      [
+        "Check Jacobi’s identity",
+        222,
+        200,
+        210
+      ],
+      [
+        "Invert a minor",
+        222,
+        256,
+        277
+      ],
+      [
+        "Negate the weights",
+        229,
+        59,
+        82
+      ],
+      [
+        "Collect the powers",
+        229,
+        121,
+        137
+      ],
+      [
+        "Use the inverse",
+        220,
+        235,
+        254
+      ]
+    ],
+    "204": [
+      [
+        "Apply Fischer",
+        229,
+        246,
+        271
+      ],
+      [
+        "Define the band",
+        220,
+        197,
+        214
+      ],
+      [
+        "Split the minor",
+        220,
+        222,
+        254
+      ],
+      [
+        "Multiply the bounds",
+        220,
+        259,
+        266
+      ],
+      [
+        "Average the two squares",
+        220,
+        276,
+        293
+      ],
+      [
+        "Convert to norm decay",
+        220,
+        295,
+        303
+      ]
+    ],
+    "205": [
+      [
+        "Characterise compact motions",
+        230,
+        91,
+        107
+      ],
+      [
+        "Take logarithms",
+        231,
+        124,
+        157
+      ],
+      [
+        "Check accretivity",
+        231,
+        161,
+        182
+      ],
+      [
+        "Invert the block part",
+        231,
+        187,
+        217
+      ],
+      [
+        "Find two exponentials",
+        232,
+        62,
+        92
+      ],
+      [
+        "Use the two paths",
+        219,
+        807,
+        820
+      ],
+      [
+        "Apply polar decomposition",
+        221,
+        385,
+        402
+      ]
+    ],
+    "206": [
+      [
+        "Factor on the right",
+        230,
+        261,
+        279
+      ],
+      [
+        "Reverse the order",
+        230,
+        296,
+        309
+      ],
+      [
+        "Use both laws",
+        217,
+        255,
+        287
+      ],
+      [
+        "Find local coordinates",
+        232,
+        112,
+        153
+      ],
+      [
+        "Check triangular action",
+        232,
+        320,
+        339
+      ],
+      [
+        "Compare coefficients",
+        232,
+        344,
+        374
+      ],
+      [
+        "Check complex linearity",
+        232,
+        425,
+        439
+      ],
+      [
+        "Assemble the extension",
+        232,
+        452,
+        480
+      ],
+      [
+        "Test omitted terms",
+        222,
+        240,
+        245
+      ]
+    ],
+    "207": [
+      [
+        "Factor near identity",
+        232,
+        519,
+        548
+      ],
+      [
+        "Move the powers",
+        232,
+        572,
+        617
+      ],
+      [
+        "Use one neighbourhood",
+        218,
+        318,
+        335
+      ]
+    ],
+    "208": [
+      [
+        "Prove strict positivity",
+        232,
+        214,
+        220
+      ],
+      [
+        "Follow a path",
+        232,
+        230,
+        248
+      ],
+      [
+        "Track the denominator",
+        218,
+        283,
+        291
+      ],
+      [
+        "Read the circle mean",
+        232,
+        628,
+        662
+      ],
+      [
+        "Continue the identity",
+        232,
+        684,
+        702
+      ],
+      [
+        "Compute the compact integral",
+        232,
+        748,
+        774
+      ],
+      [
+        "Apply the vanishing test",
+        218,
+        262,
+        275
+      ],
+      [
+        "Specialise to the kernel",
+        221,
+        99,
+        114
+      ],
+      [
+        "Move across the pairing",
+        221,
+        351,
+        370
+      ]
+    ]
+  },
+  "labParagraphs": [
+    2,
+    2,
+    4,
+    3,
+    1,
+    2,
+    2,
+    2,
+    3,
+    1,
+    1,
+    3,
+    2,
+    2,
+    1,
+    3
+  ]
+}

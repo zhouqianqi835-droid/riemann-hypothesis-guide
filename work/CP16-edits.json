@@ -1,0 +1,38 @@
+{
+  "A": [
+    [
+      "Euler products of bounded coefficients yield logarithmic prime means after discarding higher residue degrees at bounded cost.",
+      "For coefficients of norm at most one, higher residue degrees cost a bounded logarithmic error. A nonzero right limit after scaling by (s−1)^l gives prime mean l."
+    ],
+    [
+      "Specialize to a splitting character with integrable archimedean and finite tent factors, recording the given finite integral I.",
+      "Assume X(t,x)=X(t,1)ψ(x) with integrable archimedean and finite tent factors. Record the given finite integral I."
+    ],
+    [
+      "Apply the scalar twist results and the general twisting laws. Substitution of ι(c)X in the target polynomial multiplies each term by ι(c)^(a−j), matching the given polynomial times a constant.",
+      "Use residue size w.q for the scalar Frobenius twist. The polynomial parameter q remains free. Substitution of ι(c)X contributes ι(c)^(a−j) to term j, matching the input times ι(c)^a."
+    ],
+    [
+      "C* and C",
+      "Cᴴ and C"
+    ],
+    [
+      "M=C*C",
+      "M=CᴴC"
+    ]
+  ],
+  "B": [
+    [
+      "A holomorphic map bounded by B takes the ball into the ball of radius 2B around the center value. Schwarz gives the centered bound 2B/r.",
+      "A holomorphic map bounded by B takes the open ball into the closed ball of radius 2B around the center value, even for B = 0. Schwarz gives ‖f(z)−f(c)‖ ≤ (2B/r)‖z−c‖."
+    ],
+    [
+      "A level component of valuation above one forces x congruent to one in the maximal ideal.",
+      "Both v(a) > 1 and v(a)v(x−1) ≤ 1 are needed here to force v(x−1) < 1, hence v(x) = 1."
+    ],
+    [
+      "Choose the small tent of radius r/3 with nonzero integral at one and level giving finite product times κ.",
+      "Choose the tent of radius r/3 with nonzero integral at one. For s > 1 the finite-idele integral equals κ times the infinite Euler product omitting finite T."
+    ]
+  ]
+}

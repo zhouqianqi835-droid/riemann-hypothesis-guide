@@ -1,0 +1,662 @@
+{
+  "overview": [
+    [
+      "What can a false lift imitate?",
+      "The same local Hecke test can accept genuine and false lifts. Two more conditions distinguish the forms we must exclude.",
+      "e_0\\Xi=\\Xi,\\quad\\Xi\\perp\\mathrm{im}\\,\\Theta,\\quad H_w(X)\\Xi=0",
+      "The target is a family of zero periods.",
+      "Why can’t we stop at the root?",
+      "The root supplies a relation among translates. Its later use needs a bounded descent. The other conditions start the argument for that bound.",
+      [
+        177,
+        179,
+        184
+      ],
+      [
+        182
+      ]
+    ],
+    [
+      "How does one descent give many tests?",
+      "Normalized descent uses a particular polynomial at infinity. Convolution passes its zero to every polynomial with the same finite test.",
+      "D\\Xi=d I_K\\overline F,\\quad F_P=\\alpha_P*F",
+      "Both normalization factors are positive.",
+      "What stays fixed?",
+      "The finite input is still the prescribed block datum. The vacuum restriction outside the level will stay in force throughout.",
+      [
+        179,
+        184,
+        178
+      ],
+      [
+        183
+      ]
+    ],
+    [
+      "When can a small box use the original test?",
+      "Invert the marked block. If the other rows now have the required divisibility, small box indicators reduce to a known test after averaging.",
+      "Z A^{-1}=\\binom{1}{CA^{-1}}",
+      "Chosen places impose an extra zero residue.",
+      "Why does averaging help?",
+      "The pairing survives averaging. The averaged function on one orbit is determined by a single value.",
+      [
+        180,
+        179
+      ],
+      [
+        184
+      ]
+    ],
+    [
+      "How does a failed ratio force cancellation?",
+      "When a ratio fails, build many symmetries fixing the same box. They give identical readings but their actions on the form sum to zero.",
+      "LZ=0\\ \\Longrightarrow\\ (1+\\iota vL)Z=Z",
+      "This covers the other centers.",
+      "What if the twist character is trivial?",
+      "Then the finite sum need not cancel. The chosen places have a separate hyperplane hypothesis.",
+      [
+        180,
+        184
+      ],
+      [
+        185,
+        186
+      ]
+    ],
+    [
+      "Why add a plane when we want a smaller block?",
+      "Each plane adds two dimensions. Its zero term integrates to a known descent on the previous floor. The remaining integral is bounded.",
+      "W_j=W\\oplus\\mathbb H^j,\\quad m_j=r+2j",
+      "The zero term can be large before integration.",
+      "Why remove it?",
+      "The remainder has mean zero in a direction where decay compensates for growth near a cusp.",
+      [
+        183,
+        182
+      ],
+      [
+        187
+      ]
+    ],
+    [
+      "Why does the rank inequality have a plus three?",
+      "Transfer changes the root and inserts a product. Both the product and the new root impose a size condition.",
+      "2j-2\\ge0,\\quad n-2r-2j-4\\ge0",
+      "The tightest floor differs for the two inequalities.",
+      "Why skip the bottom?",
+      "Chapter 139 proves it directly. The first inequality would fail at j = 0.",
+      [
+        179,
+        183,
+        184
+      ],
+      [
+        188
+      ]
+    ],
+    [
+      "How does a small root kill a bounded function?",
+      "One term has weight one. All other terms together have weight below one. A bounded function obeying the equation must vanish.",
+      "S\\le(A-1)S,\\quad A<2",
+      "The first term is included in A.",
+      "Could an unbounded function escape?",
+      "Yes. The recurrence f(x) = f(x+1)/2 allows exponential growth on the integers.",
+      [
+        183,
+        184
+      ],
+      [
+        189
+      ]
+    ],
+    [
+      "Which zero term is actually used?",
+      "Compare the zero slice used here with a different maximum principle and a separate calculation of hyperboloid volume.",
+      "\\|x\\|^2=|c|^2-1",
+      "An import edge alone gives no theorem-level dependency.",
+      "Which identity does the induction use?",
+      "The slice at zero equals the zero term. The final theorem about dominated functionals has its own assumptions.",
+      [
+        182,
+        181,
+        183
+      ],
+      [
+        190,
+        191
+      ]
+    ],
+    [
+      "How do the extra planes find the second block?",
+      "Factor a kernel first on the source and then on the target. A specially chosen nonzero value on the first block can be cancelled.",
+      "\\theta_\\Phi(g,h_1\\oplus h_2)=c\\,\\theta_\\varphi(g,h_2)",
+      "Choose c after fixing the points.",
+      "What remains between the two factorizations?",
+      "A statement about all descents to the planes must become a zero integral over just the second block.",
+      [
+        184,
+        178
+      ],
+      [
+        192
+      ]
+    ],
+    [
+      "How can an average isolate one block?",
+      "Use Fourier coefficients to fix the first frame. Vary the test to turn a vanishing mean into a weighted mean square.",
+      "\\int w(x)|I|^2\\,d\\nu=0",
+      "The weight is positive at the reference frame.",
+      "Can every character distinguish every frame?",
+      "The characters omit the vacuum places. Level invariance makes the period constant on the ambiguity that remains on the support.",
+      [
+        178,
+        184
+      ],
+      [
+        193,
+        194
+      ]
+    ],
+    [
+      "Which periods actually vanish?",
+      "Convert the integral to a sum over classes. Apply it to the conjugated second vector and the divided lattice in gluing.",
+      "\\langle G_\\vartheta^*\\Xi,Py\\rangle=0",
+      "The adjoint is tested against the period image.",
+      "Must the adjoint vanish?",
+      "Orthogonality to a subspace alone does not force the vector to vanish. This is exactly the orthogonality chapter 63 requires.",
+      [
+        184,
+        177
+      ],
+      [
+        195,
+        196
+      ]
+    ]
+  ],
+  "links": {
+    "136": [
+      [
+        "Read the false lift conditions",
+        177,
+        852,
+        865
+      ],
+      [
+        "Move the projector",
+        177,
+        825,
+        842
+      ],
+      [
+        "Check the root",
+        179,
+        381,
+        396
+      ],
+      [
+        "Specify the actual integral",
+        184,
+        212,
+        234
+      ],
+      [
+        "Locate the application",
+        177,
+        1053,
+        1063
+      ]
+    ],
+    "137": [
+      [
+        "Inspect the finite input",
+        179,
+        217,
+        221
+      ],
+      [
+        "Check the numbering",
+        179,
+        704,
+        719
+      ],
+      [
+        "Find the special polynomial",
+        179,
+        946,
+        974
+      ],
+      [
+        "Convert to an integral",
+        179,
+        1048,
+        1062
+      ],
+      [
+        "Change the polynomial",
+        184,
+        81,
+        110
+      ],
+      [
+        "Keep the vacuum restriction",
+        178,
+        66,
+        78
+      ]
+    ],
+    "138": [
+      [
+        "Define the block ratio",
+        180,
+        262,
+        274
+      ],
+      [
+        "Shrink the boxes",
+        180,
+        495,
+        516
+      ],
+      [
+        "Use compact support",
+        180,
+        534,
+        555
+      ],
+      [
+        "Read one orbit",
+        180,
+        923,
+        940
+      ],
+      [
+        "Translate the datum",
+        180,
+        1185,
+        1207
+      ],
+      [
+        "Average the box",
+        180,
+        1226,
+        1262
+      ],
+      [
+        "Compare the original test",
+        179,
+        217,
+        221
+      ]
+    ],
+    "139": [
+      [
+        "Normalize the row",
+        180,
+        276,
+        305
+      ],
+      [
+        "Split the failure cases",
+        180,
+        362,
+        379
+      ],
+      [
+        "Extract a shear",
+        180,
+        1376,
+        1398
+      ],
+      [
+        "Compare the two cancellations",
+        180,
+        1356,
+        1368
+      ],
+      [
+        "Count equal readings",
+        180,
+        1437,
+        1455
+      ],
+      [
+        "Combine the two cases",
+        180,
+        1466,
+        1485
+      ],
+      [
+        "Apply the bottom theorem",
+        184,
+        139,
+        144
+      ]
+    ],
+    "140": [
+      [
+        "Factor a point",
+        183,
+        123,
+        152
+      ],
+      [
+        "Read the slice identity",
+        182,
+        88,
+        94
+      ],
+      [
+        "Subtract the mean",
+        183,
+        158,
+        169
+      ],
+      [
+        "Find the short direction",
+        183,
+        194,
+        211
+      ],
+      [
+        "Check the mean is zero",
+        183,
+        220,
+        234
+      ],
+      [
+        "Apply decay",
+        183,
+        299,
+        317
+      ],
+      [
+        "Integrate the remainder",
+        183,
+        339,
+        362
+      ]
+    ],
+    "141": [
+      [
+        "Recover the root",
+        179,
+        408,
+        424
+      ],
+      [
+        "Conjugate the equation",
+        184,
+        145,
+        160
+      ],
+      [
+        "Cancel the product",
+        183,
+        371,
+        381
+      ],
+      [
+        "Transfer at the new rank",
+        183,
+        385,
+        417
+      ],
+      [
+        "Check both exponents",
+        183,
+        437,
+        477
+      ]
+    ],
+    "142": [
+      [
+        "Sum over subspaces",
+        183,
+        60,
+        80
+      ],
+      [
+        "Isolate one term",
+        183,
+        81,
+        95
+      ],
+      [
+        "Induct over planes",
+        183,
+        446,
+        462
+      ],
+      [
+        "Vary the coefficient",
+        184,
+        161,
+        185
+      ]
+    ],
+    "143": [
+      [
+        "Identify the slice",
+        182,
+        85,
+        94
+      ],
+      [
+        "Change the splitting",
+        182,
+        193,
+        209
+      ],
+      [
+        "Bound the transfer weights",
+        182,
+        742,
+        759
+      ],
+      [
+        "Read the precise bound",
+        182,
+        901,
+        913
+      ],
+      [
+        "Scale the test",
+        182,
+        935,
+        959
+      ],
+      [
+        "Compute the density",
+        181,
+        178,
+        195
+      ],
+      [
+        "Slice the hyperboloid",
+        181,
+        285,
+        302
+      ],
+      [
+        "Verify the rank restriction",
+        181,
+        403,
+        412
+      ],
+      [
+        "Locate the slice in use",
+        183,
+        349,
+        356
+      ]
+    ],
+    "144": [
+      [
+        "Find a nonzero companion",
+        184,
+        194,
+        209
+      ],
+      [
+        "Control a translate",
+        178,
+        72,
+        86
+      ],
+      [
+        "Build the combined input",
+        184,
+        235,
+        259
+      ],
+      [
+        "Multiply on the source",
+        184,
+        276,
+        296
+      ],
+      [
+        "Factor on the target",
+        184,
+        297,
+        308
+      ]
+    ],
+    "145": [
+      [
+        "Select a Gram matrix",
+        178,
+        265,
+        280
+      ],
+      [
+        "Pass to the stabilizer",
+        178,
+        290,
+        321
+      ],
+      [
+        "Read the period and weight",
+        178,
+        385,
+        401
+      ],
+      [
+        "Vary the frequency",
+        178,
+        685,
+        710
+      ],
+      [
+        "Use the level",
+        178,
+        804,
+        820
+      ],
+      [
+        "Extend the conjugate",
+        178,
+        839,
+        862
+      ],
+      [
+        "Check density",
+        178,
+        895,
+        914
+      ],
+      [
+        "Test the square",
+        178,
+        943,
+        977
+      ],
+      [
+        "Use the result",
+        184,
+        289,
+        297
+      ]
+    ],
+    "146": [
+      [
+        "Check allowed coordinates",
+        184,
+        324,
+        343
+      ],
+      [
+        "Count stabilizers",
+        184,
+        365,
+        388
+      ],
+      [
+        "Check the line case",
+        184,
+        472,
+        499
+      ],
+      [
+        "Fix the lattice level",
+        184,
+        675,
+        696
+      ],
+      [
+        "Insert the Cartan product",
+        184,
+        718,
+        740
+      ],
+      [
+        "Check conjugation",
+        184,
+        755,
+        764
+      ],
+      [
+        "Compare the general call",
+        177,
+        892,
+        899
+      ],
+      [
+        "Read the specialized call",
+        177,
+        929,
+        947
+      ],
+      [
+        "Test the adjoint",
+        177,
+        949,
+        964
+      ],
+      [
+        "Return to orthogonality",
+        177,
+        1053,
+        1063
+      ]
+    ]
+  },
+  "labParagraphs": [
+    3,
+    0,
+    2,
+    1,
+    3,
+    3,
+    3,
+    2,
+    3,
+    4,
+    1,
+    0,
+    3,
+    1,
+    4
+  ]
+}

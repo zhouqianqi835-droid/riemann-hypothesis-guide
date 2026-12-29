@@ -1,0 +1,50 @@
+{
+  "A": [
+    [
+      "A sparse row or column of an invertible matrix must have nonzero diagonal.",
+      "If row i or column i vanishes everywhere off the diagonal, invertibility forces its i,i entry nonzero."
+    ],
+    [
+      "first factor’s sparse column",
+      "first factor’s column i vanishing off the diagonal"
+    ],
+    [
+      "Split a sparse-column determinant",
+      "When column i vanishes off the diagonal, split the determinant"
+    ],
+    [
+      "Compare all power moments by linear independence of distinct multiplicative characters of the additive naturals, including evaluation at exponent zero.",
+      "Compare all power moments by independence of monoid homomorphisms l ↦ μˡ from additive naturals to multiplicative ℂ. The sequence for μ=0 is (1,0,0,…)."
+    ],
+    [
+      "on its image subspace range(e)",
+      "on the image of e"
+    ],
+    [
+      "Support at v lies in xJ where x is from the positive raising power and J stabilizes the line. Every xk is integral with simple zero, fulfilling the other local condition.",
+      "For each support point g find x and k∈J with gᵥ=xk. The raising power lies in the span of x for which every right J translate is integral with simple zero."
+    ],
+    [
+      "For J inside standard level containing its intersection with the trivial-on-S group, factor k∈J into supported u and off v.",
+      "Write K₀ for standard level and H for the group trivial on S. For K₀∩H ≤ J ≤ K₀ factor k∈J into supported u and off v."
+    ]
+  ],
+  "B": [
+    [
+      "Sum over all matrix parameters.",
+      "Sum over all matrix parameters. Repeated residue shears can receive different lifts."
+    ],
+    [
+      "In products the diagonal multiplies and the complementary block multiplies because the omitted corner term is zero, preserving KeepsLine.",
+      "Only the (i,i) entry is asserted to multiply as a scalar. The complementary blocks multiply as matrices because the omitted corner term vanishes, preserving KeepsLine."
+    ],
+    [
+      "For idempotent e, 1+ce acts by 1+c on its image and identity on the quotient.",
+      "For idempotent e, 1+ce acts by 1+c on the image of e and by identity on the quotient by that image."
+    ],
+    [
+      "Interpolate one Hecke family on this union and q.",
+      "Interpolate one Hecke family on this union and q. Traces of separate coordinate powers alone can miss joint multiplicities."
+    ]
+  ]
+}

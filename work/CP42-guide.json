@@ -1,0 +1,1030 @@
+{
+  "overview": [
+    [
+      "What must survive when only the traces converge?",
+      "The trace problem",
+      "T(s)^2\\ne T(s^2)",
+      "Even two honest rank-one actions can average to an impossible one.",
+      "Why does a linear approximation need product tests?",
+      "A relation may involve several values at once. The two signs average to zero while their squares both equal one.",
+      [
+        427,
+        440,
+        431
+      ],
+      [
+        547
+      ]
+    ],
+    [
+      "How can we keep an error from growing?",
+      "Bound the error",
+      "\\|Av\\|_\\infty\\le\\|v\\|_\\infty",
+      "Integral coefficients and the ultrametric inequality control repeated tests.",
+      "When does the inequality become equality?",
+      "When the inverse also has integral entries, applying it recovers the reverse inequality.",
+      [
+        441,
+        442,
+        443,
+        426
+      ],
+      [
+        548
+      ]
+    ],
+    [
+      "Why choose one evaluation point before all the tests?",
+      "One set of coefficients",
+      "\\lambda_{AB,i}=\\lambda_{A,i}\\lambda_{B,i}",
+      "The same approximation must work after every admissible test.",
+      "Can we choose a fresh mixture for each operator?",
+      "That would lose the common weights that control polynomial expressions.",
+      [
+        440,
+        427
+      ],
+      [
+        549
+      ]
+    ],
+    [
+      "Why does the candidate obey every trace identity?",
+      "Pass every identity",
+      "B(T_i)=0\\ \\Longrightarrow\\ B(T)=0",
+      "Polynomial evaluation passes through matched products at each accuracy.",
+      "Why specify a complete set?",
+      "Cauchy readings need a limit inside the chosen field. The proof supplies a complete subset for this step.",
+      [
+        440,
+        427
+      ],
+      [
+        550
+      ]
+    ],
+    [
+      "How does an infinite group give a finite algebra?",
+      "Bound the quotient",
+      "\\dim A\\le n^2",
+      "Directions invisible to every translated trace are removed.",
+      "Is t(x)=0 enough to discard x?",
+      "No. For a traceless diagonal matrix, multiplying by a coordinate projection may expose a nonzero entry.",
+      [
+        440
+      ],
+      [
+        551
+      ]
+    ],
+    [
+      "What forces the multiplicities to be whole numbers?",
+      "Count copies",
+      "t(e)\\in\\{0,\\ldots,n\\}\\quad(e^2=e)",
+      "One identity handles both projections and square-zero elements.",
+      "Does this make every nilpotent element vanish?",
+      "A square-zero matrix may be nonzero. To remove x we need zero trace after every group test.",
+      [
+        440
+      ],
+      [
+        552
+      ]
+    ],
+    [
+      "How do we turn the counts into matrices?",
+      "Build the blocks",
+      "\\sum_i c_i d_i=n",
+      "Primitive diagonal units measure copy counts. Each copy costs its block size in rank.",
+      "Why is the count different from the total trace of the block identity?",
+      "For a block of size d the whole identity has trace dc. A single diagonal unit reads c.",
+      [
+        439,
+        440,
+        431
+      ],
+      [
+        553
+      ]
+    ],
+    [
+      "How can traces determine individual entries?",
+      "Recover entries",
+      "\\operatorname{tr}(R(h)R(g))=T(hg)",
+      "Translated traces supply linear tests on the span.",
+      "Must the image span every matrix?",
+      "It suffices for the pairing to separate points of the span actually used.",
+      [
+        439,
+        440,
+        428
+      ],
+      [
+        554
+      ]
+    ],
+    [
+      "Can all the group matrices fit in one coefficient ring?",
+      "One integral model",
+      "P^{-1}R(g)P\\in\\mathrm{GL}_n(\\mathcal O)",
+      "One finite extension works for the whole compact image.",
+      "Why add the inverse translates?",
+      "To recover the entries at g from a known translate, multiply by the inverse translating matrix.",
+      [
+        433,
+        439,
+        445
+      ],
+      [
+        555
+      ]
+    ],
+    [
+      "What stays fixed when the coefficient ring grows?",
+      "Normalise precision",
+      "v_\\ell(\\ell)=1",
+      "Raw lengths count uniformiser steps. Normalised lengths count ℓ-adic precision.",
+      "Does a bound under one identification imply algebraicity?",
+      "The argument needs the freedom to choose a different identification for each proposed large image.",
+      [
+        433,
+        438,
+        270,
+        437,
+        14
+      ],
+      [
+        556
+      ]
+    ],
+    [
+      "How does a scalar limit prove a matrix is zero?",
+      "Pass a relation",
+      "\\operatorname{tr}(MR(g))=0\\quad\\forall g",
+      "Testing all translates upgrades scalar equations to a matrix equation.",
+      "What breaks if the trace pairing degenerates?",
+      "A nonzero strictly upper triangular entry can be invisible to every upper triangular test.",
+      [
+        446
+      ],
+      [
+        557
+      ]
+    ],
+    [
+      "How do small traces force a matrix to be small?",
+      "Detect a small error",
+      "\\ker Q'_k\\subseteq Q^{-1}(\\ell^kT)",
+      "Every element killed by the stage tests is invisible to the target at precision k.",
+      "Is a small ordinary trace sufficient?",
+      "The compactness step uses all translated traces together.",
+      [
+        445,
+        446
+      ],
+      [
+        558
+      ]
+    ],
+    [
+      "What is being tested in the period construction?",
+      "Separate the tests",
+      "e^2=e",
+      "An idempotent can select different components of a ring.",
+      "Is a product of fields a domain?",
+      "With two nonzero factors, complementary idempotents are nonzero and multiply to zero.",
+      [
+        434,
+        435,
+        436
+      ],
+      [
+        559
+      ]
+    ],
+    [
+      "Why must the denominator be chosen first?",
+      "One period bound",
+      "\\exists\\delta\\ \\forall L\\ \\exists U,U',\\ UU'=\\delta I",
+      "The common denominator is fixed before the lattice varies.",
+      "Does δ have to be a unit in A?",
+      "It must become a unit in the larger period ring B. The integral calculation keeps the factor until then.",
+      [
+        446,
+        445
+      ],
+      [
+        560
+      ]
+    ],
+    [
+      "How do incompatible lists give compatible coordinates?",
+      "Reassemble coordinates",
+      "Q(U_s(m))\\equiv Q(U_s(k))\\pmod{p^k}",
+      "Compare one coordinate at a time after projection to the same earlier stage.",
+      "Why not take a limit of the lists directly?",
+      "Neither the length nor the labelling of a spanning list has to stabilise.",
+      [
+        432,
+        445,
+        446
+      ],
+      [
+        561
+      ]
+    ],
+    [
+      "How can a trace count the jumps?",
+      "Read a weight space",
+      "\\operatorname{tr}(E_w)=m_w",
+      "A uniformly controlled projector converts the trace limit into a multiplicity limit.",
+      "Is every desired jump relation automatic?",
+      "The local theorem asks for a separate implication that applies to the converging counts.",
+      [
+        446,
+        424,
+        431
+      ],
+      [
+        562
+      ]
+    ],
+    [
+      "How does the polynomial reach the period action?",
+      "Recombine the tests",
+      "(f\\otimes 1)Z=0\\ \\forall f\\ \\Rightarrow Z=0",
+      "Separating coordinates and torsion freeness justify the return to the tensor.",
+      "Can we test just one coordinate?",
+      "A single zero coordinate leaves directions outside that reading uncontrolled.",
+      [
+        446,
+        444
+      ],
+      [
+        563
+      ]
+    ],
+    [
+      "What does a character change?",
+      "Twist the equations",
+      "Q(cM)=(Q(cX))(M)",
+      "Scale the action and translate the weight list.",
+      "Why is the exponent subtracted?",
+      "The single jump of the avatar is the negative of its infinity exponent in this convention.",
+      [
+        447,
+        431
+      ],
+      [
+        564
+      ]
+    ],
+    [
+      "Where does the character comparison come from?",
+      "Check the order",
+      "n(\\theta/\\theta_1)=0\\ \\text{above }w",
+      "Match the exponents locally and handle the quotient by finite inertia.",
+      "Is the quotient trivial?",
+      "Its exponents vanish above the specified place. It may still have a nontrivial finite inertia image.",
+      [
+        448,
+        447,
+        431
+      ],
+      [
+        565
+      ]
+    ],
+    [
+      "Which lists of scalars act integrally?",
+      "Test integrality",
+      "T_t(L)\\subseteq L",
+      "The common integral submodule can link different systems.",
+      "Why test all forms?",
+      "An integral form may combine components which are individually outside the integral submodule.",
+      [
+        449
+      ],
+      [
+        566
+      ]
+    ],
+    [
+      "How do auxiliary places act on the same forms?",
+      "Act by reduction",
+      "AT_t=T_tA",
+      "An operator that stays in one system commutes with the scalar there.",
+      "Can we apply the polynomial immediately?",
+      "That construction requires invariance of the preceding output under the specified subgroup.",
+      [
+        449,
+        303
+      ],
+      [
+        567
+      ]
+    ],
+    [
+      "How much does averaging really cost?",
+      "Count the labels",
+      "h\\mid c,\\qquad h(c/h)=c",
+      "The denominator comes from a stabilizer image.",
+      "Does the full group order have to divide c?",
+      "Only the size of the selected coset enters the division.",
+      [
+        449
+      ],
+      [
+        568
+      ]
+    ],
+    [
+      "Why does the weighted sum recover the old form?",
+      "Recover the old form",
+      "N\\Psi y=c\\,y",
+      "On fixed inputs the conjugation sum becomes a norm.",
+      "Can the last action be dropped for every input?",
+      "Only the fixed vectors justify that step. The conjugation identity itself holds on the whole space.",
+      [
+        449,
+        305
+      ],
+      [
+        569
+      ]
+    ]
+  ],
+  "links": {
+    "467": [
+      [
+        "Find the imported construction",
+        427,
+        632,
+        655
+      ],
+      [
+        "Read its hypotheses",
+        440,
+        656,
+        677
+      ],
+      [
+        "Locate the identity test",
+        440,
+        581,
+        589
+      ],
+      [
+        "See the later local use",
+        431,
+        183,
+        199
+      ]
+    ],
+    "468": [
+      [
+        "See the form and gauge",
+        441,
+        105,
+        134
+      ],
+      [
+        "Check the entries",
+        442,
+        293,
+        310
+      ],
+      [
+        "Use the inverse",
+        443,
+        110,
+        142
+      ],
+      [
+        "Compare the archimedean bound",
+        442,
+        207,
+        229
+      ],
+      [
+        "Return to the contraction",
+        426,
+        487,
+        505
+      ]
+    ],
+    "469": [
+      [
+        "Read uniform approximation",
+        440,
+        313,
+        346
+      ],
+      [
+        "Normalise at a point",
+        440,
+        360,
+        401
+      ],
+      [
+        "Test monomials",
+        440,
+        408,
+        429
+      ],
+      [
+        "Use the eigenvalue pairs",
+        427,
+        635,
+        649
+      ]
+    ],
+    "470": [
+      [
+        "Extend to polynomials",
+        440,
+        408,
+        429
+      ],
+      [
+        "Construct the first limit",
+        440,
+        656,
+        690
+      ],
+      [
+        "Pass the identities",
+        440,
+        691,
+        711
+      ],
+      [
+        "Find the complete set",
+        427,
+        531,
+        548
+      ]
+    ],
+    "471": [
+      [
+        "Extend identities linearly",
+        440,
+        512,
+        543
+      ],
+      [
+        "Bound the quotient",
+        440,
+        544,
+        579
+      ],
+      [
+        "Apply the bound",
+        440,
+        581,
+        601
+      ]
+    ],
+    "472": [
+      [
+        "Expand Newton identities",
+        440,
+        445,
+        482
+      ],
+      [
+        "Specialise the powers",
+        440,
+        483,
+        510
+      ],
+      [
+        "Eliminate the invisible ideal",
+        440,
+        598,
+        625
+      ]
+    ],
+    "473": [
+      [
+        "Realise the multiplicities",
+        439,
+        169,
+        200
+      ],
+      [
+        "Recover the group action",
+        440,
+        626,
+        650
+      ],
+      [
+        "Check the subtraction argument",
+        439,
+        488,
+        527
+      ],
+      [
+        "Return to the caller",
+        431,
+        318,
+        331
+      ]
+    ],
+    "474": [
+      [
+        "Check normal restriction",
+        439,
+        333,
+        358
+      ],
+      [
+        "See the change of basis",
+        439,
+        359,
+        394
+      ],
+      [
+        "Recover the coordinates",
+        439,
+        396,
+        430
+      ],
+      [
+        "Finish trace realisation",
+        440,
+        688,
+        710
+      ],
+      [
+        "Use the overlap",
+        428,
+        344,
+        361
+      ]
+    ],
+    "475": [
+      [
+        "Define a coefficient ring",
+        433,
+        113,
+        130
+      ],
+      [
+        "Bound all entries",
+        439,
+        570,
+        605
+      ],
+      [
+        "Pass from an open set to all elements",
+        439,
+        606,
+        650
+      ],
+      [
+        "Keep the polynomial",
+        439,
+        549,
+        564
+      ],
+      [
+        "Form the finite module",
+        445,
+        263,
+        289
+      ]
+    ],
+    "476": [
+      [
+        "Count module elements",
+        433,
+        42,
+        62
+      ],
+      [
+        "Normalise the uniformiser",
+        438,
+        305,
+        335
+      ],
+      [
+        "Find the earlier determinant use",
+        270,
+        181,
+        190
+      ],
+      [
+        "Match two embeddings",
+        437,
+        65,
+        89
+      ],
+      [
+        "Force algebraicity",
+        438,
+        50,
+        69
+      ],
+      [
+        "Return to the height calculation",
+        14,
+        197,
+        205
+      ]
+    ],
+    "477": [
+      [
+        "Bound the error uniformly",
+        446,
+        350,
+        371
+      ],
+      [
+        "Detect the zero matrix",
+        446,
+        373,
+        408
+      ],
+      [
+        "Use this away from ℓ",
+        446,
+        876,
+        892
+      ],
+      [
+        "Check the coefficient conditions",
+        446,
+        904,
+        916
+      ]
+    ],
+    "478": [
+      [
+        "Find the tolerance",
+        445,
+        324,
+        366
+      ],
+      [
+        "Test the common kernel",
+        446,
+        568,
+        578
+      ],
+      [
+        "Keep all earlier families",
+        445,
+        666,
+        685
+      ]
+    ],
+    "479": [
+      [
+        "Read the root property",
+        434,
+        36,
+        55
+      ],
+      [
+        "Check the domain hypothesis",
+        434,
+        128,
+        151
+      ],
+      [
+        "See the functor cohomology",
+        435,
+        110,
+        126
+      ],
+      [
+        "Locate the test rings",
+        435,
+        357,
+        374
+      ],
+      [
+        "Read crystalline completeness",
+        436,
+        88,
+        104
+      ],
+      [
+        "Compare p-adic tests",
+        436,
+        245,
+        267
+      ]
+    ],
+    "480": [
+      [
+        "Which period ring?",
+        446,
+        12,
+        45
+      ],
+      [
+        "Read the jump restriction",
+        446,
+        498,
+        513
+      ],
+      [
+        "Shift a common interval",
+        446,
+        554,
+        587
+      ],
+      [
+        "Check the order of quantifiers",
+        445,
+        104,
+        130
+      ],
+      [
+        "Follow the radius argument",
+        445,
+        146,
+        180
+      ]
+    ],
+    "481": [
+      [
+        "Lift a basis",
+        432,
+        527,
+        548
+      ],
+      [
+        "Read adic coordinates",
+        432,
+        650,
+        690
+      ],
+      [
+        "Compare the projected tensors",
+        445,
+        502,
+        548
+      ],
+      [
+        "Pass to the target invariants",
+        445,
+        682,
+        720
+      ],
+      [
+        "Remove the twist",
+        446,
+        583,
+        610
+      ]
+    ],
+    "482": [
+      [
+        "Construct the projector",
+        446,
+        149,
+        172
+      ],
+      [
+        "Bound the readings",
+        446,
+        269,
+        302
+      ],
+      [
+        "Pass to the count",
+        446,
+        612,
+        645
+      ],
+      [
+        "Inspect the caller obligation",
+        446,
+        894,
+        907
+      ],
+      [
+        "Use occurrence",
+        424,
+        472,
+        488
+      ],
+      [
+        "Subtract the counts",
+        431,
+        183,
+        204
+      ]
+    ],
+    "483": [
+      [
+        "Read the period hypotheses",
+        446,
+        779,
+        802
+      ],
+      [
+        "Clear denominators and test",
+        446,
+        812,
+        866
+      ],
+      [
+        "Separate a tensor",
+        444,
+        287,
+        310
+      ],
+      [
+        "Join all three clauses",
+        446,
+        894,
+        916
+      ]
+    ],
+    "484": [
+      [
+        "Read all four implications",
+        447,
+        445,
+        460
+      ],
+      [
+        "Locate the sign",
+        447,
+        1014,
+        1025
+      ],
+      [
+        "Follow the shifted list",
+        431,
+        416,
+        448
+      ]
+    ],
+    "485": [
+      [
+        "Use odd rank first",
+        448,
+        122,
+        165
+      ],
+      [
+        "Handle type zero",
+        447,
+        1058,
+        1083
+      ],
+      [
+        "Bring the test back down",
+        448,
+        191,
+        226
+      ],
+      [
+        "Use it for all ranks",
+        431,
+        502,
+        518
+      ]
+    ],
+    "486": [
+      [
+        "Specify the base and integrality",
+        449,
+        100,
+        145
+      ],
+      [
+        "Define the algebra",
+        449,
+        436,
+        465
+      ],
+      [
+        "Check closedness",
+        449,
+        466,
+        483
+      ]
+    ],
+    "487": [
+      [
+        "Check the auxiliary places",
+        449,
+        76,
+        88
+      ],
+      [
+        "Separate the two parameters",
+        449,
+        502,
+        506
+      ],
+      [
+        "Read the extra requirement",
+        449,
+        180,
+        190
+      ],
+      [
+        "Lift and commute",
+        449,
+        522,
+        593
+      ],
+      [
+        "Check the image condition",
+        449,
+        660,
+        678
+      ],
+      [
+        "Find the caller",
+        303,
+        662,
+        668
+      ]
+    ],
+    "488": [
+      [
+        "Find the common multiple",
+        449,
+        114,
+        119
+      ],
+      [
+        "Choose orbit representatives",
+        449,
+        725,
+        750
+      ],
+      [
+        "Prove exact division",
+        449,
+        751,
+        772
+      ]
+    ],
+    "489": [
+      [
+        "Build the operator",
+        449,
+        778,
+        817
+      ],
+      [
+        "Shift the label",
+        449,
+        818,
+        847
+      ],
+      [
+        "Apply to a stabilizer",
+        305,
+        185,
+        210
+      ],
+      [
+        "Apply to a product",
+        305,
+        262,
+        285
+      ],
+      [
+        "Recover the old form",
+        305,
+        308,
+        325
+      ]
+    ]
+  },
+  "labParagraphs": [
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1,
+    3,
+    1,
+    1,
+    2,
+    0,
+    2,
+    1,
+    0,
+    3,
+    2,
+    2,
+    2,
+    1,
+    3,
+    3
+  ]
+}

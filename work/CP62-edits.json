@@ -1,0 +1,42 @@
+{
+  "A": [
+    [
+      "At fixed shared vectors with X₀ parts equalized by moves, color by moved first rows modulo d=M det(YYᴴ). Handle the empty set separately and take product integrality from a base point.",
+      "At fixed shared vectors with X₀ parts equalized by moves, color moved first rows modulo d=M det(YYᴴ), where Y completes the first j rows of Z with identity rows. For a nonempty set a base term gives integral products."
+    ],
+    [
+      "A nontrivial x forces bijective row choice, yielding the needed determinant index. Liouville for positive linkMetric bounds x² by linkDiscSq times the Gram norm of e, then apply the minor estimate.",
+      "For x≠1, including zero, r=2 makes the injective row choice bijective. Liouville takes the index bound conditional on the determinant being an adelic unit. It bounds x² by linkDiscSq times the Gram norm of e before the minor estimate."
+    ],
+    [
+      "The termLattice index inside the saturation is computed on its frame-product image modulo the M-scaled adjoint isotropic-row lattice by comap and composition.",
+      "Compute the index of the intersection with termLattice inside the saturation by mapping the saturation to frame products modulo the M-scaled adjoint isotropic-row lattice."
+    ]
+  ],
+  "B": [
+    [
+      "M defines an idele via primality.",
+      "M=p₀p₁ defines an idele because both primes are nonzero."
+    ],
+    [
+      "The scaled determinant stays nonzero since M is prime.",
+      "The mixed determinant stays nonzero after scaling since M=p₀p₁ ≠ 0."
+    ],
+    [
+      "Prime M and positive maxGauge give positive levelGauge.",
+      "Positive M and positive maxGauge give positive levelGauge."
+    ],
+    [
+      "Each row colour has at most one term per full tuple, costing [d]^(nϱ) with d=M det(YYᴴ).",
+      "With fixed shared vectors each full row tuple identifies at most one term, costing [d]^(nϱ) with d=M det(YYᴴ), Y the first j rows of Z padded by identity rows."
+    ],
+    [
+      "Nonzero minor and M define both principal ideles.",
+      "For an actual frame product Z with δ=leadingMinor Z j ≠ 0 the two principal ideles are Mδ and Mδδ̄."
+    ],
+    [
+      "At μ=2ϱ+4 the degree constraint bounds ideal zeta by two. Rank ≤ k and the finite-index sum lemma give total sublattice weight ≤2^k per saturation.",
+      "At μ=2ϱ+4 the bound (ϱ+1)[E:ℚ]≤2^(2ϱ) gives ideal zeta ≤2. For r=dim V≤k the sum of index^(−r−μ) over finite-index submodules of the saturation is ≤2^k."
+    ]
+  ]
+}

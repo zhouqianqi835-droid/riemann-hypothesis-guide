@@ -1,0 +1,21 @@
+# Checkpoint 64 · From the good projection to the period representative
+
+- New/UpperBound/Objects/LabelsAndIndexTypes
+- New/Spanning/MainTerm/BadTypes
+- New/UpperBound/Objects/InsertBlock
+- New/UpperBound/Objects/Parameters
+- New/UpperBound/Objects/Weights
+- New/UpperBound/Objects/LiftLawsModuloN
+- Lib/Weil/CompactLift/ThetaKernelDefs
+- New/UpperBound/Objects/LiftChains
+- New/UpperBound/Seesaw/AdmissibleCombinations
+- Lib/Weil/CompactLift/DefiniteThetaLift
+- Lib/Weil/Seesaw
+- New/UpperBound/Objects/Columns
+- New/UpperBound/Size/ClassCount
+- New/UpperBound/Objects/Rows
+- New/UpperBound/Objects/CharactersAtLevel
+- New/UpperBound/Objects/RowChain
+- New/UpperBound/Seesaw/GluedLevel
+- New/UpperBound/Seesaw/EdgePairEvaluation
+- New/UpperBound/Objects/PoincareMap

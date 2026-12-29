@@ -1,0 +1,98 @@
+{
+  "A": [
+    [
+      "Duality of u reads the last entry and Hermitian symmetry reads its star.",
+      "By hypothesis pairing with u reads the last entry and u has zero last entry, so u is isotropic."
+    ],
+    [
+      "For an equivariant section and unit-measure window",
+      "For measurable maps satisfying p(ιy+x)=y+p(x) and a unit-measure window"
+    ],
+    [
+      "Take w as the inverse generator for ν=gḡb.",
+      "Choose η congruent to ν=gḡb modulo the integers and take w=η⁻¹ to generate the clearing ideal."
+    ],
+    [
+      "For integral t the frequency integral is absolutely convergent by the zeta bound.",
+      "Unimodularity, trace triviality, rank and zeta bounds give integrability. The integral skew-unit inverse makes α integral for integral t."
+    ],
+    [
+      "Those frequencies contribute one. Inversion identifies",
+      "Those frequencies have volume one. Under disintegration and integrability, inversion identifies"
+    ],
+    [
+      "Expand the square-zero corrections to exchange shifts with central factor z(−aᴴb). Its character gives the phase relating coefficients in the two orders.",
+      "Expand to obtain n₊n₋=z(−aᴴb)n₋n₊. Inverse central covariance gives C(n₋n₊g)=ψ(−tr(Taᴴb)) C(n₊n₋g)."
+    ],
+    [
+      "Given annihilation by P and by cofactors for consecutive nonzero roots, induct on the length of the cancellable chain. The base case retains P.",
+      "Assume q>1, d≠0, the k-factor product decomposition, P(qᵏ/d)=0 and annihilation by P and by cofactors for consecutive nonzero roots. Induct on k, with R=P at zero."
+    ],
+    [
+      "The shorter induction makes R(U)y an eigenvector of eigenvalue qᵏ/d. Consecutive-root cancellation kills it by Q, which evaluates nontrivially there because q exceeds one.",
+      "At step k+1 the factorization gives the root qᵏ/d and induction gives U R(U)y=(qᵏ/d)R(U)y. The assumed next root makes Q(U) kill R(U)y. Since Q(qᵏ/d)≠0, R(U)y vanishes."
+    ],
+    [
+      "For consecutive roots z is an adjoint eigenvector orthogonal to x and all its polynomial translates, hence zero.",
+      "For c≠0 and consecutive roots the adjoint scales z. Orthogonality to x extends to all polynomial translates, forcing z=0."
+    ],
+    [
+      "Over a valuation domain choose a family entry whose functional value divides every other.",
+      "The empty family uses identity with determinant one dividing a. Otherwise, over a valuation domain choose a pivot value dividing all others."
+    ]
+  ],
+  "B": [
+    [
+      "Duality to the last coordinate and Hermitian symmetry reduce isometry to a scalar identity, with identity map for nonunit entry.",
+      "Duality and u’s zero last coordinate give isotropy. Check the pairing by Hermitian symmetry, getting identity for nonunit last entry of e."
+    ],
+    [
+      "For a measurable section with equivariant projection construct a product transformation exchanging the projection and second coordinate.",
+      "For measurable ι,p with p(ιy+x)=y+p x use (ι(y−p x)+x,p x) to exchange p x and y. The inverse uses p(x−ιy)=p x−y."
+    ],
+    [
+      "Group skew frequencies by the ideal clearing g times conjugate g times b and seek a uniform index-weighted bound.",
+      "Use possibly overlapping frequency sets S(I) where I clears g times conjugate g times b. Seek a uniform index-weighted bound."
+    ],
+    [
+      "Take w equal to the inverse generator and identify its ideal index.",
+      "Take w=η⁻¹ generating the clearing ideal wR of index md(w)⁻¹."
+    ],
+    [
+      "Absolute convergence follows from ideal zeta. Integral frequencies contribute one, so inversion identifies the deviation with the complementary integral. Bound both parts by total absolute mass.",
+      "Trace triviality and zeta give integrability. Integral frequencies contribute one. Disintegration and Hermitian inversion identify the deviation with the tail, bounded using total absolute mass."
+    ],
+    [
+      "Its character accounts for the phase between coefficient orders.",
+      "Inverse covariance gives C(n₋n₊g)=ψ(−tr(Taᴴb)) C(n₊n₋g)."
+    ],
+    [
+      "Assume shear invariance along the central orbit.",
+      "For bordered invariance assume shear invariance along the central orbit."
+    ],
+    [
+      "Factor the radical element and remove all three factors. At both stabilizing endpoints replace partial means by bordered coefficients, using central frame fixing along the orbit.",
+      "Remove the three radical factors. Assume shear invariance throughout the scaled frame stabilizer. If both endpoints lie there, identify their partial means with the invariant bordered coefficients."
+    ],
+    [
+      "Induct on chain length. The remaining vector has the next eigenvalue and is killed by the shorter product, which evaluates nontrivially there since q exceeds one.",
+      "With d≠0 and top root q^(k+1)/d, induction gives Uz=(qᵏ/d)z for z=R(U)y. Consecutive roots give Q(U)z=0, forcing z=0 since q>1 makes Q(qᵏ/d) nonzero."
+    ],
+    [
+      "For one divisibility condition over a valuation domain choose the value dividing all others and change a single column to get determinant a.",
+      "Use identity for an empty family. Otherwise choose a functional value dividing all others over the valuation domain and change one column for determinant a."
+    ],
+    [
+      "Apply the determinant estimate for decay exp(−‖[P,k]‖²/2).",
+      "Bound the squared minor modulus by exp(−‖[P,k]‖²/2)."
+    ],
+    [
+      "Sum the exponents to get exp(−Q/2).",
+      "The squared modulus of the weighted product is at most exp(−Q/2)."
+    ],
+    [
+      "Choose columnwise coordinates for every orthogonal matrix and start trace compression for M killing initial columns with orthogonal image.",
+      "Express any matrix whose columns pair to zero with the initial span in the combined columns. Begin trace compression for M also killing that span."
+    ]
+  ]
+}

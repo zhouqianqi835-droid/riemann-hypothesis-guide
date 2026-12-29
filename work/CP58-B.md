@@ -1,0 +1,216 @@
+## New/Spanning/MainTerm/Frequencies.lean | 1–282
+
+- 1–37. EulerProduct and PackingAndSobolev supply analytic bounds. Multipliers making ν integral form an ideal by closure of integral elements under sums and products.
+- 38–63. A fraction denominator witnesses nonzero ideal. For (a)=𝔟𝔠 with nonzero 𝔟 clearing ν, lift aν=x and each rν=y for r in 𝔟. Then xr=ya gives 𝔟(x)⊆(a). Cancel 𝔟 in ideal divisibility to put x in 𝔠.
+- 64–89. Pick nonzero a in 𝔟. Relative index of (a) in 𝔠 times N𝔠 equals N(a). Cancel nonzero N𝔠 to enumerate the quotient by N𝔟 labels.
+- 90–116. Equal labels force a(ν−ν′)=at with integral t, hence integral difference. At s=2 take real parts of the imported Euler product sum. Nonnegative finite subsums are bounded by its norm and the logarithm estimate gives exp(2[E:ℚ]).
+- 117–145. Index half-open half-unit squares by floors of doubled components. Each coordinate difference inside is strictly below ½, so the complex distance is below one. Each corner has the required index.
+- 146–174. Triangle inequality bounds the corner’s truncated norm by twice the point’s. Inverse sixth powers cost 64. Distinct corners are ½-separated since integer differences below one vanish.
+- 175–191. Apply separated-point packing to all corners with decay six in real dimension two. Positivity bounds every finite subsum by 25·3/2≤38.
+- 192–213. In one integral coset over a totally complex field, matching all cell indices forces equality. Otherwise all embedding distances multiply to less than one against the nonzero integral norm bound.
+- 214–226. Replace by corner weights, inject into the image and enlarge to the Cartesian product of coordinate images. Factorization costs at most 64·38 per infinite place.
+- 227–249. Filter by exact denominator 𝔟 then sum over N𝔟 labels. The label implication only needs containment in each denominator. Empty labels also satisfy the coset estimate.
+- 250–282. Regroup by denominator image. One N𝔟 cancels against inverse cubes, leaving the inverse square sum. Totally complex degree 2f makes exp(2[E:ℚ])=exp(4)^f for the finite height bound.
+
+## New/Spanning/MainTerm/GlobalSieve.lean | 1–1206
+
+- 1–30. Frequencies, Box and BesselLevelStructure support a one-sided sieve over the CM field. Separate arbitrary decay exponent k from shape k. The argument removes entries from the end.
+- 31–55. The planned product uses all infinite places and one finite block T. SieveSystem supplies integration and positivity hypotheses. The literature paragraph gives context only.
+- 56–75. selfDualChar multiplies by −ϖ⁻¹ before ψf. Extend by zero from T to restrict this character to LocProd T.
+- 76–97. Off-T integrality makes the discarded difference invisible. Compose continuous maps and multiply by infinite waves.
+- 98–134. Define finite decay and scaled rational points. For y integral off T global denominator is the preimage of the local multiplier subgroup. Comparing relative indices along the integral image gives Nden(y)≤denomIndex, using nonzero local index.
+- 135–159. For y≠0 cancel the kth power of each embedding norm in dampedPower. Split at norm one for the minimum, using B≥1 and ‖c‖⁻¹≤|x|≤B. This costs B⁶ times inverse truncated norm to the sixth.
+- 160–173. Replace sqrt(genIndex) by the product of embedding norms via the imported off-T estimate. Divide by the denominator cube using the preceding comparison and positivity. Multiply the place estimates.
+- 174–198. Sum on any finite nonzero T-integers. Frequencies supplies the inverse height cube estimate. Since b≥1000 and e<3 absorb 64·38·exp(4) into b³ at every infinite place.
+- 199–224. Positive real scaling has determinant ∏rᵥ² on complex coordinates. Multiply inverse Jacobian by volÔ from the projection of integral-off-T Haar. This pushforward uses no star stability or Weil data.
+- 225–248. Unpack the standard adele character. At 2πiw the wave is fourierChar(2 Re w). For −yz/ϖ with y and z integral off T isolate wᵥ=Φᵥ(y)zᵥ/Φᵥ(ϖ).
+- 249–264. The two minus signs cancel in the infinite trace, giving a product by exponentiation. Use integrality of yz before applying the finite scaled character.
+- 265–296. Translation by integral finite adeles vanishing on T multiplies the transform by a character value. A nonzero transform forces that value one. Move deletion of T components to y and apply self-duality of Ô to get off-T integrality.
+- 297–323. Extend F by an indicator of integral-off-T adeles after scaling and projection. The inside, outside and diagonal values follow directly.
+- 324–349. Adding the integral remainder preserves membership in both cases and fixes all evaluated coordinates. The open indicator and finite measure scalar in the pushforward transfer integrability.
+- 350–364. At a T-integral diagonal argument the open restriction is locally inactive. Lower semicontinuity at its image thus suffices.
+- 365–391. At frequency y/ϖ with y integral off T, pull back the product character at scales 2πi/Φᵥ(ϖ)/rᵥ. Positivity permits canceling rᵥ and gives the earlier character identity on the restricted set.
+- 392–407. Rewrite the integral with the indicator, matching both membership cases. Measurability and the pushforward give exactly volÔ/∏rᵥ² times the transform.
+- 408–429. One-sided Poisson needs integrability, nonnegativity and lower semicontinuity only at V’s images. Fourier control is at units and the β bound is on every finite set of nonzero T-integers, with multiplier M≥0.
+- 430–451. Denote transforms by FG, FF. Translation eliminates non-T-integers and pullback relates norms on T-integers. FF(0) has norm ∫F by positivity. Any nonzero rational y gives a unit frequency.
+- 452–467. Filter arbitrary Y by off-T integrality, erase zero, then enlarge by inserting zero even when absent. Bound the remaining terms by βM to give the transformed finite-sum bound.
+- 468–482. Reindex by multiplication by nonzero ϖ. Embed units injectively in rational adeles and use imported IsDualFamily.sum_le_of_fourier on the nonnegative extension.
+- 483–507. A head has a tuple of complex units and one local-product unit at each index. Replace nonunits by one. The system uses inverse entries, with M⁻¹ only in the finite block. Top positivity requires a common entry.
+- 508–537. BoundsDecay covers all allowed scales, including Poisson and inverse differences. Scale padded entries by frameScaleSq only at infinity. poissonConst is the nonnegative pullback factor.
+- 538–558. entryDensity sums over ordered prefix pairs after updating a common entry. densitySum takes real parts, starting at empty-prefix mass and then summing over A.
+- 559–583. Updating the padded head agrees with appending t. Snoc with final padding one also gives that head. Shared updates give complex-order nonnegativity via the sieve for i≤n.
+- 584–609. At scaled units the unit replacement is continuous. Apply the system’s lower semicontinuity for ENNReal.ofReal of the real part. Negative thresholds follow separately from positivity.
+- 610–631. For admissible S and off-T integral A, integrate the common-entry sum using sieve integrability and recursion. The zero-frequency expression contains all prefix pairs.
+- 632–645. Complex positivity identifies density with the cast of its real part. The Fourier multiplier is the square of the weight sum. The different scale meets BoundsDecay by abs_realM_eq, allowing one-sided Poisson.
+- 646–671. With i<n and distinct last entries, y=M⁻¹(t⁻¹−s⁻¹) is nonzero and integral off T by inverse hypotheses. Its frequency is a unit. Since |realM|≥1 apply BoundsDecay at c=M to the singleton.
+- 672–686. Unpack scaled heads at index i to identify the sieve’s difference with this frequency. Bound real part by modulus and use nonnegative weights to replace β by ε.
+- 687–710. At length zero only the empty heads contribute. For positive length use the snoc equivalence twice, naming prefix weights and paired real parts by last entries.
+- 711–725. Extract s=t as densitySum. Apply the distinct-entry estimate elsewhere. Adding back the nonnegative diagonal error lets the weights factor as a square.
+- 726–742. With both direct and inverse integrality, use Poisson then this last-entry split. Each contributes ε times the squared weight sum, all multiplied by poissonConst.
+- 743–769. Induct to i≤n+1 starting from re≤norm≤massBound. Control squared weights through length n by Γ times the preceding product of Poisson factors. Error inside the product becomes 2iΓε.
+- 770–795. |realM|≥1 bounds frameScaleSq by raising to 2ϱ before dividing by N. The norm of the different and positive square root give ∏|realM|=(M rd/(2π))^f.
+- 796–823. decayConst multiplies scaledVolumeRatio times (|realM|^(2ϱ+1)/(MN))^(k−n⁷) per place, hence is nonnegative. Specify product β and target ε for BoundsDecay.
+- 824–841. Choose x with this signed base and B=(b²³)^(2ϱ+1). Scale bound and inverse c hypothesis give the lower comparison. MN≥1 and |realM|≤b²³ give the upper.
+- 842–860. Large ϱ allows (bB²)³≤b^(n⁹). Apply finite frequency sum then extract constants. The three costs 2000, 1, 1 give exponent 2002n⁹f.
+- 861–888. Padded prefix products are nonzero and stay integral off T under the entry assumption. Equality of all positive prefix products recovers every entry by division, with initial product one.
+- 889–904. For a nonzero T-integer δ replace sqrt index by the embedding product. Each resulting factor is max(‖Φδ‖,‖c‖⁻¹)≤r, giving r^f.
+- 905–935. For j≤ϱ inverse scale product is at most Nʲ≤b^(60n²). globalWeight multiplies all infinite cutoff weights by the finite integral weight and is nonnegative.
+- 936–966. At a scaled head evaluate each partial product. The infinite factor sees cⱼᵥΦᵥδ with c a product of scales, the finite factor sees δ at T. Commuting products groups both by prefix.
+- 967–995. Nonvanishing forces each indicator true. Local and off-T integrality give integral δ. Undoing scales costs another b^(60n²) for ‖Φδ‖≤b^(120n²), assuming i≤ϱ.
+- 996–1022. The zero weight is trivial. Otherwise apply the max-index estimate for every prefix with r=b^(120n²) bounding both inverse scales and embedding sizes.
+- 1023–1037. Dropping cutoffs increases the product. Combine the n⁶ powers, apply the prefix bound and multiply i times, yielding b^(120n⁸fi).
+- 1038–1058. Count only nonzero weights. The imported integral point estimate on injective prefix tuples gives (1+2b^(120n²))^(2if). Raise b’s base exponent by one using b≥1000.
+- 1059–1073. Multiply support size by maximum weight and enlarge i to n. Writing ϱ as 10⁵ plus a natural bounds the sum by b^(130n⁹f).
+- 1074–1095. Scale≤b^(46ϱ) and volÔ=(2/rd)^f with rd≤b yield a lower bound b^(−100n²f) on the prefix Poisson product.
+- 1096–1122. Square the nonnegative weight sum and insert the lower-bound compensation. Since 260n⁹+100n²≤400n⁹ this gives Γ=b^(400n⁹f).
+- 1123–1152. The sieve takes admissibility, T-integrality for A and inverses and M⁻¹, U⊆A and an actual length-ϱ finite system with specified weights, frequency and character.
+- 1153–1180. Form the product kernels and masses using the supplied finite system and each infinite Bessel system’s hasLocalBounds. The target has n=ϱ+1 Poisson factors and error inside that product.
+- 1181–1206. Identify the two projections, using mapped units at T. Common-entry positivity enlarges U to A. Apply densitySum_le with Γ, ε, and 2n≤k≤b≤b^(n⁹f), giving exponent 2403n⁹f alongside decayConst.
+
+## New/Spanning/MainTerm/FillingLevel.lean | 1–558
+
+- 1–32. StandardLevel and GlobalSieve support the finite place construction. Distinguish the adelic lattice stabilizer, principal level and local congruence subgroup. The imported amplitude has full and cut versions.
+- 33–64. IsIntegralOff means both matrix and inverse integral away from T. cosetAmplitude is a tsum over rational unipotent pairs with a termsOver indicator. Bounded nonzero integers require squared embedding norms ≤b^(270n²).
+- 65–89. Pass each embedding to its infinite place and take square roots to get finiteness. Pairwise quotients and injective unit coercion give entrySet. Project unitary matrices using star compatibility and Gram transport.
+- 90–112. IsFillingData extends large lattice data by character and level equalities. Each adele eventually lies in integralOff T since the exceptional set is finite.
+- 113–138. T∪star T shows stable finite sets are cofinal. Combine with finitely many eventual conditions on entries and inverses, inverse ideleM, lattice basis and inverse and N⁻¹.
+- 139–171. Compare the Weyl columns under basis scaling. Hyperbolic pair parameters receive frameScaleSq and the reciprocal conjugate changes accordingly. Image of a further product follows by multiplicativity.
+- 172–192. To lift a unitary point, extend matrices by zero through a nonunital homomorphism φ. Its induced GL map is g↦1+φ(g−1), identity off T.
+- 193–222. φ transports multiplication by the projected Gram on both sides and preserves conjugate transpose. Subtract identity in the local unitary equation, transport the three remaining terms and reassemble.
+- 223–235. Lift and inverse are integral off T. Evaluation recovers y and all prescribed identity entries survive, so U and H membership lift.
+- 236–262. Split every matrix, inverse and scaled-difference entry test at T and outside T. Integral u⁻¹ off T makes the off-T congruence redundant once the matrix is integral there.
+- 263–291. Specialize u=1 for the stabilizer. Normalize Haar on skew elements by their compact open integral subset B. Seek product pushforward through (a,b)↦τia+b with i²=−1 and trace τ=1.
+- 292–316. An explicit skew-part lift gives surjectivity. Recover a as −i(x+star x), then b by subtraction, showing preimage of O equals B×B. Stable lifts and the two unit masses give the pushforward.
+- 317–348. With self-dual O take its clopen indicator. Star stability and character orthogonality identify its transform with itself. Compactness, volume one and positivity give kernel conditions.
+- 349–375. Extend by zero to deduce self-duality for charOnPlaces from Ô. For the local majorant choose one integrability neighborhood per place and use finite product integration on their product.
+- 376–393. genIndex is the inverse product of local norms. Multiply r≤(1+√(r−1))² for the reciprocal norms and pass to extended norms.
+- 394–423. Choose integral skew unit and trace-one element and the normalized skew measure. Set modulus to inverse ofReal(genIndex), multiplicative by the norm formula. Imported determinant scaling gives the vector Haar law. The squared majorant bounds inverse modulus on units.
+- 424–453. Build Place using skew unit −i with inverse i, character, measure splitting, measurable star/negation invariant modulus and a.e. units by coordinate tests. IntegralPlace adds integral parameters, kernel bound one, normalized skew Haar and self-duality.
+- 454–480. For any such place, conjugate from adelic standard unitary by an integral orthonormal basis. Projection from the open integral-off-T domain has stable lifts by the earlier construction.
+- 481–495. Its preimage of local integral level inside this domain equals the standard adelic level by normalization under conjugation. Imported invariance transfer gives left invariance of inverse Haar after dropping a mass-one scalar.
+- 496–524. The different generator gives skew −ϖ⁻¹. Conjugation invariance of ψf changes the star summand into the negative of the other in character value, proving trace triviality.
+- 525–547. Choose P for stable T. The k bound makes the cardinal decomposition with 3ϱ+6 pairs exact. Invoke StandardLevel lattice existence at the projected ideleM.
+- 548–558. Bound local ideal zeta by its global counterpart using S’s degree hypothesis. Arithmetic size conditions, trace triviality and inverse Haar give large data. Package character and level identifications.
+
+## New/Spanning/MainTerm/KloostermanSum.lean | 1–255
+
+- 1–32. BesselVector supplies χ supported on U K(M) and its translates by an intermediate subgroup Z. The target is an orbital integral coordinate indexed by two Z cosets.
+- 33–63. For open J the quotient is countable discrete. Left invariance makes each singleton preimage have measure μJ. Integrate against scaled counting measure. The nonsummable case uses zero conventions for integral and tsum.
+- 64–94. A representative differs on the right by a subgroup element. Define unipotent cosets modulo U∩K(M) and sum χ(u) star χ(u′) only when s⁻¹u⁻¹xu′ lies in K(M).
+- 95–119. Quotient equality detects congruent representatives and any point in U K(M) has a chosen unipotent representative in its K(M) coset.
+- 120–148. Integral s normalizes K(M), giving the left/right membership equivalence. Congruence to ab⁻¹ with a,b integral implies s integral. Right level invariance gives equality of χ on cosets.
+- 149–173. Reindex nonzero terms by (w,w′)↦xw′K(M). Equality fixes w′ by cancellation, then w by comparing the two support conditions with s moved to the right.
+- 174–201. Nonzero χ factors yield w,w′ for ys⁻¹ and x⁻¹y. Their congruences imply the support condition and recover y’s coset. Conversely that condition plus the representative congruence identifies both factors.
+- 202–223. Large lattice data supply the group measure properties. For a,b in Z/K(M) and s⁻¹ab⁻¹ in K(M), intermediate group containment gives integral s.
+- 224–239. After the right shift by b, conjugation by s puts yba⁻¹ in the coset of the chosen representative times s⁻¹. Also x⁻¹y has the required coset. The level subgroup is open of finite measure.
+- 240–255. Expand the vector coordinate integral, translate using right invariance, integrate by quotient and apply the support bijection. The scalar is real groupMeasure of K(M), retained in the formula.
+
+## New/Spanning/MainTerm/GlobalToLocal.lean | 1–942
+
+- 1–24. TopCorrelation, FillingLevel, KloostermanSum and AmplitudeSums supply local and global inputs. Track translated integral terms over a residue block and links of nondegenerate big-cell terms.
+- 25–45. The finite head reduction concerns a nonzero cut sum with nonvanishing minors. Later unfolding treats either side and uses a separate measure count for reduced images.
+- 46–78. Recall adelic and local levels, full/cut infinite amplitudes and the local extended character. The rational orbit sum includes termsOver membership.
+- 79–95. Insert class representatives between the three factors of u⁻¹γu′. Translating a floor element keeps the fixed hyperbolic columns by the class basis formula.
+- 96–125. The right basis fixes z. Thus orbitPoint at the inverse translate reads σ’s z-column in inverse lattice coordinates, with c⁻¹ acting on X₀. Compare coordinates using ππ̄=N.
+- 126–149. Write t=−Na for the z component a of σz. Its isometry equation at z gives star ω·ω−N star a a=−N, hence N star ω·ω=t star t−N².
+- 150–164. Weyl action commutes with the class basis on the hyperbolic pairs. No dual column lies below ϱ. The translated product has mapped Weyl element on the left.
+- 165–190. For admissible S and a contributing cut term, frame integrality passes to the leading determinant. A nonzero amplitude forces a nonzero kernel coordinate, putting both points in the infinite cuts.
+- 191–200. Move each point into its box by class unipotents. The resulting near element has the required squared minor bound, preserved under both moves.
+- 201–227. For u⁻¹wₚσu′ with last parameter equal to the last pairing, leading minors are nonzero prefix products. The ratio of consecutive bounded integers puts every pₐ through a=ϱ in entrySet.
+- 228–257. Off-T integrality is star-stable by deletion of T components. For a term and inverse-integral head use big_cell_factors_mem_intGL on the translated product to get translated u and σ integral off T.
+- 258–269. Conversely, with both pₐ and pₐ⁻¹ integral off T below ϱ and translated σ integral there, multiply by the integral Weyl element.
+- 270–292. NamesLink records floor membership, pairing t, strict embedding inequalities, lift k of s, link at w₁σ, t in entrySet and off-T integrality of the translate of σ.
+- 293–313. The norm equation makes each embedding of θ star θ−N² nonnegative. Its assumed nonvanishing survives embedding, so N²<‖Φθ‖².
+- 314–329. Big-cell uniqueness makes the head and unipotent pair parametrization injective for fixed σ. Padding with any t leaves the Weyl element unchanged.
+- 330–347. Pad by the actual nonzero top pairing and apply the minor quotient result to recover both prefix entries and t for contributing cut terms.
+- 348–370. A nonzero θ star θ−N² times a nonzero prefix norm gives nonzero termDisc. Unipotent invariance of discriminant and link and Weyl independence give membership in termsOfLink.
+- 371–392. Assume entry units off T, a nonzero cut link sum and nonvanishing minors indexed 0 through ϱ for all terms in the block. Seek one named link and a finite sum of coset amplitudes.
+- 393–419. Select a contributing γ₀ and decompose in the big cell. Its link identifies Λ. termDisc≠0 forces strict positivity at every embedding, hence θ≠0. Set t to this unit and define the parametrization and indicator.
+- 420–434. Every nonzero indicated term decomposes with the same σ by link equality. Its head lies in entrySet. Invert the two unipotents to match the parametrization. Injectivity and imported summability transfer HasSum.
+- 435–452. Use γ₀ to get off-T integrality of σ’s translate and a reduction lift. termsOfLink is automatic on each fiber. Sum those fibers over the finite heads to obtain the exact equality.
+- 453–482. Projection commutes with vectorOfLastEntry by star and ring compatibility. Move the adelic Weyl element left before projecting to obtain the Weyl element on local units.
+- 483–507. For x and x⁻¹ integral off T, apply the sqrt-index estimate twice, inverting the second to obtain equality. Inverse modulus equals the square of this quantity, giving the reciprocal embedding product for half modulus power.
+- 508–528. With M⁻¹ integral off T, split principal level into off-T integrality and local congruence. Apply to k⁻¹l already integral to characterize equality of reductions by local coset equality.
+- 529–556. The scaled simple-root sum is integral off T under the same assumption and matrix integrality, so its character agrees with the global unipotent character. Square the half-power product formula for ideleM to get (M^f)⁻².
+- 557–577. Induct on floor count to sum the exponents 2d+1 to ϱ(2k+2ϱ+1). Thus unipotentOrder times unipotentMass is exactly one.
+- 578–599. For subgroup B assume an s-finite measure supported a.e. on projections of B integral off T and right invariant by projected B. Count the reduction image of B∩K using level mass.
+- 600–626. Choose integral lifts kₛ. Preimages of the level under right multiplication by kₛ have equal measure and are disjoint by reduction equality. On the assumed support, an integral point lifts integrally. Its inverse reduction gives the covering coset.
+- 627–652. For either side and fixed γ=wₚσ assume two injective rational representative lists with unique class-unipotent corrections on contributing pairs. The desired HasSum is over the indicated infinite orbital integrals.
+- 653–672. The double-orbit map is injective by big-cell uniqueness, with stable range X. Reindex the X amplitude sum to cosetAmplitude. Representative pairs map injectively to δ=r⁻¹γr′.
+- 673–691. Membership of a class translate in range δ is equivalent to two representative tests on inverse factors. Unique corrections make the indicator sum one. Apply the imported cutoff replacement theorem.
+- 692–706. Outside range δ the resulting integral vanishes. Transfer HasSum by injection and evaluate integrable coordinates for termsOver members. Off the block both indicators vanish.
+- 707–729. For a translate integral off T, termsOver at the reduction of k is equivalent to its projection lying in k K(M). In reverse, local congruence first recovers local integrality, hence global stabilizer membership.
+- 730–755. Choose rational representatives of local unipotent cosets. Lift by identity off T and invoke rational approximation for the class. Splitting principal level gives both off-T integrality and matching local coset.
+- 756–779. Congruence forces injectivity. For u integral off T after translation, r(w)⁻¹u lies in the class unipotent subgroup iff w is its projected coset, as off-T membership is automatic. This fixes the unique correcting element.
+- 780–799. Evaluate extended χ on the projected unipotent. Match the simple-root sum, then remove class conjugation by imported character invariance to get S.unipotentChar at ratToFin u.
+- 800–832. For either side invert the kernel transformation using unit-norm phases. Left Haar invariance removes the translated variable. The infinite integral at u⁻¹γu′ has phase ψ(u) star ψ(u′).
+- 833–855. The orbit factorization requires admissibility, filling data, M⁻¹ and prefix inverses integral off T and integrality there of translated wₚσ. Its finite argument is this translated product projected to T.
+- 856–874. Choose both representative lists. For an actual term derive integrality of translated u by big-cell factors and of u′ by cancellation using translated γ. This supplies the unfolding’s uniqueness hypotheses.
+- 875–890. For representative pairs off-T integrality holds by multiplication. Convert the termsOver condition to local congruence and remove the representative errors, conjugating the left one by s⁻¹ since s is integral.
+- 891–907. Local phases agree by χ invariance. Project HasSum coordinatewise and split by membership. Included terms give the Kloosterman summand times the fixed integral, excluded terms zero.
+- 908–934. For intermediate Z choose a,b whose representative quotient matches k locally. At inverse projected translate of σ, the scaled coordinate acting on the infinite integral should retain both real headDensity and real congruence volume.
+- 935–942. Unfold scaling, cancel double inversion and recombine Weyl projection. KloostermanSum supplies the finite vector coordinate with its volume. The orbit factorization then identifies the common sum.
+
+## New/Spanning/MainTerm/SiegelTopBound.lean | 1–968
+
+- 1–34. SiegelClassSum, TopFloor, GlobalToLocal and ReducedGroups support a one-sided estimate at fixed t. First factor the density, then bound the adelic part and sum over distinct rational points.
+- 35–64. Lattice and level data control the measures and character. The frequency constructions initially require a stable T and CM field with filling data.
+- 65–94. Send skew b to its zero extension times −ϖ⁻¹ and self-adjoint z to −ϖz at T. Skew ϖ gives the asserted symmetries. Both maps are continuous and the additive first map is a translation-compatible section.
+- 95–125. The residual frequency vanishes on T, killing every zero extension. For hermitian y the local trace-one factor gives a variable whose trace is adelicFrequency(b)y. Apply the half-trace character identity.
+- 126–153. For hermitian β remove its T part to get β′. If x is w plus the extension of y then at T it is y′. The difference of x*x−β and w*w−β′ is supported at T by expansion.
+- 154–170. The residual frequency annihilates that difference, separating the phase up to a correction. Integral localFrequency z, w at T and τ make the correction trivial by self-duality.
+- 171–193. For continuous nonnegative Ψ the density of Ψ at T with integral indicator elsewhere factors into a restricted global Gauss integral and local skew-frequency density. The first still integrates over the full standard lattice.
+- 194–224. Apply section integration first to frequencies using integral skew mass one, then to vectors using integral vector mass one. Standard lattice is the intersection of both integrality conditions. Adding the extension preserves the off-T indicator. Match phases in both indicator cases.
+- 225–248. π at T satisfies π star π=N by projection. For intermediate Z distinguish H measure and group measure of the principal level in the target normalization.
+- 249–266. Choose D=#reducedImage(S subgroup)·unipotentOrder positive by cardinality and M>0. The scaled Siegel constant identity is definitional. Clear the massRatio denominator for an upper bound.
+- 267–288. Almost sure H support and right invariance with integral-off-T lifts imply #reducedImage(H)·μ_H K(M)=1 by the box normalization. Cover Z by level cosets to bound μZ≤#Z.Cosets·μK(M).
+- 289–305. Insert the H identity and the square of unipotentOrder·unipotentMass=1. ReducedGroups’ image cardinal identity rewrites D as #reducedImage(H)·unipotentOrder², yielding the bound.
+- 306–334. With N⁻¹ integral off T and u star u=N apply the half-power formula to N. Star invariance gives modulus u=N^(−f). The constant C includes the positive norm β=(t star t−N²)/N.
+- 335–346. Pass through toReal using finiteness. Evaluate classSum of one. Expanding β and rank combines N^(−(k−1)) per place with the modulus, giving N⁻ᵏ and the product of norm differences to k−1.
+- 347–375. For the lifted test’s support recover the local X₀ coordinates from the lattice basis and extend by zero. The remainder is integral everywhere. Compact image plus compact standard lattice gives compact support.
+- 376–394. Source-level elements and inverses are integral, hence preserve the off-T indicator. Test invariance requires Ψ invariant under H∩K(M) at T.
+- 395–410. Project inclHFin k. Its H membership is structural and local level membership uses admissibility’s source-level identity. Equivariance of vectorOfLastEntry via basis change and projection proves invariance.
+- 411–431. Seek a norm bound for continuous compactly supported nonnegative Ψ and self-adjoint β. The sphere index δβ must divide by the skew unit to give β at T. This estimate omits admissibility and inverse-level hypotheses.
+- 432–450. At exponent 3ϱ+4 use degree and rank bounds for ideal zeta≤1+b⁻⁶ and the Gauss estimate after extending the norm integral. Bound the other factor by local disintegration and trace triviality for the identity form.
+- 451–466. Unpack lastEntrySphereIndex and cancel the skew unit. Map t star t=N(β+N) into T and use π star π=N to identify the level.
+- 467–488. For fixed left class, common pairing and rational X₀ column, compare two floor elements. Both translates must be integral off T and agree modulo the local congruence subgroup.
+- 489–507. Column and pairing give equal orbit points at the inverses. The quotient fixes the last floor. Equal left classes cancel in the translated quotient, now at principal level by both integrality and congruence. Imported class rigidity forces equal right classes and a unipotent quotient, trivial on that floor.
+- 508–536. For arbitrary matrix R extend each local fiber pairing by a compact invariant step function. Take the positive real part after summation. Finite unions control support and finite intersections give uniform shifts. Agreement is on the quadric.
+- 537–568. At fixed classes and γ assume distinct reductions with lifts in Z locally and unit heads off T below ϱ. R is the Gram matrix of ρ-weighted infinite orbital tensors. Each ρ times real head density must equal w.
+- 569–586. For every reduction i and coset b choose A(i,b) representing nᵢ⁻¹b modulo level. Let v collect finite scaled orbital coordinates over heads. The Gram matrix makes every real quadratic contribution nonnegative.
+- 587–600. At (b,A(i,b)) unfold each tensor by GlobalToLocal and combine the common weight. The Gram form is the squared norm of w times real level volume times the sum of amplitudes. Finiteness recovers the squared extended volume.
+- 601–616. Coincident coordinates force b equal, then reduction equality by dividing the two congruences, hence i equal. Sum those distinct terms to get #Z.Cosets copies per i. Extend to all coordinates and use positivity to commute ofReal with summation.
+- 617–641. For one point e allow varying γ, right classes and lifts with injective triples. The desired local comparison adds the H-level measure and sums against fiberPairing.
+- 642–663. Require equal left classes, top pairing and rational X₀ column, local orbit point e, off-T integrality and projected lifts in Z. A single PSD R must be each weighted Gram matrix.
+- 664–680. Empty index set is trivial. Otherwise fix the common left class and group by (right class,γ). Inverse projected translates are floor positions above e.
+- 681–699. Congruent positions force equal pairs by rigidity. Apply the separated-position estimate sum_headSumNormSq_le_fiberPairing with R PSD. Within each pair only, triple injectivity implies injective reductions, so use the preceding coordinate estimate after substituting that Gram matrix.
+- 700–721. The orbit point at the inverse projected translate is the projection of vectorOfLastEntry at t with the rational column moved by inverse left representative. This follows by evaluating the adelic orbit formula.
+- 722–752. Siegel’s upper bound takes N⁻¹ integral off T, a compact nonnegative test invariant under small shifts and H∩K(M), N²<‖Φt‖² everywhere, and finite class-vector pairs of the prescribed norm with moved vectors integral off T.
+- 753–780. The bound retains inverse modulus π outside the sphere integral. Verify β hermitian and totally positive and the sphere index compatible. Uniform shifts make Ψ locally constant and the off-T condition is clopen.
+- 781–802. Apply imported classSum_eq_mul_normDensity to the lifted invariant compact test. Summability permits passage to extended sums. Retain just the finite pairs by positivity and check both indicators using the norm and integrality assumptions.
+- 803–813. Pull Ψ back by the closed embedding for the density bound. Insert modulus π and its inverse using nonzero finiteness, then evaluate the Siegel constant.
+- 814–828. Integral translated z-column gives integral moved X₀ vector off T by undoing the lattice basis. Here membership of that basis in off-T intGL matters.
+- 829–853. For fixed t and either side target an upper bound for the r²-weighted squared norms. G is the product of positive embedding gaps to k−1 and the local density will be divided by real massRatio.
+- 854–873. Require injective quadruples, common pairing, strict gaps, lifts in Z, integral translates, a witness i₀, last entries t and earlier T-units. R is common to all γ and ρ·real headDensity=r√G.
+- 874–898. Group by g=(left class,rational X₀ column). The witness makes R PSD, and strict gaps give G>0. Check the norm, moved column integrality and the projected orbit identity for each index.
+- 899–917. Choose the positive-part step test and D. For one g fiber the fixed left class and column are automatic. Its evaluated vector lies on the quadric by the inverse floor position.
+- 918–934. Rewrite G times each r² term using (√G)²=G. Replace massRatio/D by the product of level measures and coset count. Quadruple injectivity restricts to triple injectivity for this g. Apply the one-point comparison to bound by Ψ.
+- 935–953. Common last entry and R PSD yield Q.re≥0 and the normalized sphere formula. Regroup by g, sum the per-point estimate, then apply Siegel. Replace Ψ almost everywhere using sphere support on the quadric.
+- 954–968. Pass the finite right side to real values without clipping Q.re. Nonzero finite massRatio gives positive real mass. Bring its division inside the sum, substitute scaledSiegelConst and cancel using G,D and mass positivity.
+
+## New/Spanning/MainTerm/FiniteSieveSystem.lean | 1–332
+
+- 1–38. FixedLines and SiegelTopBound supply ingredients for a finite system. Distinguish the conjugation phase mass integral from massRatio=vol(Z)vol(K(g))/unipotentMass².
+- 39–56. With M≤b²³ and 2≤b, the exponent cost for (2(M^f)²)^(n⁶) is (46f+1)n⁶. Admissibility makes 46f+1≤n³f.
+- 57–86. Apply the imported main-plus-error mass estimate to the full integral group K at Q=2. Identify K with the box. Its volume bound and the error each add 2⁻ⁿ, totaling 2⁻ϱ≤b⁻⁶.
+- 87–97. An extended norm bound by massRatio times finite D gives the divided real norm bound by D.toReal via extended division and monotonicity into reals.
+- 98–122. At any intermediate Z take a unit ξ and j≤ϱ. Allow either the Fourier character of the jth pairing or constant weight at j=i+1 with ξ=g⁻¹(pᵢ⁻¹−qᵢ⁻¹). Target decay times two finite weights.
+- 123–141. Apply enorm_floorForm_le with k−n⁷ using the power chain. Nonzero denominator index permits weakening inverse sixth power to inverse cube. Divide by massRatio with finite residual bound. The level modulus formula and first power estimate absorb the level cost.
+- 142–164. For the Bessel vector the gauge and cut identity bound the floor-zero norm by the integral of squared partial correlation. The conjugation character integral supplies the unipotentMass² factor inside massIntegral. Use the lintegral constant inequality.
+- 165–184. Assume the relative mass comparison for Z with saving (b^(6k))^s against K after volume factors. Seek the divided floor-zero norm estimate for every head pair.
+- 185–203. Multiply the preceding correlation bound by the saving and vol K. Apply the comparison then the full K bound. Clear massRatio and the saving, cancel nonzero finite vol K by openness and the volume bound, then convert to real.
+- 204–234. For chosen places Sg and prescribed FrameVector d, imported exists_intermediateGroup_places selects Z with fixer containment and the mass saving. Apply the normalized bound at s=#Sg. Separately the floor-zero integral of a square gives nonnegativity.
+- 235–261. Common entry t gives Hermitian symmetry by conjugating integrals on the same sphere. For each x test against the PSD rank-one matrix star x⊗x via sum_lastEntryDensity_nonneg, proving the unnormalized matrix PSD.
+- 262–295. Seek one Z containing projections of integral lifts whose reductions fix d. Use floorForm through j=ϱ and lastEntryDensity above it, dividing both by the same real massRatio. The finite inverse frequency includes M⁻¹.
+- 296–318. Reuse the bottom-bound Z and identify the character. Move division through integration. Below ϱ invoke gauge descent with cut vector and finite majorant. At ϱ invoke integral_lastEntryDensity. Each gives integrability, recursion at zero and the twisted bound at units.
+- 319–332. Scale the common-entry PSD matrix by a nonnegative reciprocal, divide the continuous density by the constant and take the bottom norm bound. For j<ϱ use the constant-weight estimate at j+1 after rewriting the level-scaled inverse difference.

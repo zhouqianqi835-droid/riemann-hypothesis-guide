@@ -1,0 +1,66 @@
+{
+  "A": [
+    [
+      "A nonintegral γ⁻¹x should strictly decrease dualIndex given invertibility and integrality of the new bracket.",
+      "Assume γ and its old bracket have unit determinants and the new bracket is integral. Nonintegral γ⁻¹x forces a strict drop in dualIndex."
+    ],
+    [
+      "Complete nonzero columns by the valuation pair result.",
+      "For integral s a nonzero column test gives primitive y, so the valuation pair result completes y."
+    ],
+    [
+      "At an integral k the stacked determinant times det k equals det of s times its first columns.",
+      "For k in GLₙ(O), the stacked determinant times det k equals det(sY), where Y consists of the first columns of k."
+    ],
+    [
+      "For integral inverse frames P,R recover T from GTR by integral multiplication.",
+      "Given primitive G and mutually inverse integral P,R, use an integral left inverse G′ to recover T=G′(GTR)P."
+    ],
+    [
+      "Seek fixed positive phase moduli for each weight.",
+      "For each weight seek positive moduli a and a′ for the ordinary and dual constants, which may differ from one."
+    ],
+    [
+      "Form C from the two moduli, scale powers and gamma integrals in that order before choosing the character.",
+      "Before choosing the character set C(z)=a′α^z G(z)/(a α^(1−z) G(1−z)), where G is gammaIntegral and α the scale norm."
+    ],
+    [
+      "Integrate over compact target and archimedean units",
+      "Integrate over the adelic maximal compact subgroup of the target and the archimedean units"
+    ]
+  ],
+  "B": [
+    [
+      "lattices unimodular there",
+      "lattices unimodular on S ∪ S̄"
+    ],
+    [
+      "given the indicated bracket hypotheses",
+      "when γ and its bracket are invertible and the bracket at γ′ is integral"
+    ],
+    [
+      "Agreement allows freedom outside the selected places.",
+      "Outside S ∪ S̄ the point must fix D’s frame, but may move other coordinates."
+    ],
+    [
+      "the determinant of s times first columns as a matrix product",
+      "det(s · firstCols(k))"
+    ],
+    [
+      "the target quotient and both archimedean cone parameters.",
+      "the target quotient, adelic maximal compact and archimedean units. Here y is arbitrary."
+    ],
+    [
+      "The finite factor kills the line value at zero on both sides.",
+      "The finite factor kills both Poisson origins separately from the source zero slice used for orbit unfolding."
+    ],
+    [
+      "half of identity plus signs",
+      "(identity + sign matrix)/2"
+    ],
+    [
+      "Choose C as the ratio of the two positive products of branch modulus, scale power and gamma integral before fixing the character.",
+      "Before fixing the character choose C(z) = a′α^z G(z)/(a α^(1−z) G(1−z)), with G the gamma integral and a′,a the dual and ordinary moduli."
+    ]
+  ]
+}
